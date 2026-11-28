@@ -86,16 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42778",
-  "truth:https://www.trumpstruth.org/statuses/42779",
-  "truth:https://www.trumpstruth.org/statuses/42780",
-  "truth:https://www.trumpstruth.org/statuses/42804",
-  "truth:https://www.trumpstruth.org/statuses/42802",
-  "truth:https://www.trumpstruth.org/statuses/42803",
-  "truth:https://www.trumpstruth.org/statuses/42801",
-  "truth:https://www.trumpstruth.org/statuses/42781",
-  "truth:https://www.trumpstruth.org/statuses/42782",
-  "truth:https://www.trumpstruth.org/statuses/42783",
   "truth:https://www.trumpstruth.org/statuses/42784",
   "truth:https://www.trumpstruth.org/statuses/42785",
   "truth:https://www.trumpstruth.org/statuses/42786",
@@ -885,7 +875,17 @@
   "truth:https://www.trumpstruth.org/statuses/43754",
   "truth:https://www.trumpstruth.org/statuses/43753",
   "truth:https://www.trumpstruth.org/statuses/43752",
-  "truth:https://www.trumpstruth.org/statuses/43751"
+  "truth:https://www.trumpstruth.org/statuses/43751",
+  "truth:https://www.trumpstruth.org/statuses/43771",
+  "truth:https://www.trumpstruth.org/statuses/43772",
+  "truth:https://www.trumpstruth.org/statuses/43770",
+  "truth:https://www.trumpstruth.org/statuses/43769",
+  "truth:https://www.trumpstruth.org/statuses/43763",
+  "truth:https://www.trumpstruth.org/statuses/43764",
+  "truth:https://www.trumpstruth.org/statuses/43765",
+  "truth:https://www.trumpstruth.org/statuses/43766",
+  "truth:https://www.trumpstruth.org/statuses/43767",
+  "truth:https://www.trumpstruth.org/statuses/43768"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3066,7 +3066,12 @@
   "tg:WatcherGuru/16376",
   "tg:WatcherGuru/16375",
   "tg:WatcherGuru/16374",
-  "tg:WatcherGuru/16373"
+  "tg:WatcherGuru/16373",
+  "tg:WatcherGuru/16385",
+  "tg:WatcherGuru/16384",
+  "tg:WatcherGuru/16383",
+  "tg:WatcherGuru/16381",
+  "tg:WatcherGuru/16380"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3242,7 +3247,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1795873259.893231,
+ "congress_last_check": 1795901091.047534,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3311,7 +3316,7 @@
   "market_close:2026-11-27",
   "movers_post:2026-11-27"
  ],
- "earnings_last_check": 1795873959.267324,
+ "earnings_last_check": 1795901722.0005724,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3672,7 +3677,7 @@
   "er:2026-11-25:LI",
   "er:2026-11-25:BZ"
  ],
- "gas_last_check": 1795873261.0582016,
+ "gas_last_check": 1795901091.6830292,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4539,7 +4544,7 @@
   "gas:CBMiygFBVV95cUxOekhjalNNb2dheTFuTENVUjJYZ3FldG1FdmYwZm8xWktKYnJOTmVqSmtjcFVMc09Na21RZWNaTFdtYnQ0clBWMjdQN0FaN1g0ZDY3NGlqZTM5UGJFLV9PWGpydlYzVkhRaEY2cEFsaDk1blVVaFBEVFpxNmhWajRkSWVLY2Jpajd6UXZ5dUdLUmhOTGptRzhnQjh5c21iTFR6bU90azVqTTREaWU4S2dOVC1Bd3dXaHdza1lNUWNpWkNEVnQyTmZ0bU9B",
   "gas:CBMiowFBVV95cUxOLU81WkwxZVBPMkdNYlhWNC02MFpmSVEyaVFZVnNWM3hTOXM3RUNVTnFpUHZSdjJjTWpyUlhDTWdkQk5kUXpoNTVSTVU2VllkYmNHbC1GZ2lWXzFxUlhKcnZNSHpLUHg3V1k5dmt4VkhGZ1E1VjQ3YTBmaG5GRFZUdFlnX3VHNk5MWFd0X01XOXNpUmZaMjJxTnFKMVFRRXc2bVRN"
  ],
- "shows_last_day": "2026-11-27",
+ "shows_last_day": "2026-11-28",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -5709,7 +5714,8 @@
   "tg:disclosetv/22260",
   "tg:disclosetv/22259",
   "tg:disclosetv/22261",
-  "tg:disclosetv/22262"
+  "tg:disclosetv/22262",
+  "tg:disclosetv/22263"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45467",
@@ -6436,7 +6442,10 @@
   "tg:insiderpaper/46224",
   "tg:insiderpaper/46223",
   "tg:insiderpaper/46222",
-  "tg:insiderpaper/46221"
+  "tg:insiderpaper/46221",
+  "tg:insiderpaper/46230",
+  "tg:insiderpaper/46229",
+  "tg:insiderpaper/46228"
  ],
  "opt_daily": "2026-11-27",
  "opt_flow_last": 1793045302.4056692,
@@ -6597,19 +6606,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147277",
-  "tg:FinancialJuice/147276",
-  "tg:FinancialJuice/147275",
-  "tg:FinancialJuice/147274",
-  "tg:FinancialJuice/147273",
-  "tg:FinancialJuice/147272",
-  "tg:FinancialJuice/147271",
-  "tg:FinancialJuice/147270",
-  "tg:FinancialJuice/147269",
-  "tg:FinancialJuice/147268",
-  "tg:FinancialJuice/147267",
-  "tg:FinancialJuice/147266",
-  "tg:FinancialJuice/147265",
   "tg:FinancialJuice/147264",
   "tg:FinancialJuice/147263",
   "tg:FinancialJuice/147262",
@@ -7396,14 +7392,23 @@
   "tg:FinancialJuice/150058",
   "tg:FinancialJuice/150057",
   "tg:FinancialJuice/150056",
-  "tg:FinancialJuice/150055"
+  "tg:FinancialJuice/150055",
+  "tg:FinancialJuice/150075",
+  "tg:FinancialJuice/150074",
+  "tg:FinancialJuice/150073",
+  "tg:FinancialJuice/150072",
+  "tg:FinancialJuice/150071",
+  "tg:FinancialJuice/150070",
+  "tg:FinancialJuice/150069",
+  "tg:FinancialJuice/150068",
+  "tg:FinancialJuice/150067",
+  "tg:FinancialJuice/150066",
+  "tg:FinancialJuice/150065",
+  "tg:FinancialJuice/150064",
+  "tg:FinancialJuice/150063"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795055172.7066557,
-   "3型|A周|Ce|DA|FD|In|at|ay|br|en|er|ez|e等|fi|gl|il|lb|lu|me|nf|ng|ra|re|st|ta|t成|t该|us|ve|ym|y能|y获|zy|一种|三批|下公|不同|不良|与C|且孕|严重|中积|为I|为动|为首|了赛|于治|些脂|产生|从而|会对|会导|传性|低脂|作用|使其|健康|儿发|充戈|公司|其作|其成|准了|准用|出现|制是|副作|力模|动物|包括|化并|化的|化问|协调|卫生|发现|发育|变化|变异|口服|可能|司的|同该|名为|告显|告最|告称|周三|和思|和情|和神|和组|和自|品名|品监|品药|响大|商品|器官|国批|国食|在严|在器|在怀|型戈|型疾|塔特|够穿|大脑|失酶|头和|妇在|孕妇|孕期|存在|官和|对胎|导致|局F|屏障|布雷|平衡|年轻|并警|康风|异型|影响|心理|忆和|念头|怀孕|思维|性疾|恶化|患者|情绪|戈谢|成为|成这|批准|批用|报告|括消|括自|文格|斯塔|旗下|日益|是一|是通|显示|曾有|最频|有报|服用|服药|期间|机制|机构|杀念|杀行|构表|某些|格鲁|模糊|款用|款获|治疗|法不|消化|然而|物会|物商|物文|物研|物美|物该|物质|特v|现年|现视|理健|理局|生不|生成|生机|用于|用包|用机|用该|疗一|疗法|疗第|疗罕|疾病|病会|病患|病的|病缺|病这|的副|的口|的平|的心|的生|的疗|的罕|的药|益恶|监督|监管|督管|研究|示存|示报|示这|神经|种影|种神|积聚|称还|究发|穿透|第3|等通|管机|管理|糊且|系统|繁的|组织|织中|经系|统变|统疾|统的|绪变|维问|缺失|罕见|美国|者可|者日|而治|而英|聚然|肪物|育产|胎儿|能出|能够|脂肪|脑和|脑屏|自杀|致某|良影|英菲|药v|药品|药物|获批|获美|菲口|菲布|菲旗|血脑|行为|衡协|补充|表示|见神|见遗|视力|言语|警告|记忆|该卫|该监|该药|语记|诺菲|调言|谢病|质在|质的|赛诺|轻患|过补|过降|还曾|这与|这使|这是|透血|通过|遗传|酶的|重的|问题|间服|降低|险包|障从|雷I|频繁|题其|题和|风险|食品|首款|鲁斯"
-  ],
   [
    1795055174.1646774,
    "De|Su|al|bo|ea|it|kS|lb|mi|mm|ok|oo|t上|um|上最|上表|不忠|不想|不认|业家|为黄|之一|仁勋|他呢|他是|企业|但谁|作但|克在|勋对|勋并|华的|历史|史上|呢他|和首|国不|国纽|在找|在美|官之|家和|对美|工作|席执|并不|并非|忠黄|想聘|才华|执行|找工|报D|斯克|时报|是历|最有|有才|用他|的企|示并|约时|纽约|美国|聘用|行官|表示|认为|谁不|非在|首席|马斯|黄仁"
@@ -10599,61 +10604,13 @@
   [
    1795873246.4176612,
    "02|12|1万|20|22|25|2万|2月|3日|5年|万亿|上投|上规|上这|上连|下周|不具|业依|业史|业需|东大|东投|为企|主权|举行|事会|于不|亿美|价值|任董|企业|会上|会应|会成|但在|体薪|供价|依据|保所|值高|元的|克2|克在|克提|克的|全球|公司|公布|六在|具约|出异|划未|利待|力的|十年|反对|可能|史上|司多|向显|向马|员但|周举|周六|咨询|商业|在1|在下|在官|在首|埃隆|基金|多次|大会|大的|奖励|威主|威投|威银|安排|官网|官薪|家挪|富基|对埃|对马|将在|将支|属于|布的|席执|年度|年最|年的|并表|广泛|应确|度并|度股|异议|强调|待遇|意向|成员|所有|执行|投票|投资|拉年|持马|挪威|据本|排提|提供|提出|提高|支持|整体|斯克|斯拉|方案|日股|明度|明确|显示|最大|最终|月3|有明|有福|未来|本次|机构|权财|束力|来十|构强|案全|案属|案被|模最|模达|次对|次股|泛称|特斯|球规|理公|理规|的主|的商|的投|的挪|的特|的股|的薪|确保|确的|示将|示董|票反|票奖|票意|票这|票针|福利|称为|管理|约束|终可|网公|美元|股东|股票|能向|董事|薪酬|行官|行投|行的|表示|被广|要提|规模|计划|议该|询投|该基|调企|财富|资机|资管|达1|达2|这家|这项|连任|透明|遇都|都有|酬咨|酬安|酬方|酬计|酬透|酬问|金周|金挪|金表|针对|银行|问题|隆马|需要|项薪|题上|首席|马斯|高整|高达"
+  ],
+  [
+   1795901061.3196511,
+   "0级|50|亚州|佛龙|利福|加利|厂进|发生|后美|国加|在当|地发|地震|场消|尼亚|州洛|市场|当地|息在|排放|杉矶|油厂|洛杉|消息|炼油|烧排|燃烧|生5|的雪|矶的|福尼|级地|美国|行燃|进行|雪佛|震后|龙炼"
   ]
  ],
  "futu": [
-  "futu:1005298751",
-  "futu:1005298597",
-  "futu:1005298425",
-  "futu:1005296751",
-  "futu:1005296580",
-  "futu:1005295695",
-  "futu:1005295594",
-  "futu:1005295328",
-  "futu:1005295131",
-  "futu:1005295026",
-  "futu:1005293732",
-  "futu:1005293469",
-  "futu:1005293435",
-  "futu:1005293338",
-  "futu:1005293044",
-  "futu:1005293045",
-  "futu:1005292907",
-  "futu:1005292749",
-  "futu:1005292733",
-  "futu:1005292679",
-  "futu:1005292625",
-  "futu:1005292542",
-  "futu:1005292543",
-  "futu:1005292480",
-  "futu:1005292463",
-  "futu:1005292442",
-  "futu:1005292332",
-  "futu:1005292260",
-  "futu:1005292197",
-  "futu:1005291765",
-  "futu:1005291673",
-  "futu:1005291526",
-  "futu:1005291422",
-  "futu:1005291396",
-  "futu:1005291287",
-  "futu:1005291186",
-  "futu:1005291030",
-  "futu:1005290958",
-  "futu:1005334173",
-  "futu:1005334344",
-  "futu:1005334430",
-  "futu:1005334429",
-  "futu:1005334898",
-  "futu:1005336167",
-  "futu:1005336777",
-  "futu:1005336514",
-  "futu:1005344065",
-  "futu:1005344039",
-  "futu:1005343966",
-  "futu:1005343556",
-  "futu:1005343522",
-  "futu:1005343480",
   "futu:1005343233",
   "futu:1005343177",
   "futu:1005343090",
@@ -11401,21 +11358,61 @@
   "futu:1005901372",
   "futu:1005901220",
   "futu:1005900843",
-  "futu:1005900530"
+  "futu:1005900530",
+  "futu:1005905855",
+  "futu:1005905876",
+  "futu:1005908843",
+  "futu:1005908837",
+  "futu:1005908797",
+  "futu:1005908774",
+  "futu:1005908753",
+  "futu:1005908732",
+  "futu:1005908682",
+  "futu:1005908671",
+  "futu:1005908659",
+  "futu:1005908653",
+  "futu:1005908591",
+  "futu:1005908574",
+  "futu:1005908546",
+  "futu:1005908509",
+  "futu:1005908504",
+  "futu:1005908493",
+  "futu:1005908487",
+  "futu:1005908428",
+  "futu:1005908424",
+  "futu:1005908407",
+  "futu:1005908405",
+  "futu:1005908401",
+  "futu:1005908368",
+  "futu:1005908363",
+  "futu:1005908350",
+  "futu:1005908335",
+  "futu:1005908334",
+  "futu:1005908324",
+  "futu:1005908253",
+  "futu:1005908180",
+  "futu:1005908177",
+  "futu:1005908175",
+  "futu:1005908170",
+  "futu:1005908164",
+  "futu:1005908152",
+  "futu:1005907868",
+  "futu:1005907845",
+  "futu:1005907728",
+  "futu:1005907613",
+  "futu:1005907571",
+  "futu:1005907538",
+  "futu:1005907449",
+  "futu:1005907375",
+  "futu:1005907350",
+  "futu:1005907247",
+  "futu:1005907241",
+  "futu:1005906267",
+  "futu:1005906245",
+  "futu:1005905908",
+  "futu:1005905906"
  ],
  "news_recent": [
-  [
-   1794357255.612802,
-   "5tn anthropic bankers higher ipo lift set valuation"
-  ],
-  [
-   1794381175.2291372,
-   "against base bessent following forced his iran life military relocate scott secretary threats treasury"
-  ],
-  [
-   1794381178.8436031,
-   "banking ceo committee cramer kevin nvidia politico republican resign senate senator urges"
-  ],
   [
    1794381180.8542056,
    "0506 bills china finance ministry month offers traders yield"
@@ -14603,6 +14600,18 @@
   [
    1795873257.3072197,
    "additional capacity compute google interest leasing musk shows spacex"
+  ],
+  [
+   1795901063.500152,
+   "$wlfi com crashed cryptocurrency family financial hours https liberty now past trump watcherguru world"
+  ],
+  [
+   1795901066.0415428,
+   "com https intelligence president referred require sec soon super trump watcherguru"
+  ],
+  [
+   1795901068.9928813,
+   "against attacks elon employed iran musk post starlink support washington"
   ]
  ],
  "opt_daily_embed": {
