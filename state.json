@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3200860",
   "wscn:3200859",
   "wscn:3200858",
   "wscn:3200857",
@@ -1709,7 +1708,8 @@
   "wscn:3207350",
   "wscn:3207336",
   "wscn:3207332",
-  "wscn:3207322"
+  "wscn:3207322",
+  "wscn:3207387"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3071,7 +3071,8 @@
   "tg:WatcherGuru/16384",
   "tg:WatcherGuru/16383",
   "tg:WatcherGuru/16381",
-  "tg:WatcherGuru/16380"
+  "tg:WatcherGuru/16380",
+  "tg:WatcherGuru/16388"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3247,7 +3248,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1795901091.047534,
+ "congress_last_check": 1795919509.0517747,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3316,7 +3317,7 @@
   "market_close:2026-11-27",
   "movers_post:2026-11-27"
  ],
- "earnings_last_check": 1795901722.0005724,
+ "earnings_last_check": 1795920282.377317,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3677,7 +3678,7 @@
   "er:2026-11-25:LI",
   "er:2026-11-25:BZ"
  ],
- "gas_last_check": 1795901091.6830292,
+ "gas_last_check": 1795919509.8212938,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6606,13 +6607,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147264",
-  "tg:FinancialJuice/147263",
-  "tg:FinancialJuice/147262",
-  "tg:FinancialJuice/147261",
-  "tg:FinancialJuice/147260",
-  "tg:FinancialJuice/147292",
-  "tg:FinancialJuice/147291",
   "tg:FinancialJuice/147290",
   "tg:FinancialJuice/147289",
   "tg:FinancialJuice/147288",
@@ -7405,14 +7399,17 @@
   "tg:FinancialJuice/150066",
   "tg:FinancialJuice/150065",
   "tg:FinancialJuice/150064",
-  "tg:FinancialJuice/150063"
+  "tg:FinancialJuice/150063",
+  "tg:FinancialJuice/150082",
+  "tg:FinancialJuice/150081",
+  "tg:FinancialJuice/150080",
+  "tg:FinancialJuice/150079",
+  "tg:FinancialJuice/150078",
+  "tg:FinancialJuice/150077",
+  "tg:FinancialJuice/150076"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795055174.1646774,
-   "De|Su|al|bo|ea|it|kS|lb|mi|mm|ok|oo|t上|um|上最|上表|不忠|不想|不认|业家|为黄|之一|仁勋|他呢|他是|企业|但谁|作但|克在|勋对|勋并|华的|历史|史上|呢他|和首|国不|国纽|在找|在美|官之|家和|对美|工作|席执|并不|并非|忠黄|想聘|才华|执行|找工|报D|斯克|时报|是历|最有|有才|用他|的企|示并|约时|纽约|美国|聘用|行官|表示|认为|谁不|非在|首席|马斯|黄仁"
-  ],
   [
    1795055175.6769445,
    "02|20|26|6年|中期|举的|克感|国中|对2|年美|开支|愚蠢|感觉|支愚|政治|斯克|期选|治开|的政|美国|蠢透|觉针|选举|透顶|针对|马斯"
@@ -10608,23 +10605,13 @@
   [
    1795901061.3196511,
    "0级|50|亚州|佛龙|利福|加利|厂进|发生|后美|国加|在当|地发|地震|场消|尼亚|州洛|市场|当地|息在|排放|杉矶|油厂|洛杉|消息|炼油|烧排|燃烧|生5|的雪|矶的|福尼|级地|美国|行燃|进行|雪佛|震后|龙炼"
+  ],
+  [
+   1795919502.5481138,
+   "00|0英|10|1日|28|3月|8日|业人|两起|为伊|为其|为打|事打|事行|于3|于科|互联|人员|人士|人机|今年|从业|他的|份验|伊朗|位于|使用|供支|供的|信息|信系|克于|公司|其卫|其对|其针|内太|内部|军事|军基|军提|军的|出身|击位|击报|击美|击行|初使|初得|利用|到两|务遭|动后|动提|助其|华盛|华社|卫星|发出|司内|司就|司首|名美|后数|员提|器发|团队|国华|国太|在利|地根|埃隆|基地|士的|多名|太空|威特|官埃|对时|对美|小时|就对|席执|年3|引多|当时|得知|息打|打击|执行|技术|报2|报道|持报|持美|据航|授权|探索|提供|援引|支持|数小|斯克|新华|无人|日伊|日援|时内|时正|时速|星互|星通|星链|曾于|曾使|月1|月初|服务|朗当|朗无|朗曾|未经|术公|机打|权的|根据|正在|求新|特的|用他|用星|的使|的信|的军|的团|的美|的话|的飞|盛顿|知其|科威|称伊|称太|空从|空探|系统|索技|经授|统辅|网服|美军|美国|联网|航空|英里|行动|行器|行官|要求|认为|证要|话报|说今|起未|超过|身份|辅助|过1|还说|通信|速超|道称|道还|遭到|邮报|部人|里的|针对|链为|链卫|队认|隆马|顿邮|飞行|首席|马斯|验证"
   ]
  ],
  "futu": [
-  "futu:1005343233",
-  "futu:1005343177",
-  "futu:1005343090",
-  "futu:1005342749",
-  "futu:1005342479",
-  "futu:1005342322",
-  "futu:1005341934",
-  "futu:1005341702",
-  "futu:1005341644",
-  "futu:1005341146",
-  "futu:1005341147",
-  "futu:1005341017",
-  "futu:1005340945",
-  "futu:1005340895",
   "futu:1005340860",
   "futu:1005340726",
   "futu:1005340557",
@@ -11410,13 +11397,23 @@
   "futu:1005906267",
   "futu:1005906245",
   "futu:1005905908",
-  "futu:1005905906"
+  "futu:1005905906",
+  "futu:1005910366",
+  "futu:1005910167",
+  "futu:1005910113",
+  "futu:1005909977",
+  "futu:1005909919",
+  "futu:1005909768",
+  "futu:1005909522",
+  "futu:1005909410",
+  "futu:1005909404",
+  "futu:1005909402",
+  "futu:1005908943",
+  "futu:1005908916",
+  "futu:1005908893",
+  "futu:1005908862"
  ],
  "news_recent": [
-  [
-   1794381180.8542056,
-   "0506 bills china finance ministry month offers traders yield"
-  ],
   [
    1794381182.8007376,
    "acquired blacklist chinese chips despite h200 last linked military month nvidia procurement records show university"
@@ -14612,6 +14609,10 @@
   [
    1795901068.9928813,
    "against attacks elon employed iran musk post starlink support washington"
+  ],
+  [
+   1795919505.661003,
+   "button com disappear elon feed https musk posts recover refresh refreshing testing undo watcherguru your"
   ]
  ],
  "opt_daily_embed": {
