@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3201588",
-  "wscn:3201583",
   "wscn:3201582",
   "wscn:3201581",
   "wscn:3201579",
@@ -1709,7 +1707,9 @@
   "wscn:3208151",
   "wscn:3208150",
   "wscn:3208149",
-  "wscn:3208154"
+  "wscn:3208154",
+  "wscn:3208160",
+  "wscn:3208158"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3095,7 +3095,8 @@
   "tg:WatcherGuru/16405",
   "tg:WatcherGuru/16404",
   "tg:WatcherGuru/16403",
-  "tg:WatcherGuru/16421"
+  "tg:WatcherGuru/16421",
+  "tg:WatcherGuru/16422"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3340,7 +3341,7 @@
   "market_close:2026-11-27",
   "movers_post:2026-11-27"
  ],
- "earnings_last_check": 1796065709.7077765,
+ "earnings_last_check": 1796066518.969848,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3702,7 +3703,7 @@
   "er:2026-11-25:BZ",
   "er:2026-11-30:CHA"
  ],
- "gas_last_check": 1796064673.8347192,
+ "gas_last_check": 1796065922.0705044,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3773,8 +3774,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiW0FVX3lxTE1GWFNKMkZ0empvU2twUktWU3pteW5oT3ZCaEQyOHJEeTF4X3lESkpiQS1VcVF0RTRYdW9ILTlCbDMxMnROYkJvYW82SGVpempubWNiSjhKc0tCdDA",
-  "gas:CBMi4AFBVV95cUxNc1hQWXVFQ2lrcVp5Z19wX1dTbXdVTGFIS0ZWT3NWUTVLY1RfTm5kOG5rSzNZZzBzaWdIOE8zUnlzcXFYLXB5OThJX09Fd1dNQ0doZ09fQWNIaWg2NFNFb1ZCNWNISVFMR2xuQjBPSDNQVzE0eTJuWDZqZlRCQVd4b29PaVpTMmhYZ1VHMkdqaGNWS2QzTXRaM19QcjBBWlF3R3RHMTlEYkVqMl9LMlJCNVBTalZXUUczWkVrUldXMFRkaFZyQkp5bU1ZV3N0SUVtNnRmNUVaTWRUQ3JIMnVLMg",
   "gas:CBMi0AFBVV95cUxOSHZwVjY5NWlscVpHdnNTNDYxanN6b3JZd2FjYU45dmxvaFo4S0QtQlRoUG90OWJmWlV5SlhMVzNFOV9ibmt5OTJFOE1JUWZnRi0xZG1tNFZydkN0c01DSC1SaW0zeHo2TVd6NzB4VEU3REZpNy1Lbm1lRW52NldhY1dUTGo1MGoxSGFDTjFWdHVmT19rZy1hWXlCZ3VXdUFiQkpqWGVIWnZzVm14NFN6NzItT2NzZFVXVnlpN052S29mNldhZlMwZTR2N2tOWG9j",
   "gas:CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw",
   "gas:CBMi4AFBVV95cUxOakFxN3FJZzVpUjhfQnVsQUFPRXRuU21OQmtHZWZySnQ1UXYtUUhYQWprd2UzeEFYMFMzZUtZY2QxbnF4Q0hWLTVqTEpkSE95Q2NvcVBsOFdrcHpzT1NFOWktVFhvQWtHY2R3UWVPRFQyWnpnUGtpZWRVQmg5VkZrMmVoRXRUQUZHU1IxWmh5bFNrSnpwTlo5anZNNUJ6TEpPdVVBd0NkU3prbzMzc0txNXVmeHN1eVRnXzdkdFhaZ0NEWTBJQklnWGFGSE1IdmF3dGhwdDN1Y0g3NVBKNDdaSw",
@@ -4572,7 +4571,9 @@
   "gas:CBMitgFBVV95cUxOeEktak93bGc2Z2RJaEM4VFJncGRFUVNsSFhoRU9BRl9ENlFZQ1RsNHJzekM0YUJ1ZEpDU0JrRHJDUUlXVldtVVowNFdNN0pMU0hickJWMDlCMU1yZVY2TS05Z29JVzc1SGhJQ3VVS05GUFFTbTEzQ0dKRFVaQVRremVRaHV3SVI1c0cxQ3ZQcDlGN3ZzMTVOZFZfczFTcHN6NU4yZURkZVJUbFIzdThSeXpuZTRadw",
   "gas:CBMivAFBVV95cUxOQm1kN3diX2JuUEJnYVc4QzJJR1RuRS1HZ0MzUUNVZGhCZmRKUndEeGtldXB1elREQzgxQ0prVDJINDFXT01vRkxlWGU2b1IwZ0RoY3VxenRobk1pOVFDakVLSjhMWmpPakFsV2NJZ2xZZFJiRG50YVJ6NkdZR1V5blFpU19HYWxsS1l2TTREaDVEWjUxNmZyN3I2YW9PVWJuM0IyUHZadW1VV1Ffb2c2N2o1QWhLM1A3bzg5eQ",
   "gas:CBMi0wFBVV95cUxPR3NLcUplazRBV1N0T3M3cHdrMFdDOUZtQy1RNUZabFZaWU4wYUhWU29JNVJMeWZxZWNzUDZ6cUZVdDNuT2hER2R0aUx4bTBMR0VvaVBEZ0JJNjNPay00S2ttTFNLNk9UcFMtdFE1U2pKSTZBTkRQcW5Ub1laM2VtQkNxc2Vnd05zNlBVekFLLTdVb3pEUFlxcXBmcTMtSWxnbFpxZmJMYWU3b2pnNmphTmRFYXFHc0l0UG1INDNRNUh2ZlpvNlVRVzBiRnJDYUV1ak9n",
-  "gas:CBMitAFBVV95cUxQOE4xNGd5V1FJXzRUNnV2cEFyeGhLSFNLUFIyWXpkc2FwaVFoQzJvUWlMNU9yOFVVcTF0TEFfRjZOY1FWcmIySUYtNWRFT21SN0U3VU54cGxKamxfOHludWRxWVI5UzJudnJoN3E2eVNzXzdDcEdidlVWS0ZuU3BYMktQZVhXWFk4NExLM0lyZUJuTVducGI1VVhaRjUxb1V2Tm5QYXozMTdRYWxObjBqVGktd2I"
+  "gas:CBMitAFBVV95cUxQOE4xNGd5V1FJXzRUNnV2cEFyeGhLSFNLUFIyWXpkc2FwaVFoQzJvUWlMNU9yOFVVcTF0TEFfRjZOY1FWcmIySUYtNWRFT21SN0U3VU54cGxKamxfOHludWRxWVI5UzJudnJoN3E2eVNzXzdDcEdidlVWS0ZuU3BYMktQZVhXWFk4NExLM0lyZUJuTVducGI1VVhaRjUxb1V2Tm5QYXozMTdRYWxObjBqVGktd2I",
+  "gas:CBMizwFBVV95cUxOOUlVOF9jaWVNUEZ0V1hJUXN4TW5NZ21UR1pkY3Y4blM1cm9YNVJvaFJNUHhsNU5jXzlIOUliNEJWWVNnRVgydjJZZzV3eDdHS3ltY2lybUU4NEZHQlNyb1pRRkxtSzJHLWZNMHktRWI1RG9MWnFLdWNyQ2RWOVlpZlRuUnRUbHU2aGllMVJ0VXo4TEQ3OGtHU2NZV0pWQjFsei02NlViMkNta2RLWWNBWlJIdEx2OU1UUEVjcDdoOHpPX3poV2VkNHFjdXNrbTA",
+  "gas:CBMingFBVV95cUxQOUpyQ09BX1hnQlZWUy1HajIwTnZHRjBJS3htNmxnQ0hKdkFiWGRkVUhaQ21uWEJFeUY3T0F6aVBTRUJ2ZUZxN3Zqc1pSZVZpczNkME5XSUdXZUJLZE53MnpqMkJ1aDdYWXk0cjExY2w5Ml9pODVCemtpOXFtV3RaX1VVUC16aTN3VExsMWhrbndHcVI5bUlENFV1aG5Qdw"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -5749,7 +5750,8 @@
   "tg:disclosetv/22264",
   "tg:disclosetv/22266",
   "tg:disclosetv/22268",
-  "tg:disclosetv/22267"
+  "tg:disclosetv/22267",
+  "tg:disclosetv/22269"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45467",
@@ -6668,8 +6670,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147373",
-  "tg:FinancialJuice/147372",
   "tg:FinancialJuice/147371",
   "tg:FinancialJuice/147370",
   "tg:FinancialJuice/147369",
@@ -7467,18 +7467,12 @@
   "tg:FinancialJuice/150308",
   "tg:FinancialJuice/150330",
   "tg:FinancialJuice/150329",
-  "tg:FinancialJuice/150328"
+  "tg:FinancialJuice/150328",
+  "tg:FinancialJuice/150332",
+  "tg:FinancialJuice/150331"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795116261.2640488,
-   "业监|事巴|人工|储理|守金|尔人|工智|巴尔|必须|智能|理事|监管|管规|美联|联储|能必|融行|行业|规定|遵守|金融|须遵"
-  ],
-  [
-   1795137519.6894636,
-   "01|02|03|06|09|0美|11|14|18|19|1日|1月|1美|20|23|25|27|28|2在|2报|2日|2美|32|34|36|39|40|42|47|48|4原|4美|50|56|57|5年|5美|61|62|67|68|6报|70|75|78|79|7点|7美|85|86|87|88|8报|8日|8现|8纽|92|97|9日|9月|9金|AR|A金|CA|CO|EX|ME|OM|RC|X铜|下半|下跌|与矿|业指|中最|也创|交所|交易|以来|价跌|位3|低C|低位|元周|元当|元现|元盎|元磅|全天|全球|创2|加速|半年|博数|原材|司也|司彭|后加|周四|商指|四1|国际|在全|在美|场全|城金|天交|尾盘|属与|市场|年9|年下|年以|底部|延续|开盘|开采|当年|彭博|所A|报2|报3|报4|报5|指数|挫的|据显|收跌|数据|数收|数跌|料指|新低|日底|日盘|日纽|日重|时段|易的|显示|最低|月1|月2|期货|材料|来新|段交|点美|现在|现货|球市|白银|的纽|的表|的费|盎司|盘中|盘后|盘现|矿业|矿开|磅延|示继|穿5|约2|约尾|约证|约铜|纽约|继续|续1|续逼|美元|美股|股开|股时|表现|证交|货白|货跌|货黄|费城|超4|跌1|跌2|跌3|跌4|跌穿|跌约|跌超|近2|速下|逼近|部3|采商|重挫|金价|金属|金矿|金跌|金银|铜期|铜跌|银指|银跌|际金|黄金"
-  ],
   [
    1795137521.0547826,
    "4项|84|A已|DV|PD|SA|VS|代总|公司|内瑞|协议|司P|国家|委内|家石|已签|德里|总统|拉代|拉国|斯委|格斯|气协|油公|油气|瑞拉|石油|签署|统罗|罗德|署8|里格|项油"
@@ -10670,13 +10664,17 @@
   [
    1796065767.015384,
    "AO|DA|NV|O董|VD|一位|一如|事会|人士|优化|会一|会目|伟达|但目|位知|何改|作方|其运|划该|前并|前暂|化成|升效|员构|善其|在探|地在|士表|士透|大调|如何|如既|并优|并无|式提|往地|情人|成但|成员|打算|据一|探讨|提升|改善|效能|整的|方式|无进|既往|暂无|构成|的打|的计|目前|知情|示董|能并|英伟|董事|行重|表示|计划|讨如|该知|调整|达N|运作|进行|透露|重大|露英"
+  ],
+  [
+   1796065917.2825408,
+   "AI|Ba|Br|Du|I电|Ja|Ju|Ke|MT|Ma|Mi|OB|TM|T投|T部|an|ar|eD|el|en|ev|e签|gM|ie|in|le|ll|ly|nB|ne|ng|nl|n和|ri|rr|ry|un|vi|yK|yO|y以|y发|y将|y曾|一份|一发|与电|业务|业的|中心|丹利|为董|争夺|事总|于纽|交叉|交织|人J|人工|以加|以及|任职|份备|位于|体和|作为|信T|入高|关注|其对|利任|利银|力A|力和|力基|力行|力需|力领|加入|加强|务在|务覆|务随|务高|助建|十年|华尔|协助|博社|叉业|及股|发力|发送|员工|周一|和J|和基|和电|团已|在摩|在电|场领|域拥|域的|基础|士丹|备忘|夺人|她在|她将|媒体|字基|家K|家M|密交|对数|对日|将作|将重|尔街|工并|工智|已聘|市场|带来|年的|并由|建立|建设|强其|录K|录由|彭博|心电|忘录|快速|总经|技与|技媒|投资|拥有|挖角|据中|据周|摩根|数字|数据|施快|施的|施科|施银|日益|显示|智能|曾协|有超|期间|本市|权资|来的|查阅|根士|根据|求业|注数|点关|理加|由彭|由高|电信|电力|的一|的业|的交|的科|的经|的覆|益紧|盖备|盖根|盛T|盛位|盛挖|盛集|相争|着华|础设|示她|社查|科技|立该|竞相|签署|紧密|约的|纽约|组她|织的|经理|经验|给员|署显|职期|聘请|股权|能基|董事|行业|行以|行家|行组|行针|街竞|覆盖|角摩|设带|设施|该行|请摩|负责|责人|资本|资银|超过|过十|送给|速建|部门|重点|针对|银行|门负|间K|阅的|随着|集团|需求|领域|验彭|高盛"
+  ],
+  [
+   1796066098.6330988,
+   "0万|50|65|Ca|Op|Wo|at|ax|bo|d特|eW|hi|ie|im|i里|mu|ob|od|oo|ot|pt|ro|s人|ta|th|ti|us|xi|万英|且未|业务|中特|事会|事故|产线|人形|人生|人驾|以及|以往|们看|任何|任期|会的|何时|候都|创新|加重|务正|厂的|及弗|发生|变约|可持|命中|和任|器人|在发|在我|在这|场可|大事|大转|头姐|姐C|工厂|巨大|弗里|形机|往任|成和|我们|拉的|拉董|持续|故以|斯拉|新革|无人|时候|更加|期比|木头|未发|机器|来在|构成|正在|比以|特工|特斯|生产|生巨|生重|的O|的业|的无|的构|看来|程且|约6|线在|续创|英里|董事|蒙特|转变|这场|都更|里的|里程|里蒙|重大|重要|革命|驶r|驾驶"
   ]
  ],
  "futu": [
-  "futu:1005603629",
-  "futu:1005603560",
-  "futu:1005602988",
-  "futu:1005602295",
   "futu:1005602287",
   "futu:1005601981",
   "futu:1005601968",
@@ -11472,13 +11470,13 @@
   "futu:1006004538",
   "futu:1006005345",
   "futu:1006005317",
-  "futu:1006005267"
+  "futu:1006005267",
+  "futu:1006005944",
+  "futu:1006005714",
+  "futu:1006005706",
+  "futu:1006005691"
  ],
  "news_recent": [
-  [
-   1794435151.7826145,
-   "$macro 100 240 351 500 594 dow imbalance mag mln moc nasdaq"
-  ],
   [
    1794435153.5336635,
    "authorized axios chip crackdown smugglers today trump"
@@ -14674,6 +14672,10 @@
   [
    1796065590.1562216,
    "also altman become beyond breaking calls can ceo control follow how humans limits may much openai our sam smarter systems understanding warning"
+  ],
+  [
+   1796066458.1765065,
+   "$wlfi crashed cryptocurrency democrats expected family financial investigate liberty trump week world"
   ]
  ],
  "opt_daily_embed": {
