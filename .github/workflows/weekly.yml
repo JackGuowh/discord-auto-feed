@@ -7,6 +7,9 @@ on:
       dry_run:
         description: "只打印不发送（1=是）"
         default: "0"
+      monday:
+        description: "指定哪一周（填那周周一的日期，如 2026-11-30；留空 = 下周）"
+        default: ""
 
 jobs:
   run:
@@ -26,4 +29,5 @@ jobs:
       - run: python -m jobs.weekly
         env:
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          WEEK_MONDAY: ${{ github.event.inputs.monday }}
           WEBHOOK_CALENDAR: ${{ secrets.WEBHOOK_CALENDAR }}

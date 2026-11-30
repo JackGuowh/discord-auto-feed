@@ -52,7 +52,7 @@ jobs:
           WEBHOOK_SHOWS: ${{ secrets.WEBHOOK_SHOWS }}
           WEBHOOK_OPTIONS: ${{ secrets.WEBHOOK_OPTIONS }}
       - name: 保存去重记录（自动合并并发冲突）
-        if: ${{ always() && github.event.inputs.dry_run != '1' }}
+        if: ${{ always() && (github.event.inputs.dry_run || '0') != '1' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -67,7 +67,8 @@ jobs:
             sleep $((RANDOM % 5 + 2))
           done
       - name: 接力：触发下一次运行
-        if: ${{ always() && github.event.inputs.dry_run != '1' && github.event.inputs.chain != '0' && github.event.inputs.loop_minutes != '0' }}
+        # 注意：定时触发时 inputs 为空，GitHub 会把空值当成 0，所以要先给默认值，否则接力会被跳过
+        if: ${{ always() && (github.event.inputs.dry_run || '0') != '1' && (github.event.inputs.chain || '1') != '0' && (github.event.inputs.loop_minutes || '14') != '0' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run feeds.yml --ref main
