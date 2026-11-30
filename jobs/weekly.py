@@ -21,6 +21,9 @@ EN_WD = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Su
 
 def next_monday():
     """周日运行 → 明天；其他日子运行 → 下周一。"""
+    forced = os.getenv("WEEK_MONDAY", "").strip()
+    if forced:  # 手动补发某一周
+        return datetime.strptime(forced, "%Y-%m-%d").date()
     today = now_et().date()
     return today + timedelta(days=7 - today.weekday())
 
