@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3201924",
-  "wscn:3201921",
-  "wscn:3201899",
-  "wscn:3201826",
   "wscn:3201846",
   "wscn:3201825",
   "wscn:3201823",
@@ -1709,7 +1705,11 @@
   "wscn:3208191",
   "wscn:3208190",
   "wscn:3208189",
-  "wscn:3208187"
+  "wscn:3208187",
+  "wscn:3208198",
+  "wscn:3208197",
+  "wscn:3208196",
+  "wscn:3208193"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3097,7 +3097,8 @@
   "tg:WatcherGuru/16403",
   "tg:WatcherGuru/16421",
   "tg:WatcherGuru/16422",
-  "tg:WatcherGuru/16424"
+  "tg:WatcherGuru/16424",
+  "tg:WatcherGuru/16425"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3342,7 +3343,7 @@
   "market_close:2026-11-27",
   "movers_post:2026-11-27"
  ],
- "earnings_last_check": 1796073012.9730053,
+ "earnings_last_check": 1796073880.459373,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3705,7 +3706,7 @@
   "er:2026-11-30:CHA",
   "er:2026-11-30:RBRK"
  ],
- "gas_last_check": 1796072031.7726994,
+ "gas_last_check": 1796073274.6324863,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3778,7 +3779,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMikAFBVV95cUxQWHBPb3lJSmJzTGdCQjBNclRtNl9SaEotU2dYNnk5QkZUY3ZaZUZvV1A4R2pBeTFENTBrdHJUNFczd0t5eDcyeDRiR3EwYmpZcW9fQlRXdWpkN0tFQUtqMnI1aUtLQVJYVU1JZ3ZJWmpmbGZ1ZDVlMFpuLXRUUFptekZBZWtRTVVQZjM0b0dEUjY",
   "gas:CBMi3wFBVV95cUxOSHJ3ZXEzanNWZ2J3YnRla01lVEhiZTNIcDR2Ti1TWUg0b0gxMkk5NExmd2F3VnNMNGVCb0EwWVN0a3Z3R2tJd3FKVkwxeHg1cXJOTkUxcWVDY3V1S3lUVm1IVFJ0cDNvWUMwbXozY2lEMWRDalpUaERuZFpPclZYa2NyLVJzS3VGYXNBeDJzTmY0dG5DcWgyaVpQLXdxXzZNam1ENTFOWUY5RXM0T21tdkFPYXFONG9xMmFQZElfcXVBbmZ4YWRtTGxUUTJmWmVpYXZMZU1BUHdoRHFUNnZ3",
   "gas:CBMiiAFBVV95cUxOenlteFNpZExJOEVkMWFubURCaGNZeVE2bzNZYkVaUHpMRjhOanFnOV9UXzdPQWs2WkdpRUdpYkk4bHJMQktnemNwWDZfOHdLTUR1eUoyb1ZnYUlyekFxLV8zOWJ0aF9hakVCVXYyT3pURFRLUjdNV2lEQTVCT0x6ZGFkRUpac2xM",
   "gas:CBMickFVX3lxTE15ZXNzM0JqUFV5QWZBdktsT2hyVV9qU0ROMWplLXNhRlNnOGlVN1lDMDQxNndwLWJ3Q2wtY05pREp2T2tjVjl1OU5oVFBFRXp4YXhMazd2V21tdXZrVERMb21YaEZPWm1yNDE2RjE4aHZPZw",
@@ -4577,7 +4577,8 @@
   "gas:CBMiigJBVV95cUxOVDd6WEdmbHZiTzZyTHBpdXdmSUU1NGkxNlFzcXhpUzN4dXhHdWt1N3BhV1I4ajhubzY5d2l3bXZOZTFkaXFuT01IeXJZblhjTkVnWUxwc3ZTUmd4aDFWN21kSzZXVmVMZTdJUjZXOV9EUW9zS2tKbEcwUHZfeFh0Y0p6Z0hsZzhfdTBTbkR0SENhdU5HTWo3SFdqUzg2Y0o4UUw4dVQ4MmhwX1V3eHRCUFItN2pLdUxTU3p2ZUo1WE5sdEFKNEpCNXRiaFk3LXlEWG5kQm80TDN2U1NOVWljSlJkSTJHc0NDVXBfV1UzM2RVeXEzRkR1Yl9oWUY2Tk5CTHRxLW02SlJaZw",
   "gas:CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw",
   "gas:CBMisAFBVV95cUxQOWlqSS05WTNnS0h6VlFUd0l1YkZRN0p1bmdObmtUVHRIaUtER1hONEJVWEFaT1ltQUE0c2NMR2FmOWl1WnJvQXlzeUFzQ1pHRklqZFYxOFNSUXV1d0daUW5fbGxKOWhyM3Q5RnpJQXh5UDFBdG14YmdfbEFPMWk5ZVdhTF9vb053bE1ncmNvWUk4ZmtSUENjY25yR05IQ1M2dWVrMmV2Z29Zd2JubXk4TQ",
-  "gas:CBMidkFVX3lxTE9ZT214cXdfcW1taGg0NTdsMlQwR0NQM09BVjZoV1ZUNlNHWkJCUDdST0NiMXJ1bTFJdm9iRlNIRTBSbjRfMEh3MXc0UmxSVlJFeUVSYU9QZTZONFVCNlk3YzFCUzBTU0JXSUJ0RmVPMzZRZVEtc0HSAXZBVV95cUxPWU9teHF3X3FtbWhoNDU3bDJUMEdDUDNPQVY2aFdWVDZTR1pCQlA3Uk9DYjFydW0xSXZvYkZTSEUwUm40XzBIdzF3NFJsUlZSRXlFUmFPUGU2TjRVQjZZN2MxQlMwU1NCV0lCdEZlTzM2UWVRLXNB"
+  "gas:CBMidkFVX3lxTE9ZT214cXdfcW1taGg0NTdsMlQwR0NQM09BVjZoV1ZUNlNHWkJCUDdST0NiMXJ1bTFJdm9iRlNIRTBSbjRfMEh3MXc0UmxSVlJFeUVSYU9QZTZONFVCNlk3YzFCUzBTU0JXSUJ0RmVPMzZRZVEtc0HSAXZBVV95cUxPWU9teHF3X3FtbWhoNDU3bDJUMEdDUDNPQVY2aFdWVDZTR1pCQlA3Uk9DYjFydW0xSXZvYkZTSEUwUm40XzBIdzF3NFJsUlZSRXlFUmFPUGU2TjRVQjZZN2MxQlMwU1NCV0lCdEZlTzM2UWVRLXNB",
+  "gas:CBMiUEFVX3lxTE10UjBDWFdiMWNzUTZEakhlU1gyTTV4U2Rkd0pKVkk1eDlxZlR4UjE3ZXcwcElCdy1sckgxd2staUxaZFNSX0p4djNhc2VaUjBk"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -6675,7 +6676,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147634",
   "tg:FinancialJuice/147633",
   "tg:FinancialJuice/147632",
   "tg:FinancialJuice/147631",
@@ -7474,26 +7474,11 @@
   "tg:FinancialJuice/150353",
   "tg:FinancialJuice/150352",
   "tg:FinancialJuice/150359",
-  "tg:FinancialJuice/150358"
+  "tg:FinancialJuice/150358",
+  "tg:FinancialJuice/150360"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795137568.6759505,
-   "保罗|储保|储的|应明|明确|森美|沟通|的沟|确表|罗森|美联|联储|表达|观点|达观|通应"
-  ],
-  [
-   1795137570.0072074,
-   "0月|10|上可|不变|不必|不是|与公|且在|为人|为何|主席|么以|么多|也能|了解|于市|于帮|互理|些行|人们|什么|以及|以稳|们也|们会|们就|们彼|们的|任的|众相|众能|会根|体的|何采|依赖|保尔|信任|信力|信息|做什|储1|储主|储官|储政|储正|储而|公众|公信|公布|共同|关重|关键|具体|决定|判我|利率|制的|力至|动保|动她|动有|助于|助各|及为|反应|取行|取这|可预|各方|同理|后我|向保|员明|周四|四表|因为|国费|在于|在做|在很|场应|城联|多公|够预|大程|央行|她说|娜保|安娜|官员|定且|定维|实现|对美|尔森|就不|己信|市场|布后|席安|帮助|应对|应机|应而|度上|式更|式采|当我|形成|彼此|很大|必说|息采|成对|我们|才能|持利|据公|据自|政策|效沟|效的|数据|新数|方式|方形|时新|明确|是依|更有|更重|月决|有助|有效|未来|机制|来政|根据|森周|森表|正在|此理|比具|沟通|测未|测的|率不|现更|理解|的信|的共|的关|的反|的方|的沟|相互|确预|示了|示央|示对|种公|程度|稳定|策反|策走|维持|美国|美联|而不|而我|而言|而这|联储|能以|能够|能实|自己|至关|行与|行动|表示|要因|要她|解才|解时|解比|解美|解而|言相|说当|说有|说那|费城|赖美|走向|这些|这种|通方|通的|通而|那么|采取|重要|键在|预判|预测"
-  ],
-  [
-   1795137571.3937244,
-   "0月|10|一步|上升|上的|不仅|不变|为这|主席|也具|也说|些因|仅告|件性|何方|你政|使政|促使|保尔|储1|储主|具有|利率|制也|力加|加大|加快|加息|化保|化她|升工|压力|反应|发生|变化|变认|只是|可能|向何|向发|告诉|哪些|因素|国费|在通|城联|大或|奏上|她支|她说|如果|始上|娜保|它不|安娜|将走|尔森|工资|希望|席安|应机|开始|快行|性它|息节|我希|我曾|或潜|持利|持美|支持|政策|整而|方也|方向|明哪|是加|曾表|月维|有条|望加|期开|机制|条件|果通|森表|步走|潜在|率不|生变|的调|示她|示如|示政|策反|策发|策将|策方|素可|维持|美国|美联|而非|联储|胀进|胀预|能促|节奏|行动|表示|认为|诉你|说我|说明|调整|费城|资压|走向|走高|这只|进一|通胀|非政|预期|高我"
-  ],
-  [
-   1795137572.7850058,
-   "02|20|25|27|5年|7年|AI|I行|下跌|不利|与否|与资|两个|两条|个条|中信|中美|乏吸|也靠|于2|今年|仍看|件反|价央|价锚|但短|但预|低期|低能|住定|住底|供给|信证|储宽|元利|其中|决定|利率|利美|券研|加息|加速|动要|势加|压低|压住|原油|双重|反转|受限|否决|否走|启动|吸引|吸走|和原|回流|国政|基本|复压|够但|央行|好但|完决|定价|定基|定资|宽松|幅度|年下|年反|年启|年黄|底部|度弱|引力|弱于|恢复|息压|息转|情和|情能|托住|报称|政受|政策|明年|是基|期由|期赔|期限|本面|条件|条线|松与|松要|油供|油的|流其|源通|溢价|率缺|率足|率预|由降|的行|看好|短期|研报|称2|等两|等通|策宽|线美|给逻|缺乏|美元|美国|美联|美股|联储|股A|股和|胀财|胜率|能否|能源|航恢|行情|行购|被美|要等|计幅|证券|财政|购金|资金|赔率|走完|走明|足够|跌是|转也|转今|转加|辑吸|这两|逆势|通胀|通航|速托|逻辑|部黄|重不|金仍|金回|金胜|金被|金逆|金面|锚资|降息|限压|限溢|靠这|面与|面双|面美|预期|预计|黄金"
-  ],
   [
    1795137574.2234173,
    "以审|伐推|作出|保尔|储保|出调|加息|可让|审慎|尔森|息步|慎的|推进|时间|有时|森以|步伐|济有|的加|经济|美联|联储|让经|调整|进可|间作"
@@ -10677,14 +10662,25 @@
   [
    1796073070.2587318,
    "1该|CE|Co|EO|GS|Gu|OG|PR|Pr|RG|So|S美|ar|a退|eC|es|ft|gr|of|og|or|pP|pt|re|ro|rp|sS|ss|ta|tw|up|wa|休离|公司|司C|后跌|盘后|离职|美股|股盘|该公|跌1|退休"
+  ],
+  [
+   1796073212.3387418,
+   "0日|11|17|1月|27|30|37|44|73|79|7报|8点|98|一1|下跌|价格|份累|动汽|博电|周一|回报|彭博|报2|报指|指数|数涨|日彭|月3|月份|格回|汽车|涨1|点1|电动|累计|计下|跌4|车价"
+  ],
+  [
+   1796073392.4459765,
+   "上报|交所|交易|信息|充更|券交|国证|在排|场正|多信|将尽|尽快|市场|快补|所期|所称|技术|报的|排查|故障|易所|更多|期权|术故|权市|查上|正在|的技|称将|纽交|美国|补充|证券|障纽"
+  ],
+  [
+   1796073512.3331418,
+   "35|5亿|83|88|为担|亿美|以比|体科|余额|保的|偿完|元可|全部|及新|可转|回购|团完|媒体|存续|完成|完毕|币为|得以|成全|技集|担保|换票|据回|据清|新融|无存|普媒|有现|朗普|本次|来自|次回|比特|毕无|清偿|特币|特朗|现金|的新|票据|科技|续余|美元|自有|自自|获得|融资|购本|购资|资全|资获|资金|转换|部8|部可|金及|金来|集团"
+  ],
+  [
+   1796073873.009267,
+   "06|08|0日|10|11|12|19|1月|20|24|28|29|2生|30|41|47|4网|6能|74|81|89|8网|91|92|9银|ET|F全|F则|F区|F半|F收|F涨|F科|F累|F至|TF|一1|业E|体E|全球|则累|区域|半导|各异|周一|域银|导体|少涨|少跌|异半|技指|技股|技行|指数|收涨|数E|日美|月3|月能|涨0|涨1|涨2|涨4|涨行|涨跌|源业|物科|球科|生物|科技|累涨|累跌|络股|网络|美股|股指|股行|能源|至少|行2|行E|行业|跌1|跌2|跌各|银行"
   ]
  ],
  "futu": [
-  "futu:1005657592",
-  "futu:1005657359",
-  "futu:1005657255",
-  "futu:1005657028",
-  "futu:1005656884",
   "futu:1005656773",
   "futu:1005656425",
   "futu:1005656393",
@@ -11479,13 +11475,14 @@
   "futu:1006010982",
   "futu:1006010754",
   "futu:1006010657",
-  "futu:1006010648"
+  "futu:1006010648",
+  "futu:1006012222",
+  "futu:1006012041",
+  "futu:1006012014",
+  "futu:1006011959",
+  "futu:1006011827"
  ],
  "news_recent": [
-  [
-   1794452693.9298708,
-   "$nvda administration aware board cbs ceo directors huang jensen news nvidia oust preparing reporter soon trump very"
-  ],
   [
    1794452695.8886354,
    "$nvda ceo find firm nvidia outside possible working"
@@ -14681,6 +14678,10 @@
   [
    1796071911.612061,
    "$macro 100 1580 1748 2030 500 880 dow imbalance mag mln moc nasdaq"
+  ],
+  [
+   1796073876.16172,
+   "$hood 2027 etf january launch robinhood starting stock trading weekends"
   ]
  ],
  "opt_daily_embed": {
