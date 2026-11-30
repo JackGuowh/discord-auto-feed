@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3201573",
   "wscn:3201572",
   "wscn:3201571",
   "wscn:3201570",
@@ -1709,7 +1708,8 @@
   "wscn:3208163",
   "wscn:3208162",
   "wscn:3208166",
-  "wscn:3208165"
+  "wscn:3208165",
+  "wscn:3208167"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3096,7 +3096,8 @@
   "tg:WatcherGuru/16404",
   "tg:WatcherGuru/16403",
   "tg:WatcherGuru/16421",
-  "tg:WatcherGuru/16422"
+  "tg:WatcherGuru/16422",
+  "tg:WatcherGuru/16424"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3272,7 +3273,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796067147.4701862,
+ "congress_last_check": 1796068994.8856535,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3341,7 +3342,7 @@
   "market_close:2026-11-27",
   "movers_post:2026-11-27"
  ],
- "earnings_last_check": 1796068125.7962837,
+ "earnings_last_check": 1796068999.3249419,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3703,7 +3704,7 @@
   "er:2026-11-25:BZ",
   "er:2026-11-30:CHA"
  ],
- "gas_last_check": 1796067148.3042054,
+ "gas_last_check": 1796068385.139039,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3736,7 +3737,8 @@
   "gas:https://gawdamedia.com/?p=25275",
   "gas:https://gawdamedia.com/?p=25265",
   "gas:https://gawdamedia.com/?p=25262",
-  "gas:https://gawdamedia.com/?p=25282"
+  "gas:https://gawdamedia.com/?p=25282",
+  "gas:https://gawdamedia.com/?p=25308"
  ],
  "gas:GAWDA": [
   "gas:https://www.gawda.org/?p=13304",
@@ -3775,7 +3777,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw",
   "gas:CBMi4AFBVV95cUxOakFxN3FJZzVpUjhfQnVsQUFPRXRuU21OQmtHZWZySnQ1UXYtUUhYQWprd2UzeEFYMFMzZUtZY2QxbnF4Q0hWLTVqTEpkSE95Q2NvcVBsOFdrcHpzT1NFOWktVFhvQWtHY2R3UWVPRFQyWnpnUGtpZWRVQmg5VkZrMmVoRXRUQUZHU1IxWmh5bFNrSnpwTlo5anZNNUJ6TEpPdVVBd0NkU3prbzMzc0txNXVmeHN1eVRnXzdkdFhaZ0NEWTBJQklnWGFGSE1IdmF3dGhwdDN1Y0g3NVBKNDdaSw",
   "gas:CBMidkFVX3lxTFBJdk53bW1SeGppckhuNjlydlF6UlYzNFUtVy1XQmlCeUluNGFTd3FVOWoxZzZvWVhZcjJ2YjRDMjl0d2RGUV9qV0tTU29NZHBPUF9lbGdsSk1SX3cxZ2hXT2RLeGxSc3J3LUxVWHNSeDRJRFFjcGc",
   "gas:CBMi0AFBVV95cUxQa1JjVW9ic3RkcmFDRkw3SXlGUXZLdnhaZE9XZXdTTFRRRjJYRTlHTWxpX3dCRGIwLTZvSVFMekRpZ2lVNERWSDJ2cm8zX0V3bnd6djRmOVVmbVAwcDVZcnhWWXR6T2J1N2xBU2YxQ1ptUXpxQ245VWNLZGFQZHFjQmN3U0pPTXg3dVY3R0lYVkxzNThZQU95MzJXR29fSGRZdkFiZWZjV1pTeEdUUlVRTzlVb2VWby1GX0dYOWItdFMxVE9ESEE1MEl3MVhzOC1Y",
@@ -4574,7 +4575,8 @@
   "gas:CBMitAFBVV95cUxQOE4xNGd5V1FJXzRUNnV2cEFyeGhLSFNLUFIyWXpkc2FwaVFoQzJvUWlMNU9yOFVVcTF0TEFfRjZOY1FWcmIySUYtNWRFT21SN0U3VU54cGxKamxfOHludWRxWVI5UzJudnJoN3E2eVNzXzdDcEdidlVWS0ZuU3BYMktQZVhXWFk4NExLM0lyZUJuTVducGI1VVhaRjUxb1V2Tm5QYXozMTdRYWxObjBqVGktd2I",
   "gas:CBMizwFBVV95cUxOOUlVOF9jaWVNUEZ0V1hJUXN4TW5NZ21UR1pkY3Y4blM1cm9YNVJvaFJNUHhsNU5jXzlIOUliNEJWWVNnRVgydjJZZzV3eDdHS3ltY2lybUU4NEZHQlNyb1pRRkxtSzJHLWZNMHktRWI1RG9MWnFLdWNyQ2RWOVlpZlRuUnRUbHU2aGllMVJ0VXo4TEQ3OGtHU2NZV0pWQjFsei02NlViMkNta2RLWWNBWlJIdEx2OU1UUEVjcDdoOHpPX3poV2VkNHFjdXNrbTA",
   "gas:CBMingFBVV95cUxQOUpyQ09BX1hnQlZWUy1HajIwTnZHRjBJS3htNmxnQ0hKdkFiWGRkVUhaQ21uWEJFeUY3T0F6aVBTRUJ2ZUZxN3Zqc1pSZVZpczNkME5XSUdXZUJLZE53MnpqMkJ1aDdYWXk0cjExY2w5Ml9pODVCemtpOXFtV3RaX1VVUC16aTN3VExsMWhrbndHcVI5bUlENFV1aG5Qdw",
-  "gas:CBMingFBVV95cUxOMXp3dHExT2FrU0JTR25SY29XQ25mVGwxaGNoZkpBWEJjaHZwUXkwYlI5UnZHZFhDMk9LNDBIeVkyb1hwWGlRejZwT1FwVG93SFlhbXVVeVIwYjlWd0xobmdwcmJhbHFOLVV6clhXcC13clR0VFZiSjJBLUJ1RXo4RjN6TnVoUWRiU1BIaUVSNGNoV2YxMnRpdURnVEtfUQ"
+  "gas:CBMingFBVV95cUxOMXp3dHExT2FrU0JTR25SY29XQ25mVGwxaGNoZkpBWEJjaHZwUXkwYlI5UnZHZFhDMk9LNDBIeVkyb1hwWGlRejZwT1FwVG93SFlhbXVVeVIwYjlWd0xobmdwcmJhbHFOLVV6clhXcC13clR0VFZiSjJBLUJ1RXo4RjN6TnVoUWRiU1BIaUVSNGNoV2YxMnRpdURnVEtfUQ",
+  "gas:CBMitgFBVV95cUxQWEhqWVpkVXdMUV9qaEp3em1fZE13ODVvSDg3NXB2c2hqWWkzTmYzVGJXMmQ2dUkwaUhlT2diRER0TkdKTUY2dHlxaVZuQTJ0OXZxWG52bEpuZ3BQd1NQd1lDZUw3c095a0RnRUJEX3NhNFFlMXRTUFM3Z2pjTTlTa0NDb1BDNkJaYmh5Zi1kTVA2VkxyRDJkbDZUUFNGemNuWW16MDVUYm9JVXFNMk9yb2VoTlJudw"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -4610,9 +4612,6 @@
  "shows_v2": 1,
  "reset_id": "2026-10-22-1",
  "congress_qv": [
-  "qv:House-M001204-82",
-  "qv:House-D000617-839",
-  "qv:House-D000617-842",
   "qv:House-D000617-841",
   "qv:House-K000376-76",
   "qv:House-K000376-75",
@@ -5409,7 +5408,10 @@
   "qv:House-T000490-262",
   "qv:House-T000490-263",
   "qv:House-T000490-264",
-  "qv:House-D000617-851"
+  "qv:House-D000617-851",
+  "qv:Senate-H000273-127",
+  "qv:Senate-H000273-126",
+  "qv:Senate-H000273-125"
  ],
  "shows_v3": 1,
  "gas:SEMI": [
@@ -6672,7 +6674,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147457",
   "tg:FinancialJuice/147456",
   "tg:FinancialJuice/147455",
   "tg:FinancialJuice/147454",
@@ -7471,14 +7472,11 @@
   "tg:FinancialJuice/150335",
   "tg:FinancialJuice/150334",
   "tg:FinancialJuice/150333",
-  "tg:FinancialJuice/150337"
+  "tg:FinancialJuice/150337",
+  "tg:FinancialJuice/150338"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795137529.2296438,
-   "Wr|gh|ht|ig|ri|t相|会山|信国|准能|可改|国会|国能|将批|山将|批准|改革|源许|源部|相信|美国|能源|许可|部长|长W"
-  ],
   [
    1795137530.6524956,
    "00|0亿|0的|10|17|27|70|A医|A发|A合|A安|CE|EO|O迈|VA|一次|一系|上和|上调|上限|下会|不断|与V|为美|事务|亚该|人事|人则|人对|亿美|仅在|件和|伍军|会议|健康|元V|元上|元甲|克西|公司|军人|列线|则称|判后|判过|判通|前仅|务部|医院|发言|受延|司为|合同|同上|后由|员与|员正|和一|和线|和超|困扰|国会|国退|在差|在约|子健|子邮|存在|安装|完成|官员|定甲|对谈|就该|差异|康档|延期|异甲|快速|成V|成本|扰目|描述|支困|敲定|文1|文C|文公|文官|文称|断膨|新电|期受|期和|本质|案系|档案|次视|正就|由1|甲骨|电子|的V|的合|的成|的描|目不|目前|目长|称谈|程的|系列|系快|系统|约1|线上|线下|经谈|统的|美元|美国|胀的|膨胀|至2|行国|装新|西西|西里|视频|言人|议员|议完|议进|询甲|该项|调系|调至|谈判|质询|超支|过一|过电|过程|迈克|运行|进行|述存|退伍|通过|速敲|邮件|部V|里亚|长期|限上|限经|院运|项目|频会|骨文"
@@ -10674,11 +10672,13 @@
   [
    1796068122.2079566,
    "0亿|18|50|85|Al|Bo|CX|Ha|OB|PC|SP|Sp|XO|XS|ac|am|ce|eX|en|il|le|ll|lt|mi|nH|n和|on|oo|oz|pa|to|zA|一项|不可|业在|业已|个里|中不|为美|之外|于这|些企|些都|人士|亿美|件和|企业|例如|元的|公司|关键|其淘|内容|决定|出的|初步|到要|包括|原型|发太|发过|可或|司等|各类|员决|和推|和萤|器知|国国|国总|国防|在一|在为|在项|型系|士表|士透|外该|天公|太空|如初|子系|官员|定将|容包|导弹|将其|已被|弹防|御系|性能|总统|总额|情人|或缺|截器|拦截|括测|排除|推进|提出|旨在|是最|普提|最终|朗普|未达|标之|核内|步软|求国|汰首|测试|淘汰|火虫|点的|特朗|现未|由于|的关|的性|的总|的考|的表|的金|目旨|目首|知情|研发|碑节|示由|程中|程碑|穹导|空拦|竞标|等企|类子|系统|终原|统特|统的|统研|统这|缺的|美元|美国|考核|能例|航天|节点|萤火|虫航|表现|表示|被美|要求|试各|该项|软件|达到|过程|这些|进系|透露|部分|部官|部排|都是|里程|金穹|键部|防御|防部|除在|露S|项目|项竞|额1|首个"
+  ],
+  [
+   1796068863.6154537,
+   "0月|10|58|8农|A1|DA|SD|US|上涨|业支|业收|业部|付价|价格|农业|取价|同比|国农|支付|收取|月农|格同|比上|涨5|涨6|美国|部U"
   ]
  ],
  "futu": [
-  "futu:1005601319",
-  "futu:1005601302",
   "futu:1005601011",
   "futu:1005600902",
   "futu:1005600889",
@@ -11476,17 +11476,11 @@
   "futu:1006006115",
   "futu:1006006039",
   "futu:1006006903",
-  "futu:1006006846"
+  "futu:1006006846",
+  "futu:1006007425",
+  "futu:1006007255"
  ],
  "news_recent": [
-  [
-   1794435242.8166225,
-   "drop huang much nvidia nyt relationship shares"
-  ],
-  [
-   1794435842.405185,
-   "$nvda affair ceo crashes following hours huang jensen nvidia second"
-  ],
   [
    1794435845.2879357,
    "affair another breaking care ceo company discuss drop health here his huang jensen kimberly nvidia powell shares"
@@ -14678,6 +14672,14 @@
   [
    1796067888.6594598,
    "$spcx aerospace allen booz cut defense dome firefly firms golden hamilton missile other space spacex"
+  ],
+  [
+   1796068324.1601882,
+   "$95 bbl brent cents crude futures settle"
+  ],
+  [
+   1796068502.8531263,
+   "begin capital centers century collapse crisis data economic greatest iran market massive resumes states strike suffer threatens united war warning"
   ]
  ],
  "opt_daily_embed": {
