@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3201582",
-  "wscn:3201581",
   "wscn:3201579",
   "wscn:3201576",
   "wscn:3201573",
@@ -1709,7 +1707,9 @@
   "wscn:3208149",
   "wscn:3208154",
   "wscn:3208160",
-  "wscn:3208158"
+  "wscn:3208158",
+  "wscn:3208163",
+  "wscn:3208162"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3272,7 +3272,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796065289.3196986,
+ "congress_last_check": 1796067147.4701862,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3341,7 +3341,7 @@
   "market_close:2026-11-27",
   "movers_post:2026-11-27"
  ],
- "earnings_last_check": 1796066518.969848,
+ "earnings_last_check": 1796067381.820831,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3703,7 +3703,7 @@
   "er:2026-11-25:BZ",
   "er:2026-11-30:CHA"
  ],
- "gas_last_check": 1796065922.0705044,
+ "gas_last_check": 1796067148.3042054,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3735,7 +3735,8 @@
   "gas:https://gawdamedia.com/?p=25277",
   "gas:https://gawdamedia.com/?p=25275",
   "gas:https://gawdamedia.com/?p=25265",
-  "gas:https://gawdamedia.com/?p=25262"
+  "gas:https://gawdamedia.com/?p=25262",
+  "gas:https://gawdamedia.com/?p=25282"
  ],
  "gas:GAWDA": [
   "gas:https://www.gawda.org/?p=13304",
@@ -3774,7 +3775,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi0AFBVV95cUxOSHZwVjY5NWlscVpHdnNTNDYxanN6b3JZd2FjYU45dmxvaFo4S0QtQlRoUG90OWJmWlV5SlhMVzNFOV9ibmt5OTJFOE1JUWZnRi0xZG1tNFZydkN0c01DSC1SaW0zeHo2TVd6NzB4VEU3REZpNy1Lbm1lRW52NldhY1dUTGo1MGoxSGFDTjFWdHVmT19rZy1hWXlCZ3VXdUFiQkpqWGVIWnZzVm14NFN6NzItT2NzZFVXVnlpN052S29mNldhZlMwZTR2N2tOWG9j",
   "gas:CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw",
   "gas:CBMi4AFBVV95cUxOakFxN3FJZzVpUjhfQnVsQUFPRXRuU21OQmtHZWZySnQ1UXYtUUhYQWprd2UzeEFYMFMzZUtZY2QxbnF4Q0hWLTVqTEpkSE95Q2NvcVBsOFdrcHpzT1NFOWktVFhvQWtHY2R3UWVPRFQyWnpnUGtpZWRVQmg5VkZrMmVoRXRUQUZHU1IxWmh5bFNrSnpwTlo5anZNNUJ6TEpPdVVBd0NkU3prbzMzc0txNXVmeHN1eVRnXzdkdFhaZ0NEWTBJQklnWGFGSE1IdmF3dGhwdDN1Y0g3NVBKNDdaSw",
   "gas:CBMidkFVX3lxTFBJdk53bW1SeGppckhuNjlydlF6UlYzNFUtVy1XQmlCeUluNGFTd3FVOWoxZzZvWVhZcjJ2YjRDMjl0d2RGUV9qV0tTU29NZHBPUF9lbGdsSk1SX3cxZ2hXT2RLeGxSc3J3LUxVWHNSeDRJRFFjcGc",
@@ -4573,7 +4573,8 @@
   "gas:CBMi0wFBVV95cUxPR3NLcUplazRBV1N0T3M3cHdrMFdDOUZtQy1RNUZabFZaWU4wYUhWU29JNVJMeWZxZWNzUDZ6cUZVdDNuT2hER2R0aUx4bTBMR0VvaVBEZ0JJNjNPay00S2ttTFNLNk9UcFMtdFE1U2pKSTZBTkRQcW5Ub1laM2VtQkNxc2Vnd05zNlBVekFLLTdVb3pEUFlxcXBmcTMtSWxnbFpxZmJMYWU3b2pnNmphTmRFYXFHc0l0UG1INDNRNUh2ZlpvNlVRVzBiRnJDYUV1ak9n",
   "gas:CBMitAFBVV95cUxQOE4xNGd5V1FJXzRUNnV2cEFyeGhLSFNLUFIyWXpkc2FwaVFoQzJvUWlMNU9yOFVVcTF0TEFfRjZOY1FWcmIySUYtNWRFT21SN0U3VU54cGxKamxfOHludWRxWVI5UzJudnJoN3E2eVNzXzdDcEdidlVWS0ZuU3BYMktQZVhXWFk4NExLM0lyZUJuTVducGI1VVhaRjUxb1V2Tm5QYXozMTdRYWxObjBqVGktd2I",
   "gas:CBMizwFBVV95cUxOOUlVOF9jaWVNUEZ0V1hJUXN4TW5NZ21UR1pkY3Y4blM1cm9YNVJvaFJNUHhsNU5jXzlIOUliNEJWWVNnRVgydjJZZzV3eDdHS3ltY2lybUU4NEZHQlNyb1pRRkxtSzJHLWZNMHktRWI1RG9MWnFLdWNyQ2RWOVlpZlRuUnRUbHU2aGllMVJ0VXo4TEQ3OGtHU2NZV0pWQjFsei02NlViMkNta2RLWWNBWlJIdEx2OU1UUEVjcDdoOHpPX3poV2VkNHFjdXNrbTA",
-  "gas:CBMingFBVV95cUxQOUpyQ09BX1hnQlZWUy1HajIwTnZHRjBJS3htNmxnQ0hKdkFiWGRkVUhaQ21uWEJFeUY3T0F6aVBTRUJ2ZUZxN3Zqc1pSZVZpczNkME5XSUdXZUJLZE53MnpqMkJ1aDdYWXk0cjExY2w5Ml9pODVCemtpOXFtV3RaX1VVUC16aTN3VExsMWhrbndHcVI5bUlENFV1aG5Qdw"
+  "gas:CBMingFBVV95cUxQOUpyQ09BX1hnQlZWUy1HajIwTnZHRjBJS3htNmxnQ0hKdkFiWGRkVUhaQ21uWEJFeUY3T0F6aVBTRUJ2ZUZxN3Zqc1pSZVZpczNkME5XSUdXZUJLZE53MnpqMkJ1aDdYWXk0cjExY2w5Ml9pODVCemtpOXFtV3RaX1VVUC16aTN3VExsMWhrbndHcVI5bUlENFV1aG5Qdw",
+  "gas:CBMingFBVV95cUxOMXp3dHExT2FrU0JTR25SY29XQ25mVGwxaGNoZkpBWEJjaHZwUXkwYlI5UnZHZFhDMk9LNDBIeVkyb1hwWGlRejZwT1FwVG93SFlhbXVVeVIwYjlWd0xobmdwcmJhbHFOLVV6clhXcC13clR0VFZiSjJBLUJ1RXo4RjN6TnVoUWRiU1BIaUVSNGNoV2YxMnRpdURnVEtfUQ"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -6509,7 +6510,8 @@
   "tg:insiderpaper/46243",
   "tg:insiderpaper/46242",
   "tg:insiderpaper/46241",
-  "tg:insiderpaper/46263"
+  "tg:insiderpaper/46263",
+  "tg:insiderpaper/46264"
  ],
  "opt_daily": "2026-11-27",
  "opt_flow_last": 1793045302.4056692,
@@ -6670,10 +6672,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147371",
-  "tg:FinancialJuice/147370",
-  "tg:FinancialJuice/147369",
-  "tg:FinancialJuice/147436",
   "tg:FinancialJuice/147437",
   "tg:FinancialJuice/147457",
   "tg:FinancialJuice/147456",
@@ -7469,18 +7467,14 @@
   "tg:FinancialJuice/150329",
   "tg:FinancialJuice/150328",
   "tg:FinancialJuice/150332",
-  "tg:FinancialJuice/150331"
+  "tg:FinancialJuice/150331",
+  "tg:FinancialJuice/150336",
+  "tg:FinancialJuice/150335",
+  "tg:FinancialJuice/150334",
+  "tg:FinancialJuice/150333"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795137521.0547826,
-   "4项|84|A已|DV|PD|SA|VS|代总|公司|内瑞|协议|司P|国家|委内|家石|已签|德里|总统|拉代|拉国|斯委|格斯|气协|油公|油气|瑞拉|石油|签署|统罗|罗德|署8|里格|项油"
-  ],
-  [
-   1795137522.4819803,
-   "12|1日|2月|AI|I活|与A|伟达|加1|参加|团科|将参|技与|日的|月1|活动|瑞银|的瑞|科技|英伟|达将|银集|集团"
-  ],
   [
    1795137523.8508766,
    "Co|En|In|Jo|LP|LX|Lt|MP|Ma|PL|Pe|P已|Tr|Wo|XL|ac|an|ar|at|br|ch|ck|c美|dM|dg|d表|eI|eL|en|et|eu|e在|ge|ha|hn|ho|id|ie|is|ke|le|mC|nP|nT|nb|nc|nz|n在|od|oh|ol|on|oo|or|p的|ra|ri|ro|rp|sc|td|th|tr|um|zi|一份|上午|不可|业务|东时|中断|中游|中表|主要|了不|事件|于受|交付|仍处|他管|付发|件增|件激|份声|伍德|作导|入第|公司|六天|兹W|到有|力通|加后|务部|化物|北达|午该|压状|原油|发布|受压|受受|受污|受限|可抗|司M|司在|司研|后已|周四|响经|四上|回应|国主|国北|在一|在回|在注|增加|增影|声明|处于|天伍|对系|导致|尚J|就交|展开|工作|已对|已就|巴肯|布了|应询|延误|开检|影响|德麦|态E|总监|意到|截至|抗力|拉松|持续|断进|时间|明中|有机|机氯|松石|染原|检测|氯化|污染|油事|油公|油流|油管|注意|流量|测工|测该|游业|激增|物事|特里|状态|的一|的中|的巴|的流|监特|石油|研究|示受|示截|示检|科他|究总|第六|管道|系统|经E|统展|续受|美东|美国|肯兹|肯原|至美|致管|行延|表示|要原|询问|该公|该管|误马|输的|达科|运行|运输|进入|通知|道中|道的|道运|部门|里尚|量仍|量持|门M|问的|间周|限该|马拉|麦肯"
@@ -10672,13 +10666,17 @@
   [
    1796066098.6330988,
    "0万|50|65|Ca|Op|Wo|at|ax|bo|d特|eW|hi|ie|im|i里|mu|ob|od|oo|ot|pt|ro|s人|ta|th|ti|us|xi|万英|且未|业务|中特|事会|事故|产线|人形|人生|人驾|以及|以往|们看|任何|任期|会的|何时|候都|创新|加重|务正|厂的|及弗|发生|变约|可持|命中|和任|器人|在发|在我|在这|场可|大事|大转|头姐|姐C|工厂|巨大|弗里|形机|往任|成和|我们|拉的|拉董|持续|故以|斯拉|新革|无人|时候|更加|期比|木头|未发|机器|来在|构成|正在|比以|特工|特斯|生产|生巨|生重|的O|的业|的无|的构|看来|程且|约6|线在|续创|英里|董事|蒙特|转变|这场|都更|里的|里程|里蒙|重大|重要|革命|驶r|驾驶"
+  ],
+  [
+   1796066958.4256704,
+   "00|02|08|0亿|0日|10|11|1月|20|27|30|7亿|7年|87|AA|A级|与防|与韧|业发|中小|为1|为A|乌克|九国|于2|亿欧|亿美|企业|低融|供应|信用|元目|元约|克兰|入运|全与|兰等|加拿|务供|务安|务银|动国|动防|助参|华社|协定|卢森|参与|发展|发表|合1|启动|国当|国正|国际|在卢|在大|堡签|声明|大乌|大规|大财|天在|安全|定正|将于|小企|展新|帮助|年正|应链|式启|式投|当天|性银|成本|投入|拿大|授权|政部|新华|日发|旨在|明称|明说|月3|本为|本帮|本降|权资|标信|森堡|模调|欧元|正式|用评|的中|目标|称防|等九|签署|约合|级为|级旨|署协|美元|营授|融资|行加|行声|行预|表声|规模|计将|评级|说加|调动|财政|资成|资本|运营|部1|银行|链的|防务|际资|降低|韧性|预计"
+  ],
+  [
+   1796067138.4874322,
+   "0美|11|19|1月|24|38|40|6月|82|8报|93|I原|TI|WT|下跌|主力|以来|价自|份以|份累|元桶|出席|出现|力合|原油|合约|国际|席出|度下|报8|月份|月度|期货|来出|油价|油期|现月|累计|约1|美元|自6|计下|货主|跌1|跌W|际油"
   ]
  ],
  "futu": [
-  "futu:1005602287",
-  "futu:1005601981",
-  "futu:1005601968",
-  "futu:1005601915",
   "futu:1005601909",
   "futu:1005601717",
   "futu:1005601319",
@@ -11474,21 +11472,13 @@
   "futu:1006005944",
   "futu:1006005714",
   "futu:1006005706",
-  "futu:1006005691"
+  "futu:1006005691",
+  "futu:1006006493",
+  "futu:1006006489",
+  "futu:1006006115",
+  "futu:1006006039"
  ],
  "news_recent": [
-  [
-   1794435153.5336635,
-   "authorized axios chip crackdown smugglers today trump"
-  ],
-  [
-   1794435155.350182,
-   "approved axios china chips curb happen trump yet"
-  ],
-  [
-   1794435157.063919,
-   "advance boosts market optimism renewed stocks street wall wrap"
-  ],
   [
    1794435159.1761994,
    "$nvda ceo huang nvidia nyt relationship"
@@ -14676,6 +14666,18 @@
   [
    1796066458.1765065,
    "$wlfi crashed cryptocurrency democrats expected family financial investigate liberty trump week world"
+  ],
+  [
+   1796067081.9077487,
+   "$82 barrel cents crude down futures jan nymex settle wti"
+  ],
+  [
+   1796067142.1037364,
+   "4342 dec futures gallon gasoline nymex settle"
+  ],
+  [
+   1796067144.6849484,
+   "3830 futures gas january mmbtu natural nymex settle"
   ]
  ],
  "opt_daily_embed": {
