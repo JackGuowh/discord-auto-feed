@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3201764",
   "wscn:3201708",
   "wscn:3201702",
   "wscn:3201703",
@@ -1709,7 +1708,8 @@
   "wscn:3208215",
   "wscn:3208211",
   "wscn:3208210",
-  "wscn:3208209"
+  "wscn:3208209",
+  "wscn:3208217"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3274,7 +3274,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796076333.5766718,
+ "congress_last_check": 1796078175.4088285,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3345,7 +3345,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796077796.8853397,
+ "earnings_last_check": 1796078654.5146747,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3708,7 +3708,7 @@
   "er:2026-11-30:CHA",
   "er:2026-11-30:RBRK"
  ],
- "gas_last_check": 1796076991.7884235,
+ "gas_last_check": 1796078234.0956926,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3781,7 +3781,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi3wFBVV95cUxOSHJ3ZXEzanNWZ2J3YnRla01lVEhiZTNIcDR2Ti1TWUg0b0gxMkk5NExmd2F3VnNMNGVCb0EwWVN0a3Z3R2tJd3FKVkwxeHg1cXJOTkUxcWVDY3V1S3lUVm1IVFJ0cDNvWUMwbXozY2lEMWRDalpUaERuZFpPclZYa2NyLVJzS3VGYXNBeDJzTmY0dG5DcWgyaVpQLXdxXzZNam1ENTFOWUY5RXM0T21tdkFPYXFONG9xMmFQZElfcXVBbmZ4YWRtTGxUUTJmWmVpYXZMZU1BUHdoRHFUNnZ3",
   "gas:CBMiiAFBVV95cUxOenlteFNpZExJOEVkMWFubURCaGNZeVE2bzNZYkVaUHpMRjhOanFnOV9UXzdPQWs2WkdpRUdpYkk4bHJMQktnemNwWDZfOHdLTUR1eUoyb1ZnYUlyekFxLV8zOWJ0aF9hakVCVXYyT3pURFRLUjdNV2lEQTVCT0x6ZGFkRUpac2xM",
   "gas:CBMickFVX3lxTE15ZXNzM0JqUFV5QWZBdktsT2hyVV9qU0ROMWplLXNhRlNnOGlVN1lDMDQxNndwLWJ3Q2wtY05pREp2T2tjVjl1OU5oVFBFRXp4YXhMazd2V21tdXZrVERMb21YaEZPWm1yNDE2RjE4aHZPZw",
   "gas:CBMirAFBVV95cUxOQ19hNmo5d0lJR1JsemlaMTVkVlNKNlJna2dhTXo4RzNYcWl5T1BpcTZTMjhvSTNEWjJKUThDMFE0M29yX0h4bFEzMVlfOWNDQ3g3ZjZrV3BsbnVkQ2hCX1dUYmNzdmd3Nk0zdVR1VkFtekk4d1V6Vk85T1huMWxRZEc1R0laUUVuNUFoNjMydkIwLWM5eF8tRllKYlJVZTdiaWVISkN3dV9IUXV2",
@@ -4580,7 +4579,8 @@
   "gas:CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw",
   "gas:CBMisAFBVV95cUxQOWlqSS05WTNnS0h6VlFUd0l1YkZRN0p1bmdObmtUVHRIaUtER1hONEJVWEFaT1ltQUE0c2NMR2FmOWl1WnJvQXlzeUFzQ1pHRklqZFYxOFNSUXV1d0daUW5fbGxKOWhyM3Q5RnpJQXh5UDFBdG14YmdfbEFPMWk5ZVdhTF9vb053bE1ncmNvWUk4ZmtSUENjY25yR05IQ1M2dWVrMmV2Z29Zd2JubXk4TQ",
   "gas:CBMidkFVX3lxTE9ZT214cXdfcW1taGg0NTdsMlQwR0NQM09BVjZoV1ZUNlNHWkJCUDdST0NiMXJ1bTFJdm9iRlNIRTBSbjRfMEh3MXc0UmxSVlJFeUVSYU9QZTZONFVCNlk3YzFCUzBTU0JXSUJ0RmVPMzZRZVEtc0HSAXZBVV95cUxPWU9teHF3X3FtbWhoNDU3bDJUMEdDUDNPQVY2aFdWVDZTR1pCQlA3Uk9DYjFydW0xSXZvYkZTSEUwUm40XzBIdzF3NFJsUlZSRXlFUmFPUGU2TjRVQjZZN2MxQlMwU1NCV0lCdEZlTzM2UWVRLXNB",
-  "gas:CBMiUEFVX3lxTE10UjBDWFdiMWNzUTZEakhlU1gyTTV4U2Rkd0pKVkk1eDlxZlR4UjE3ZXcwcElCdy1sckgxd2staUxaZFNSX0p4djNhc2VaUjBk"
+  "gas:CBMiUEFVX3lxTE10UjBDWFdiMWNzUTZEakhlU1gyTTV4U2Rkd0pKVkk1eDlxZlR4UjE3ZXcwcElCdy1sckgxd2staUxaZFNSX0p4djNhc2VaUjBk",
+  "gas:CBMikgFBVV95cUxPWUdMekJjVDdTaTd3WGpiaGRtS1dfRHkzWV94cWg4bEJjYWQ5cFMxVEFIS3JMUmhvUTRGSUwzZFF0WFZtaUU3UHZPR2YxMXBmR0l6WWhFbm9PaWhCSjdMcF9FRjJjTm9KeFNuRjZXUFdBSTRyYW9nUDJuT241RkxBNTd5S0UzS1NrY1hCc253ZGlRdw"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -6679,8 +6679,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147629",
-  "tg:FinancialJuice/147628",
   "tg:FinancialJuice/147627",
   "tg:FinancialJuice/147626",
   "tg:FinancialJuice/147625",
@@ -7478,7 +7476,9 @@
   "tg:FinancialJuice/150361",
   "tg:FinancialJuice/150362",
   "tg:FinancialJuice/150364",
-  "tg:FinancialJuice/150363"
+  "tg:FinancialJuice/150363",
+  "tg:FinancialJuice/150366",
+  "tg:FinancialJuice/150365"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10684,8 +10684,6 @@
   ]
  ],
  "futu": [
-  "futu:1005653451",
-  "futu:1005653127",
   "futu:1005653117",
   "futu:1005653119",
   "futu:1005653094",
@@ -11483,13 +11481,11 @@
   "futu:1006015008",
   "futu:1006015632",
   "futu:1006016986",
-  "futu:1006016381"
+  "futu:1006016381",
+  "futu:1006017652",
+  "futu:1006017583"
  ],
  "news_recent": [
-  [
-   1794452699.5227349,
-   "$nvda bloomberg board ceo firm huang identify jensen nvidia outside potential replacements reporter working"
-  ],
   [
    1794452701.4645433,
    "board decision house intervening isn nvidia wapo white"
@@ -14685,6 +14681,10 @@
   [
    1796076452.661568,
    "affairs ceo committee committees congressional foreign house huang interview jensen nvidia oath spokesperson tuesday under"
+  ],
+  [
+   1796078593.4557896,
+   "created dow foundation indices industry jones model platform providers software sub"
   ]
  ],
  "opt_daily_embed": {
