@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42796",
   "truth:https://www.trumpstruth.org/statuses/42797",
   "truth:https://www.trumpstruth.org/statuses/42798",
   "truth:https://www.trumpstruth.org/statuses/42799",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43774",
   "truth:https://www.trumpstruth.org/statuses/43784",
   "truth:https://www.trumpstruth.org/statuses/43783",
-  "truth:https://www.trumpstruth.org/statuses/43785"
+  "truth:https://www.trumpstruth.org/statuses/43785",
+  "truth:https://www.trumpstruth.org/statuses/43786"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3342,9 +3342,10 @@
   "market_fg:2026-11-27",
   "market_close:2026-11-27",
   "movers_post:2026-11-27",
-  "market_close:2026-11-30"
+  "market_close:2026-11-30",
+  "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796074503.3630981,
+ "earnings_last_check": 1796075433.935822,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5757,7 +5758,8 @@
   "tg:disclosetv/22266",
   "tg:disclosetv/22268",
   "tg:disclosetv/22267",
-  "tg:disclosetv/22269"
+  "tg:disclosetv/22269",
+  "tg:disclosetv/22270"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45467",
@@ -6677,7 +6679,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147633",
   "tg:FinancialJuice/147632",
   "tg:FinancialJuice/147631",
   "tg:FinancialJuice/147630",
@@ -7476,7 +7477,8 @@
   "tg:FinancialJuice/150352",
   "tg:FinancialJuice/150359",
   "tg:FinancialJuice/150358",
-  "tg:FinancialJuice/150360"
+  "tg:FinancialJuice/150360",
+  "tg:FinancialJuice/150361"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10682,12 +10684,6 @@
   ]
  ],
  "futu": [
-  "futu:1005656393",
-  "futu:1005656363",
-  "futu:1005656307",
-  "futu:1005655984",
-  "futu:1005655770",
-  "futu:1005655455",
   "futu:1005655010",
   "futu:1005654543",
   "futu:1005654451",
@@ -11481,13 +11477,15 @@
   "futu:1006011959",
   "futu:1006011827",
   "futu:1006013351",
-  "futu:1006012831"
+  "futu:1006012831",
+  "futu:1006014311",
+  "futu:1006014296",
+  "futu:1006014297",
+  "futu:1006014108",
+  "futu:1006014097",
+  "futu:1006013629"
  ],
  "news_recent": [
-  [
-   1794452695.8886354,
-   "$nvda ceo find firm nvidia outside possible working"
-  ],
   [
    1794452697.7348347,
    "before ceo holding naming nvidia search temporary weighs wider"
@@ -14683,6 +14681,10 @@
   [
    1796073876.16172,
    "$hood 2027 etf january launch robinhood starting stock trading weekends"
+  ],
+  [
+   1796074832.2978585,
+   "advance fuels market optimism rally renewed stocks technology wrap"
   ]
  ],
  "opt_daily_embed": {
