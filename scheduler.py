@@ -11,7 +11,7 @@ TASKS = [
     ("market_fg", "market.yml", {"mode": "fg"}, range(0, 5), "08:30", "09:29"),   # 开盘前 8:30 推恐惧贪婪指数
     ("market_close", "market.yml", {"mode": "close"}, range(0, 5), "16:25", "19:00"),
     ("movers_post", "movers.yml", {"mode": "post"}, range(0, 5), "16:45", "19:00"),
-    ("weekly", "weekly.yml", {}, [6], "07:30", "12:00"),   # 周日早上 7:30 推下周财报 + 财经周历
+    ("weekly", "weekly.yml", {}, [6], "07:30", "23:59"),   # 周日早上 7:30 推下周财报 + 财经周历
 ]
 
 
