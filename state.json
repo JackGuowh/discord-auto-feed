@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3201708",
-  "wscn:3201702",
-  "wscn:3201703",
   "wscn:3201692",
   "wscn:3202126",
   "wscn:3202128",
@@ -1709,7 +1706,10 @@
   "wscn:3208211",
   "wscn:3208210",
   "wscn:3208209",
-  "wscn:3208217"
+  "wscn:3208217",
+  "wscn:3208227",
+  "wscn:3208226",
+  "wscn:3208224"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3098,7 +3098,8 @@
   "tg:WatcherGuru/16421",
   "tg:WatcherGuru/16422",
   "tg:WatcherGuru/16424",
-  "tg:WatcherGuru/16425"
+  "tg:WatcherGuru/16425",
+  "tg:WatcherGuru/16426"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3274,7 +3275,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796078175.4088285,
+ "congress_last_check": 1796080035.0436976,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3345,7 +3346,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796079519.2655675,
+ "earnings_last_check": 1796080283.3046923,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6679,13 +6680,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147627",
-  "tg:FinancialJuice/147626",
-  "tg:FinancialJuice/147625",
-  "tg:FinancialJuice/147624",
-  "tg:FinancialJuice/147623",
-  "tg:FinancialJuice/147622",
-  "tg:FinancialJuice/147621",
   "tg:FinancialJuice/147620",
   "tg:FinancialJuice/147619",
   "tg:FinancialJuice/147618",
@@ -7478,46 +7472,17 @@
   "tg:FinancialJuice/150364",
   "tg:FinancialJuice/150363",
   "tg:FinancialJuice/150366",
-  "tg:FinancialJuice/150365"
+  "tg:FinancialJuice/150365",
+  "tg:FinancialJuice/150373",
+  "tg:FinancialJuice/150372",
+  "tg:FinancialJuice/150371",
+  "tg:FinancialJuice/150370",
+  "tg:FinancialJuice/150369",
+  "tg:FinancialJuice/150368",
+  "tg:FinancialJuice/150367"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795165270.5308607,
-   "C行|K海|PC|SK|SP|东权|使股|侠S|公司|力士|可通|司S|士将|将可|权利|殊目|海力|特殊|的公|目的|股东|行使|过特|通过|铠侠"
-  ],
-  [
-   1795165273.1039922,
-   "一重|不确|业务|于自|产请|产配|从资|仓位|仓情|仓贵|价格|位注|免单|关注|内外|况合|况和|分散|制仓|剧烈|力理|务市|务时|务状|务的|动剧|单一|及时|发布|受能|合理|和风|因素|国内|在投|场风|基于|增强|外贵|宁波|定性|属业|属价|属资|市场|布贵|度合|强请|性因|性投|情况|意分|意识|承受|投资|持仓|控制|提示|提高|散配|时关|时提|显著|期国|格波|波动|波银|注意|注持|烈不|状况|理性|理控|理配|的风|确定|示称|称近|素显|置角|置贵|置避|者在|能力|自身|范意|著增|行发|角度|识基|请及|请投|财务|贵金|资产|资从|资者|资贵|身财|近期|避免|配置|重仓|金属|银行|防范|险承|险提|险防|风险|高贵"
-  ],
-  [
-   1795165274.5264153,
-   "16|38|63|7辆|87|CN|HM|MC|N正|中发|为行|会增|伤的|加碰|动机|发动|受伤|召回|回1|因为|国车|在召|增加|或受|撞或|本田|机熄|正在|汽车|火会|熄火|田汽|的风|碰撞|程中|美国|行驶|车H|车辆|辆因|辆美|过程|风险|驶过"
-  ],
-  [
-   1795165275.9546146,
-   "22|2万|AI|Al|I所|I热|ab|be|et|ha|lp|ph|t和|一现|万亿|下纪|不断|与人|业务|业筹|中心|为代|主要|了巨|了碰|于处|于建|亚马|人工|亿欧|亿美|仍将|代表|以A|们恐|企业|借贷|债券|元约|元这|公司|关基|创下|券发|力量|加速|动年|及相|发生|发行|司是|各类|合2|后是|和亚|国超|场科|基础|处理|大规|大资|家们|将忙|工智|巨大|巨额|带来|年度|府持|度发|建设|录的|心及|忙于|怕仍|总额|恐怕|所带|所需|技企|技公|技竞|持续|据中|推动|撞科|政府|数据|断加|断的|施随|是推|是政|智能|来的|模创|模科|次突|欧元|欧洲|求与|求发|洲债|洲的|潮所|热潮|现象|理各|生了|用于|的主|的借|的巨|的数|的美|的背|的银|相关|着这|破2|础设|碰撞|科技|突破|竞赛|筹集|类融|约合|纪录|续不|美元|美国|背后|能A|融资|行家|行总|行规|表的|要力|规模|设A|设施|象的|贷需|资业|资金|赛不|超大|这一|这场|逊为|速欧|量以|金用|金需|银行|随着|集了|需求|需的|额资|额首|首次|马逊"
-  ],
-  [
-   1795165312.3462102,
-   "12|1美|21|64|91|AN|An|NT|O盘|TO|cA|hr|ic|nt|op|pi|ro|th|下跌|价报|元下|前股|报9|盘前|美元|股价|跌6"
-  ],
-  [
-   1795165369.031589,
-   "3希|3康|3美|3英|3迈|4C|4L|4半|6光|AM|An|Co|Cr|D跌|Lu|MD|c跌|do|ed|en|er|he|hr|ic|me|m跌|nt|oh|op|o跌|pi|re|ro|th|tu|t跌|um|伟达|体股|信股|光科|光通|前A|前光|半导|威尔|宁跌|导体|尔科|尔跌|希捷|康宁|技跌|捷科|普跌|特尔|盘前|科技|约1|约3|约4|约6|美光|美股|股半|股普|股盘|英伟|英特|跌A|跌C|跌约|跌美|达跌|迈威|通信"
-  ],
-  [
-   1795165374.0468874,
-   "00|04|05|0指|1道|2纳|42|50|下跌|指数|指期|数期|普5|期货|标普|纳指|货下|跌0|跌1|道指"
-  ],
-  [
-   1795165375.5009174,
-   "17|3上|4英|6上|7A|8此|AM|An|D续|Hu|MD|Sp|X英|ac|br|ce|c盘|eX|er|hr|ic|k表|nt|ok|oo|op|pa|pi|rb|ro|te|th|un|一交|上一|上市|交易|做空|公司|冲基|前对|前跌|台积|司闪|基金|威尔|对冲|尔S|尔台|尔跌|市首|收涨|收跌|日收|易日|此前|涨超|特尔|电迈|盘前|示做|积电|空该|续跌|英特|表示|该公|超1|跌近|跌逾|迈威|近8|迪跌|逾2|逾3|逾4|逾6|金H|闪迪|首日"
-  ],
-  [
-   1795165431.3853672,
-   "0美|10|4美|NY|ON|O目|PO|YO|下调|从1|价从|元下|克莱|将小|小马|巴克|智行|标价|目标|美元|至4|莱将|行P|调至|马智"
-  ],
   [
    1795165432.8649452,
    "1美|31|35|5美|GO|MG|O目|WM|上调|乐W|从3|价从|元上|克莱|华纳|将华|巴克|标价|目标|纳音|美元|至3|莱将|调至|音乐"
@@ -10681,16 +10646,45 @@
   [
    1796079278.096165,
    "下新|与平|业类|体行|供应|别下|台供|商次|在软|型与|基础|增基|将在|平台|应商|指数|数将|斯指|新增|普道|标普|模型|次行|琼斯|础模|类别|行业|软体|道琼"
+  ],
+  [
+   1796079727.6342037,
+   "An|CI|GA|IR|IS|NI|RG|ST|T标|c对|hr|ic|nt|op|pi|ro|th|不足|专家|以攻|前需|可行|围的|子密|学专|实际|家小|密码|对抗|小组|尚不|抗量|攻破|标准|法目|源尚|现行|的计|目前|码学|码算|破现|算法|算资|组C|范围|行N|行范|要远|计算|资源|超实|足以|远超|量子|际可|需要"
+  ],
+  [
+   1796079847.2421136,
+   "AN|An|NT|O今|TO|cA|hr|ic|nt|op|pi|ro|th|一些|一种|一组|上这|为连|之一|之上|也难|了一|于格|些被|今天|以解|们发|们持|估模|作之|保护|全性|关于|其复|其安|决的|击能|力提|力的|加密|发布|在一|型能|复杂|天我|子计|学是|学的|学问|安全|密方|密码|工作|布了|建立|式保|御攻|性建|我们|技术|护数|抵御|持续|据的|提高|攻击|数学|数据|文晶|方式|是一|是我|晶格|术其|机也|杂的|极其|格密|模型|理论|的加|的工|的技|的数|的理|码学|码系|种通|立在|算机|系统|组关|统抵|续评|能力|被认|解决|计算|认为|论文|论论|评估|过极|这是|连量|通过|量子|问题|难以|题之|高密"
+  ],
+  [
+   1796079909.8062387,
+   "AN|An|A背|DS|EM|KE|LD|LK|ML|M和|NT|O这|SA|TO|cA|hr|ic|nt|op|pi|ro|th|一优|一种|一篇|上以|上讲|不会|不过|两个|个后|中一|中的|主要|于非|些数|些研|产生|仅适|从理|以比|优势|会对|全系|其中|决两|准M|前安|前已|势仅|后的|后量|和M|响其|在量|够在|大的|子密|子计|学问|安全|实应|实际|密码|密钥|寸远|对当|尺寸|已知|常大|应用|度解|当前|影响|快的|成果|数学|文的|方法|是一|更快|机上|果不|果是|某些|标准|此前|比此|法从|法更|法能|渐近|现实|理论|生实|用中|用于|的主|的密|的某|的渐|知方|码标|研究|种算|究结|算机|算法|篇论|系统|结果|统产|背后|能够|要成|规模|解决|计算|讲该|论上|论文|该算|超现|过这|近速|这一|这些|远超|适用|速度|量子|钥尺|钥规|问题|际影|非常|题不"
+  ],
+  [
+   1796079968.804936,
+   "AN|An|NT|O对|TO|cA|hr|ic|nt|op|pi|ro|th|中使|了能|于现|仍远|以对|们测|使用|做到|全方|其扩|到足|否将|威胁|安全|实中|实际|密钥|寸该|对于|对广|将其|尺寸|展到|广泛|度仍|慢于|成实|我们|扩展|方案|方法|无法|明无|有方|构成|果表|案构|法做|法我|法的|泛部|测试|现实|现有|用的|的安|的密|的运|算法|结果|署的|胁结|能否|行速|表明|试了|该算|足以|运行|远慢|速度|部署|钥尺|际威"
+  ],
+  [
+   1796080028.0147786,
+   "AN|An|A是|DS|EM|KE|LD|LK|ML|M和|NT|O我|SA|TO|cA|hr|ic|nt|op|pi|ro|th|一不|一个|不过|两种|个有|为M|为基|为这|之一|了我|些研|些结|仍然|以结|们仍|们对|们认|低了|信号|信心|全性|公钥|出一|前最|化格|发现|可能|号表|和M|在弱|基础|存在|学存|学长|安全|实降|密码|对结|弱点|强的|心而|性的|我们|放出|方案|明未|是目|最强|有限|期安|未来|来可|构化|果确|果释|格为|格密|案都|法之|然认|现结|的信|的公|目前|码学|码算|研究|础我|确实|种方|究结|算法|结构|结果|而这|能发|表明|认为|过这|这两|这些|都以|释放|钥密|长期|降低|限的"
+  ],
+  [
+   1796080029.5070894,
+   "AN|An|NT|O值|TO|cA|hr|ic|nt|op|pi|ro|th|三篇|了我|今天|们今|们对|体安|信心|值得|全性|则增|化格|发布|另外|增强|外三|天发|学整|安全|密码|对非|布的|强了|得注|性的|意的|我们|整体|文则|是我|构化|格密|注意|的信|的另|的是|码学|篇论|结构|论文|非结"
+  ],
+  [
+   1796080086.7343006,
+   "AN|An|Cl|NT|O这|TO|au|cA|de|e模|hr|ic|la|nt|op|pi|ro|th|ud|一批|一种|些研|享给|他方|以便|们已|任何|何一|便在|借助|其他|具备|分享|切换|力的|助尚|发布|发现|合方|同时|后量|向后|和具|和美|国政|在发|在缺|型发|备灵|外部|够迅|子密|存在|学家|学过|家和|密码|将研|尚未|已将|布的|府建|建议|成果|我们|批外|换能|换至|政府|方案|时能|时采|是借|未发|果是|案和|案存|模型|活切|混合|渡同|灵活|现任|现的|用混|的C|的我|的系|码学|码方|研究|种密|稿分|究成|究草|系统|给一|统以|继续|续向|缺陷|美国|能力|能够|至其|草稿|议继|迅速|过渡|这些|速切|部密|采用|量子|陷时"
+  ],
+  [
+   1796080207.2441568,
+   "An|X平|c在|c建|hr|ic|nt|op|pi|ro|th|准A|及后|发文|台发|后量|向后|在X|子密|子标|学过|密码|平台|建议|文谈|标准|码学|议向|谈及|过渡|量子"
+  ],
+  [
+   1796080278.8290122,
+   "AI|In|I限|Op|Th|at|eI|en|fo|he|io|ma|nA|nf|on|or|pe|rm|ti|制破|加密|密的|的研|研究|破解|究T|解加|限制"
   ]
  ],
  "futu": [
-  "futu:1005653029",
-  "futu:1005653016",
-  "futu:1005653015",
-  "futu:1005652535",
-  "futu:1005686599",
-  "futu:1005686859",
-  "futu:1005686833",
   "futu:1005696592",
   "futu:1005696585",
   "futu:1005695826",
@@ -11483,37 +11477,16 @@
   "futu:1006017583",
   "futu:1006018730",
   "futu:1006018729",
-  "futu:1006018256"
+  "futu:1006018256",
+  "futu:1006019854",
+  "futu:1006019816",
+  "futu:1006019809",
+  "futu:1006019759",
+  "futu:1006019686",
+  "futu:1006019627",
+  "futu:1006018966"
  ],
  "news_recent": [
-  [
-   1794452701.4645433,
-   "board decision house intervening isn nvidia wapo white"
-  ],
-  [
-   1794452703.4544277,
-   "$nvda board ceo convene determine emergency fired huang jensen meeting nvidia replaced should temporary today"
-  ],
-  [
-   1794452705.342911,
-   "elon hire honor huang jensen musk"
-  ],
-  [
-   1794452707.4360883,
-   "affair affairs another board ceo counting disclose down drop executive extramarital founder here him hours https huang jensen jzqswv228k nvidia oust prepares read reported shares stock two update who wsj www"
-  ],
-  [
-   1794452709.6649158,
-   "administration china democrats documents nvidia target top trump wsj"
-  ],
-  [
-   1794452711.4191644,
-   "administration china chip chris coons elizabeth exports nvidia preserve records sens trump urge warren wsj"
-  ],
-  [
-   1794452713.2496235,
-   "ceo coons foreign huang lutnick miller nvidia office records rubio safeguard senators spying urge warren"
-  ],
   [
    1794452715.0782135,
    "administration advanced all china chips communications documents exports keep must nvidia office related senator trump warren"
@@ -14685,6 +14658,34 @@
   [
    1796078593.4557896,
    "created dow foundation indices industry jones model platform providers software sub"
+  ],
+  [
+   1796080032.5976484,
+   "anthropic cryptography lattice publishes studies theoretical"
+  ],
+  [
+   1796080089.6629913,
+   "anthropic cryptography current impact lack lattice papers practical releases results security systems theoretical"
+  ],
+  [
+   1796080091.4968936,
+   "anthropic both confidence findings lattices long our reduce schemes structured term these used"
+  ],
+  [
+   1796080093.179872,
+   "advises anthropic based claude cryptography findings models ongoing post quantum shift unreleased"
+  ],
+  [
+   1796080147.692413,
+   "announces anthropic break claude discovered encryption major model officially quantum resistant unreleased way"
+  ],
+  [
+   1796080150.3417313,
+   "anthropic discovered flaws future indicator lattices limited may results structured view"
+  ],
+  [
+   1796080152.3034003,
+   "avoid breaking cryptography information math openai researchers tells"
   ]
  ],
  "opt_daily_embed": {
