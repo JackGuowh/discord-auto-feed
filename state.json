@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202166",
-  "wscn:3202165",
   "wscn:3202163",
   "wscn:3202162",
   "wscn:3202161",
@@ -1709,7 +1707,9 @@
   "wscn:3208284",
   "wscn:3208316",
   "wscn:3208358",
-  "wscn:3208360"
+  "wscn:3208360",
+  "wscn:3208363",
+  "wscn:3208364"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3279,7 +3279,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796098337.0039742,
+ "congress_last_check": 1796100181.2495902,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3350,7 +3350,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796099679.1161637,
+ "earnings_last_check": 1796100481.9509413,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3713,7 +3713,7 @@
   "er:2026-11-30:CHA",
   "er:2026-11-30:RBRK"
  ],
- "gas_last_check": 1796099077.2038333,
+ "gas_last_check": 1796100299.6879058,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3786,7 +3786,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMijAFBVV95cUxQdWxWT3VOWVIzSFVpZEttWTJ1VjhjMmd4YmdrRDQyQThjMHdXaFhiYnVndDhNdTVKLTF5WUdtN3VIb09HTGZ4VzA0amU2YWE2RmMwaTFIX3k1NHh3cG5Xd1NMbk5wWFJrZVdIcUVmZXJscGlrVmFXR1o3NlFZaXY0bU9WNmFCblFHLXV1Yg",
   "gas:CBMiigFBVV95cUxOR094M0l5ZUp4UmotQ2p6aTBZQ2kwLXZYVTRHd1NnRVlZanlZZjdoc0tzUzZkMnhLbHhVSnJ1ckRYQlhjUHRSekQ5THVIUHRsUXF1RGhqT1BENHJ4SkVvbm5lc2kyQVk0akJJdzdXeGxSOHpINlhKZWFUSGNhWEhHa1pwV3pjUFZfdnc",
   "gas:CBMidEFVX3lxTFBvMXJCb0FzMWpfUWNIaHdVZFZjTGo1Rm9SektjMTR4LU1KN0xCSHBZZnI3OGZfc2FTeXdkeFRjUExNVG9Ed1dEOWhXOHFfLTQtQV9RNHdpYmllOVQwTG1IaTVzeENwcjV1NzdfXzFMem55UmtN",
   "gas:CBMiygFBVV95cUxNU2w1T2QwTjBCbHN3ZUhSYS1nWm14SWg5cURRQjI0MFg0Z2hCaTltaEVSQ2Zibkx0NEgyWUdJQjFfQkpPMDFSZkY1ZVZLQmw1eTFDVlg2VVc1QUdhS3Z6WDR4MjA5Q1JjRzBGSlB6UVFQTW5qZWtBeV9Xend5MDQzY0pyVzRPY29tSHlUSTQ0VHpyeDdENlBMdnJSTDl0TjVpNVNiczZ3YVgybkZFdkhxdlJIMWs1T0hTVUYwMi0ta0tqdTdkdC1NQUdR",
@@ -4585,7 +4584,8 @@
   "gas:CBMimAFBVV95cUxQcTdqM21scXpPcko3bjlVdTgzTFpYS0doUXVnVmVvR0hOX3E5XzJEWm1vTVBrQUxIaHNzY2oxX0pWRmVtNXZ0NmNGVW1VZGZfRUdnWktNZWw5ZTg0M2VRZXlwRWJ5MVctZjVxVUpwM3VuVTNNNU5HVTk2YVRwVVBubEpRY21rb0o4b2szcmpoZVZfSFVRZ0xJMQ",
   "gas:CBMibkFVX3lxTE1Wd2xUNFFIa0ltOHlqdTBzc3JTakpTckRFaE5wRVQzcTFZOXNrS0lraFl0ZVhZY00zVTR5dm5ONFBKN21BdGpxWmw1SzBMMVVFazlwN19PdXFzcnRBRFB2Smp3TzRUdDNjUXYxOVlB0gFyQVVfeXFMTlNKUzlNWlF3NjFzX2dVY29UaHZlWHRPNzg4QXh5a09LS3Y5WGFER0k3aHFvTU40aHRFaGY5VThEZ0c2Wi1iTzc2eXlBOUNTdjUzcVdwdDAzLTB2NVNGQm0zdm1COXpoRm9wQmZNM01Qd0JR",
   "gas:CBMiVkFVX3lxTE5STVVPR29TMWlhYV9hcWotUDJCX0xiZ2U5OGxmMWtXSERZSEtPc3h5aDV6dG1NbkNFemRjcTRmQWtkYndWa3ZNRWtSZVdGejZHWGI4VmZB",
-  "gas:CBMi0gFBVV95cUxQOXRxc3JkTkIyUWtDMzNNbWtRTUR0X1ZDV0RGQXBHRWpiTWlFQTRPcVJFUVVNaElDbnVMS0lHQ3hsbXBjemFEVHYtb3Q2RVZUSmVLOFlHOTZLbzFpbE1zWlFGSjV6NUpGR3d5MElocDFLUnVISkpLeEJxdHRqdEdwbnItSS1mcFhFUnU3VjFGVmxCTHJua040WEhZcnh3SWVtQ2RZakpibm94MXNDM0JGbjBxWkh6alRkZWZQVnlMM2Y5bjRuVlRPTzVsRUFLTFdsYXc"
+  "gas:CBMi0gFBVV95cUxQOXRxc3JkTkIyUWtDMzNNbWtRTUR0X1ZDV0RGQXBHRWpiTWlFQTRPcVJFUVVNaElDbnVMS0lHQ3hsbXBjemFEVHYtb3Q2RVZUSmVLOFlHOTZLbzFpbE1zWlFGSjV6NUpGR3d5MElocDFLUnVISkpLeEJxdHRqdEdwbnItSS1mcFhFUnU3VjFGVmxCTHJua040WEhZcnh3SWVtQ2RZakpibm94MXNDM0JGbjBxWkh6alRkZWZQVnlMM2Y5bjRuVlRPTzVsRUFLTFdsYXc",
+  "gas:CBMid0FVX3lxTFAwcjdXVmxLNzJVZ3ZIT1BheGt1V0NQdU5nSVVZX2dRSEhaZ3ZGbDdRVHd6ZkJ5dnFtRTlXUExDNHdxcE9QWlprQlRGWUFfVFFhS2QwSkFfVmtaNGpYc2NOUHI2WllHZUFxdjQ5NmRCOHNGb19ELUdn"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -7489,10 +7489,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795197086.184383,
-   "事库|储理|储留|克高|出耐|并未|库克|待的|心等|未给|理事|留出|的空|空间|等待|给美|美联|耐心|联储|胀并|通胀|高通"
-  ],
   [
    1795197087.5351815,
    "事库|供所|储当|储理|克美|前的|场并|币政|并未|库克|当前|所需|提供|政策|未提|理事|的约|的货|立场|策立|约束|美联|联储|货币|需的"
@@ -10688,10 +10684,13 @@
   [
    1796098814.9703898,
    "00|01|02|03|06|07|08|09|0H|0点|10|11|12|15|16|18|1H|1亿|1点|20|22|25|26|2恒|2老|36|38|3华|40|52|5H|5长|60|61|64|66|69|6H|6商|6地|77|7科|81|83|8H|96|98|9H|B概|CB|HK|K华|K均|K小|K涨|K理|K腾|K跌|PC|三大|上内|上方|上行|两日|个股|中国|乏力|乐0|乐光|乳制|互联|交额|亮眼|人0|人影|亿港|但上|低开|信P|元盘|光通|内房|制品|力0|力截|力生|势中|势羸|医疗|医药|华润|压较|口航|后大|后继|品港|商汤|器人|回调|团0|国金|地0|地平|均涨|均表|均跌|基建|夜美|大市|大指|娱乐|小米|市成|市锂|市震|平线|延续|建集|开2|开盘|开震|弱个|影视|念股|恒指|想汽|成交|截至|房电|抛压|报2|指低|指大|指数|指早|收盘|收跌|数延|数震|方抛|方面|日科|早盘|机器|概念|江基|池乳|汤0|汽车|润电|润置|涨势|涨大|涨超|港元|港口|港股|湖集|点开|点报|物医|现亮|理想|生物|电力|电池|疗股|盘低|盘后|盘恒|盘收|盘面|眼机|科指|科网|空股|米集|线机|继乏|续涨|网医|网股|置地|美股|羸弱|老铺|联网|股三|股均|股方|股早|股汽|股走|股连|股震|股领|腾讯|至收|航空|航运|荡上|荡回|荡恒|药股|行但|表现|视娱|讯音|调互|调港|走势|超2|超3|超4|超5|超6|跌0|跌2|跌两|跌超|跌近|车0|车股|较重|运航|近6|连跌|通信|重后|金0|金龙|铺黄|锂电|长江|隔夜|集团|震荡|面上|面龙|音乐|领涨|额1|黄金|龙指|龙湖"
+  ],
+  [
+   1796100117.612452,
+   "00|02|0印|0月|0欧|0法|0美|0英|10|11|13|15|16|17|18|19|1月|20|21|22|23|24|25|26|30|3有|45|50|55|5德|5澳|5美|61|65|6年|70|73|80|91|AP|An|Br|Bu|B等|CE|CP|Ci|Cr|DB|EO|Ge|IS|I初|I终|JO|LT|MI|Mo|M制|Ne|OL|Op|O黄|PI|PM|PP|SM|S职|TS|Zi|an|ck|de|do|eZ|ed|ee|en|et|e谈|gm|go|ig|im|ip|k在|ll|lo|ma|mu|n3|ne|ng|nt|n讲|oD|oc|ol|on|o科|po|pt|re|sG|tA|te|ti|ul|us|一场|下均|业P|业指|业经|业绩|为北|主席|之后|了解|事务|亚商|亚央|京时|亮相|人峰|人形|仁勋|以下|会山|会期|会特|会硅|伟达|位空|信小|值1|值2|值港|储主|元2|元区|克罗|全球|关注|兼克|内请|出席|出美|初值|利亚|制造|副行|加一|务的|勋出|北京|区1|印度|历了|参加|发布|后蔚|后迈|听证|告1|告微|商业|器人|团控|国1|国会|国国|国央|在澳|地亚|场炉|均为|大利|央行|委C|委兼|威尔|子C|字欧|学家|定性|定英|家2|小程|尔科|山听|峰会|布业|席B|席美|年会|年年|序搜|度1|建支|形机|待定|微信|德国|性事|执委|技美|技集|报告|拉O|指数|控股|提醒|搜索|支出|收盘|数1|数字|斯拉|日内|时间|普全|更多|月C|月I|月J|月制|月标|月营|有望|望首|期间|机器|来发|标普|次亮|欧元|欧洲|法国|注以|洲央|洲联|济学|港股|满电|澳大|澳洲|炉边|点关|特斯|球制|电子|的副|盘之|盘后|相2|硅谷|科技|程序|稳定|空缺|等发|管委|索见|终值|经济|绩报|缺1|罗地|美国|美满|美股|聊1|职位|联储|股N|股收|股盘|英伟|英国|营建|蔚来|融稳|行执|行管|行行|行负|行长|见闻|解更|讲话|论数|证会|话2|话时|请重|谈论|谷人|负责|责金|边闲|达C|迈威|造业|醒日|重点|金融|长A|长B|闲聊|间1|间参|间待|闻历|集团|首次|黄仁"
   ]
  ],
  "futu": [
-  "futu:1005774566",
   "futu:1005774189",
   "futu:1005774181",
   "futu:1005773935",
@@ -11490,7 +11489,8 @@
   "futu:1006051972",
   "futu:1006051970",
   "futu:1006051940",
-  "futu:1006051506"
+  "futu:1006051506",
+  "futu:1006053704"
  ],
  "news_recent": [
   [
