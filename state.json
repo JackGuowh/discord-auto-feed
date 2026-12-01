@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3203483",
-  "wscn:3203482",
   "wscn:3203481",
   "wscn:3203486",
   "wscn:3203485",
@@ -1709,7 +1707,9 @@
   "wscn:3208886",
   "wscn:3208882",
   "wscn:3208890",
-  "wscn:3208888"
+  "wscn:3208888",
+  "wscn:3208893",
+  "wscn:3208892"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3294,7 +3294,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796151858.9068358,
+ "congress_last_check": 1796153704.1543708,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3367,7 +3367,7 @@
   "market_fg:2026-12-01",
   "movers_pre:2026-12-01"
  ],
- "earnings_last_check": 1796152964.2341676,
+ "earnings_last_check": 1796153764.162478,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3732,7 +3732,7 @@
   "er:2026-12-01:NIO",
   "er:2026-12-01:CPRT"
  ],
- "gas_last_check": 1796152544.5556097,
+ "gas_last_check": 1796153764.5628135,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3806,7 +3806,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiyAFBVV95cUxOM2RqUkFNcS05Rk5tZU14WXJLQXNlTjhfSVlkWWxMSkVrNTVTVTBkWnNIZmJ3ZFdLWVBaR2ViNEtKamttVUJScWVBSGY1elhKQllnejhZRU51eHNTeTB5aXdCZ3JtcU1fUGZlb0Y2NXY0Yk1ub2s3TWVRMFBpVlRLN0ZUYmNFZGg2eVlCOGExN0hGWk91a195WWtONXRxX0g3aF9NRUtvWmRQTWtVMHJkVkNGaGcwMjQtUE56cFlCbWNQWXVPVWt6WQ",
   "gas:CBMi0gFBVV95cUxNcUJ0aWI0eU5JekpvMENKQXFab2NyZ2wteWwzQy1uQlRDUTI0ZGR3RXFEZmVEV2pSWktyZ3dmZFdIajZxQUd0b3lVSDE1c1phaUQtV3ZMSE1vWWEyeGt2NFN2NWxXTktwNHdTeWJDZE93dHVhd1N2aGx1NWpPR3FzNDI5MlRnVHdOdWV1a1JGX1JjNjBjcFp4NktEdHppLURFVGZXOFVDY2lFSTJHT25rSEVuakRoR2lRNV9mZ0FjeXNKc0tpQ0UwNU1jcGZIdkFfdXc",
   "gas:CBMi3gFBVV95cUxQdWFkNl84WWtIYTFOTExlMXkwZmtyS2sxdGhsU2w1aC05LVZXYkFVYjZQN0dMSF9nYlMxWi1mWWhOa3ZkUjlqWG93Y1Fzd1BCcVljZzVxWk54QXFnYVM4ajRFSVdqajkyQjhiY3VlMEJXUEJpaDRTc1VBcUtHbFhEd0I2dUgzVlExbF9QbEZVOUZfOVFfQjhkZzJWejdGQndEODRXVElyRFFaN3c4Rlp6T0VBaHhyUThlME9zRldqbm9DZnFyN2RrbUc5WENyV2VpWHFUeFNpdklQV1dhMHc",
   "gas:CBMilgFBVV95cUxOWFFZMXpDWVMtX0NabmRBSVZiWVlIb0tBSk42YTduQkNaMXFmblhOTUo1d1BLOUlidmhPdTh5OEVqak9fSEVSZENyR2RBd2dMQmFEXzdMVUZwd0JEaXJYR0NsWlByVkFkWWNuM3l2SEVhUDNla3QxNW5mY213b2hTWFpaNUtkVFNsTF9jVjhGSFhwcTRvdkE",
@@ -4605,7 +4604,8 @@
   "gas:CBMiXEFVX3lxTE50cjhZRjVfbXU2WVJsLWhmNVpLNkJlc2JXMFM1U2l5MUxsR2g5YU9fV2lWa3FOMzFtLU4tN2prcGNGeHppQzZNOUxnTm9YbVVVTW43QXdPajBhNEFq",
   "gas:CBMiwwFBVV95cUxNaUdxSVlteElFOUdFekI1QTJIaG5QYXh3akFPWTJab3dROS1sVWh2N3FERDk5VVRfejA2UDgyRHRKbWo5T1lzbXlPbmtoU0FiTHBPX1VQRGpFcVR6S0pFRUpHbGNhRHg5ZmpaTHJWMUxOeGJ0cVYwV00yTWphTzRfb1YtcEczTVV5anloNTJTNVRma1VQSzZleUZrcW53OGswQ1RvdGFQX1czOWxlcTR6Y3JyRC1fVnctUmFibjc2SG1UZlE",
   "gas:CBMi1wFBVV95cUxOYXdtMkU3TndkN3RHN2RwSUlHRk1xak5XSWdUYmhPaHJvMUZXSjhDT09xdkdlSnRZWWRWWHJXV3BfcFVOVDVMSENKdnZfZkRySkVlLXFIVmlnWEtqU1htZGFjcVZwSGw5TTl0OWpYU3pCOFdvcF94V3VMRllBWTlvVE40SHg5SHVxeVhOczhPM0RHLVFxYkFtZVA2ZDNRdDFlNXR6ZUY0MlFvZzdQSmxjdTVIYU5CaFNFTXRZOTJLVjRzNG9IT1JwZU90alZMTlRYYUdYNHc4WQ",
-  "gas:CBMiuwFBVV95cUxPbkpacjJOd2lGb1h3bVVpdFZlLXVFdDhOR2xoUDhlVGZFbFZlZjFrVkZrNEhWdkxNeWZqWlBwWmw3OWp4YW4yMGN3TFEyZ29md0JYNmtHT2Q3S1BBWWhFajNfZDdoT0Zpd3pMTTZ4eHdBNXFHczFRbDRySlY4R2ttWnhNLTh5X002Q3lKc2loOWtxZkdJMDFtT2ZmNGt4MWEyTlJDWUhCS3VjcUJlbUpuMm1nUFlHNDlVckRN"
+  "gas:CBMiuwFBVV95cUxPbkpacjJOd2lGb1h3bVVpdFZlLXVFdDhOR2xoUDhlVGZFbFZlZjFrVkZrNEhWdkxNeWZqWlBwWmw3OWp4YW4yMGN3TFEyZ29md0JYNmtHT2Q3S1BBWWhFajNfZDdoT0Zpd3pMTTZ4eHdBNXFHczFRbDRySlY4R2ttWnhNLTh5X002Q3lKc2loOWtxZkdJMDFtT2ZmNGt4MWEyTlJDWUhCS3VjcUJlbUpuMm1nUFlHNDlVckRN",
+  "gas:CBMi9gFBVV95cUxPZ2hjUHo0Zk9pSDFEM0JKR1RVNkIxX3dKS1pneGd6Mk8tLTJTT0tYQlRoMVVORno1QTBOclR2c09HMEFlNWlWMHQxejFRMVdoelBKMlkwMGc1TXNmUE4yN2JJNjZUb2U4U2tXUFdrclJVWDRWbzFKdWVvOC03Ym5oMjAyaGpJTGp5MWliUy1PN1dhUmdhaDA2Z0d0NGl2dno2QU9pcTIwYmZKUU5wbmpSZXMyMjk4Mk9VeWpqeFRQYlZxUmRnRDFhamZFUHM2Q05QQlJLUlQwZEJPYlAyWE9tcjBuTDZHall1SzJ5eUQyREd2UUtRaEE"
  ],
  "shows_last_day": "2026-12-01",
  "shows_init": "2026-10-22",
@@ -6590,7 +6590,8 @@
   "tg:insiderpaper/46296",
   "tg:insiderpaper/46295",
   "tg:insiderpaper/46298",
-  "tg:insiderpaper/46297"
+  "tg:insiderpaper/46297",
+  "tg:insiderpaper/46299"
  ],
  "opt_daily": "2026-11-30",
  "opt_flow_last": 1793045302.4056692,
@@ -6751,10 +6752,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/148607",
-  "tg:FinancialJuice/148606",
-  "tg:FinancialJuice/148749",
-  "tg:FinancialJuice/148748",
   "tg:FinancialJuice/148747",
   "tg:FinancialJuice/148746",
   "tg:FinancialJuice/148751",
@@ -7550,22 +7547,14 @@
   "tg:FinancialJuice/150582",
   "tg:FinancialJuice/150586",
   "tg:FinancialJuice/150588",
-  "tg:FinancialJuice/150587"
+  "tg:FinancialJuice/150587",
+  "tg:FinancialJuice/150592",
+  "tg:FinancialJuice/150591",
+  "tg:FinancialJuice/150590",
+  "tg:FinancialJuice/150589"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795543988.2003248,
-   "00|0名|50|NV|So|St|V将|an|au|ch|el|ha|is|la|ll|nt|oc|sN|te|ti|ux|x工|临时|兰蒂|厂裁|名临|国S|在法|将在|工厂|掉5|斯S|斯泰|时工|法国|泰兰|蒂斯|裁掉"
-  ],
-  [
-   1795543989.5997236,
-   "05|5加|低日|元兑|元走|兑加|内跌|出通|加元|加拿|发出|大央|大至|央行|幅扩|扩大|拿大|日内|美元|胀警|至超|行行|行长|警告|走低|超过|跌幅|过0|通胀|长发"
-  ],
-  [
-   1795543991.0123072,
-   "CP|Cl|MC|P服|au|de|eM|la|ud|交付|付技|任务|务器|可交|器现|并运|技能|服务|现可|能并|行任|运行"
-  ],
   [
    1795543992.3833556,
    "01|09|0美|11|12|13|15|16|18|1美|22|26|27|2美|30|31|32|34|38|39|3美|40|43|4美|50|51|53|54|5美|64|66|69|6美|76|82|83|85|88|8美|91|95|9美|E期|LM|ME|元吨|元报|吨L|报1|报2|报3|收涨|收跌|期钴|期铅|期铜|期铝|期锌|期锡|期镍|涨4|涨5|美元|跌1|跌3|跌6|跌8|钴收|铅收|铜收|铝收|锌收|锡收|镍收"
@@ -10753,15 +10742,21 @@
   [
    1796152421.7742174,
    "众议|可法|国众|基础|投票|推进|施许|法案|源基|础设|票推|美国|能源|议院|许可|设施|进能|院投"
+  ],
+  [
+   1796153103.1143348,
+   "00|05|13|1高|26|37|46|4A|4阿|56|5博|5台|5英|64|65|66|6美|6英|74|81|88|AM|D涨|MD|伟达|体指|光涨|半导|博通|台积|城半|大至|导体|尔涨|幅扩|扩大|指数|数涨|斯麦|涨1|涨2|涨3|涨5|涨6|涨8|涨幅|特尔|电涨|积电|美光|美股|股费|至5|英伟|英特|费城|跌0|达涨|通涨|通跌|阿斯|高通|麦涨"
+  ],
+  [
+   1796153282.8747108,
+   "00|02|03|0亿|10|11|12|15|1个|1月|20|25|2月|30|3创|40|47|50|5年|73|FR|OF|R升|SO|一季|一步|上沿|上银|下市|不下|两个|个基|个月|也升|买1|买以|买至|于明|于本|产负|亿美|仅比|仍居|以向|以提|以来|低1|体系|供应|保利|债表|储准|储可|储本|元以|元加|元国|元并|充准|充流|克莱|准备|出近|分析|创2|初期|利率|券供|券巴|券购|前仅|前补|力有|加上|加约|动性|区间|升至|压力|可能|向金|启国|国国|国库|国短|国银|场预|基点|基金|增加|增至|备金|夜融|季度|富国|对明|少1|尽管|居高|巴克|市场|师指|平联|年1|年一|年末|并于|库券|应增|应对|底隔|度资|性1|成本|所缓|担保|指出|推高|提前|效利|早于|明年|最早|最高|月以|月增|月底|月末|月美|月购|月重|有所|有效|期融|期购|末资|本仍|本富|本月|束进|来最|析师|标区|步推|比美|水平|沿附|流动|点分|率S|率也|率低|目前|目标|短期|管1|系补|约4|约束|缓解|美元|美国|美联|联储|联邦|能最|至2|至4|至少|至目|莱预|融体|融资|行年|行预|补充|表约|解美|计初|计美|负债|购买|资产|资成|资担|资金|近两|近目|进一|邦基|重启|金利|金压|金应|金有|金融|金需|银行|间上|附近|隔夜|需求|预计|高不|高水|高融"
+  ],
+  [
+   1796153461.8693535,
+   "0美|1月|1美|25|33|34|37|38|41|48|50|53|55|57|64|75|7美|85|86|8美|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
   ]
  ],
  "futu": [
-  "futu:1006025546",
-  "futu:1006025544",
-  "futu:1006025255",
-  "futu:1006025083",
-  "futu:1006024998",
-  "futu:1006027113",
   "futu:1006027050",
   "futu:1006027485",
   "futu:1006027352",
@@ -11555,21 +11550,15 @@
   "futu:1006145735",
   "futu:1006145438",
   "futu:1006145328",
-  "futu:1006145288"
+  "futu:1006145288",
+  "futu:1006146333",
+  "futu:1006146298",
+  "futu:1006146244",
+  "futu:1006146245",
+  "futu:1006145898",
+  "futu:1006145880"
  ],
  "news_recent": [
-  [
-   1794583649.3436446,
-   "auctions bessent bond cnbc recently strongest years"
-  ],
-  [
-   1794583651.448263,
-   "$70 $98 000 500 above aggressive already america attracted bank barrel bear below billion bofa bull bullish but buying case caution conditions december despite dip direction dollar ease equity expected fall february financial funds global hartnett higher his inflow investors january june key largest last liquidity march market michael moving off oil peak potentially rates remain risk sees since stay still supported tighter treasury turning until vulnerable warns weaker week year yield yields"
-  ],
-  [
-   1794583653.5087006,
-   "annual below but concerns cools core elevated energy excluding expected food forecast headline inflation line miss modest mom october offers persistent ppi pressures price prices producer reached reinforce relief remains rose slightly some trade underlying versus while yoy"
-  ],
   [
    1794583655.5727935,
    "$nvda according agreed agrees answer appear banking before business china chip comes commerce committee concerning confirmed congressional december eichamer export exports faces fox growing handling hearing howard intensifies kristen lawmakers lutnick now nvidia political pressure questioning questions restrictions scrutiny secretary senate spokeswoman testify ties voluntarily"
@@ -14757,6 +14746,18 @@
   [
    1796152842.741164,
    "$amzn $nvda 2027 amazon chip compete launch nvidia"
+  ],
+  [
+   1796153524.5901403,
+   "$86 barrel crude futures jan nymex settle wti"
+  ],
+  [
+   1796153527.1682765,
+   "7557 diesel futures gallon jan nymex settle"
+  ],
+  [
+   1796153583.8447492,
+   "4850 futures gas jan mmbtu nat nymex settle"
   ]
  ],
  "opt_daily_embed": {
