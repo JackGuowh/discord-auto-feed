@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202129",
   "wscn:3202131",
   "wscn:3202132",
   "wscn:3202172",
@@ -1709,7 +1708,8 @@
   "wscn:3208229",
   "wscn:3208232",
   "wscn:3208238",
-  "wscn:3208247"
+  "wscn:3208247",
+  "wscn:3208249"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3348,7 +3348,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796084386.4556968,
+ "earnings_last_check": 1796085024.0257778,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6522,7 +6522,8 @@
   "tg:insiderpaper/46242",
   "tg:insiderpaper/46241",
   "tg:insiderpaper/46263",
-  "tg:insiderpaper/46264"
+  "tg:insiderpaper/46264",
+  "tg:insiderpaper/46265"
  ],
  "opt_daily": "2026-11-30",
  "opt_flow_last": 1793045302.4056692,
@@ -6683,20 +6684,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147709",
-  "tg:FinancialJuice/147708",
-  "tg:FinancialJuice/147707",
-  "tg:FinancialJuice/147706",
-  "tg:FinancialJuice/147705",
-  "tg:FinancialJuice/147704",
-  "tg:FinancialJuice/147703",
-  "tg:FinancialJuice/147702",
-  "tg:FinancialJuice/147701",
-  "tg:FinancialJuice/147700",
-  "tg:FinancialJuice/147699",
-  "tg:FinancialJuice/147698",
-  "tg:FinancialJuice/147697",
-  "tg:FinancialJuice/147696",
   "tg:FinancialJuice/147695",
   "tg:FinancialJuice/147694",
   "tg:FinancialJuice/147693",
@@ -7482,22 +7469,24 @@
   "tg:FinancialJuice/150385",
   "tg:FinancialJuice/150384",
   "tg:FinancialJuice/150383",
-  "tg:FinancialJuice/150382"
+  "tg:FinancialJuice/150382",
+  "tg:FinancialJuice/150403",
+  "tg:FinancialJuice/150402",
+  "tg:FinancialJuice/150401",
+  "tg:FinancialJuice/150400",
+  "tg:FinancialJuice/150399",
+  "tg:FinancialJuice/150398",
+  "tg:FinancialJuice/150397",
+  "tg:FinancialJuice/150396",
+  "tg:FinancialJuice/150395",
+  "tg:FinancialJuice/150394",
+  "tg:FinancialJuice/150393",
+  "tg:FinancialJuice/150392",
+  "tg:FinancialJuice/150391",
+  "tg:FinancialJuice/150390"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795197054.0926204,
-   "2在|中表|亚比|伦比|元跌|兑美|兴市|哥伦|在新|场货|币中|市场|新兴|最差|比亚|比索|现最|索兑|美元|表现|货币|跌2"
-  ],
-  [
-   1795197057.354769,
-   "Da|Ki|av|en|ir|is|nD|rs|st|s为|te|vi|为全|任命|全美|命K|国总|总监|总统|普任|朗普|特朗|络总|统特|网络|美国|美网"
-  ],
-  [
-   1795197058.8931274,
-   "00|02|05|0指|20|2道|2陷|34|46|50|52|入回|区间|回调|指数|指跌|数跌|普5|标普|纳指|调区|跌0|跌2|跌3|道指|间纳|陷入"
-  ],
   [
    1795197060.2881408,
    "Gu|ac|ch|dl|h纳|la|nd|un|于美|今年|以来|债王|克指|国债|国国|年以|指数|数今|斯达|新债|来表|王G|现逊|纳斯|美国|表现|达克|逊于"
@@ -10685,20 +10674,21 @@
   [
    1796083784.9705453,
    "00|01|0年|11|18|1月|20|2个|8年|AI|AP|CA|EX|IC|PE|X放|下市|下的|业层|业预|个意|个月|中信|为多|为相|乐观|事件|产业|仍存|们判|件共|价叠|会叠|似而|信号|信证|储紧|共同|出现|判断|利空|到当|券研|加市|加技|动下|动市|动性|动的|即美|反弹|反身|叠加|可能|号的|同推|向循|和2|售为|善或|在明|场仍|场出|场和|场对|场本|均可|外利|多个|存在|宏观|定价|对宏|层面|市场|年即|年更|度悲|弹机|当下|循环|快速|性宏|性指|性预|悲观|意外|我们|或产|技1|技术|抛售|报称|指标|推动|改善|放缓|断当|断未|明显|显的|更为|月市|月的|期推|期的|未来|本身|术反|术性|机会|来2|极度|果我|标我|流动|济衰|环考|现快|现等|的A|的出|的反|的技|的抛|的改|的极|的结|的负|相似|研报|科技|称美|空事|等均|紧缩|经济|结果|缓宏|缩预|美联|美股|考虑|而非|联储|股科|能推|虑到|衰退|观产|观信|观定|观流|观经|证券|负向|身性|身的|退的|速明|非2|面乐|预期"
+  ],
+  [
+   1796084658.7865748,
+   "00|05|0亿|0月|10|11|12|13|16|1万|1个|1月|21|24|29|2万|30|39|3位|3增|42|48|4至|52|60|62|73|83|86|8亿|93|98|9增|一倍|一增|万亿|三倍|上年|个年|个月|中位|为1|为4|为第|主要|二公|于人|于华|人工|亿美|今年|仍是|份修|位数|位经|体仍|使韩|修正|倍至|倍达|元使|元半|元周|元当|元的|元较|公布|再度|出口|出的|出货|创纪|初步|到创|前1|力1|加快|动1|动力|半导|华尔|口增|口总|口额|同期|同比|后的|周二|四个|国1|国今|国家|国成|国方|增幅|增至|增长|增韩|学家|家给|家韩|导体|尔街|工智|差为|布的|幅加|幅高|年出|年前|年同|度激|当月|录的|快这|总额|成为|报调|据显|推动|数据|数韩|方面|日报|易顺|是出|显示|智能|月份|月出|月芯|月贸|月进|期中|期的|查的|次突|正后|步数|比增|求推|济学|激增|片出|片的|由于|的1|的6|的9|的主|的初|的国|的逾|的需|破1|示韩|称韩|突破|第四|纪录|经济|给出|美元|能芯|至1|至7|至上|芯片|街日|要驱|调查|货再|货额|贸易|较1|达到|这一|进口|逾三|长4|长一|长的|长预|需求|面称|韩国|顺差|预期|额为|额同|额突|额首|首次|驱动|高于"
+  ],
+  [
+   1796084837.7411425,
+   "00|04|11|1月|1辆|41|60|63|交付|付6|同比|增长|小鹏|月交|比增|汽车|车1|车同|辆汽|长6|鹏汽"
+  ],
+  [
+   1796085020.274826,
+   "11|1前|1月|21|23|52|I5|MI|PM|业P|值5|全球|制造|前值|南1|南制|普全|月标|标普|球越|越南|造业"
   ]
  ],
  "futu": [
-  "futu:1005690941",
-  "futu:1005690857",
-  "futu:1005690843",
-  "futu:1005690723",
-  "futu:1005690709",
-  "futu:1005690637",
-  "futu:1005690006",
-  "futu:1005689946",
-  "futu:1005689778",
-  "futu:1005689777",
-  "futu:1005689538",
   "futu:1005689415",
   "futu:1005689409",
   "futu:1005688955",
@@ -11487,17 +11477,20 @@
   "futu:1006022814",
   "futu:1006023706",
   "futu:1006023666",
-  "futu:1006023600"
+  "futu:1006023600",
+  "futu:1006026033",
+  "futu:1006025878",
+  "futu:1006025687",
+  "futu:1006025543",
+  "futu:1006025542",
+  "futu:1006025547",
+  "futu:1006025546",
+  "futu:1006025544",
+  "futu:1006025255",
+  "futu:1006025083",
+  "futu:1006024998"
  ],
  "news_recent": [
-  [
-   1794482440.47681,
-   "according affair alice beijing bloomberg breaking ceo china chinese huang jensen living now nvidia reportedly returned spy suspected who"
-  ],
-  [
-   1794482443.7791388,
-   "china close communication mofcom reduction tariff"
-  ],
   [
    1794510268.4586442,
    "forward going huang jensen nvidia role within"
@@ -14689,6 +14682,14 @@
   [
    1796083036.7130065,
    "481 allegedly apple identifies least openai raid secrets stolen talent trade"
+  ],
+  [
+   1796085084.4225423,
+   "final flash global japan manufacturing november pmi"
+  ],
+  [
+   1796085086.3195977,
+   "global manufacturing november october pmi taiwan versus"
   ]
  ],
  "opt_daily_embed": {
