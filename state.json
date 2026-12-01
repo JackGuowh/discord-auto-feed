@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202730",
-  "wscn:3202777",
-  "wscn:3202776",
-  "wscn:3202775",
   "wscn:3202774",
   "wscn:3202773",
   "wscn:3202771",
@@ -1709,7 +1705,11 @@
   "wscn:3208763",
   "wscn:3208762",
   "wscn:3208760",
-  "wscn:3208759"
+  "wscn:3208759",
+  "wscn:3208783",
+  "wscn:3208782",
+  "wscn:3208781",
+  "wscn:3208780"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3110,7 +3110,9 @@
   "tg:WatcherGuru/16436",
   "tg:WatcherGuru/16437",
   "tg:WatcherGuru/16439",
-  "tg:WatcherGuru/16440"
+  "tg:WatcherGuru/16440",
+  "tg:WatcherGuru/16442",
+  "tg:WatcherGuru/16441"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3359,7 +3361,7 @@
   "market_fg:2026-12-01",
   "movers_pre:2026-12-01"
  ],
- "earnings_last_check": 1796137585.1678815,
+ "earnings_last_check": 1796138288.9859116,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3724,7 +3726,7 @@
   "er:2026-12-01:NIO",
   "er:2026-12-01:CPRT"
  ],
- "gas_last_check": 1796136538.857057,
+ "gas_last_check": 1796137752.3805444,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3798,7 +3800,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMisAJBVV95cUxPTDhDRVRJSnlWM3BrS3hTUWxrZHF6c3k4MU9ST3g5RFBOR01JT21LUnpWLUdtQThKXzdFQWhTcjI0M0F3MUR0QTU4b1JKdTRhenNSNFg2MW9MZnc1T2Z1RUNBcmFYQ3JpVDNuNTVlbjVNT3E4OHBMa1hJNUIxM3NjSXdjek10Wi1XZ0s5QmxwVzBiZnZzYUMzSXBDMTBpUzdaQUJWeE5rYkFhWUlfMTBwWHNNSTA3WnE2TjNjQmtXeEc1dF9FQnZhQ3ZENjB0b1F6MzBPNHJzTjZuaEVobDQ3eTczSHgwTWhPaHFSUTdhMjFSVS1vckgyQ1E4Uy0wR19tdXNJVkU1SnZHeEVXa0dKRXR6cXYtendQY3hiMXhXbDNQeGJJbGlDWmVsZ1k3SlIz0gH_AUFVX3lxTFBxS3IzLWR0bWtod3g3cjh6N3V5UWwxalNNSlpaMTFBX2laWDV4RGtnemN2eG9LUmtKZG5GVkZYS2piTnJfX0RvV2pfS2ZpVmt4VWhBcUxUaGJrRDkxR255SmJVTURXeERVTTFtNk5yZzZyWHgtLUg5MDgwMVR6RV9RczZ0eUNLUUQ3QTBwOWpnSmt1YnZ4cjYxR2hBOVdzMXhONFJYZ3VjVEdRdTZITzU5dzFsUXpaZk1MS3RnNFZkSUZCaTdMX210V2xLZ0F6ak81MFlDSlc2ejNJRzFzb09WUlN1Y0VXM0FpZzRWcnBPNDM0YzREQ2k1b3dEcmFNRQ",
   "gas:CBMi3wFBVV95cUxPQUN0b2J0VkllYkJYY1pPa3Etd1dZTmxPRjlvWUJZdGh3OVBqMU9WSGpOeVlvTjVySzFzQWNWOEJsU29vTmRDZk1DSjBMNjJhRENWZVpFZnZOa1B0UTI4QUE1cXVjX3FpUnc3dkg0RHJGTWUxVExYcUFWQ3ZjemRCb3JyaWhPZnNRX0pGb2NBYklyLTlCY3pfWXFWSmVKNG1ZMDlyS3hBRFZUVTY0dEx0T0hIMTFBcTJzZkNiZVRINTl1ZzFlV0xNNmh0S2lsMm9uQ0NwTG4wY0lYdlJUN0ZZ",
   "gas:CBMi0AFBVV95cUxNUUNLOW5NTDhRdDJHcndMS1BhXzZUc09vZEFWa09LbmNrUzZTOXBlenQ3cGMwX3RmMEJSbFZsQzJGdk84NEo3ZUZBR0JmcTBhV2lsaC1hb3RKcEhrRXBWSU1YMHdBeDZoTk9Ccm9wWGtjTzlyYklxd3RLRDg1d3BEOHktMVlQM1NWM3ZVbFlTajNFVVZ1ZmdmX0k3X2V4WjRBYk1DUV9SM1p1cUVFZ1RBRWRTdDVWaU5WZmxGQU9STVpxUVR3b3BmTG1zSnFUQ25T",
   "gas:CBMingFBVV95cUxNQ3ktb1ItY0dGSjc5SnBqSndiN1AtdVM0ZDFZZm1zeWxHSThNc0NhZmxzLXpEbkoyd2VsRXh3SEVsVlNwZ01NQmVLWGU0QWwtZThMdUVPbHZxc0lHZnpoS0Qzal82ckdGeTRGWWRIcm9lOXZWTkxvNHRDbGhGRl9QVS05VWl2Wi1BU0RXZW9vcTJ5NkdRdUdDQ1R6cG5jZw",
@@ -4597,7 +4598,8 @@
   "gas:CBMivgFBVV95cUxPTHhzYlhmMWpkVzdEeXp3RTJLenFNRnlKRXM3a1BlcWs2OVlfWmZOdDNWT3EwMzdfUzJkYXVkSkgxMUVtZFRkeXN1bE5Oand0TFZ5LXNuamVfWlUwdkNrSnpvY3BMbnN3MWVLTDdVT0VHcUR0OC1WVy1BUHB2N1hfaGp1REVfbmpsX3hicGc3Wl9yUGo4UWdkbFJZcXNGRGxrbFB3SXhrZFBVd0YwY0lNdU9HbEw1WHVONDQ0aWtR",
   "gas:CBMivwFBVV95cUxPVlp2WTBNZkZwTm84SWNuZHg5ZkVWN2RMLW9PbFZUYnl3THFPTmw4SVNpS2t1cUREeWdhaVpuTHVPMEVoMFVEb0s2T05EWS1DVzBETDdVV2Z6ZGRZRWdzb3dxZHd1bGhkQ2xHNFM1QjlZNVVXTGNleVE2STVBY0c3MGd1WUF5Nm96bjMxNmdHWU8tZGVhcjlBSGIzSkpSN0d3MjF2OWtuaWcwZlJwVVAyWWtnOGpQYlZRdTRZbWRVYw",
   "gas:CBMiuAFBVV95cUxOUm9DYXpYOXI1bk1IWFZhOEpUUXRVcGJaaGU2NUZvQTVrWW5jTk9adlJiY0VpTUlscmpKSWZhTXVTRWFCMC1BT0o0Q3UxM0NkeXRMYXhhQW40Sld2Y2ZEOER3T1JHRUNkdjZkcFBGTmxXVFA3eTVDMHd0UUE0TkVfdVN1RUtpYnpockwxdkpHRmRFYWlKeUFkOWVWN1ZIM2hnS3Z3RzI5Q3BSSjMxenhlVlp6VG5ZZlFE",
-  "gas:CBMi1wFBVV95cUxNTmdhdGprTnNMQzJMQnJpa21XQWJnT3E2aXRLbTVHOTJFUHBmcldjQUlhOE5adTFtdWdrVGZ3SkdsMVVUVXBnMEFCc056TUE4NFFLcFMxVmhXX2VoMGp6ZGtrZldPYjA0cU5qSkVtRlBFYXZsSElnYXM0cFAzZmxWcGFTbmlrTS01djJ2TlhfclU3VFI5NTZjNGw2RXhuNmZCNDE2VlN0YmZjVmdlM01xalZ6SnhUMGZvS1pUbFRSZnRJVGI3cjJ2Y2xWdlVHX05jYjF3LVAyc9IB3AFBVV95cUxOdXI2ZlVGbExJSTZ1TlhUX2pTWkJYVWhKU2pWdU50RjJ3WEdibEVCcDRSMUdNX1pEMXRlU0FHclN3NGFmLXd3blAwcVZwbnFEXzJIeGlCUVQyX2xFVDNVeXFsaTgyVHRuWThOdGlXOWE2M3RBbjBCTnJyQ1BIVkd4Si1sRExvZ09JVUhqRkJtcXU2cmM0dFBzRFY1U0tUbTB5X3BrbnlrZzU1ek5nN3B6VmlobUtEOVNsVUxjNUUxMXFoQmZYcmxaRklKVk03bnpvUGRRdWJrUXgwUFVM"
+  "gas:CBMi1wFBVV95cUxNTmdhdGprTnNMQzJMQnJpa21XQWJnT3E2aXRLbTVHOTJFUHBmcldjQUlhOE5adTFtdWdrVGZ3SkdsMVVUVXBnMEFCc056TUE4NFFLcFMxVmhXX2VoMGp6ZGtrZldPYjA0cU5qSkVtRlBFYXZsSElnYXM0cFAzZmxWcGFTbmlrTS01djJ2TlhfclU3VFI5NTZjNGw2RXhuNmZCNDE2VlN0YmZjVmdlM01xalZ6SnhUMGZvS1pUbFRSZnRJVGI3cjJ2Y2xWdlVHX05jYjF3LVAyc9IB3AFBVV95cUxOdXI2ZlVGbExJSTZ1TlhUX2pTWkJYVWhKU2pWdU50RjJ3WEdibEVCcDRSMUdNX1pEMXRlU0FHclN3NGFmLXd3blAwcVZwbnFEXzJIeGlCUVQyX2xFVDNVeXFsaTgyVHRuWThOdGlXOWE2M3RBbjBCTnJyQ1BIVkd4Si1sRExvZ09JVUhqRkJtcXU2cmM0dFBzRFY1U0tUbTB5X3BrbnlrZzU1ek5nN3B6VmlobUtEOVNsVUxjNUUxMXFoQmZYcmxaRklKVk03bnpvUGRRdWJrUXgwUFVM",
+  "gas:CBMiywFBVV95cUxQdGZrVWVrUmhsNERWcGxvemcwTkphX3VGU041TXJrQV9hT3g4di14d0t3elJLQWlxNGw3MzNndzdOOEgtd1JTanFIU1lFS3QxSG1waGFyNXE0SFE0Z2dGT01PYUVtOU13SU1ydXpnbUp1c0lYWDNoQ3M0VFZjMmppWDhTSjJfOHNaNXpiakdybi1PWVhOZDZ5TUppVjQwa3JoRlJhSk1Rdjlqb21NNFplclNtcmp2eGR3Tlo4RDNuUDY0QXNqWkpZOG1POA"
  ],
  "shows_last_day": "2026-12-01",
  "shows_init": "2026-10-22",
@@ -6556,7 +6558,8 @@
   "tg:insiderpaper/46278",
   "tg:insiderpaper/46279",
   "tg:insiderpaper/46281",
-  "tg:insiderpaper/46282"
+  "tg:insiderpaper/46282",
+  "tg:insiderpaper/46283"
  ],
  "opt_daily": "2026-11-30",
  "opt_flow_last": 1793045302.4056692,
@@ -6717,14 +6720,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/148415",
-  "tg:FinancialJuice/148414",
-  "tg:FinancialJuice/148413",
-  "tg:FinancialJuice/148412",
-  "tg:FinancialJuice/148411",
-  "tg:FinancialJuice/148410",
-  "tg:FinancialJuice/148409",
-  "tg:FinancialJuice/148408",
   "tg:FinancialJuice/148407",
   "tg:FinancialJuice/148406",
   "tg:FinancialJuice/148405",
@@ -7516,42 +7511,18 @@
   "tg:FinancialJuice/150503",
   "tg:FinancialJuice/150502",
   "tg:FinancialJuice/150501",
-  "tg:FinancialJuice/150500"
+  "tg:FinancialJuice/150500",
+  "tg:FinancialJuice/150527",
+  "tg:FinancialJuice/150526",
+  "tg:FinancialJuice/150525",
+  "tg:FinancialJuice/150524",
+  "tg:FinancialJuice/150523",
+  "tg:FinancialJuice/150522",
+  "tg:FinancialJuice/150521",
+  "tg:FinancialJuice/150520"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795432295.1039295,
-   "9月|一个|一和|一次|上可|上院|下月|下院|与上|个颇|之争|争论|争进|事进|二讨|于周|于该|会下|会委|会定|会将|倾向|入关|关瑞|关键|具影|决如|刻而|前更|力的|势如|势目|即将|发展|可能|同的|后该|向于|员会|周一|周二|和周|响力|团未|国议|士一|士议|外股|多少|多项|如果|如此|委员|定于|实际|将就|将是|将权|将迎|将遭|少额|就此|展将|序实|应要|形势|影响|恐将|持有|挫败|方案|时刻|是瑞|更倾|最终|月将|月相|有关|有多|未来|本要|本随|机构|权衡|束若|来关|来资|构恐|果下|案有|案立|次挫|此事|此发|此结|段瑞|求之|求瑞|求的|法程|瑞士|瑞银|的一|的争|的方|的议|目前|相同|程序|究竟|立法|竟应|纳与|终表|结束|而形|股本|能就|若形|行最|衡多|表决|要求|讨论|议会|论即|论究|该国|该机|败瑞|资本|迎来|进入|进行|遇挫|遭遇|采纳|银持|银的|银资|银集|键时|键阶|阶段|际上|院9|院下|院采|随后|集团|项方|颇具|额外"
-  ],
-  [
-   1795432296.4942338,
-   "01|08|15|16|1亿|1美|2亿|31|34|36|3亿|4亿|4美|53|58|59|60|62|64|6美|8亿|99|9亿|Cr|St|dS|e第|e美|e预|ik|ke|ow|ri|ro|tr|wd|三季|为1|为3|为5|为6|亿美|亿至|元C|元市|元此|元预|全年|分C|分市|分预|前跌|前预|后每|四季|场预|季度|市场|年营|度营|度调|收1|收为|收益|整后|期为|此前|每股|益为|盘前|第三|第四|美元|美分|美股|股收|股盘|至1|至6|营收|计全|计第|调整|跌近|近6|预期|预计"
-  ],
-  [
-   1795432297.9468687,
-   "11|13|1股|35|39|43|5股|9亿|Cr|St|Zs|al|ca|dS|er|e将|e普|ik|ke|le|ow|ri|ro|r估|r普|r的|r股|r这|sc|tr|wd|东每|为4|交易|亿美|以全|估值|值约|元Z|元根|全股|声明|对Z|将以|将收|将获|彭博|得1|持有|据声|收购|明C|易对|易收|普通|有1|根据|每持|的估|票交|笔全|约4|约为|美元|股C|股Z|股东|股将|股彭|股票|获得|购Z|这笔|通股"
-  ],
-  [
-   1795432300.4793785,
-   "02|11|15|16|19|1月|20|25|29|44|4和|4月|5值|5年|6报|9日|9根|CI|I世|MS|SC|一份|一年|一种|上周|上涨|不再|世界|业务|中指|丹利|为1|为净|主经|了一|亏损|五M|亚洲|些股|今年|以来|份报|会持|估亏|使得|值得|入周|再押|冲基|净看|减风|出对|分别|利的|别降|削减|务部|动态|动截|动量|劲的|势使|半以|华尔|单日|即近|历的|发布|发的|变成|同期|同行|告中|告同|告尚|告显|周五|周度|周末|周由|和1|和亚|售演|商业|回报|国同|国和|在上|基金|士丹|多空|大单|大至|家华|对冲|尔街|尚未|层面|已扩|已转|布的|幅度|年4|年半|年的|广泛|度对|度约|度预|引发|强劲|得注|得美|态报|性行|意的|成了|截至|所引|所经|扩大|投行|投资|抛售|报告|报率|押注|持续|指出|指数|损已|损幅|据这|摩根|数层|数所|新周|日亚|日跌|是自|是该|显示|更广|最大|最新|月1|月以|月度|期的|期美|期表|未计|末发|来对|来的|根士|根据|次不|泛的|注意|注这|洲股|涨上|演变|率分|现强|理的|由对|界指|的一|的主|的亏|的回|的抛|的指|的是|的最|的月|的系|的股|的跌|的逾|看空|示近|票会|票多|票投|票这|种更|空动|空对|系统|约为|纪商|经历|经理|经纪|统性|续上|美国|股即|股票|自2|至1|至2|至4|行动|行发|行的|街投|表现|计入|该报|资经|跌势|跌幅|转为|近期|这些|这家|这是|逾一|部门|量股|金今|金削|金动|金已|金首|门在|降至|险所|面的|预估|风险|首次"
-  ],
-  [
-   1795432301.931383,
-   "00|02|0年|0指|10|12|1点|20|21|29|2涨|38|50|5英|8标|98|9道|AI|AN|AO|An|DA|I相|NT|NV|O上|O和|O股|TO|VD|cA|c盘|hr|ic|nt|op|pi|ro|th|一周|一度|一盘|上涨|中A|也一|了2|交易|令纳|以来|价双|伟达|克1|克指|关股|前A|前上|前交|历自|双双|双走|周A|周一|和英|幅达|年以|度上|指数|指期|挫令|数期|数经|斯达|易中|普5|最糟|期货|来最|标普|此前|涨2|涨3|涨了|涨幅|涨逾|点纳|的一|盘前|相关|票重|糕的|糟糕|纳斯|经历|股价|股票|自2|英伟|货一|货也|走高|达1|达N|达克|逾5|逾9|道指|重挫|高此"
-  ],
-  [
-   1795432303.3054442,
-   "0美|23|24|35|40|5美|CR|Cr|DO|O目|RW|St|WD|dS|eC|ik|ke|ow|ri|ro|tr|wd|上调|从2|价从|元上|大通|将C|摩根|标价|根大|目标|美元|至2|调至|通将"
-  ],
-  [
-   1795432304.6687183,
-   "00|0指|4月|50|一个|一直|不会|不容|业平|业盈|两者|个不|中触|丹利|为市|为投|为此|为随|买入|了一|了支|了背|些策|从战|以来|们一|们绝|们认|们近|企业|会我|会错|估值|佳入|供了|值水|充分|克尔|入回|入场|入良|写道|出企|出和|分经|则为|创造|初以|利和|利的|到4|前的|区间|去杠|双双|双进|反弹|和估|和去|和道|售则|回调|团队|在坏|在耐|场为|场反|场往|场机|场的|均指|坏消|士丹|威尔|容错|导的|尔威|尔逊|工业|已充|已达|市场|师们|师目|平均|平威|平都|底而|度来|式抛|弹提|往在|往往|待的|心等|息频|情绪|我们|战术|投资|投降|抛售|指出|指数|提供|摩根|撑而|支撑|数双|数和|斯工|是我|普5|景从|最高|月初|期市|期都|术角|机会|机由|杆的|杠杆|来的|来看|标普|根士|正是|此创|水平|消息|涨情|琼斯|由迈|略师|的买|的团|的投|的最|的看|的策|的绝|的过|盈利|目前|直在|看涨|看这|着标|程中|等待|策略|经历|绝不|绝佳|绪已|者我|者提|而近|而这|耐心|背景|良机|角度|触底|认为|调区|资者|达到|过市|过的|过程|迈克|近期|这两|这些|这正|进入|逊团|逊领|造了|道琼|道这|都为|都已|错过|间市|队写|队指|降式|随着|领导|频出|高水"
-  ],
-  [
-   1795432306.0865054,
-   "CR|Cr|DO|O将|RW|St|WD|Zs|al|ca|dS|eC|er|ik|ke|le|ow|ri|ro|sc|tr|wd|云端|全公|公司|司Z|安全|将收|收购|端运|算安|购云|运算"
-  ],
   [
    1795432307.6400874,
    "01|0H|0万|10|11|18|1月|23|3日|49|80|81|90|99|B类|HK|K于|万港|万股|于1|交所|件小|元回|回购|团0|小米|所文|文件|日耗|月2|港交|港元|米集|类股|耗资|股B|股份|购1|资4|集团"
@@ -10719,25 +10690,41 @@
   [
    1796137581.959739,
    "AI|AO|DA|I模|NV|O首|VD|业至|企业|伟达|关重|其对|务官|型的|官重|对企|对开|席财|开放|承诺|放A|模型|申对|的承|称其|至关|英伟|诺称|财务|达N|重申|重要|首席"
+  ],
+  [
+   1796137685.9169064,
+   "02|0创|0年|10|11|13|16|1月|25|2彭|3日|50|60|以来|价格|债价|债收|元兑|元指|元涨|兑日|创1|刷新|前涨|博美|国债|国国|大1|幅0|幅扩|年期|当前|彭博|扩大|指数|收益|数刷|新日|新高|日以|日元|日高|月1|期美|来新|格跌|涨幅|涨穿|涨至|率涨|益率|穿1|美债|美元|美国|至5|跌幅|高当|高美"
+  ],
+  [
+   1796137687.773059,
+   "04|0点|10|20|46|68|DX|XY|Y短|元指|公布|内高|升至|后美|国经|大至|布后|幅扩|扩大|指数|据公|数D|数据|日内|济数|涨幅|点1|点升|短线|线涨|经济|美元|美国|至日|至逾|逾2|高点"
+  ],
+  [
+   1796137746.2341282,
+   "05|0月|10|2亿|39|52|93|9至|中心|亿美|价值|值季|同比|后同|国政|增长|季调|府数|建设|心建|据中|据显|政府|数据|显示|月数|比增|的价|目的|示1|美元|美国|至1|设项|调后|长9|项目"
+  ],
+  [
+   1796138046.851963,
+   "04|05|07|08|0万|10|11|12|13|16|1月|1欧|20|23|27|2亿|30|32|36|39|40|41|44|47|57|59|60|63|64|69|6南|72|76|77|78|7日|81|82|8万|92|97|99|9亿|Na|Pr|as|er|os|pe|ro|rs|sp|su|s于|s同|us|万合|于1|亿兰|亿欧|亿美|价3|价6|元N|元回|元折|兰特|南非|合0|合计|合超|同期|回购|均价|折合|按均|日按|月2|期按|欧元|特回|特折|票4|美元|计1|计超|购1|购票|购购|超1|非兰"
+  ],
+  [
+   1796138048.327564,
+   "An|Co|as|ba|c量|e解|hr|ic|in|nb|nt|oi|op|pi|ro|se|th|不会|以太|会对|关研|加密|名构|响相|坊签|太坊|威胁|子研|密货|对加|对比|币以|币的|影响|成威|构成|比特|特币|的影|相关|研究|究对|究结|签名|结论|解读|论不|读A|货币|量子"
+  ],
+  [
+   1796138167.459614,
+   "01|0年|0月|10|12|18|20|2月|5加|8年|9月|一些|三次|上加|下周|不变|与2|业债|两到|临政|主管|之处|之高|乎处|也更|也涉|二表|于完|些相|产管|人工|仍然|他指|他表|企业|会议|似之|但他|低理|债券|债收|储9|储将|储未|储面|入既|入明|入衰|全尽|全球|全边|公司|兼全|况更|几乎|出普|出目|划增|则维|利率|到5|到三|券发|券市|前市|前的|前美|剧收|力也|加之|加广|加息|加稳|加能|务和|助投|勃米|包括|升本|及全|及网|发行|司首|各国|后美|周二|周政|周期|和人|固增|固定|国人|国债|国及|国国|国央|国正|国经|在一|在下|场与|场几|场对|基础|境急|境防|增加|增长|声米|处于|处当|大通|央行|失误|存在|安全|完美|官兼|定收|对美|将在|尔周|尔承|尔表|尔预|尽管|尾声|工智|市场|席投|帮助|年1|年后|年期|广泛|当前|当时|御市|态1|急剧|息1|息此|息的|承认|投入|投资|抵御|括提|持利|指出|指责|接近|提升|摩根|支出|收益|收紧|政策|方面|施方|既包|时金|明年|是美|普遍|智能|更加|月则|月加|月存|有望|望帮|期的|期米|期美|未来|本国|本支|本轮|来两|根大|次加|歇尔|正接|正计|此前|泛各|济状|济陷|涉及|源安|潮有|然较|状况|状态|率不|率达|环境|球固|球资|理公|理由|由是|的尾|的指|的经|的资|的预|的风|益主|益率|目前|相似|础也|础设|示各|示目|示进|稳固|策会|策失|管理|管米|管鲍|米歇|紧缩|紧美|级企|经济|络安|维持|缩周|网络|美国|美状|美联|者抵|联储|能力|能基|能源|能能|融环|行正|行潮|表示|衰退|计划|计美|认当|议上|设施|评级|误的|责但|资产|资官|资本|资者|资金|轮紧|较低|边境|达到|近本|进入|退的|通资|遍增|金投|金融|长他|长基|防务|险仍|陷入|面临|面的|预期|预计|风险|首席|高评|鲍勃"
+  ],
+  [
+   1796138225.9508092,
+   "00|01|02|03|0指|2纳|3道|50|不足|幅收|指数|指涨|指转|收窄|数涨|普5|标普|涨幅|窄至|纳指|至0|至不|足0|跌0|转跌|道指"
+  ],
+  [
+   1796138407.1945121,
+   "3此|53|LT|N上|PL|Pa|RN|TR|al|an|ir|la|nt|rP|ti|上涨|上调|两家|券商|前至|商上|家券|少有|有两|此前|涨5|股评|至少|评级|该股|调该"
   ]
  ],
  "futu": [
-  "futu:1006003287",
-  "futu:1006003272",
-  "futu:1006003252",
-  "futu:1006003205",
-  "futu:1006002995",
-  "futu:1006002876",
-  "futu:1006002831",
-  "futu:1006002587",
-  "futu:1006002400",
-  "futu:1006002149",
-  "futu:1006002137",
-  "futu:1006002133",
-  "futu:1006002121",
-  "futu:1006002090",
-  "futu:1006001773",
-  "futu:1006001726",
   "futu:1006001706",
   "futu:1006001604",
   "futu:1006001448",
@@ -11521,21 +11508,25 @@
   "futu:1006127220",
   "futu:1006127212",
   "futu:1006127126",
-  "futu:1006127050"
+  "futu:1006127050",
+  "futu:1006130221",
+  "futu:1006130215",
+  "futu:1006130159",
+  "futu:1006130045",
+  "futu:1006130015",
+  "futu:1006129759",
+  "futu:1006129422",
+  "futu:1006129133",
+  "futu:1006129079",
+  "futu:1006129007",
+  "futu:1006129034",
+  "futu:1006128961",
+  "futu:1006128866",
+  "futu:1006128867",
+  "futu:1006128850",
+  "futu:1006128831"
  ],
  "news_recent": [
-  [
-   1794510558.084542,
-   "$smci all authorities cooperated date engaging fully information inquiries micro officials providing reporter requests responsive semafor singapore super taiwanese voluntarily"
-  ],
-  [
-   1794510618.4752781,
-   "down fed get goal inflation mandated schmid"
-  ],
-  [
-   1794510680.3294625,
-   "assessment banking big congress democratic fail how impact needs nvidia reed senator statement system too whether"
-  ],
   [
    1794510797.3823593,
    "$nvda according affair alice allegation alleged allegedly based beijing business businessman ceo charge china chinese chips cloud couple deepen denies did diverting espionage evidence expanded exposure former found founder her his huang husband insufficient intelligence introduced investigate jensen kang knew later megaspeed not nvidia officials partner recruited relationship relationships reportedly restricted revelations scrutiny singapore suspect suspected two wei while whom wife woman years"
@@ -14723,6 +14714,18 @@
   [
    1796137464.7470078,
    "$googl democrats google policies politico probe schools urge"
+  ],
+  [
+   1796137630.3820865,
+   "$nvda cfo commitment completely enterprises important models nvidia open reaffirms they"
+  ],
+  [
+   1796137690.5613382,
+   "extend follow gains insiderpaper jump news nvidia shares stocks"
+  ],
+  [
+   1796137749.8806446,
+   "according dollar expectations likely months poll strategists stronger three trade"
   ]
  ],
  "opt_daily_embed": {
