@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3203608",
-  "wscn:3203607",
   "wscn:3203605",
   "wscn:3203604",
   "wscn:3203603",
@@ -1709,7 +1707,9 @@
   "wscn:3208943",
   "wscn:3208952",
   "wscn:3208950",
-  "wscn:3208948"
+  "wscn:3208948",
+  "wscn:3208957",
+  "wscn:3208955"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3371,7 +3371,7 @@
   "market_close:2026-12-01",
   "movers_post:2026-12-01"
  ],
- "earnings_last_check": 1796163408.715851,
+ "earnings_last_check": 1796164211.0953815,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3743,7 +3743,7 @@
   "er:2026-12-01:GTLB",
   "er:2026-12-01:TCOM"
  ],
- "gas_last_check": 1796162411.3642263,
+ "gas_last_check": 1796163614.2663057,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3828,7 +3828,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiigFBVV95cUxQZ24wZkQ5d0NnM2c3THZxT2xvMHdFV2c5aFMtaFpIZGZTM0l0V2lzVng3ejdncGNPSmNvX0QzYjRxcElZZUZzSFRMYWdPQ21NMXpsTW5kR1hkcFNuSndnLVBUd0NoX193UjhsTzBMQkFLRi03TWl6eEtFcUpGNXlkU1FkOVpQd3VYTlE",
   "gas:CBMi6wFBVV95cUxPNVEyS0dqOERLWm4tQkVZNlV0RFFMakVwNkNfQ1VWR1lEWnE5Mm40U25ESmJPQjR0aTVWbjFSRDJCdXBWdTl3dkFMWF9jM0F1dEI0a3U4eXRYZlVRdGdqQ0dTU2hmUlNQVUc3WWpGVGQtUnFfcVhHUDloeHFFczVZQ0l2dVIyMHJxSEJVRGZ4LVNnblBOWHFPSkptbThISHZJb2c4ZDVPRXlFRHRqR3pEb0MtWG5zVldlNWVkQmRmNk5KNnItbU1YVXlmNm9sQ0U4YmljdldFVWxiQWNXdUNzb1NIN2tCa0VZNWlN",
   "gas:CBMikAFBVV95cUxNZXpPMnhFWFdsY1VTeDBkVHY0S3dDS3RyeHZKX3ZPZzZfcVlOeERjUGpEZnBCS3pXb3V2Nk45aGNQNlVFVUpIUTdhTGViVURVT3I0ZnRSVUZLUFp1N3VDaG5kN2lSWWlJSVdfRDFMY3R1VjM5ay1peURfLUJXOURQckpFWjFUeUFDRms4SlBiNm0",
   "gas:CBMiwwFBVV95cUxPamxkLWhKV1VVVG9Jdy1tMUFreGZNUmFqalZTVGVCVUIzQ0k1ZUVhMXNFUndwclRGanBSaTlGcEc3a2pDNnBXVFlZQlFmT3FJUDNiY29mX2t3UFVoREt6WnJOMm9PVWFOektSamt6Qlp0M3BtbmQxbUU0M1VTSGJlMWhPS0lCa05VMjZsVnNoVVgwamJhbFdVd0VDaVRkb3ptNkRMQmJJM1lSVm5zemktYnlRMHBvSjFMN2VBdkpzdXNtWlU",
@@ -4627,7 +4626,8 @@
   "gas:CBMi9gFBVV95cUxPZ2hjUHo0Zk9pSDFEM0JKR1RVNkIxX3dKS1pneGd6Mk8tLTJTT0tYQlRoMVVORno1QTBOclR2c09HMEFlNWlWMHQxejFRMVdoelBKMlkwMGc1TXNmUE4yN2JJNjZUb2U4U2tXUFdrclJVWDRWbzFKdWVvOC03Ym5oMjAyaGpJTGp5MWliUy1PN1dhUmdhaDA2Z0d0NGl2dno2QU9pcTIwYmZKUU5wbmpSZXMyMjk4Mk9VeWpqeFRQYlZxUmRnRDFhamZFUHM2Q05QQlJLUlQwZEJPYlAyWE9tcjBuTDZHall1SzJ5eUQyREd2UUtRaEE",
   "gas:CBMixwFBVV95cUxNSEdoVDR0bG5sTmdfdW1qSVd0bHJsNkxGNFNvSGp6cDFCVmo0bkNITUdLRUZybUp0STcwa1NkclVfM2d5amZ3RXliZTZtUjlwNmRxVm5JT2REblVmd0pqRXlzWHhSUFRxNHVRazVwYUxSQmF2ekhJYXROS0tUb2k4VG4wYl82UjFna3FKNXFQZnF6NlBTdzQyc2JNaHAxV3hJRHM2d19yMFhCV19xNHRmcHdPbVJETW1mRTlZcFRmQ3dYLWdpZkdr",
   "gas:CBMikgFBVV95cUxNV2xoWUJfVXVSVGV3c19UdWJqQzFMSEJod3lQVjQ3enk0WFVoRXVTSWxDYzVOZmFwc3RseDl6dkJiaUxkLS1EQ25HTW80R2pMalJYdGgwOFR6d3pjbVJxMUx0SVhlT3lXWEVzcjVXZ1RXOHFnREQ3aVRYSW1ObkpycFdaYnVDVVdxYnRFeWZrZlF4UQ",
-  "gas:CBMijAJBVV95cUxPa0NzSU1BcEdvclp3NHJ3LTEwanB4MkdSbFF0NTFhX0lPR2lGN0VpMlM1WFhQbUtzb29IYmNxc09KUnpIejR4Ml93cUxkQTd6ZmRJX0RLLWhHRUo2UmM1YXRxRTB2TkV2WWdqS3ptdDM5RGhXRlptSXVhWk1Id1hTc0lxMi1ESVNsaVByNVBJbUlKWjNxcl9hNWlyQ2tDV2VCVnA2U1d5NFZId2paNEFUUEU3OG0ydWVxYWZ6eGQzb2U1MlRYVEdicWMzOXJrTE1tMzFvNTlvQkxpaWFxUjd1YWozeW9UVEVaOWV2QzlHcmhVTEZSdl9lVHc1bVZsQVdaaUthdGtrN3JEZjha"
+  "gas:CBMijAJBVV95cUxPa0NzSU1BcEdvclp3NHJ3LTEwanB4MkdSbFF0NTFhX0lPR2lGN0VpMlM1WFhQbUtzb29IYmNxc09KUnpIejR4Ml93cUxkQTd6ZmRJX0RLLWhHRUo2UmM1YXRxRTB2TkV2WWdqS3ptdDM5RGhXRlptSXVhWk1Id1hTc0lxMi1ESVNsaVByNVBJbUlKWjNxcl9hNWlyQ2tDV2VCVnA2U1d5NFZId2paNEFUUEU3OG0ydWVxYWZ6eGQzb2U1MlRYVEdicWMzOXJrTE1tMzFvNTlvQkxpaWFxUjd1YWozeW9UVEVaOWV2QzlHcmhVTEZSdl9lVHc1bVZsQVdaaUthdGtrN3JEZjha",
+  "gas:CBMif0FVX3lxTE8zZDN6SWRkWUlMSENTWF9QVDY4RUZIWFRiYVlVemdYMzVaRG1XUGttNlBodWp5QVRPYUJHc2JERGVXWmNlSHJPRDUtaDJlbGRvbXprcXVTTGRyY3pTZmNVYjE2dnlmOWo4UG45bFZ6ZXBXd1VCdWZwVXprd01SLW8"
  ],
  "shows_last_day": "2026-12-01",
  "shows_init": "2026-10-22",
@@ -6616,9 +6616,10 @@
   "tg:insiderpaper/46298",
   "tg:insiderpaper/46297",
   "tg:insiderpaper/46299",
-  "tg:insiderpaper/46301"
+  "tg:insiderpaper/46301",
+  "tg:insiderpaper/46302"
  ],
- "opt_daily": "2026-11-30",
+ "opt_daily": "2026-12-01",
  "opt_flow_last": 1793045302.4056692,
  "opt_flow": [
   "2026-10-23:META:2026-10-26:C:647.5",
@@ -7580,10 +7581,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795607211.5950775,
-   "0亿|0余|12|20|22|2年|72|AI|CE|EO|EV|I蔚|O李|Ph|Sm|V是|al|ar|ca|hy|ic|lA|ma|rt|si|tE|ys|事长|人李|人董|亿元|价值|余项|值的|元累|入超|全球|具价|创始|创的|发和|发投|和首|地2|始人|年来|技术|投入|斌S|斌表|是最|最具|李斌|来创|来累|来蔚|球首|的P|的技|研发|示1|累计|落地|董事|蔚来|表示|计研|计落|超7|长C|项全|首创|首发"
-  ],
   [
    1795607213.0853758,
    "02|1月|20|27|2月|7年|IR|N将|ON|RO|上透|于2|于明|产2|产何|人I|人机|件量|何小|入硬|动上|发布|器人|在小|外发|对外|将于|小鹏|布界|年1|式对|技日|日活|明年|月正|月进|机器|机机|正式|活动|界面|硬件|科技|进入|透露|量产|露小|鹏人|鹏在|鹏科"
@@ -10779,10 +10776,13 @@
   [
    1796163405.3476706,
    "00|0指|50|Co|Ro|ck|et|ke|oc|os|s将|tC|入标|将被|指数|普5|标普|纳入|被纳"
+  ],
+  [
+   1796163788.3473606,
+   "C表|EC|SE|下实|丹利|于证|互换|交易|会S|体提|其违|利旗|券交|券的|反基|合约|告规|员会|国证|基于|士丹|委员|实体|对摩|已对|报告|指控|换合|控其|提起|摩根|旗下|易委|根士|的互|示已|约报|美国|表示|规定|讼指|证券|诉讼|起诉|违反"
   ]
  ],
  "futu": [
-  "futu:1006048119",
   "futu:1006047969",
   "futu:1006047555",
   "futu:1006047479",
@@ -11581,7 +11581,8 @@
   "futu:1006157529",
   "futu:1006157526",
   "futu:1006157507",
-  "futu:1006156887"
+  "futu:1006156887",
+  "futu:1006158156"
  ],
  "news_recent": [
   [
@@ -14787,8 +14788,8 @@
  ],
  "opt_daily_embed": {
   "color": 8141549,
-  "title": "📊 昨日期权情绪（11月30日收盘）",
-  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.58** → 中性\n全市场 0.83 · 指数期权 1.08\n\n**VIX 恐慌指数** 21.96（-7.8%）\n期限结构：9 天 22.89 → 30 天 21.96 → 3 个月 22.63\n正常（远期高于近期，市场平稳）",
+  "title": "📊 昨日期权情绪（12月01日收盘）",
+  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.57** → 中性\n全市场 0.89 · 指数期权 1.06\n\n**VIX 恐慌指数** 19.26（-12.3%）\n期限结构：9 天 19.41 → 30 天 19.26 → 3 个月 20.78\n正常（远期高于近期，市场平稳）",
   "footer": {
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
