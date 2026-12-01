@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202149",
   "wscn:3202148",
   "wscn:3202147",
   "wscn:3202146",
@@ -1709,7 +1708,8 @@
   "wscn:3208485",
   "wscn:3208497",
   "wscn:3208490",
-  "wscn:3208502"
+  "wscn:3208502",
+  "wscn:3208550"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3280,7 +3280,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796116722.306081,
+ "congress_last_check": 1796118562.3686051,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3351,7 +3351,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796118120.2604115,
+ "earnings_last_check": 1796118925.3531015,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3714,7 +3714,7 @@
   "er:2026-11-30:CHA",
   "er:2026-11-30:RBRK"
  ],
- "gas_last_check": 1796117644.230319,
+ "gas_last_check": 1796118863.1890485,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3788,7 +3788,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi6wFBVV95cUxQeFJiakN5S0ZGTnJ0MS1WcHY0YnRVR2stSUUxWlFvZDFhVUhPWWV2Uy1Kb3pKS1FvNzZ2bjFGYm85R0ZraDJzYUt2c0Uxclp4SDYxSVVzYWpncnAyaXMtUGJIbFNJN1JndDdsWmM4Y1ZIN2FEVDNpV2xIam9CZGNwRkNYNzM4emlNb29uNjRnT080MW02WjBCeC1TTGpoR0otSkhzOW9NTDlDcUNtRFZzZWNmNU55Nm1zN0stSUVjek1PNnhYTDYwUEFEalRORk13U2J3UkpBeFNmbzVCUi1LM0pDNjg3WjNwd0JB",
   "gas:CBMiXkFVX3lxTE1MRGlGaW15Z1hpVGtWR2dFX3dnNDRqMzBmZVNZQ0F2QzBEZzVvUkpwalpVMV9mR09OWXk5ZlFiTU51Y3RDcXUwRHB3QUctOWtUbFJPZGtEWGhxOFBVU1E",
   "gas:CBMiswFBVV95cUxNd0xBQlRqXy1tU0g0QjhRR21Wd0YzcC0yRHYyZmhObGcwaGcwczY3OEZCYlRBWDliczhLZE94NnJoVEdmSF9KUXpEbXVzU3BGeHM0WFZLbVoxXzUxamlwNXprMVJqclhXcFdNeUJLTURRTkFQZHhNOWRUY3BxdzA3cnlkX0VnVk1qUkh1dzJmOExRX2trT3lkZm4ybzREXzlha3MtUWVGcWl1VGt2Qms5NVRlMA",
   "gas:CBMigAFBVV95cUxOeXAzVzZsZC1IWVBaUm5wV2JsTmMyZG9Xb1UxMW5OZVg2MjdHeUh2UmtndlR1LWgyTmppQTlHcUdfSVh6OC01MWpLOGtuMjE2UDRLTzRzbkduVFItWUYzaDRDRk9BbXZMcjN5dG9zRl9oS2gzdlFXNnE1OU5XQnpNZA",
@@ -4587,7 +4586,8 @@
   "gas:CBMid0FVX3lxTFAwcjdXVmxLNzJVZ3ZIT1BheGt1V0NQdU5nSVVZX2dRSEhaZ3ZGbDdRVHd6ZkJ5dnFtRTlXUExDNHdxcE9QWlprQlRGWUFfVFFhS2QwSkFfVmtaNGpYc2NOUHI2WllHZUFxdjQ5NmRCOHNGb19ELUdn",
   "gas:CBMipwFBVV95cUxPYVNvcEh2eDkwM2dBSi1KNElVTm03RU1PZ0RFcEVadjd4ZGZvNWtiUG1lWmliMnBGWWdoaUVnc2ZxYy14eUZuLUhZVE5VeXFEQXVIU1B2WWl6UDNkNnBiX0VPUklGblRSTHlmMGRNNEhFVmlTTzNLUGlMWk85b05OYTF3d2dSX2hQdTdWczQ2djA3YUhvR3VxYXU5cVN1cTNNQThwWWY1TQ",
   "gas:CBMi0wFBVV95cUxQa21kLVcxZHJhQTAxcTZDOWsweGJJNmdTUnljb2tYZ25TVkdqN0l2SWVNM3lNQ1hfY1Q2bm5pM0djY0JBbVNRcFV0cFluM3VuRzJKU0h5SHUzVDZpMTd1UXFVeEd6MXFTbnRORDdnQVRFNGtvblhhdXJVLWx0ZGVKdzUzRE5rc1NPUzIzamtGWHNZZ1JUMV9HYUduVE9yRWlyMVQ3b1kycVdCeGsyNUNqc3RLV1NKOUs1R2FER2RzcEJLWW1mTmdVUXQ2Xy1OWjQ1bkg4",
-  "gas:CBMib0FVX3lxTE1tQkV6eTZsODJXTGlxaEt1Z1VaTk40TUg4UkQ5R1F5WHdPb3lkYlNhU2Q0V3RXOXBrTUczVFZlQzN6YTlZX0FjMU5jaHFCbmMwMjJmM2ItcUpDbklWOU9XNVdiZVYwSkhyR2h5aEl4WQ"
+  "gas:CBMib0FVX3lxTE1tQkV6eTZsODJXTGlxaEt1Z1VaTk40TUg4UkQ5R1F5WHdPb3lkYlNhU2Q0V3RXOXBrTUczVFZlQzN6YTlZX0FjMU5jaHFCbmMwMjJmM2ItcUpDbklWOU9XNVdiZVYwSkhyR2h5aEl4WQ",
+  "gas:CBMikgFBVV95cUxOYjZGMGJNVnplMXhCUVlLNEZuUXo0Z0NwZERvbFpOeUVEZzV4ZEdXcXFYVFVZb3l3elVDbVFzMkc1TnN6QzRuRFE4RklQc092cG5IM05rNFVCM3JEUGdKUzJXbXE3bThabUFNMEpwUU5oSnR1U0duTUxSNF9ncU12SGphWFRlOFNCMFZpQmEtWGtaUQ"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -5769,7 +5769,8 @@
   "tg:disclosetv/22270",
   "tg:disclosetv/22271",
   "tg:disclosetv/22272",
-  "tg:disclosetv/22273"
+  "tg:disclosetv/22273",
+  "tg:disclosetv/22274"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45467",
@@ -7494,14 +7495,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795218757.1873295,
-   "不得|他相|代表|以达|伊朗|但他|信可|公平|兼伊|决方|判代|副外|包括|可以|国但|外长|巴盖|席谈|平的|开该|得离|成公|括浓|方案|朗副|朗的|朗首|浓缩|的红|的解|盖里|相信|示伊|离开|红线|线包|缩铀|表巴|表示|解决|该国|谈判|达成|里表|铀不|长兼|首席"
-  ],
-  [
-   1795218758.697353,
-   "不会|两日|中需|之中|仍在|件的|任措|伊朗|会恢|信任|兹海|出有|取建|国不|在考|复空|尔木|峡两|建立|恢复|意谈|愿意|措施|提出|方提|方案|施美|日方|有条|朗愿|朗霍|木兹|条件|案仍|案伊|海峡|的方|空袭|立信|美国|美方|考虑|若美|虑之|袭若|要采|谈判|采取|需要|霍尔"
-  ],
   [
    1795218760.1924071,
    "一步|上的|不变|不扩|也没|伊朗|保持|保证|再进|判的|到美|变该|后再|器条|国的|国认|在不|场保|外长|奇对|官方|对伊|希望|得到|扩散|报纸|拉格|持不|推进|改变|政策|散核|方立|有改|朗在|朗外|朗希|朗报|望得|条约|核政|核武|格奇|步推|武器|没有|然后|的保|的官|的核|真谈|示伊|立场|策也|约问|纸表|美国|表示|认真|证然|该国|谈判|进一|进伊|长阿|问题|阿拉|题上"
@@ -10693,12 +10686,17 @@
   [
    1796117878.873544,
    "00|03|06|08|0指|10|17|19|23|3荷|3预|6与|7意|8欧|9三|9法|Em|K海|SK|So|c上|ec|in|it|i期|mi|ni|oi|te|一全|三星|上涨|下跌|与此|业链|亚洲|产业|人工|价下|价小|体上|体公|体材|体设|克1|全球|公司|兰半|关股|凌科|制造|力士|半导|司股|同时|后欧|后股|周一|商S|商英|商阿|国S|国半|国科|国芯|场方|士收|备制|大幅|子上|对落|导体|小幅|工智|市场|幅上|幅走|开盘|德国|意法|技上|技股|指数|收涨|数E|料制|斯达|斯麦|方面|时纳|星电|智能|有望|望走|期货|材料|欧洲|此同|法半|法国|洲半|洲市|海力|涨0|涨1|涨2|涨后|片制|现相|球人|电子|盘有|相关|相对|示美|票大|科技|纳斯|美国|股价|股开|股票|能产|芯片|英飞|荷兰|落后|表现|设备|货上|走高|跌0|达克|造商|链相|阿斯|面德|面韩|韩国|预示|飞凌|高亚|麦表"
+  ],
+  [
+   1796118320.697222,
+   "00|02|0个|20|25|28|50|8年|NT|TV|V周|V补|个工|中前|中心|举预|二报|于德|产报|产部|件生|位N|位于|作岗|停止|充称|其位|前停|厂的|发中|台N|周二|和研|响2|国新|国科|在2|在科|将在|将影|将继|岗位|工作|工厂|年中|年年|影响|德国|心将|总部|报道|政总|整车|新闻|止其|此举|汽车|特在|特汽|生产|电视|的工|的整|的行|研发|福特|科隆|称此|称福|继续|续运|行政|补充|视台|计将|车将|车生|运营|道称|部件|部门|部零|门和|闻电|隆的|零部|预计"
+  ],
+  [
+   1796118921.0977397,
+   "02|20|28|8年|于2|产汽|停止|厂生|国科|在德|将于|工厂|年停|德国|止在|汽车|特将|生产|福特|科隆|隆工"
   ]
  ],
  "futu": [
-  "futu:1005905137",
-  "futu:1005904921",
-  "futu:1005904872",
   "futu:1005904849",
   "futu:1005904779",
   "futu:1005904759",
@@ -11495,7 +11493,10 @@
   "futu:1006090853",
   "futu:1006090834",
   "futu:1006090460",
-  "futu:1006090461"
+  "futu:1006090461",
+  "futu:1006092097",
+  "futu:1006092098",
+  "futu:1006092065"
  ],
  "news_recent": [
   [
