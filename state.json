@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202162",
   "wscn:3202161",
   "wscn:3202160",
   "wscn:3202159",
@@ -1709,7 +1708,8 @@
   "wscn:3208360",
   "wscn:3208363",
   "wscn:3208364",
-  "wscn:3208373"
+  "wscn:3208373",
+  "wscn:3208394"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3350,7 +3350,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796104490.821073,
+ "earnings_last_check": 1796105291.2438803,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3713,7 +3713,7 @@
   "er:2026-11-30:CHA",
   "er:2026-11-30:RBRK"
  ],
- "gas_last_check": 1796104011.5127592,
+ "gas_last_check": 1796105231.0319927,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6686,9 +6686,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147829",
-  "tg:FinancialJuice/147828",
-  "tg:FinancialJuice/147827",
   "tg:FinancialJuice/147826",
   "tg:FinancialJuice/147825",
   "tg:FinancialJuice/147824",
@@ -7485,14 +7482,13 @@
   "tg:FinancialJuice/150411",
   "tg:FinancialJuice/150415",
   "tg:FinancialJuice/150416",
-  "tg:FinancialJuice/150417"
+  "tg:FinancialJuice/150417",
+  "tg:FinancialJuice/150420",
+  "tg:FinancialJuice/150419",
+  "tg:FinancialJuice/150418"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795197091.76304,
-   "事库|人高|令人|储理|克当|前通|平令|库克|度担|当前|担忧|水平|理事|美联|联储|胀水|通胀|高度"
-  ],
   [
    1795197093.122675,
    "事库|储理|储采|克嵌|入式|取更|对措|将要|嵌入|库克|应对|式通|措施|更激|求美|激进|理事|的应|美联|联储|胀将|要求|进的|通胀|采取"
@@ -10688,12 +10684,13 @@
   [
    1796104188.8670595,
    "02|0倍|0历|0故|10|12|20|27|2个|3月|7年|80|AI|CI|I中|I的|MS|SC|一个|一次|上升|下未|且大|个月|个较|中后|中国|为2|为正|乐观|于3|于放|互联|仍为|仍对|仓位|以下|以及|会建|会超|估值|但会|但趋|位均|低后|低看|倍或|值具|值及|储于|先低|入港|具吸|内的|出现|刘劲|利增|前估|力盈|加入|加息|动态|劲津|升空|印度|历史|及印|及投|及资|及银|取态|史经|合如|后一|后期|后高|吸引|呈先|回报|国指|国股|在上|均衡|均较|基本|增速|增长|大市|好明|如加|完成|对A|局随|市估|市盈|师刘|席中|年港|年美|度股|建一|建议|开支|引力|当M|态但|态市|恒指|息且|成最|或以|投资|报仍|报的|持乐|指数|指潜|支持|放缓|故目|数的|方面|明年|显示|最后|月出|月完|期2|期表|未来|本开|本面|机会|来1|构建|格局|次加|正但|正回|每当|求及|津认|津预|港股|潜在|然仍|率跌|现恒|现正|略师|的互|的动|的基|的投|的机|盈利|盈率|盛首|目前|看好|着美|示每|票策|空间|策略|约2|组合|经验|缓回|缓虽|网及|美联|美股|者仓|者构|联储|联网|股中|股以|股内|股呈|股盈|股票|至1|虽然|行股|衡的|表现|观取|认为|议投|资本|资组|资者|超过|趋于|跌至|较低|较均|过8|速放|银行|长方|间约|随着|需求|面刘|面需|预期|首席|验显|高格|高盛"
+  ],
+  [
+   1796105226.3618147,
+   "02|19|20|24|26|3Q|45|5根|5逾|6D|6亿|6年|92|AM|A商|CS|Co|DI|DR|Fo|IM|LT|MM|M产|M合|M订|P完|P追|Q2|RA|RD|SP|TA|Tr|al|ce|dF|en|e集|io|lD|na|nd|nt|nv|on|or|rc|re|ti|ve|三季|上涨|业研|业营|中北|为该|主要|云端|产业|亿美|价上|价格|体D|供应|储器|元其|其中|到C|加R|加订|务供|动3|动力|动整|北美|协议|单成|单驱|受到|合约|后普|咨询|商C|商谈|器产|增2|多年|存储|季受|季增|季度|完成|带动|年期|年第|应商|度合|成为|成多|据T|收季|整体|新存|普遍|最新|服务|期协|期长|极追|根据|格上|涨带|涨的|的主|研究|积极|究2|端服|第三|约价|美C|美云|美元|营收|要驱|订单|议L|询北|询最|该季|谈后|追加|逾1|遍积|邦咨|长期|集邦|驱动"
   ]
  ],
  "futu": [
-  "futu:1005797735",
-  "futu:1005798687",
-  "futu:1005798352",
   "futu:1005798727",
   "futu:1005807963",
   "futu:1005807602",
@@ -11490,13 +11487,12 @@
   "futu:1006059425",
   "futu:1006059372",
   "futu:1006059318",
-  "futu:1006059216"
+  "futu:1006059216",
+  "futu:1006060454",
+  "futu:1006060439",
+  "futu:1006060346"
  ],
  "news_recent": [
-  [
-   1794510280.3791316,
-   "$24 $spcx advancing arizona billion campus facility grande infrastructure invest major planning projects rio second spacex starbase supercompute supercomputing texas two valley"
-  ],
   [
    1794510284.4754946,
    "above fed goolsbee inflation target well"
@@ -14692,6 +14688,10 @@
   [
    1796101420.1435673,
    "china chip deals nscale regulations scrutiny under"
+  ],
+  [
+   1796104869.6521912,
+   "global manufacturing november october pmi russia"
   ]
  ],
  "opt_daily_embed": {
