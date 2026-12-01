@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202214",
-  "wscn:3202212",
-  "wscn:3202208",
   "wscn:3202207",
   "wscn:3202206",
   "wscn:3202205",
@@ -1709,7 +1706,10 @@
   "wscn:3208711",
   "wscn:3208709",
   "wscn:3208708",
-  "wscn:3208707"
+  "wscn:3208707",
+  "wscn:3208722",
+  "wscn:3208720",
+  "wscn:3208717"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3106,7 +3106,8 @@
   "tg:WatcherGuru/16431",
   "tg:WatcherGuru/16432",
   "tg:WatcherGuru/16433",
-  "tg:WatcherGuru/16435"
+  "tg:WatcherGuru/16435",
+  "tg:WatcherGuru/16436"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3354,7 +3355,7 @@
   "movers_post:2026-11-30",
   "market_fg:2026-12-01"
  ],
- "earnings_last_check": 1796131871.3788517,
+ "earnings_last_check": 1796132739.0888834,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6546,7 +6547,8 @@
   "tg:insiderpaper/46272",
   "tg:insiderpaper/46275",
   "tg:insiderpaper/46276",
-  "tg:insiderpaper/46277"
+  "tg:insiderpaper/46277",
+  "tg:insiderpaper/46278"
  ],
  "opt_daily": "2026-11-30",
  "opt_flow_last": 1793045302.4056692,
@@ -6707,18 +6709,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/148011",
-  "tg:FinancialJuice/148010",
-  "tg:FinancialJuice/148090",
-  "tg:FinancialJuice/148092",
-  "tg:FinancialJuice/148091",
-  "tg:FinancialJuice/148093",
-  "tg:FinancialJuice/148095",
-  "tg:FinancialJuice/148094",
-  "tg:FinancialJuice/148102",
-  "tg:FinancialJuice/148101",
-  "tg:FinancialJuice/148100",
-  "tg:FinancialJuice/148099",
   "tg:FinancialJuice/148098",
   "tg:FinancialJuice/148097",
   "tg:FinancialJuice/148096",
@@ -7506,22 +7496,22 @@
   "tg:FinancialJuice/150450",
   "tg:FinancialJuice/150449",
   "tg:FinancialJuice/150448",
-  "tg:FinancialJuice/150447"
+  "tg:FinancialJuice/150447",
+  "tg:FinancialJuice/150465",
+  "tg:FinancialJuice/150464",
+  "tg:FinancialJuice/150463",
+  "tg:FinancialJuice/150462",
+  "tg:FinancialJuice/150461",
+  "tg:FinancialJuice/150460",
+  "tg:FinancialJuice/150459",
+  "tg:FinancialJuice/150458",
+  "tg:FinancialJuice/150457",
+  "tg:FinancialJuice/150456",
+  "tg:FinancialJuice/150455",
+  "tg:FinancialJuice/150454"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795364363.1248453,
-   "0美|10|21|CX|O评|PC|SP|Sp|XO|XS|ac|ce|eX|pa|上调|买入|价2|入目|富瑞|将S|杰富|标价|瑞将|目标|级上|美元|至买|评级|调至"
-  ],
-  [
-   1795364364.6911798,
-   "中期|举等|于美|储言|售源|因素|国财|场抛|市场|抛售|期选|森特|源于|特市|等因|美国|美联|联储|言论|论中|贝森|财长|选举|长贝"
-  ],
-  [
-   1795364366.1138372,
-   "因重|国联|场消|局推|市场|息因|推迟|故障|消息|理局|空管|空航|算系|管理|系统|统故|美国|美航|联邦|航班|航空|计算|达美|迟达|邦航|重量|量计|障美"
-  ],
   [
    1795364608.323735,
    "AA|A周|FA|一家|一小|上述|与空|乘客|亚特|人工|仅针|今早|从亚|代流|以及|作缓|供飞|保障|修复|修期|全的|全起|兰大|关键|出港|出现|分布|判断|动化|包含|化系|协作|及从|及行|受影|司此|司称|同时|否均|含机|员确|周日|响本|因飞|团队|国本|国联|土飞|均受|均延|均衡|均遭|声明|复自|大枢|大的|大起|安全|宕机|定飞|客及|家航|对达|小时|局F|工替|布是|平均|平衡|序仅|延误|影响|往亚|往返|心判|总重|所有|抢修|报因|拥堵|持续|据是|数据|断载|日声|日通|早自|时供|时持|时美|明表|是保|是否|替代|有航|有达|期间|本土|本次|机总|机的|机身|机重|李重|枢纽|核算|次宕|次延|次航|正与|正采|此次|油乘|流程|港航|燃油|特兰|现问|班以|班均|班安|班平|理局|用人|的关|的所|的拥|的系|的航|确定|示今|称正|程保|程序|空周|空往|空管|算系|算飞|管理|管部|系统|约一|纽的|统出|统抢|统航|统负|续修|缓解|美一|美出|美团|美国|美航|联邦|自动|航司|航班|航空|荷分|行员|行安|行李|衡上|衡计|表示|解亚|计算|误本|误程|误约|负责|责核|起飞|身燃|载荷|达美|返亚|述数|通报|遇延|遭遇|邦航|部门|采用|重心|重量|量包|量同|量平|针对|键达|门协|问题|间达|队正|障航|障飞|题达|飞同|飞往|飞机|飞的|飞行"
@@ -10709,21 +10699,21 @@
   [
    1796131685.6757944,
    "CE|EO|O黄|仁勋|会山|伟达|准备|勋抵|受问|国会|国国|备接|山准|抵达|接受|美国|英伟|达C|达美|问询|黄仁"
+  ],
+  [
+   1796132135.1869617,
+   "68|8美|AD|DR|R评|上调|价6|大盘|夫研|将赛|尔夫|标价|沃尔|盘目|目标|研究|究将|级上|美元|至跑|菲A|评级|诺菲|调至|赛诺|赢大|跑赢"
+  ],
+  [
+   1796132435.7242587,
+   "02|12|17|20|25|27|5美|7年|7的|AI|An|Ba|I应|I概|I的|Ol|Ro|ai|bO|c仍|c同|c将|c承|d认|er|hr|ic|ir|iv|li|nt|ob|op|pi|rd|ro|r周|th|ve|一只|一在|一家|一年|一收|一步|上涨|业级|中受|中存|中表|为1|为一|为企|为尽|为市|予这|争议|于悲|人工|仍持|仍有|从中|他补|们承|们最|价仍|价定|份额|企业|但仍|作为|元意|充满|充说|公司|其中|军者|出强|分析|劲增|及和|受益|只A|只股|司A|同样|告中|周一|味着|和支|和最|在致|在风|场份|场对|场的|场认|增长|大市|大的|大盘|存在|宏大|定为|客户|家公|对A|对人|将从|将是|将目|尽管|层的|工智|市场|师R|年作|年将|并将|并预|应用|强劲|念股|恐惧|悲观|情绪|惧作|想和|意味|我们|户报|扩大|承认|承载|投资|报告|持看|支出|收盘|是A|普及|智能|最宏|最深|有1|有望|望进|机构|构B|构给|析师|标价|样充|梦想|概念|步扩|涨空|涨立|深层|满争|用普|的一|的上|的恐|的情|的梦|的领|盘价|盘评|目标|看涨|着我|着较|示作|票A|空间|立场|管市|管我|级市|级并|给予|绪趋|绪过|美元|者A|股票|股跑|能的|致客|补充|表示|观A|观并|计2|认为|认其|议他|评级|该机|说尽|资机|赢大|趋于|跑赢|载着|较周|过于|这只|进一|长的|间分|险但|预计|领军|额该|风险"
+  ],
+  [
+   1796132735.5254965,
+   "02|03|0日|11|12|1月|20|25|2日|2月|30|34|39|3创|40|44|45|4据|5万|5升|5年|8美|95|98|99|9个|9较|Br|B高|Co|FR|Ge|IO|OF|OR|Pa|RB|Ra|R定|R报|SO|Tr|ad|al|ar|at|dG|en|er|e和|e均|iP|lC|lR|la|ll|ne|oa|ol|ra|ri|ro|rt|te|ty|yG|一天|一般|万亿|三方|上个|下1|与月|个交|个基|为担|义一|之前|了以|交易|亿美|从3|他回|付息|以一|以来|价的|价自|份以|保的|保隔|债付|储关|储数|元创|关键|其他|出9|创2|创下|利率|前一|加效|升至|协议|单日|卖结|去年|叠加|和广|品为|品利|回购|国债|国国|国纽|均从|基点|夜融|天报|定盘|对账|层交|年1|广义|应推|底层|录数|息拍|报3|报4|抵押|押品|担保|拍卖|据上|据显|据美|推高|撑S|支撑|效应|数据|新高|方一|日1|日以|日担|日期|易日|易量|显示|最高|月2|月3|月以|月份|月末|期的|末对|来新|来的|来首|次突|率B|率S|率T|率三|率定|率支|的叠|的回|的底|的最|盘价|破4|示其|突破|算与|约联|纪录|纽约|结算|美元|美国|美联|联储|自去|至3|般抵|融资|议利|账单|购利|购协|资利|较I|量飙|键回|隔夜|飙升|首次|高之|高了|高出|高纪"
   ]
  ],
  "futu": [
-  "futu:1005924931",
-  "futu:1005924912",
-  "futu:1005924879",
-  "futu:1005924865",
-  "futu:1005924834",
-  "futu:1005924826",
-  "futu:1005924807",
-  "futu:1005924797",
-  "futu:1005924788",
-  "futu:1005924644",
-  "futu:1005924605",
-  "futu:1005924578",
   "futu:1005924477",
   "futu:1005924401",
   "futu:1005924360",
@@ -11511,17 +11501,21 @@
   "futu:1006116081",
   "futu:1006115960",
   "futu:1006115894",
-  "futu:1006115857"
+  "futu:1006115857",
+  "futu:1006118920",
+  "futu:1006118921",
+  "futu:1006118802",
+  "futu:1006118702",
+  "futu:1006118501",
+  "futu:1006118359",
+  "futu:1006118081",
+  "futu:1006118064",
+  "futu:1006118003",
+  "futu:1006117621",
+  "futu:1006117597",
+  "futu:1006117558"
  ],
  "news_recent": [
-  [
-   1794510306.5888598,
-   "$19 $284 $31 $369 $404 $689 $773 according billion both budget customs deficit down earlier federal fell finances government highlighting hits jumped last meanwhile month mounting october plunged pressure receipts record records revenue set spending surged treasury versus while year"
-  ],
-  [
-   1794510308.7474036,
-   "caravans does double immediately mexico migrant not president stop tariffs threatens trump"
-  ],
   [
    1794510311.3789594,
    "$nvda breaking ceo huang jensen nvidia resigns"
@@ -14713,6 +14707,14 @@
   [
    1796130948.5402818,
    "$crm $nvda announced expanded nvidia pact salesforce"
+  ],
+  [
+   1796132256.9237232,
+   "$nvda arrives capitol hill huang jensen questioning"
+  ],
+  [
+   1796132616.8712382,
+   "appear arrives before breaking capitol ceo congress huang jensen nvidia"
   ]
  ],
  "opt_daily_embed": {
