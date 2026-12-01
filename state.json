@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202161",
   "wscn:3202160",
   "wscn:3202159",
   "wscn:3202157",
@@ -1709,7 +1708,8 @@
   "wscn:3208363",
   "wscn:3208364",
   "wscn:3208373",
-  "wscn:3208394"
+  "wscn:3208394",
+  "wscn:3208424"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3280,7 +3280,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796107508.5510035,
+ "congress_last_check": 1796109367.8896074,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3351,7 +3351,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796108559.14876,
+ "earnings_last_check": 1796109368.208028,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3714,7 +3714,7 @@
   "er:2026-11-30:CHA",
   "er:2026-11-30:RBRK"
  ],
- "gas_last_check": 1796107688.695161,
+ "gas_last_check": 1796108946.5526083,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3787,7 +3787,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiigFBVV95cUxOR094M0l5ZUp4UmotQ2p6aTBZQ2kwLXZYVTRHd1NnRVlZanlZZjdoc0tzUzZkMnhLbHhVSnJ1ckRYQlhjUHRSekQ5THVIUHRsUXF1RGhqT1BENHJ4SkVvbm5lc2kyQVk0akJJdzdXeGxSOHpINlhKZWFUSGNhWEhHa1pwV3pjUFZfdnc",
   "gas:CBMidEFVX3lxTFBvMXJCb0FzMWpfUWNIaHdVZFZjTGo1Rm9SektjMTR4LU1KN0xCSHBZZnI3OGZfc2FTeXdkeFRjUExNVG9Ed1dEOWhXOHFfLTQtQV9RNHdpYmllOVQwTG1IaTVzeENwcjV1NzdfXzFMem55UmtN",
   "gas:CBMiygFBVV95cUxNU2w1T2QwTjBCbHN3ZUhSYS1nWm14SWg5cURRQjI0MFg0Z2hCaTltaEVSQ2Zibkx0NEgyWUdJQjFfQkpPMDFSZkY1ZVZLQmw1eTFDVlg2VVc1QUdhS3Z6WDR4MjA5Q1JjRzBGSlB6UVFQTW5qZWtBeV9Xend5MDQzY0pyVzRPY29tSHlUSTQ0VHpyeDdENlBMdnJSTDl0TjVpNVNiczZ3YVgybkZFdkhxdlJIMWs1T0hTVUYwMi0ta0tqdTdkdC1NQUdR",
   "gas:CBMi6wFBVV95cUxQeFJiakN5S0ZGTnJ0MS1WcHY0YnRVR2stSUUxWlFvZDFhVUhPWWV2Uy1Kb3pKS1FvNzZ2bjFGYm85R0ZraDJzYUt2c0Uxclp4SDYxSVVzYWpncnAyaXMtUGJIbFNJN1JndDdsWmM4Y1ZIN2FEVDNpV2xIam9CZGNwRkNYNzM4emlNb29uNjRnT080MW02WjBCeC1TTGpoR0otSkhzOW9NTDlDcUNtRFZzZWNmNU55Nm1zN0stSUVjek1PNnhYTDYwUEFEalRORk13U2J3UkpBeFNmbzVCUi1LM0pDNjg3WjNwd0JB",
@@ -4586,7 +4585,8 @@
   "gas:CBMibkFVX3lxTE1Wd2xUNFFIa0ltOHlqdTBzc3JTakpTckRFaE5wRVQzcTFZOXNrS0lraFl0ZVhZY00zVTR5dm5ONFBKN21BdGpxWmw1SzBMMVVFazlwN19PdXFzcnRBRFB2Smp3TzRUdDNjUXYxOVlB0gFyQVVfeXFMTlNKUzlNWlF3NjFzX2dVY29UaHZlWHRPNzg4QXh5a09LS3Y5WGFER0k3aHFvTU40aHRFaGY5VThEZ0c2Wi1iTzc2eXlBOUNTdjUzcVdwdDAzLTB2NVNGQm0zdm1COXpoRm9wQmZNM01Qd0JR",
   "gas:CBMiVkFVX3lxTE5STVVPR29TMWlhYV9hcWotUDJCX0xiZ2U5OGxmMWtXSERZSEtPc3h5aDV6dG1NbkNFemRjcTRmQWtkYndWa3ZNRWtSZVdGejZHWGI4VmZB",
   "gas:CBMi0gFBVV95cUxQOXRxc3JkTkIyUWtDMzNNbWtRTUR0X1ZDV0RGQXBHRWpiTWlFQTRPcVJFUVVNaElDbnVMS0lHQ3hsbXBjemFEVHYtb3Q2RVZUSmVLOFlHOTZLbzFpbE1zWlFGSjV6NUpGR3d5MElocDFLUnVISkpLeEJxdHRqdEdwbnItSS1mcFhFUnU3VjFGVmxCTHJua040WEhZcnh3SWVtQ2RZakpibm94MXNDM0JGbjBxWkh6alRkZWZQVnlMM2Y5bjRuVlRPTzVsRUFLTFdsYXc",
-  "gas:CBMid0FVX3lxTFAwcjdXVmxLNzJVZ3ZIT1BheGt1V0NQdU5nSVVZX2dRSEhaZ3ZGbDdRVHd6ZkJ5dnFtRTlXUExDNHdxcE9QWlprQlRGWUFfVFFhS2QwSkFfVmtaNGpYc2NOUHI2WllHZUFxdjQ5NmRCOHNGb19ELUdn"
+  "gas:CBMid0FVX3lxTFAwcjdXVmxLNzJVZ3ZIT1BheGt1V0NQdU5nSVVZX2dRSEhaZ3ZGbDdRVHd6ZkJ5dnFtRTlXUExDNHdxcE9QWlprQlRGWUFfVFFhS2QwSkFfVmtaNGpYc2NOUHI2WllHZUFxdjQ5NmRCOHNGb19ELUdn",
+  "gas:CBMipwFBVV95cUxPYVNvcEh2eDkwM2dBSi1KNElVTm03RU1PZ0RFcEVadjd4ZGZvNWtiUG1lWmliMnBGWWdoaUVnc2ZxYy14eUZuLUhZVE5VeXFEQXVIU1B2WWl6UDNkNnBiX0VPUklGblRSTHlmMGRNNEhFVmlTTzNLUGlMWk85b05OYTF3d2dSX2hQdTdWczQ2djA3YUhvR3VxYXU5cVN1cTNNQThwWWY1TQ"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -6687,8 +6687,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147825",
-  "tg:FinancialJuice/147824",
   "tg:FinancialJuice/147823",
   "tg:FinancialJuice/147822",
   "tg:FinancialJuice/147821",
@@ -7486,18 +7484,12 @@
   "tg:FinancialJuice/150420",
   "tg:FinancialJuice/150419",
   "tg:FinancialJuice/150418",
-  "tg:FinancialJuice/150421"
+  "tg:FinancialJuice/150421",
+  "tg:FinancialJuice/150423",
+  "tg:FinancialJuice/150422"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795197098.6245089,
-   "事库|于形|储理|克等|再加|加息|势的|后于|在落|存在|库克|形势|待更|息存|时间|更长|理事|的风|等待|美联|联储|落后|长时|间再|风险"
-  ],
-  [
-   1795197100.0303214,
-   "乎并|事库|人工|似乎|储理|克当|制人|前政|场似|工智|并未|库克|建设|当前|抑制|政策|智能|未抑|理事|立场|策立|美联|联储|能建"
-  ],
   [
    1795197101.4793537,
    "中根|了通|事库|储理|克暂|加了|加息|固的|在经|增加|库克|息增|暂缓|根深|济中|深蒂|理事|的风|经济|缓加|美联|联储|胀在|蒂固|通胀|风险"
@@ -10689,17 +10681,17 @@
   [
    1796108256.3260045,
    "00|02|0万|0美|20|27|50|7年|80|En|Li|Ry|Ye|ad|dE|er|e周|gy|in|nY|ne|rg|st|ta|ys|y石|y表|万桶|不减|不得|不过|东地|严重|个阶|中东|临严|为届|为每|争影|二接|产R|产他|产因|产油|仍将|他们|们无|价走|价预|伊战|伦特|低并|佩克|使欧|供应|促使|元潜|克减|全球|准布|减产|出现|分产|划在|到每|剩可|剩影|剩规|副总|区的|原定|原油|受供|受美|受采|可能|周二|响中|响全|因为|国将|在供|在在|在明|在某|地区|场副|场将|均价|基准|增产|大的|存在|定计|将不|将出|将持|将面|届时|市场|布伦|常庞|年全|年均|年继|并促|应过|应风|庞大|影响|得不|总裁|战争|拖累|持续|按照|接受|无法|日5|时市|时表|明年|最高|机构|构R|某个|桶8|桶不|模最|模非|欧佩|段部|每日|每桶|油2|油价|油国|油市|法按|源研|潜在|照原|特原|现规|球基|球石|的供|石油|研究|示受|示明|究机|累油|约为|继续|续增|续存|美伊|美元|能拖|能源|能达|表示|裁L|规模|计划|计约|访时|走低|达到|过剩|过受|部分|采访|重的|阶段|险仍|非常|面临|预计|风险|高可"
+  ],
+  [
+   1796108764.489642,
+   "一惊|不但|不少|且可|临近|为亲|也变|了不|事影|亲朋|人的|今年|他们|们在|价格|伊朗|会大|传统|但今|但价|具不|具时|具通|准备|出现|友准|受伊|变少|可能|可选|吃一|响美|国人|国出|国年|在挑|备礼|大吃|好友|少了|少美|年他|年末|影响|惊玩|成了|战事|择种|挑选|日临|日程|时可|更高|朋好|朗战|末传|格更|物成|玩具|现罕|的重|礼物|种类|程但|类也|统节|罕见|美国|而且|胀美|能会|节日|要日|见玩|近为|选择|选玩|通胀|重要|高而"
+  ],
+  [
+   1796109185.2079554,
+   "05|11|1月|40|AO|LA|O新|SL|TS|丹麦|份丹|册量|同比|增长|拉T|据显|数据|斯拉|新车|显示|月份|比增|注册|特斯|示1|车注|量同|长4|麦特"
   ]
  ],
  "futu": [
-  "futu:1005800170",
-  "futu:1005799987",
-  "futu:1005799790",
-  "futu:1005799561",
-  "futu:1005799501",
-  "futu:1005799466",
-  "futu:1005799438",
-  "futu:1005799387",
   "futu:1005798992",
   "futu:1005798852",
   "futu:1005798726",
@@ -11491,7 +11483,15 @@
   "futu:1006066105",
   "futu:1006066056",
   "futu:1006066057",
-  "futu:1006062173"
+  "futu:1006062173",
+  "futu:1006068497",
+  "futu:1006068209",
+  "futu:1006068174",
+  "futu:1006068173",
+  "futu:1006067901",
+  "futu:1006067751",
+  "futu:1006067739",
+  "futu:1006067740"
  ],
  "news_recent": [
   [
