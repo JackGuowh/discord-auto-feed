@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202163",
   "wscn:3202162",
   "wscn:3202161",
   "wscn:3202160",
@@ -1709,7 +1708,8 @@
   "wscn:3208358",
   "wscn:3208360",
   "wscn:3208363",
-  "wscn:3208364"
+  "wscn:3208364",
+  "wscn:3208373"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3279,7 +3279,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796100181.2495902,
+ "congress_last_check": 1796102020.9441411,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3350,7 +3350,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796101284.9718385,
+ "earnings_last_check": 1796102142.617689,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3713,7 +3713,7 @@
   "er:2026-11-30:CHA",
   "er:2026-11-30:RBRK"
  ],
- "gas_last_check": 1796100299.6879058,
+ "gas_last_check": 1796101541.7250414,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6686,7 +6686,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147831",
   "tg:FinancialJuice/147830",
   "tg:FinancialJuice/147829",
   "tg:FinancialJuice/147828",
@@ -7485,14 +7484,11 @@
   "tg:FinancialJuice/150413",
   "tg:FinancialJuice/150412",
   "tg:FinancialJuice/150411",
-  "tg:FinancialJuice/150415"
+  "tg:FinancialJuice/150415",
+  "tg:FinancialJuice/150416"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795197088.9664981,
-   "9月|不足|事库|以抑|储理|克9|制高|加息|库克|息不|抑制|月加|理事|美联|联储|足以|通胀|高通"
-  ],
   [
    1795197090.3604338,
    "9月|事库|以来|储理|克自|币政|库克|据表|收紧|政策|数据|明需|月以|来的|理事|的数|紧货|美联|联储|自9|表明|要收|货币|需要"
@@ -10688,13 +10684,13 @@
   [
    1796101222.2383544,
    "00|0丹|11|12|15|20|50|55|下调|丹麦|从1|价从|克朗|基目|士基|大通|将马|摩根|朗下|标价|根大|目标|至1|调至|通将|马士|麦克"
+  ],
+  [
+   1796101599.1965022,
+   "00|0亿|20|AI|I投|Op|en|nA|pe|临困|亿美|估值|值和|元融|其估|加深|和现|困难|国金|对其|投资|日益|时报|求的|深2|现金|疑虑|的疑|益加|美元|者对|英国|虑日|融时|融资|资者|资轮|轮面|金融|金需|难英|需求|面临"
   ]
  ],
  "futu": [
-  "futu:1005773145",
-  "futu:1005773045",
-  "futu:1005772488",
-  "futu:1005772304",
   "futu:1005772152",
   "futu:1005771719",
   "futu:1005771523",
@@ -11490,13 +11486,13 @@
   "futu:1006055142",
   "futu:1006055122",
   "futu:1006054918",
-  "futu:1006054579"
+  "futu:1006054579",
+  "futu:1006056484",
+  "futu:1006056474",
+  "futu:1006056038",
+  "futu:1006055628"
  ],
  "news_recent": [
-  [
-   1794510277.9574525,
-   "agrees before ceo congress huang jensen nvidia republican testify"
-  ],
   [
    1794510280.3791316,
    "$24 $spcx advancing arizona billion campus facility grande infrastructure invest major planning projects rio second spacex starbase supercompute supercomputing texas two valley"
@@ -14692,6 +14688,10 @@
   [
    1796101282.6327872,
    "above final forecast global hsbc india manufacturing november pmi"
+  ],
+  [
+   1796101420.1435673,
+   "china chip deals nscale regulations scrutiny under"
   ]
  ],
  "opt_daily_embed": {
