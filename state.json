@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202240",
   "wscn:3202239",
   "wscn:3202238",
   "wscn:3202237",
@@ -1709,7 +1708,8 @@
   "wscn:3208611",
   "wscn:3208608",
   "wscn:3208607",
-  "wscn:3208628"
+  "wscn:3208628",
+  "wscn:3208631"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3351,7 +3351,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796122871.8696911,
+ "earnings_last_check": 1796123796.1879394,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3715,7 +3715,7 @@
   "er:2026-11-30:RBRK",
   "er:2026-12-01:NIO"
  ],
- "gas_last_check": 1796122571.6051953,
+ "gas_last_check": 1796123796.574054,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3789,7 +3789,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMigAFBVV95cUxOeXAzVzZsZC1IWVBaUm5wV2JsTmMyZG9Xb1UxMW5OZVg2MjdHeUh2UmtndlR1LWgyTmppQTlHcUdfSVh6OC01MWpLOGtuMjE2UDRLTzRzbkduVFItWUYzaDRDRk9BbXZMcjN5dG9zRl9oS2gzdlFXNnE1OU5XQnpNZA",
   "gas:CBMi4AFBVV95cUxQVUMzRTdBSTQxOGM4dnVuUWpSSGk1VjNBbm12aU1zeW54bmJmZVVfdGFrMDMybmkwS2hMd0dDcmxsSVVjSXRpT3k0eEVFWF8tZGd3ZGgwcUJHQnFDdjVRQnBTYWszQmlxZlVldHp2MG9hTUZ6TU9HS3B1RXFhVGJISTdLR1pCOFJOcC1CeVYyMl91eUxQeEJHX0xFb2M5TkQ4QmdIV09LV2J3bDlkdlZ1OWhXelRqSjZHSG5yQVhoX0dCWnA3TFpmRVlnM1lzNEtuQjNmWk5CZFlTWnRURUlWXw",
   "gas:CBMisgFBVV95cUxObG5hdFBRTG9IMl9iakFZNlhyb05vTjhEUHdzQTJYYldtYWFFRmRpZUNPazdCNHVOZElEc1U2WWtQdWRydHhPT3hETW5CRWZLeFlsSHhPQk52MVFuOFNiS2JiQ2ljdHVLamNGcDJOcXR5YXcxa2tOUFVQMmZsVGxOZUVkMW00MzVnLUlJYmZqTnBPRW9LRjVGTC1VbEhYNlFPRm8zclNiS2RBOHhBLTR6V3hn",
   "gas:CBMilwFBVV95cUxPajlfZlI2ZVVwaF9tank3SG1vLWZPdEpVSWh1WG1DWmZrVk1oUUFGd2Nqa0UtdDJONGtVdm5fU3dzTW1vbTdhV0ZDTmN1UVRZOG1MVkhSU0tiNVV5V2FhOUtPRHlkcXNFaFo2ZGZabFhZUzhlbHZvSDhSbG9zMjIxNFBLaWdQQXhBeWNrY0w5OW1XWlBXYi1z",
@@ -4588,7 +4587,8 @@
   "gas:CBMib0FVX3lxTE1tQkV6eTZsODJXTGlxaEt1Z1VaTk40TUg4UkQ5R1F5WHdPb3lkYlNhU2Q0V3RXOXBrTUczVFZlQzN6YTlZX0FjMU5jaHFCbmMwMjJmM2ItcUpDbklWOU9XNVdiZVYwSkhyR2h5aEl4WQ",
   "gas:CBMikgFBVV95cUxOYjZGMGJNVnplMXhCUVlLNEZuUXo0Z0NwZERvbFpOeUVEZzV4ZEdXcXFYVFVZb3l3elVDbVFzMkc1TnN6QzRuRFE4RklQc092cG5IM05rNFVCM3JEUGdKUzJXbXE3bThabUFNMEpwUU5oSnR1U0duTUxSNF9ncU12SGphWFRlOFNCMFZpQmEtWGtaUQ",
   "gas:CBMihAFBVV95cUxNQ2N3SWI5TEljMW1Vc0Nxc0VNdmFFVTFENlZWRWQ1RDhpcENXMUVRN2paYy1qdlM0NFpBTTVpMUVIZHo5aFloWEVuU0dYeFdxMWRNOXVtM0xRWlZiNmd6c2RSc0hoWTRnMUJxLXBzSHU2Q1RtdEdNX0RTOWk0WGNXVFhwd1U",
-  "gas:CBMimwFBVV95cUxPalIzZnNZSUI2N0JuaFhOZXZ2U1BEeU5oNHY4VHVWV0piNU1iNDNNZ3ZKSFZQVzVjUjFzanJPTDJqRmpNYzQ5RWpTTGg2LTJ1NTZuRkJDUGV3b3A2Q1BGUjE5Vzg3dGxGNjJOaGJZZ1F2ejRTRFhHdlBCMDloeUlaRzVPaVVnb25xdWpZNm9ueHNtbi02QU5xYm9lTQ"
+  "gas:CBMimwFBVV95cUxPalIzZnNZSUI2N0JuaFhOZXZ2U1BEeU5oNHY4VHVWV0piNU1iNDNNZ3ZKSFZQVzVjUjFzanJPTDJqRmpNYzQ5RWpTTGg2LTJ1NTZuRkJDUGV3b3A2Q1BGUjE5Vzg3dGxGNjJOaGJZZ1F2ejRTRFhHdlBCMDloeUlaRzVPaVVnb25xdWpZNm9ueHNtbi02QU5xYm9lTQ",
+  "gas:CBMixgFBVV95cUxQTG9xTWRKRld6eU44NE5aQWhFNFlhaHFMTFFJdXl0M21DUTFoY1ZISXFSN3BJTjg1R2Y4NmxuVElGRnZWNEVWSElhclZjbXVNV1NpMHV5SFl0SGpieFpqVkI3UmtPLVN5N1duSUdWYmN6TG9xMVp1VDExaENZa3p2c0VJRWxhS2dZdVlzbEZWU19hWk1GZ2hIdWtvd3ZScDIyQTRSUW5Ta2s1SzlSV0NTV1hYZ0xGZU10R2Y1MUt2YVlCeTF4aEE"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -7500,18 +7500,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795218806.7654638,
-   "AO|CL|DA|LN|NV|N未|OR|OV|RC|Ru|VD|Ve|aR|bi|er|in|n机|ra|ub|中心|交付|付英|伟达|其数|几周|划在|周将|在其|将按|心交|按计|据中|数据|文O|未来|机架|来几|甲骨|英伟|计划|达N|骨文"
-  ],
-  [
-   1795218808.277762,
-   "0C|0Z|10|20|Cr|St|Zs|al|ca|dS|er|e洽|e盘|ik|ke|le|ow|ri|ro|r直|sc|tr|wd|全公|公司|升2|司Z|后跌|安全|拉升|收购|洽谈|盘后|直线|线拉|络安|网络|谈收|购网|超1|跌超"
-  ],
-  [
-   1795218809.7291064,
-   "0月|10|19|98|下跌|克指|守熊|市门|指数|数险|斯达|月高|槛较|点下|熊市|纳斯|跌1|较1|达克|门槛|险守|高点"
-  ],
   [
    1795218811.1788201,
    "6的|Ab|As|CL|LN|N我|OR|RC|Sh|a6|ac|bi|ck|d园|el|en|e园|fo|ha|il|ke|le|lf|ne|or|ra|rd|st|tr|一个|下一|个吉|中心|为下|于训|们用|作为|克尔|全部|区已|区沙|吉瓦|园区|完工|尔福|工作|已接|已获|得全|德S|心园|必要|我们|据中|接近|数据|文O|林A|比林|沙克|瓦级|用于|甲骨|的阿|福德|级数|练A|获得|要许|训练|许可|近完|部必|阿比|骨文"
@@ -10699,25 +10687,21 @@
   [
    1796122927.740204,
    "AI|Ge|I智|Mo|Ne|eM|eo|oN|o帮|中的|以加|伟达|体以|全新|具包|出全|分析|加速|助开|包G|卫星|发者|和A|和轨|地理|地面|型和|基础|境中|宣布|工具|布推|帮助|建地|开发|开源|据分|推出|数据|新开|星数|智能|构建|模型|源工|环境|理空|的卫|础模|空间|者构|能体|英伟|轨道|达宣|速地|道环|间基|面和"
+  ],
+  [
+   1796123313.9503045,
+   "37|伟达|前涨|大至|幅扩|扩大|涨幅|盘前|美股|股盘|至3|英伟|达美"
+  ],
+  [
+   1796123494.3522356,
+   "一个|业工|个工|为每|了德|以及|会将|会谈|位以|作岗|候了|关决|决定|厂的|及科|国金|在是|定现|将为|属工|岗位|工业|工会|工作|工厂|德国|抗争|抗的|抵抗|时候|是抵|未来|来而|每一|特相|现在|的时|的未|相关|福特|科隆|而抗|谈福|金属|隆工"
+  ],
+  [
+   1796123554.775294,
+   "02|20|22|26|27|2亿|5亿|6亿|6年|7年|FN|N因|中包|亿美|余的|元在|元的|关费|关闭|内的|分金|前特|前费|剩余|包含|包括|厂关|厂的|含约|因科|在内|大部|将计|工厂|年剩|年将|括2|括约|提包|提高|次关|此次|殊项|汽车|特殊|特汽|现金|用中|用此|用相|用还|的大|的税|的费|的非|目2|目费|相关|福特|科隆|税前|约5|约6|美元|计提|费用|车F|达2|还包|部分|金项|金额|闭将|闭工|隆工|非现|项目|高达"
   ]
  ],
  "futu": [
-  "futu:1005908180",
-  "futu:1005908177",
-  "futu:1005908175",
-  "futu:1005908170",
-  "futu:1005908164",
-  "futu:1005908152",
-  "futu:1005907868",
-  "futu:1005907845",
-  "futu:1005907728",
-  "futu:1005907613",
-  "futu:1005907571",
-  "futu:1005907538",
-  "futu:1005907449",
-  "futu:1005907375",
-  "futu:1005907350",
-  "futu:1005907247",
   "futu:1005907241",
   "futu:1005906267",
   "futu:1005906245",
@@ -11501,7 +11485,23 @@
   "futu:1006100099",
   "futu:1006099757",
   "futu:1006099599",
-  "futu:1006099602"
+  "futu:1006099602",
+  "futu:1006102616",
+  "futu:1006102603",
+  "futu:1006102596",
+  "futu:1006102564",
+  "futu:1006102551",
+  "futu:1006102438",
+  "futu:1006102210",
+  "futu:1006101969",
+  "futu:1006101908",
+  "futu:1006101688",
+  "futu:1006101615",
+  "futu:1006101569",
+  "futu:1006101440",
+  "futu:1006101436",
+  "futu:1006101415",
+  "futu:1006101240"
  ],
  "news_recent": [
   [
