@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202746",
-  "wscn:3202743",
-  "wscn:3202742",
   "wscn:3202740",
   "wscn:3202738",
   "wscn:3202736",
@@ -1709,7 +1706,10 @@
   "wscn:3208806",
   "wscn:3208805",
   "wscn:3208803",
-  "wscn:3208802"
+  "wscn:3208802",
+  "wscn:3208810",
+  "wscn:3208809",
+  "wscn:3208807"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3113,7 +3113,8 @@
   "tg:WatcherGuru/16440",
   "tg:WatcherGuru/16442",
   "tg:WatcherGuru/16441",
-  "tg:WatcherGuru/16443"
+  "tg:WatcherGuru/16443",
+  "tg:WatcherGuru/16444"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3362,7 +3363,7 @@
   "market_fg:2026-12-01",
   "movers_pre:2026-12-01"
  ],
- "earnings_last_check": 1796141532.521898,
+ "earnings_last_check": 1796142398.9079587,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5785,7 +5786,8 @@
   "tg:disclosetv/22273",
   "tg:disclosetv/22274",
   "tg:disclosetv/22275",
-  "tg:disclosetv/22276"
+  "tg:disclosetv/22276",
+  "tg:disclosetv/22277"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45467",
@@ -6727,13 +6729,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/148514",
-  "tg:FinancialJuice/148513",
-  "tg:FinancialJuice/148521",
-  "tg:FinancialJuice/148520",
-  "tg:FinancialJuice/148519",
-  "tg:FinancialJuice/148518",
-  "tg:FinancialJuice/148517",
   "tg:FinancialJuice/148516",
   "tg:FinancialJuice/148541",
   "tg:FinancialJuice/148540",
@@ -7526,22 +7521,17 @@
   "tg:FinancialJuice/150540",
   "tg:FinancialJuice/150539",
   "tg:FinancialJuice/150538",
-  "tg:FinancialJuice/150537"
+  "tg:FinancialJuice/150537",
+  "tg:FinancialJuice/150549",
+  "tg:FinancialJuice/150548",
+  "tg:FinancialJuice/150547",
+  "tg:FinancialJuice/150546",
+  "tg:FinancialJuice/150545",
+  "tg:FinancialJuice/150544",
+  "tg:FinancialJuice/150543"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795473721.1492684,
-   "33|36|69|9亿|AM|D提|MD|东转|书拟|交招|亿股|售股|售至|多逾|招股|拟由|提交|明书|普通|由售|股东|股普|股股|股说|至多|说明|转售|通股|逾3"
-  ],
-  [
-   1795473722.6011906,
-   "00|03|06|08|10|11|15|1月|23|2能|3全|3日|50|52|7网|89|8科|97|ET|F普|F涨|F跌|TF|一1|业E|体E|全球|半导|周一|导体|技股|技行|指数|收涨|数E|日美|普遍|月2|涨1|涨5|涨8|涨半|源业|球科|科技|络股|网络|美股|股指|股行|能源|行业|跌1|遍收"
-  ],
-  [
-   1795473724.3009813,
-   "AI|I推|I智|Op|Sh|do|en|hi|ir|nA|pe|ru|ud|与O|于保|体的|保护|全新|出用|安全|开源|思科|护A|推出|新项|智能|源安|用于|的开|目S|科与|能体|项目"
-  ],
   [
    1795473725.7254806,
    "00|03|04|0指|11|13|14|18|19|1个|1领|20|27|2在|31|32|37|3电|42|49|4美|50|51|7C|7能|89|8可|90|95|9表|9进|Co|Cr|EM|HP|Lu|MP|OP|PE|PW|P则|RO|R英|St|WR|dS|en|er|e跌|he|ik|ke|me|m惠|nt|oh|ow|re|ri|ro|tr|tu|t科|um|wd|三迈|与H|个板|中信|伟达|信息|信板|光科|入涨|公司|分股|则收|前十|十R|可选|司C|在科|块中|块成|块收|块涨|块跌|威尔|少涨|尔科|尔高|幅前|息技|惠与|意公|成分|戴尔|技L|技术|技板|技涨|指数|收涨|收跌|数的|普5|术科|板块|标普|消费|涨1|涨4|涨5|涨9|涨幅|涨超|源板|特尔|现第|电信|的1|磊至|科技|科磊|第三|美光|股英|能源|至少|英伟|英特|表现|费板|超1|超2|超3|超8|跌0|跌1|跌超|跑戴|达收|迈威|进入|选消|领跑|高意"
@@ -10729,19 +10719,21 @@
   [
    1796141346.5449314,
    "00|0万|10|一份|一晚|一项|万美|下的|与已|中华|中胜|了诽|事务|交的|他们|付1|付超|令其|们有|件中|份法|体在|佛罗|保护|元的|克旗|公共|公司|共事|关系|其与|其支|其母|其进|兼性|判令|制针|前指|务受|区法|华尔|及其|受保|司道|后已|后要|向迈|周一|和鲁|回法|团向|国总|在周|在报|在美|在胜|在遏|地区|坦的|多克|媒体|官判|官达|家兼|密联|对公|对其|尔斯|尔街|州一|已故|已请|师费|庭文|弗里|律他|律师|律费|性犯|总统|护言|报及|报在|报道|指控|据佛|控该|提交|提起|支付|故金|文件|斯和|斯坦|斯表|新闻|旗下|日报|旨在|时对|晚间|普提|普支|普此|有权|朗普|权追|杰弗|林盖|根据|此前|母公|求法|求特|法官|法庭|法律|泼斯|爱泼|特朗|特默|犯罪|珀特|琼斯|的一|的关|的律|的新|的法|的诉|盖尔|示根|系时|统特|罗里|罪者|美元|美国|者杰|联邦|胜诉|融家|行了|街日|表示|要求|言论|论的|讼中|讼的|诉后|诉讼|该媒|请求|诽谤|谤在|费华|费特|费用|起的|超过|达州|达林|过1|迈阿|进行|追回|遏制|道其|道琼|邦地|里爱|里达|金融|针对|间提|闻集|阿密|集团|项旨|鲁珀|默多"
+  ],
+  [
+   1796141854.577209,
+   "一份|一笔|上最|今天|份重|协议|历史|史上|国总|塞拜|大一|大贸|天将|将是|将签|总统|拜疆|易协|是阿|普今|最大|朗普|特朗|疆历|笔贸|签署|统特|署一|美国|议这|贸易|这将|重大|阿塞"
+  ],
+  [
+   1796142214.5604825,
+   "与他|主党|人已|他联|任参|党人|党领|参议|国总|多参|已致|应继|总统|担任|普舒|朗普|民主|特朗|电与|统特|继续|续担|美国|联系|致电|舒默|袖许|议院|许多|院民|领袖|默应"
+  ],
+  [
+   1796142394.6921918,
+   "丹麦|产品|和诺|品战|在丹|德在|战略|略部|的产|裁员|诺和|诺德|部门|门裁|麦的"
   ]
  ],
  "futu": [
-  "futu:1006005714",
-  "futu:1006005706",
-  "futu:1006005691",
-  "futu:1006006493",
-  "futu:1006006489",
-  "futu:1006006115",
-  "futu:1006006039",
-  "futu:1006006903",
-  "futu:1006006846",
-  "futu:1006007425",
   "futu:1006007255",
   "futu:1006007638",
   "futu:1006008533",
@@ -11531,25 +11523,19 @@
   "futu:1006134708",
   "futu:1006133602",
   "futu:1006134570",
-  "futu:1006134036"
+  "futu:1006134036",
+  "futu:1006135702",
+  "futu:1006135641",
+  "futu:1006135622",
+  "futu:1006135595",
+  "futu:1006135591",
+  "futu:1006135588",
+  "futu:1006135255",
+  "futu:1006135237",
+  "futu:1006135202",
+  "futu:1006135158"
  ],
  "news_recent": [
-  [
-   1794529817.311253,
-   "$nvda 000 accessible announced backbone ceo down everyone founded gaming graphics huang jensen later making now nvidia old powerful revolution stepping today transform when worth years"
-  ],
-  [
-   1794529820.0874648,
-   "affecting breaking businesses connection delays disruptions experiencing globally including major microsoft outlook services significant thousands users"
-  ],
-  [
-   1794529822.5536766,
-   "according another bringing ceo company employee follow former him huang intimate jensen linked number nvidia relationship reportedly reuters romantically three total women"
-  ],
-  [
-   1794529825.0383995,
-   "bloomberg breaking come december follow mega merger soon spacex tesla"
-  ],
   [
    1794529827.3461177,
    "breaking can down emails follow microsoft outlook receive send still users"
@@ -14733,6 +14719,22 @@
   [
    1796141529.5486622,
    "choosing consumers cost costs despite due economist energy federation higher inflation national rather retail save spend tariffs"
+  ],
+  [
+   1796141796.9085894,
+   "big deal signing today trade trump"
+  ],
+  [
+   1796141799.147838,
+   "czar doesn expertise government models review technical"
+  ],
+  [
+   1796141975.7468832,
+   "deal major president sign today trade trump"
+  ],
+  [
+   1796142456.7710948,
+   "$xom barrel day expansion exxon field iraq oil seeks"
   ]
  ],
  "opt_daily_embed": {
