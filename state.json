@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42808",
   "truth:https://www.trumpstruth.org/statuses/42806",
   "truth:https://www.trumpstruth.org/statuses/42807",
   "truth:https://www.trumpstruth.org/statuses/42805",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43787",
   "truth:https://www.trumpstruth.org/statuses/43788",
   "truth:https://www.trumpstruth.org/statuses/43789",
-  "truth:https://www.trumpstruth.org/statuses/43790"
+  "truth:https://www.trumpstruth.org/statuses/43790",
+  "truth:https://www.trumpstruth.org/statuses/43791"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3203593",
   "wscn:3203592",
   "wscn:3203591",
   "wscn:3203590",
@@ -1709,7 +1708,8 @@
   "wscn:3208976",
   "wscn:3208974",
   "wscn:3208973",
-  "wscn:3208972"
+  "wscn:3208972",
+  "wscn:3208981"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3372,7 +3372,7 @@
   "market_close:2026-12-01",
   "movers_post:2026-12-01"
  ],
- "earnings_last_check": 1796166683.6616611,
+ "earnings_last_check": 1796167495.0921834,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3744,7 +3744,7 @@
   "er:2026-12-01:GTLB",
   "er:2026-12-01:TCOM"
  ],
- "gas_last_check": 1796166059.699353,
+ "gas_last_check": 1796167313.9524782,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3829,7 +3829,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMikAFBVV95cUxNZXpPMnhFWFdsY1VTeDBkVHY0S3dDS3RyeHZKX3ZPZzZfcVlOeERjUGpEZnBCS3pXb3V2Nk45aGNQNlVFVUpIUTdhTGViVURVT3I0ZnRSVUZLUFp1N3VDaG5kN2lSWWlJSVdfRDFMY3R1VjM5ay1peURfLUJXOURQckpFWjFUeUFDRms4SlBiNm0",
   "gas:CBMiwwFBVV95cUxPamxkLWhKV1VVVG9Jdy1tMUFreGZNUmFqalZTVGVCVUIzQ0k1ZUVhMXNFUndwclRGanBSaTlGcEc3a2pDNnBXVFlZQlFmT3FJUDNiY29mX2t3UFVoREt6WnJOMm9PVWFOektSamt6Qlp0M3BtbmQxbUU0M1VTSGJlMWhPS0lCa05VMjZsVnNoVVgwamJhbFdVd0VDaVRkb3ptNkRMQmJJM1lSVm5zemktYnlRMHBvSjFMN2VBdkpzdXNtWlU",
   "gas:CBMi9AFBVV95cUxNeFZPcHBtZFBJbVpCblpUUFNPX3ZDeWt6T2NOc3JxeTBpUXQzNlpna3JFcFZiUzhTMFNmcHdzRHAzT05TLXg5R2RLaVoyaUc3QUcwZUNISlliTFBxTTJRSHlJSmczRFIxX3c5TkNMeE1NQ243RFdvazdEZHlBU2NDYWFGV2szNGtQZzlpQjNtRVpBaDRUWmFVMldJeU1lWEg3QlU3ZlB1WXFhaExZNFhLdmpqZUphYXNrQkRNLUZVQjNGTnYyUFZzWTV6YzBJcDd0Y251M2VsaTRLdHJYWmRrTm0xQmlRZ2p0WnR4bUs2eHFQaTkw0gH0AUFVX3lxTE14Vk9wcG1kUEltWkJuWlRQU09fdkN5a3pPY05zcnF5MGlRdDM2WmdrckVwVmJTOFMwU2Zwd3NEcDNPTlMteDlHZEtpWjJpRzdBRzBlQ0hKWWJMUHFNMlFIeUlKZzNEUjFfdzlOQ0x4TU1DbjdEV29rN0RkeUFTY0NhYUZXazM0a1BnOWlCM21FWkFoNFRaYVUyV0l5TWVYSDdCVTdmUHVZcWFoTFk0WEt2amplSmFhc2tCRE0tRlVCM0ZOdjJQVnNZNXpjMElwN3RjbnUzZWxpNEt0clhaZGtObTFCaVFnanRadHhtSzZ4cVBpOTA",
   "gas:CBMivgFBVV95cUxQZDFRd2VhRE15ekVleWkzMko1b3J1M1h4MkNCbUE1S09NYkZEUjZhTWVBT0R3NzMzQTd1ckExTlBvTjZVWHpCbDNvcTRGTklteUNBSlVyWDlvMFoxTDVvVVd4dWNXQWQyVGhSc1lrZGVQUi13UUpRdmVNZHVKLTJwVU1OM19fMW80Nl94VHJaWFQta29xRk1jcWgtTVFtM1FiUUJYTVFuakl1Qlp2Ty15REt3TWdieXQ4NmdEVXdR",
@@ -4628,7 +4627,8 @@
   "gas:CBMikgFBVV95cUxNV2xoWUJfVXVSVGV3c19UdWJqQzFMSEJod3lQVjQ3enk0WFVoRXVTSWxDYzVOZmFwc3RseDl6dkJiaUxkLS1EQ25HTW80R2pMalJYdGgwOFR6d3pjbVJxMUx0SVhlT3lXWEVzcjVXZ1RXOHFnREQ3aVRYSW1ObkpycFdaYnVDVVdxYnRFeWZrZlF4UQ",
   "gas:CBMijAJBVV95cUxPa0NzSU1BcEdvclp3NHJ3LTEwanB4MkdSbFF0NTFhX0lPR2lGN0VpMlM1WFhQbUtzb29IYmNxc09KUnpIejR4Ml93cUxkQTd6ZmRJX0RLLWhHRUo2UmM1YXRxRTB2TkV2WWdqS3ptdDM5RGhXRlptSXVhWk1Id1hTc0lxMi1ESVNsaVByNVBJbUlKWjNxcl9hNWlyQ2tDV2VCVnA2U1d5NFZId2paNEFUUEU3OG0ydWVxYWZ6eGQzb2U1MlRYVEdicWMzOXJrTE1tMzFvNTlvQkxpaWFxUjd1YWozeW9UVEVaOWV2QzlHcmhVTEZSdl9lVHc1bVZsQVdaaUthdGtrN3JEZjha",
   "gas:CBMif0FVX3lxTE8zZDN6SWRkWUlMSENTWF9QVDY4RUZIWFRiYVlVemdYMzVaRG1XUGttNlBodWp5QVRPYUJHc2JERGVXWmNlSHJPRDUtaDJlbGRvbXprcXVTTGRyY3pTZmNVYjE2dnlmOWo4UG45bFZ6ZXBXd1VCdWZwVXprd01SLW8",
-  "gas:CBMihAJBVV95cUxPZ2l4OXQ2VGUwQWI3dEJzaE45R1dCVVhTZGMyZDlKRHltWFZpVFNXR2tvc3BfQ21NZ0UzeHVqV2kwdWZQaWlGVC13d0lNTWkyNUE1bTRMaUxzem11ckMwLUp6a0xEaHk1eTFQRHNOVlBzSXZ2bThUcHZuTzNwQ3dKMFl6QnJfdFhVd0Q3QjlIbzk1RDFCY2RKclRkdmZrdkNibE81Tm5lZVFiaWtOZXYzR1hCWDh5cE1DalZlVF8zZHRkRllWTl9RZUs0NTVnaXNpbGNDbWVILWhhckUxMjN0VTlhcDVzV2ljNGxkUHlWQzh5S0NhSnBabTMwYTdfWmFyd3I1Rg"
+  "gas:CBMihAJBVV95cUxPZ2l4OXQ2VGUwQWI3dEJzaE45R1dCVVhTZGMyZDlKRHltWFZpVFNXR2tvc3BfQ21NZ0UzeHVqV2kwdWZQaWlGVC13d0lNTWkyNUE1bTRMaUxzem11ckMwLUp6a0xEaHk1eTFQRHNOVlBzSXZ2bThUcHZuTzNwQ3dKMFl6QnJfdFhVd0Q3QjlIbzk1RDFCY2RKclRkdmZrdkNibE81Tm5lZVFiaWtOZXYzR1hCWDh5cE1DalZlVF8zZHRkRllWTl9RZUs0NTVnaXNpbGNDbWVILWhhckUxMjN0VTlhcDVzV2ljNGxkUHlWQzh5S0NhSnBabTMwYTdfWmFyd3I1Rg",
+  "gas:CBMi2wFBVV95cUxNLURaMDM4TlhSenBzbkV3Mm9hVWVLVWwxRU45T2RkVUdkZGtYLU9ycjN2bzNqZHo5MjhoZHNmVllRMUZtYlBwRk5GeE9iOTVZLVlRcVU2bmYxWEQzVUoxcTVtZ1g5endoaHluaVc5d1ZkLTNrNFFfQ1FQNTBJYjVjby04c2lGV05pMkFiY1Y2Y0thYnFUOEpYVUlONU1Fc1FNOGhqTnFOVlpqZ3htcjVkZTNRb1MwellvRE1FOWNIQnNfU3FsYTRnRkl6NV9JWWZudV9faGVPOWo5RTQ"
  ],
  "shows_last_day": "2026-12-01",
  "shows_init": "2026-10-22",
@@ -6619,7 +6619,8 @@
   "tg:insiderpaper/46299",
   "tg:insiderpaper/46301",
   "tg:insiderpaper/46302",
-  "tg:insiderpaper/46303"
+  "tg:insiderpaper/46303",
+  "tg:insiderpaper/46304"
  ],
  "opt_daily": "2026-12-01",
  "opt_flow_last": 1793045302.4056692,
@@ -7583,10 +7584,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795607232.1725378,
-   "00|02|0将|0的|0蔚|12|20|27|2月|40|7年|Ba|Ce|I4|II|In|MI|NO|OM|S雪|an|ar|ce|da|e4|ed|el|en|ge|ig|li|ll|nc|nt|ny|n榕|rS|r雪|te|ya|一个|个版|二季|于1|交备|分阶|初提|原生|发布|各大|后陆|向整|和B|在2|备案|大蔚|始推|季度|完成|将于|将分|布N|布面|年第|并推|度完|开始|式发|成适|推送|提交|搭载|整车|智能|月初|本C|来发|来智|来正|松2|松和|案通|榕智|正式|段覆|版本|生设|界面|的N|的第|盖各|第一|第二|系统|统搭|统预|续开|能系|蔚来|覆盖|计在|计的|设计|车原|载N|过后|送C|送界|适配|通过|配并|阶段|陆续|雪松|面向|预计"
-  ],
   [
    1795607239.9240777,
    "17|34|4美|7美|BI|IL|IO|LI|O目|下调|从3|价从|元下|克莱|哔哩|哩B|哩哔|将哔|巴克|标价|目标|美元|至1|莱将|调至"
@@ -10782,15 +10779,13 @@
   [
    1796166323.9936144,
    "21|伯克|克希|后跌|哈撒|尔哈|希尔|撒韦|盘后|美股|股盘|跌2|韦美"
+  ],
+  [
+   1796167491.0997102,
+   "仁勋|任何|会议|伟达|何法|勋向|反任|向美|员表|国会|国国|律纽|时报|未违|法律|示英|约时|纽约|美国|英伟|表示|议员|达未|违反|黄仁"
   ]
  ],
  "futu": [
-  "futu:1006051318",
-  "futu:1006051257",
-  "futu:1006051178",
-  "futu:1006051090",
-  "futu:1006051035",
-  "futu:1006050892",
   "futu:1006052295",
   "futu:1006051972",
   "futu:1006051970",
@@ -11584,13 +11579,15 @@
   "futu:1006160290",
   "futu:1006160289",
   "futu:1006160214",
-  "futu:1006160174"
+  "futu:1006160174",
+  "futu:1006162166",
+  "futu:1006162144",
+  "futu:1006161856",
+  "futu:1006161826",
+  "futu:1006161679",
+  "futu:1006161486"
  ],
  "news_recent": [
-  [
-   1794583688.4169843,
-   "breaking com having health https impact insiderpaper microsoft outage read serious service union"
-  ],
   [
    1794583690.5572948,
    "beginning emails global left microsoft millions outage receive send stabilize unable users"
@@ -14786,6 +14783,10 @@
   [
    1796166737.916244,
    "bernard health issuance listing meta notice placement planned quotation receives share"
+  ],
+  [
+   1796167252.9012525,
+   "age breaking buffett dead follow warren"
   ]
  ],
  "opt_daily_embed": {
