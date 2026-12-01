@@ -3349,7 +3349,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796089124.812564,
+ "earnings_last_check": 1796089990.2171366,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3712,7 +3712,7 @@
   "er:2026-11-30:CHA",
   "er:2026-11-30:RBRK"
  ],
- "gas_last_check": 1796088075.26166,
+ "gas_last_check": 1796089275.3991964,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6685,9 +6685,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147807",
-  "tg:FinancialJuice/147809",
-  "tg:FinancialJuice/147808",
   "tg:FinancialJuice/147811",
   "tg:FinancialJuice/147810",
   "tg:FinancialJuice/147812",
@@ -7484,7 +7481,10 @@
   "tg:FinancialJuice/150390",
   "tg:FinancialJuice/150405",
   "tg:FinancialJuice/150404",
-  "tg:FinancialJuice/150406"
+  "tg:FinancialJuice/150406",
+  "tg:FinancialJuice/150409",
+  "tg:FinancialJuice/150408",
+  "tg:FinancialJuice/150407"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10690,12 +10690,6 @@
   ]
  ],
  "futu": [
-  "futu:1005754112",
-  "futu:1005753995",
-  "futu:1005753793",
-  "futu:1005753572",
-  "futu:1005753487",
-  "futu:1005753488",
   "futu:1005753481",
   "futu:1005753231",
   "futu:1005753221",
@@ -11489,13 +11483,15 @@
   "futu:1006033954",
   "futu:1006033911",
   "futu:1006033771",
-  "futu:1006033143"
+  "futu:1006033143",
+  "futu:1006036520",
+  "futu:1006036343",
+  "futu:1006035826",
+  "futu:1006035109",
+  "futu:1006034888",
+  "futu:1006034873"
  ],
  "news_recent": [
-  [
-   1794510271.19444,
-   "2027 additional advantage announcing average but changes competitive costs domestic excluding express fees freezes fuel ground increases international july keep mail parcel postal prices pricing priority products raises rates reevaluated select service services shipping significant special stamp surcharge unchanged usps while"
-  ],
   [
    1794510273.1123862,
    "apple ceo cook done fantastic his huang jensen job man now nvidia one only place resigned take there tim trump who"
@@ -14691,6 +14687,10 @@
   [
    1796089247.1268973,
    "delays experience flow mail microsoft might outlook some users"
+  ],
+  [
+   1796089630.8883555,
+   "auctions china deposits finance ministry month statement yield"
   ]
  ],
  "opt_daily_embed": {
