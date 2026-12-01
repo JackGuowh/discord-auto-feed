@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202172",
   "wscn:3202171",
   "wscn:3202170",
   "wscn:3202168",
@@ -1709,7 +1708,8 @@
   "wscn:3208247",
   "wscn:3208249",
   "wscn:3208261",
-  "wscn:3208271"
+  "wscn:3208271",
+  "wscn:3208284"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3278,7 +3278,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796087328.1837125,
+ "congress_last_check": 1796089185.4768808,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3349,7 +3349,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796088264.7461622,
+ "earnings_last_check": 1796089124.812564,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6685,7 +6685,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147693",
   "tg:FinancialJuice/147807",
   "tg:FinancialJuice/147809",
   "tg:FinancialJuice/147808",
@@ -7484,18 +7483,11 @@
   "tg:FinancialJuice/150391",
   "tg:FinancialJuice/150390",
   "tg:FinancialJuice/150405",
-  "tg:FinancialJuice/150404"
+  "tg:FinancialJuice/150404",
+  "tg:FinancialJuice/150406"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795197068.849213,
-   "0份|10|份贸|协议|即将|国总|大约|将达|总统|成大|易协|普即|朗普|特朗|约1|统特|美国|贸易|达成"
-  ],
-  [
-   1795197070.1941373,
-   "0接|0美|11|1月|20|80|下跌|与伊|于我|以来|们如|价格|伊朗|何与|元汽|决于|决方|初以|原油|取决|国总|如何|已下|总统|成解|我们|接近|方案|普自|月初|朗普|朗达|来原|格取|格已|桶8|每桶|汽油|油价|特朗|统特|美元|美国|自1|解决|跌2|达成|近每"
-  ],
   [
    1795197071.5489836,
    "一项|不可|伊朗|协议|受的|可接|国总|对我|总统|想要|成一|我而|接受|普伊|朗想|朗普|特朗|的协|统特|美国|而言|要达|言不|达成|项对"
@@ -10687,17 +10679,17 @@
   [
    1796087504.125738,
    "Po|co|ic|it|li|ol|ti|下周|于下|会议|召集|周召|国财|将于|机构|构会|森特|特将|监管|管机|美国|融监|议P|贝森|财长|金融|长贝|集金"
+  ],
+  [
+   1796088582.351793,
+   "克莱|场彭|富管|巴克|市场|彭博|悉考|据悉|港财|理市|管理|考虑|莱据|虑重|财富|返香|重返|香港"
+  ],
+  [
+   1796089244.2522898,
+   "Ou|k时|lo|ok|oo|tl|ut|件流|使用|分用|到邮|可能|国部|延迟|微软|户使|时可|流延|用微|用户|美国|能遇|软O|软美|遇到|邮件|部分"
   ]
  ],
  "futu": [
-  "futu:1005755864",
-  "futu:1005755821",
-  "futu:1005755388",
-  "futu:1005755318",
-  "futu:1005755020",
-  "futu:1005754691",
-  "futu:1005754336",
-  "futu:1005754259",
   "futu:1005754112",
   "futu:1005753995",
   "futu:1005753793",
@@ -11489,13 +11481,17 @@
   "futu:1006032330",
   "futu:1006032201",
   "futu:1006032186",
-  "futu:1006031965"
+  "futu:1006031965",
+  "futu:1006034368",
+  "futu:1006034212",
+  "futu:1006034135",
+  "futu:1006034123",
+  "futu:1006033954",
+  "futu:1006033911",
+  "futu:1006033771",
+  "futu:1006033143"
  ],
  "news_recent": [
-  [
-   1794510268.4586442,
-   "forward going huang jensen nvidia role within"
-  ],
   [
    1794510271.19444,
    "2027 additional advantage announcing average but changes competitive costs domestic excluding express fees freezes fuel ground increases international july keep mail parcel postal prices pricing priority products raises rates reevaluated select service services shipping significant special stamp surcharge unchanged usps while"
@@ -14691,6 +14687,10 @@
   [
    1796085086.3195977,
    "global manufacturing november october pmi taiwan versus"
+  ],
+  [
+   1796089247.1268973,
+   "delays experience flow mail microsoft might outlook some users"
   ]
  ],
  "opt_daily_embed": {
