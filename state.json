@@ -3351,7 +3351,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796111667.2362268,
+ "earnings_last_check": 1796112530.5305438,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6687,10 +6687,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147821",
-  "tg:FinancialJuice/147820",
-  "tg:FinancialJuice/147819",
-  "tg:FinancialJuice/147818",
   "tg:FinancialJuice/147817",
   "tg:FinancialJuice/147816",
   "tg:FinancialJuice/147815",
@@ -7486,14 +7482,14 @@
   "tg:FinancialJuice/150423",
   "tg:FinancialJuice/150422",
   "tg:FinancialJuice/150425",
-  "tg:FinancialJuice/150424"
+  "tg:FinancialJuice/150424",
+  "tg:FinancialJuice/150429",
+  "tg:FinancialJuice/150428",
+  "tg:FinancialJuice/150427",
+  "tg:FinancialJuice/150426"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795197390.423549,
-   "乌克|乌冲|争关|于乌|交方|京表|以外|们很|会谈|俄乌|俄罗|克兰|兰问|关于|冲突|决俄|利很|可能|国总|外交|展非|希望|常顺|式结|很有|总统|成目|我们|战争|斯总|方式|普京|普俄|有可|朗普|望以|束战|标我|特朗|的会|目标|示希|结束|统普|统特|罗斯|美国|能解|能达|表示|解决|谈进|达成|进展|问题|非常|顺利|题的"
-  ],
   [
    1795197510.3849132,
    "不错|与纽|关系|国总|姆达|尼关|市长|总统|普与|朗普|特朗|系不|约市|纽约|统特|美国|达尼|长马|马姆"
@@ -10689,21 +10685,13 @@
   [
    1796111306.1749825,
    "00|0兆|10|LZ|ST|TU|UL|Z将|一套|中心|人工|份公|伟达|体解|作制|兆瓦|公司|决方|划规|制定|动人|化扩|司西|合作|和S|图旨|在推|套整|子股|子英|定一|将合|工智|建规|心规|扩建|据中|推动|数据|整体|方案|旨在|智能|案蓝|模化|模达|股份|能数|英伟|蓝图|西门|规划|规模|解决|达1|达和|门子"
+  ],
+  [
+   1796111991.627706,
+   "11|1月|25|53|Mo|Sw|bi|de|ed|en|il|it|li|n表|ob|ty|we|yS|典出|典的|册量|出行|同比|在瑞|增长|拉1|据统|数据|斯拉|新车|月在|机构|构M|比增|注册|特斯|瑞典|的新|示特|统计|行数|表示|计机|车注|量同|长2"
   ]
  ],
  "futu": [
-  "futu:1005853614",
-  "futu:1005853214",
-  "futu:1005853003",
-  "futu:1005852941",
-  "futu:1005852910",
-  "futu:1005852783",
-  "futu:1005852355",
-  "futu:1005852291",
-  "futu:1005852053",
-  "futu:1005851924",
-  "futu:1005851189",
-  "futu:1005851112",
   "futu:1005879220",
   "futu:1005879148",
   "futu:1005878457",
@@ -11491,13 +11479,21 @@
   "futu:1006073627",
   "futu:1006073412",
   "futu:1006073384",
-  "futu:1006073010"
+  "futu:1006073010",
+  "futu:1006076904",
+  "futu:1006076750",
+  "futu:1006076695",
+  "futu:1006076566",
+  "futu:1006076548",
+  "futu:1006076507",
+  "futu:1006076506",
+  "futu:1006076508",
+  "futu:1006076398",
+  "futu:1006076244",
+  "futu:1006075404",
+  "futu:1006075101"
  ],
  "news_recent": [
-  [
-   1794510284.4754946,
-   "above fed goolsbee inflation target well"
-  ],
   [
    1794510286.635244,
    "ceo cnbc executive gathering interim kress nvidia team today"
@@ -14693,6 +14689,10 @@
   [
    1796104869.6521912,
    "global manufacturing november october pmi russia"
+  ],
+  [
+   1796112290.283576,
+   "$10 aivres alibaba apex billion china company computer documents inspur involved links owned server show total"
   ]
  ],
  "opt_daily_embed": {
