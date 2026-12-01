@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3202171",
   "wscn:3202170",
   "wscn:3202168",
   "wscn:3202166",
@@ -1709,7 +1708,8 @@
   "wscn:3208249",
   "wscn:3208261",
   "wscn:3208271",
-  "wscn:3208284"
+  "wscn:3208284",
+  "wscn:3208316"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3349,7 +3349,7 @@
   "market_close:2026-11-30",
   "movers_post:2026-11-30"
  ],
- "earnings_last_check": 1796091493.138839,
+ "earnings_last_check": 1796092370.1815667,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3712,7 +3712,7 @@
   "er:2026-11-30:CHA",
   "er:2026-11-30:RBRK"
  ],
- "gas_last_check": 1796090502.1958508,
+ "gas_last_check": 1796091712.433901,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3785,7 +3785,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMirAFBVV95cUxOQ19hNmo5d0lJR1JsemlaMTVkVlNKNlJna2dhTXo4RzNYcWl5T1BpcTZTMjhvSTNEWjJKUThDMFE0M29yX0h4bFEzMVlfOWNDQ3g3ZjZrV3BsbnVkQ2hCX1dUYmNzdmd3Nk0zdVR1VkFtekk4d1V6Vk85T1huMWxRZEc1R0laUUVuNUFoNjMydkIwLWM5eF8tRllKYlJVZTdiaWVISkN3dV9IUXV2",
   "gas:CBMi0AFBVV95cUxPQ2VBY1BIRjdlV0Q1R2FjX1NwMXNVa180VlJZUE5ZZEY2SDMyaUl0eTBUZVliUXc0OXVaR29YYlR5LXo2YlFkVUYwRnNURFNPbzlsM1BxMnAtRl83M2dJcjgyVXVZRmllZVlzZDRlNWotTkxDQmsybTJHZ2dMQ19fNFR0RkRzZVJZSGN6cy1TeXZNc0xNTU1Zd0ZYNW1OdkhJQ0xUbXJPYWVndjNmdnpLbWQyb2x0ZG44V05OT01aODQwTHdSdVM1OHBtbVg5dDZV",
   "gas:CBMirwFBVV95cUxOLVVjMUNsc1hWa2Q4Sks1YzUzd2NUQTM4YmJPcGNfdmFiVUZud3VPWndEWUVlQnFvelpqcG0wREhQVmpCMmR5MGJDN1hsUE9valJQckhaQkVBV3ZaWVBJcFRnbThGVEQxTWdGeU9sSDZrbG4yUFNhZ0NLeG15QVhGa0xqX1dmbjN5cDI1Njczb2VTWmFXNl9HYlFpSVFXakdJZEE5TjRoNWktRTJvdjdv",
   "gas:CBMioAFBVV95cUxOYmJyMHgxOHNESlJRRGp3b083T3k2MVZ4TlR5ZDVzNlBRVThQTFpRemI4MURBS3FtSE14OEc0TXZtWGlOekNVcEJYX01PWGJnbGlDSTlHemFWcjJKdWxTUXV2ZmRWY2dQYUp6bVpoX1ZSQWdFbC1jVXhDWDBMNzM2VWZid1NjQ2Y0eENjV0RVQW5IMndEYnp4ZlJtaUVjb29f",
@@ -4584,7 +4583,8 @@
   "gas:CBMiUEFVX3lxTE10UjBDWFdiMWNzUTZEakhlU1gyTTV4U2Rkd0pKVkk1eDlxZlR4UjE3ZXcwcElCdy1sckgxd2staUxaZFNSX0p4djNhc2VaUjBk",
   "gas:CBMikgFBVV95cUxPWUdMekJjVDdTaTd3WGpiaGRtS1dfRHkzWV94cWg4bEJjYWQ5cFMxVEFIS3JMUmhvUTRGSUwzZFF0WFZtaUU3UHZPR2YxMXBmR0l6WWhFbm9PaWhCSjdMcF9FRjJjTm9KeFNuRjZXUFdBSTRyYW9nUDJuT241RkxBNTd5S0UzS1NrY1hCc253ZGlRdw",
   "gas:CBMiggFBVV95cUxQQ3ZQSW9pSG1rSzhhdjFLbG1lbkdjT3g1Y0hlM1dHVXJJRTdlenJsVURtbURuN2dVdGJFaEdzUVY4bTh0Z0Q4Tl8xNFo1bEFrSG43aWx4aDhHajVzSk52VlNaa3ZST01KQXFDaDU5UkxWTkw0SVZ0SWlURm1zZ3QzVjRB0gGCAUFVX3lxTFBDdlBJb2lIbWtLOGF2MUtsbWVuR2NPeDVjSGUzV0dVcklFN2V6cmxVRG1tRG43Z1V0YkVoR3NRVjhtOHRnRDhOXzE0WjVsQWtIbjdpbHhoOEdqNXNKTnZWU1prdlJPTUpBcUNoNTlSTFZOTDRJVnRJaVRGbXNndDNWNEE",
-  "gas:CBMieEFVX3lxTE5aRWdIaVVUZG1EOFJSMmpGdWxrbDZoUFZDc2FLVVY1dFBGMFA0TV9SRzJQcXBLNXVZR2hfNmF4QktKanV4UUZEU1VUOEpjSlQ3REpPNmpJeEp1MllHZXhRQk1Ba1A2VmlzcW11TmI4QmhrTWdhaVVTMNIBeEFVX3lxTE5aRWdIaVVUZG1EOFJSMmpGdWxrbDZoUFZDc2FLVVY1dFBGMFA0TV9SRzJQcXBLNXVZR2hfNmF4QktKanV4UUZEU1VUOEpjSlQ3REpPNmpJeEp1MllHZXhRQk1Ba1A2VmlzcW11TmI4QmhrTWdhaVVTMA"
+  "gas:CBMieEFVX3lxTE5aRWdIaVVUZG1EOFJSMmpGdWxrbDZoUFZDc2FLVVY1dFBGMFA0TV9SRzJQcXBLNXVZR2hfNmF4QktKanV4UUZEU1VUOEpjSlQ3REpPNmpJeEp1MllHZXhRQk1Ba1A2VmlzcW11TmI4QmhrTWdhaVVTMNIBeEFVX3lxTE5aRWdIaVVUZG1EOFJSMmpGdWxrbDZoUFZDc2FLVVY1dFBGMFA0TV9SRzJQcXBLNXVZR2hfNmF4QktKanV4UUZEU1VUOEpjSlQ3REpPNmpJeEp1MllHZXhRQk1Ba1A2VmlzcW11TmI4QmhrTWdhaVVTMA",
+  "gas:CBMiqAFBVV95cUxQM2tPdTBIRE5NMnlUTFpOWWpQT0RjNjdJODNXVWVmbDM1U1BiOFBnNWZpOW9GbmdGbFpuRnVFanJFelg4MFFHbkxuU2tNWUFoVHVjczk0V1lqUThHQmZhUVpYTG9TajJxWF9JOXdkcHZIbVRuMTl6YkNlQ0pMejRQRGxBclYzN2M5WG5falY1eDlpSnU5NHhQdTMzVDJlV2xCcjJIR2xZRG4"
  ],
  "shows_last_day": "2026-11-30",
  "shows_init": "2026-10-22",
@@ -6685,7 +6685,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/147811",
   "tg:FinancialJuice/147810",
   "tg:FinancialJuice/147812",
   "tg:FinancialJuice/147813",
@@ -7484,14 +7483,11 @@
   "tg:FinancialJuice/150406",
   "tg:FinancialJuice/150409",
   "tg:FinancialJuice/150408",
-  "tg:FinancialJuice/150407"
+  "tg:FinancialJuice/150407",
+  "tg:FinancialJuice/150410"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795197072.9064822,
-   "01|02|0美|12|14|15|17|19|1G|20|21|24|25|3恐|3报|3月|4日|4月|50|5年|70|93|9个|AI|E基|GM|I市|I领|LM|ME|MT|T伦|一度|三个|下自|下跌|下逾|个月|中发|为将|五铜|交易|人工|以来|价已|价或|价暴|价格|伦敦|低点|低这|作用|元创|元此|公吨|准三|减弱|创2|创下|前该|单周|及1|发挥|受人|吨1|周五|周以|周已|周跌|响周|在人|场持|域投|基准|基础|大作|大单|大的|将创|将在|将录|属交|属本|工智|巨大|已下|已累|市场|幅受|幅截|幅本|年4|并有|度触|建设|弱影|当周|录得|影响|得1|恐将|情持|或将|截至|所L|投资|报每|持续|挥巨|敦金|新低|施建|日以|日当|易所|智能|暴跌|最低|最大|月2|月4|月以|月期|月来|有望|望创|期铜|本周|本月|来最|来的|来铜|格一|格下|此前|每公|点并|热情|用的|的单|的新|的金|着A|础设|种被|累计|约1|约9|续减|续暴|美元|能A|能基|自3|至1|至3|被认|触及|计下|认为|设中|设施|该价|资热|跌3|跌幅|跌约|跌至|跌铜|这种|逾1|金属|铜价|随着|领域"
-  ],
   [
    1795197074.2746973,
    "不是|主席|但美|低的|储主|储带|全球|利率|国应|国总|在指|带有|席但|应该|性美|总统|我不|拥有|指责|政治|是在|普利|普重|最低|有全|有政|朗普|治性|特朗|率我|率美|率过|球最|申美|的利|统特|美国|美联|联储|该拥|责美|过高|重申|高美"
@@ -10687,12 +10683,13 @@
   [
    1796091314.4747233,
    "02|09|0点|12|1日|1月|20|24|26|27|2月|31|38|40|4点|6万|6年|7G|7年|86|89|99|9万|GT|T的|U7|YU|万元|上调|下定|享受|仍可|价3|价将|元购|元起|入手|划入|前下|前售|友2|发文|受当|可享|售价|定仍|将正|小米|年1|式上|当前|手小|文称|日0|日2|月1|月3|朋友|权益|正式|汽车|点前|点起|的朋|益2|称计|米Y|米汽|至4|至高|计划|调至|购车|起售|起小|起至|车发|车权|高8"
+  ],
+  [
+   1796092064.919702,
+   "02|09|0月|10|19|20|26|2亿|36|3万|3亿|44|46|4其|5万|63|65|66|67|6年|70|7月|84|92|93|9万|AI|Bu|I办|Mo|Qu|Wo|bi|dd|dy|eA|es|e最|il|kB|le|ob|or|rk|st|tM|ud|ue|y豆|一Q|万3|万和|万硬|中千|为4|亿千|亿较|作多|公W|公多|公月|公赛|其中|分别|别为|办公|包工|千问|合计|告显|和1|增长|多端|工作|年1|户规|报告|新报|显示|最新|月A|月增|月活|模分|模达|模近|活第|活规|活跃|用户|硬A|示2|端合|端月|第一|规模|计月|豆包|赛道|跃用|较7|达1|近2|道多|长8|问办"
   ]
  ],
  "futu": [
-  "futu:1005752468",
-  "futu:1005751918",
-  "futu:1005751145",
   "futu:1005750116",
   "futu:1005749964",
   "futu:1005749539",
@@ -11489,13 +11486,12 @@
   "futu:1006039200",
   "futu:1006039160",
   "futu:1006038445",
-  "futu:1006038393"
+  "futu:1006038393",
+  "futu:1006041421",
+  "futu:1006041085",
+  "futu:1006040458"
  ],
  "news_recent": [
-  [
-   1794510273.1123862,
-   "apple ceo cook done fantastic his huang jensen job man now nvidia one only place resigned take there tim trump who"
-  ],
   [
    1794510275.6201115,
    "apple ceo cook huang jensen nvidia replace should tim trump"
@@ -14691,6 +14687,10 @@
   [
    1796089630.8883555,
    "auctions china deposits finance ministry month statement yield"
+  ],
+  [
+   1796091767.7928472,
+   "healthy issue microsoft outlook problem resolved restored service state"
   ]
  ],
  "opt_daily_embed": {
