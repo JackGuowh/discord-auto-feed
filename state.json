@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3203486",
-  "wscn:3203485",
-  "wscn:3203519",
-  "wscn:3203518",
   "wscn:3203517",
   "wscn:3203516",
   "wscn:3203515",
@@ -1709,7 +1705,11 @@
   "wscn:3208888",
   "wscn:3208893",
   "wscn:3208892",
-  "wscn:3208895"
+  "wscn:3208895",
+  "wscn:3208901",
+  "wscn:3208900",
+  "wscn:3208899",
+  "wscn:3208897"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3367,7 +3367,7 @@
   "market_fg:2026-12-01",
   "movers_pre:2026-12-01"
  ],
- "earnings_last_check": 1796154565.034486,
+ "earnings_last_check": 1796155430.3524292,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3732,7 +3732,7 @@
   "er:2026-12-01:NIO",
   "er:2026-12-01:CPRT"
  ],
- "gas_last_check": 1796153764.5628135,
+ "gas_last_check": 1796155008.1137276,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3767,7 +3767,8 @@
   "gas:https://gawdamedia.com/?p=25262",
   "gas:https://gawdamedia.com/?p=25282",
   "gas:https://gawdamedia.com/?p=25308",
-  "gas:https://gawdamedia.com/?p=25301"
+  "gas:https://gawdamedia.com/?p=25301",
+  "gas:https://gawdamedia.com/?p=25310"
  ],
  "gas:GAWDA": [
   "gas:https://www.gawda.org/?p=13304",
@@ -3806,7 +3807,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi0gFBVV95cUxNcUJ0aWI0eU5JekpvMENKQXFab2NyZ2wteWwzQy1uQlRDUTI0ZGR3RXFEZmVEV2pSWktyZ3dmZFdIajZxQUd0b3lVSDE1c1phaUQtV3ZMSE1vWWEyeGt2NFN2NWxXTktwNHdTeWJDZE93dHVhd1N2aGx1NWpPR3FzNDI5MlRnVHdOdWV1a1JGX1JjNjBjcFp4NktEdHppLURFVGZXOFVDY2lFSTJHT25rSEVuakRoR2lRNV9mZ0FjeXNKc0tpQ0UwNU1jcGZIdkFfdXc",
   "gas:CBMi3gFBVV95cUxQdWFkNl84WWtIYTFOTExlMXkwZmtyS2sxdGhsU2w1aC05LVZXYkFVYjZQN0dMSF9nYlMxWi1mWWhOa3ZkUjlqWG93Y1Fzd1BCcVljZzVxWk54QXFnYVM4ajRFSVdqajkyQjhiY3VlMEJXUEJpaDRTc1VBcUtHbFhEd0I2dUgzVlExbF9QbEZVOUZfOVFfQjhkZzJWejdGQndEODRXVElyRFFaN3c4Rlp6T0VBaHhyUThlME9zRldqbm9DZnFyN2RrbUc5WENyV2VpWHFUeFNpdklQV1dhMHc",
   "gas:CBMilgFBVV95cUxOWFFZMXpDWVMtX0NabmRBSVZiWVlIb0tBSk42YTduQkNaMXFmblhOTUo1d1BLOUlidmhPdTh5OEVqak9fSEVSZENyR2RBd2dMQmFEXzdMVUZwd0JEaXJYR0NsWlByVkFkWWNuM3l2SEVhUDNla3QxNW5mY213b2hTWFpaNUtkVFNsTF9jVjhGSFhwcTRvdkE",
   "gas:CBMiigFBVV95cUxQZ24wZkQ5d0NnM2c3THZxT2xvMHdFV2c5aFMtaFpIZGZTM0l0V2lzVng3ejdncGNPSmNvX0QzYjRxcElZZUZzSFRMYWdPQ21NMXpsTW5kR1hkcFNuSndnLVBUd0NoX193UjhsTzBMQkFLRi03TWl6eEtFcUpGNXlkU1FkOVpQd3VYTlE",
@@ -4605,7 +4605,8 @@
   "gas:CBMiwwFBVV95cUxNaUdxSVlteElFOUdFekI1QTJIaG5QYXh3akFPWTJab3dROS1sVWh2N3FERDk5VVRfejA2UDgyRHRKbWo5T1lzbXlPbmtoU0FiTHBPX1VQRGpFcVR6S0pFRUpHbGNhRHg5ZmpaTHJWMUxOeGJ0cVYwV00yTWphTzRfb1YtcEczTVV5anloNTJTNVRma1VQSzZleUZrcW53OGswQ1RvdGFQX1czOWxlcTR6Y3JyRC1fVnctUmFibjc2SG1UZlE",
   "gas:CBMi1wFBVV95cUxOYXdtMkU3TndkN3RHN2RwSUlHRk1xak5XSWdUYmhPaHJvMUZXSjhDT09xdkdlSnRZWWRWWHJXV3BfcFVOVDVMSENKdnZfZkRySkVlLXFIVmlnWEtqU1htZGFjcVZwSGw5TTl0OWpYU3pCOFdvcF94V3VMRllBWTlvVE40SHg5SHVxeVhOczhPM0RHLVFxYkFtZVA2ZDNRdDFlNXR6ZUY0MlFvZzdQSmxjdTVIYU5CaFNFTXRZOTJLVjRzNG9IT1JwZU90alZMTlRYYUdYNHc4WQ",
   "gas:CBMiuwFBVV95cUxPbkpacjJOd2lGb1h3bVVpdFZlLXVFdDhOR2xoUDhlVGZFbFZlZjFrVkZrNEhWdkxNeWZqWlBwWmw3OWp4YW4yMGN3TFEyZ29md0JYNmtHT2Q3S1BBWWhFajNfZDdoT0Zpd3pMTTZ4eHdBNXFHczFRbDRySlY4R2ttWnhNLTh5X002Q3lKc2loOWtxZkdJMDFtT2ZmNGt4MWEyTlJDWUhCS3VjcUJlbUpuMm1nUFlHNDlVckRN",
-  "gas:CBMi9gFBVV95cUxPZ2hjUHo0Zk9pSDFEM0JKR1RVNkIxX3dKS1pneGd6Mk8tLTJTT0tYQlRoMVVORno1QTBOclR2c09HMEFlNWlWMHQxejFRMVdoelBKMlkwMGc1TXNmUE4yN2JJNjZUb2U4U2tXUFdrclJVWDRWbzFKdWVvOC03Ym5oMjAyaGpJTGp5MWliUy1PN1dhUmdhaDA2Z0d0NGl2dno2QU9pcTIwYmZKUU5wbmpSZXMyMjk4Mk9VeWpqeFRQYlZxUmRnRDFhamZFUHM2Q05QQlJLUlQwZEJPYlAyWE9tcjBuTDZHall1SzJ5eUQyREd2UUtRaEE"
+  "gas:CBMi9gFBVV95cUxPZ2hjUHo0Zk9pSDFEM0JKR1RVNkIxX3dKS1pneGd6Mk8tLTJTT0tYQlRoMVVORno1QTBOclR2c09HMEFlNWlWMHQxejFRMVdoelBKMlkwMGc1TXNmUE4yN2JJNjZUb2U4U2tXUFdrclJVWDRWbzFKdWVvOC03Ym5oMjAyaGpJTGp5MWliUy1PN1dhUmdhaDA2Z0d0NGl2dno2QU9pcTIwYmZKUU5wbmpSZXMyMjk4Mk9VeWpqeFRQYlZxUmRnRDFhamZFUHM2Q05QQlJLUlQwZEJPYlAyWE9tcjBuTDZHall1SzJ5eUQyREd2UUtRaEE",
+  "gas:CBMixwFBVV95cUxNSEdoVDR0bG5sTmdfdW1qSVd0bHJsNkxGNFNvSGp6cDFCVmo0bkNITUdLRUZybUp0STcwa1NkclVfM2d5amZ3RXliZTZtUjlwNmRxVm5JT2REblVmd0pqRXlzWHhSUFRxNHVRazVwYUxSQmF2ekhJYXROS0tUb2k4VG4wYl82UjFna3FKNXFQZnF6NlBTdzQyc2JNaHAxV3hJRHM2d19yMFhCV19xNHRmcHdPbVJETW1mRTlZcFRmQ3dYLWdpZkdr"
  ],
  "shows_last_day": "2026-12-01",
  "shows_init": "2026-10-22",
@@ -6752,9 +6753,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/148751",
-  "tg:FinancialJuice/148750",
-  "tg:FinancialJuice/148752",
   "tg:FinancialJuice/148755",
   "tg:FinancialJuice/148754",
   "tg:FinancialJuice/148753",
@@ -7551,38 +7549,13 @@
   "tg:FinancialJuice/150590",
   "tg:FinancialJuice/150589",
   "tg:FinancialJuice/150594",
-  "tg:FinancialJuice/150593"
+  "tg:FinancialJuice/150593",
+  "tg:FinancialJuice/150597",
+  "tg:FinancialJuice/150596",
+  "tg:FinancialJuice/150595"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795543995.2104247,
-   "24|4日|一艘|上交|上安|上述|与定|东和|东的|严重|了导|了打|了海|于商|于维|交通|产构|从相|以北|以及|伊斯|伊朗|会对|位系|使用|全以|全法|全至|兰革|关部|关重|关闭|兹海|军表|军重|准航|出的|击伊|则该|到了|北海|南部|卜港|卫队|及船|反了|发出|可的|可能|后遭|告对|员生|命卫|命船|和船|商船|在未|在霍|地时|域航|塞卜|央视|守上|守海|安全|定位|对于|对船|导航|尔木|峡南|峡的|并在|并服|当地|成严|打击|护霍|斯兰|日伊|时关|时间|服从|朗伊|朗称|木兹|未经|未能|构成|求可|法规|海上|海军|海域|海塞|海峡|港以|生命|用获|申对|的航|的警|的资|相关|示一|称一|箱船|系统|线航|经许|统并|维护|而言|能会|能遵|至关|航与|航线|航行|航道|舶安|船东|船员|船在|船舶|船船|船长|船随|艘集|若未|获准|行安|行时|行违|表示|袭当|装箱|要求|要若|规使|规则|言遵|警告|许可|该船|资产|违反|述要|通规|道并|遭到|遭袭|遵守|部海|部遭|部门|重申|重要|重风|长而|门发|闭了|间2|队海|险央|随后|集装|霍尔|革命|风险"
-  ],
-  [
-   1795543997.7638738,
-   "AO|DA|NV|O是|VD|一家|业公|企业|优秀|伟达|公民|兰奇|国总|奇英|家优|察长|布兰|总检|是一|检察|的企|秀的|美国|英伟|达N|长布"
-  ],
-  [
-   1795543999.2295122,
-   "AO|DA|NV|O是|VD|不会|事调|会是|伟达|传达|信号|兰奇|出的|刑事|司法|国司|奇如|如果|对象|布兰|是传|是刑|果英|查的|法部|的信|的对|绝不|美国|英伟|调查|象那|达N|达出|那绝|部长|长布"
-  ],
-  [
-   1795544000.7774336,
-   "00|02|09|0指|0点|15|20|27|3点|47|50|5点|75|79|7年|80|81|84|90|93|三季|中升|为8|分别|别为|升至|和8|在2|季度|将在|年中|年年|年底|底升|度调|指数|数将|普5|期分|查预|标普|点2|点和|点第|第三|至7|至8|计标|调查|路透|透调|预期|预计"
-  ],
-  [
-   1795544002.1432123,
-   "00|02|0指|0目|10|12|20|27|2个|50|7年|9月|AA|AO|AP|CX|GA|JP|LA|MN|N表|O与|O若|PC|PM|P净|SL|SP|Sp|TS|XO|XS|X尚|X满|X的|ac|ce|eX|pa|一个|上市|上调|不符|不过|与特|个季|个月|为正|买入|于其|交易|件并|件需|份进|会可|例豁|值将|先例|免部|入可|入市|入条|入相|关指|其纳|其自|净利|分要|分阶|利润|前S|前预|加快|动资|助S|去1|参考|及最|发被|可能|合并|合纳|员会|和过|售期|场S|外随|多股|大通|委员|季度|完成|将分|尚不|届满|市交|市值|市场|帮助|年9|并可|并完|并触|度和|当于|往先|快其|成合|成标|拉T|指数|提前|摩根|数委|数的|斯拉|斯指|易满|普5|普道|更多|最近|月G|月及|月提|有望|望加|期届|期的|条件|标普|根大|正等|此前|此外|段上|求不|求此|流通|润为|满1|满更|满足|特斯|琼斯|由流|的2|的纳|的自|的进|目前|相关|相当|着限|示S|程摩|符合|等要|约1|纳入|考过|股份|股约|能参|能帮|能较|自由|若合|若完|表示|被动|要求|触发|计被|调有|豁免|资金|足上|足标|较此|过去|过往|过若|近一|进入|进程|通J|通市|通股|通预|道琼|部分|金买|阶段|限售|随着|需满|预期|预计"
-  ],
-  [
-   1795544003.5027258,
-   "0召|30|43|AO|CE|DA|EO|NV|OC|O黄|VD|于今|仁勋|今天|伟达|体员|全体|凌晨|勋将|召开|员工|场消|大会|天凌|将于|工大|市场|开全|息英|晨4|消息|英伟|达N|黄仁"
-  ],
-  [
-   1795544004.9039767,
-   "AI|AO|ET|I助|ME|MT|Me|Mu|N从|O个|Pl|TA|TN|WM|aP|at|et|e直|fo|la|ms|or|rm|sM|se|ta|tf|us|个人|五促|人A|今日|从今|促销|助手|可通|商品|尔玛|手M|接选|日起|星期|期五|沃尔|消费|玛百|玛黑|百货|直接|者可|色星|货W|购沃|费者|起消|过M|选购|通过|销商|黑色"
-  ],
   [
    1795544006.2929173,
    "00|03|08|0指|13|3和|3道|50|82|下跌|克指|分别|别下|和1|和纳|幅最|指数|指最|收窄|数和|数收|斯达|新分|新涨|普5|最新|标普|涨0|窄跌|纳斯|跌0|跌幅|达克|道指"
@@ -10754,15 +10727,37 @@
   [
    1796154443.1451335,
    "入将|创历|历史|史新|告收|士尼|将创|尼超|广告|收入|新高|碗广|级碗|超级|迪士"
+  ],
+  [
+   1796154764.872981,
+   "03|05|07|08|10|12|15|1日|25|27|29|2C|2月|32|35|3报|44|4点|5C|5报|5美|5豆|73|82|84|85|98|99|BO|CB|OT|T大|T小|T玉|V形|二1|体呈|元蒲|出V|分类|博谷|反转|呈现|周二|大豆|小麦|尾盘|式耳|形反|彭博|报1|报2|指数|数涨|整体|日纽|月1|期货|油期|涨0|涨1|点整|物分|玉米|现出|盘彭|米期|类指|粕期|约尾|纽约|美元|耳豆|蒲式|谷物|豆期|豆油|豆粕|货涨|转C|麦期"
+  ],
+  [
+   1796155065.0793676,
+   "00|0以|0防|12|1日|2月|35|40|5战|5美|F3|S4|交易|他说|以换|会向|会见|但如|体说|供F|俄S|俄制|其将|其已|其希|其拥|其提|利耶|制S|华社|取美|同意|后会|向土|国将|国总|土耳|在白|塞拜|处理|大量|天在|夫时|如果|媒体|宫会|对媒|将向|将放|已同|希望|弃俄|当天|总统|意处|意放|战机|拜疆|拥有|换取|掉S|提供|放弃|新华|方无|方随|无法|日表|时对|易他|普1|普土|普当|月1|有S|朗普|望大|机但|机新|机特|来访|果土|法进|特朗|理掉|疆总|白宫|的阿|示土|空系|系统|统特|统美|统阿|美F|美国|美方|耳其|耶夫|行这|表示|见来|访的|说土|购F|这项|进行|采购|量采|防空|阿利|阿塞|随后|项交"
+  ],
+  [
+   1796155124.8190007,
+   "亚马|人力|位亚|减门|力资|及人|及数|名白|后确|员工|员波|在问|将裁|岗位|工路|店及|数百|波及|源部|白领|百名|确认|裁减|裁员|认将|询后|资源|路透|逊在|逊裁|部门|门岗|门店|问询|领员|马逊"
+  ],
+  [
+   1796155127.1269422,
+   "AM|MZ|NO|O证|ZN|亚马|人力|减门|力资|和人|实已|岗位|已裁|店和|源部|的岗|裁减|证实|资源|逊A|部门|门店|门的|马逊"
+  ],
+  [
+   1796155128.5213494,
+   "AM|MZ|NO|O裁|ZN|亚马|人士|名白|员工|员影|响数|士亚|影响|息人|数百|消息|白领|百名|裁员|逊A|领员|马逊"
+  ],
+  [
+   1796155365.2053566,
+   "0美|50|65|75|AO|ET|ME|Me|O目|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|上调|从6|价从|元上|将M|明银|标价|目标|美元|至7|行将|调至|道明|银行"
+  ],
+  [
+   1796155424.8155627,
+   "00|05|07|08|09|0之|0以|0日|11|12|14|15|16|17|19|1周|1日|20|23|29|2月|30|37|3报|41|44|47|49|4日|51|53|56|58|59|60|61|63|6报|6日|71|74|77|7报|7月|86|8报|90|92|95|99|9元|9日|V形|为1|之前|之后|二1|亚太|交投|京时|人民|以来|元亚|元兑|元北|元日|元欧|元涨|元跌|兑日|兑离|兑美|内交|内底|出V|初以|前大|北京|区间|反转|后持|向1|呈现|周二|大涨|大致|太盘|尾盘|岸人|币跌|幅逼|底部|形反|形成|情英|成日|扩大|投区|报1|报2|报4|持稳|持续|日元|日内|日纽|日顶|时间|月1|月3|来呈|来持|欧元|民币|涨0|涨幅|现出|盘初|盘美|离岸|稳形|约尾|纽约|续扩|续走|美元|致持|英镑|行情|走高|跌0|跌向|转行|近7|逼近|部1|部之|镑兑|间2|间为|顶部|高1"
   ]
  ],
  "futu": [
-  "futu:1006031380",
-  "futu:1006030695",
-  "futu:1006030132",
-  "futu:1006030125",
-  "futu:1006030019",
-  "futu:1006029036",
   "futu:1006029095",
   "futu:1006033125",
   "futu:1006033064",
@@ -11556,21 +11551,15 @@
   "futu:1006145880",
   "futu:1006146896",
   "futu:1006146487",
-  "futu:1006146341"
+  "futu:1006146341",
+  "futu:1006147835",
+  "futu:1006147370",
+  "futu:1006147367",
+  "futu:1006147323",
+  "futu:1006147311",
+  "futu:1006147279"
  ],
  "news_recent": [
-  [
-   1794583655.5727935,
-   "$nvda according agreed agrees answer appear banking before business china chip comes commerce committee concerning confirmed congressional december eichamer export exports faces fox growing handling hearing howard intensifies kristen lawmakers lutnick now nvidia political pressure questioning questions restrictions scrutiny secretary senate spokeswoman testify ties voluntarily"
-  ],
-  [
-   1794583657.9878597,
-   "fed less ppi price tightening traders"
-  ],
-  [
-   1794583660.690471,
-   "being categories cnbc driven energy fed goolsbee inflation not prices spread where"
-  ],
   [
    1794583662.9169261,
    "based broad going goolsbee inflation way wrong"
@@ -14758,6 +14747,18 @@
   [
    1796153583.8447492,
    "4850 futures gas jan mmbtu nat nymex settle"
+  ],
+  [
+   1796154946.7146363,
+   "$94 bbl brent crude futures settle"
+  ],
+  [
+   1796155131.8771286,
+   "$amzn amazon confirms cuts human job resources stores units"
+  ],
+  [
+   1796155133.854058,
+   "$amzn amazon collar cuts hundreds impact job source white workers"
   ]
  ],
  "opt_daily_embed": {
