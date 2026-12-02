@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3205263",
-  "wscn:3205261",
   "wscn:3205259",
   "wscn:3205258",
   "wscn:3205256",
@@ -1709,7 +1707,9 @@
   "wscn:3209636",
   "wscn:3209635",
   "wscn:3209634",
-  "wscn:3209633"
+  "wscn:3209633",
+  "wscn:3209640",
+  "wscn:3209639"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3384,9 +3384,10 @@
   "movers_post:2026-12-01",
   "market_fg:2026-12-02",
   "movers_pre:2026-12-02",
-  "market_close:2026-12-02"
+  "market_close:2026-12-02",
+  "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796247658.457366,
+ "earnings_last_check": 1796248465.5530453,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3767,7 +3768,7 @@
   "er:2026-12-02:FIVE",
   "er:2026-12-02:AEO"
  ],
- "gas_last_check": 1796247238.7303553,
+ "gas_last_check": 1796248465.833765,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3821,7 +3822,9 @@
   "gas:https://gawdamedia.com/?p=25342",
   "gas:https://gawdamedia.com/?p=25347",
   "gas:https://gawdamedia.com/?p=25345",
-  "gas:https://gawdamedia.com/?p=25344"
+  "gas:https://gawdamedia.com/?p=25344",
+  "gas:https://gawdamedia.com/?p=25315",
+  "gas:https://gawdamedia.com/?p=25346"
  ],
  "gas:GAWDA": [
   "gas:https://www.gawda.org/?p=13304",
@@ -3860,8 +3863,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiwwFBVV95cUxNRzFEQTZLZjZTcFk4NGVpUDVtSkZjd1k4clNGaFhqUjFpQTYxZU5jUmdkbTBZUkJsS1E5dnlEY3lFNGdKc09wX0R3MDcybTFnNTBEeTM5ekt0cnRjRi1tdlVBZThzbU1heDlmM0d3MEx6bXBnb1NBTlo4S045eWhtd18yYWYtb0s5b19EZkd4QWhrbHhJRzVieFlNNlNTc2h5MThTRWFhSl9ER2ZlSHItd1c2RnBqbzFKUXJZQ013WG9Va1k",
-  "gas:CBMiwAFBVV95cUxORmFidWVCSXlmbkVrN2FzaW9JZXhOUmxpSjlhbFZLQVhxSm1zMGZpdHN0Nm1xRUY3YTMwOWMyb2Z1SjIyZXZQaFZRN0ZTb19pdklQNXZ5WVhaeU91Ml9FcUJvZ3V3RVVIb2dQZWYtSlVsSVI0WjNzN1JXZm9WOXBDVFpWd2k2S2hYaU9ZTUxGWUxQN2tZaHBqdGZiOUs4a1NIaVhpeDhZWUpaQ0tpdWJBSWlXbDFyb2lXN1BEN0lMSlI",
   "gas:CBMilAFBVV95cUxNUnY0ZU1NYTNHNDlrUURxTDBtaVlVU3FvUWFxN3FOTnR1dGhYTHFTb1dUNEk3bEVPLXIzWUpEVnFOT0NFTl85bHNxTXRrOUtZejd0c3BLSnpKSmk2MFRCT25zM0k1eV9VdWhYdHZuZHVsczF4UTdzWHFfY0ctSFRxSERTbE9TR05nQ0U5RmNuamFVRG15",
   "gas:CBMitwFBVV95cUxNQmY3NzBLRS1zSjlYX25DVzRNZ3lkU2FNcF9QeVJ0blEtSnBkNlNWZWdhcmVDeVhmOEhKUF9nM3llUkNXNmZPbFkzU1NKU21oaFhZOGllVWdsLTJZUDY2U284RWloTi1CWi1zRkJZSjROdlAxN20zR2hmUUdLYVZxZFhhQVpoaklTVzQ2VnJNaU8yRlAycUxEbWtfd2VHNEp6cUZfdWxnejJaQW9wSm5DWXYxOS05Zzg",
   "gas:CBMiuAFBVV95cUxNUVJvQjQ5bmE4VVFVYmE3Mk85Yzl6bW5VTV9RLXZWemljN254YzlWeUV4TVE0ekZKZC1pT2R0UV9PTkxQSk9EcVgxRkxxVTFnTEkzNWFFeHhkOU1vV3YxdC1zNkhNSlBrUUZXbzRaZzBkRzRIRGduXy1JeFBwT3BNRnJSOWZtVlBlQzkxQVRyT3lPdExwOWVmZjVJenhZNWJmY2FwYndfYVNhUjlNRUh6T3dKd1lZalAx",
@@ -4659,7 +4660,9 @@
   "gas:CBMipgJBVV95cUxQbXUwbGttOWplWkhOYVZQVWMtZ1hKM1Q1cXIyazF0Ukk4SnJtTjNqOURNaGNlcjNtWG0yMk9RM050dUpQZWExeGtPZFJJek40aHozcG1pSzBsOHlNcE5FLUZWZnZkTWRtLWVqWi1DdFE3MWlwYV9NWlVYREVTT25RNGZtdU1FRkktTmsxbmUxOFNaZkVCZzgyTXlLc050amc3V1ZFTUQ4OTBsWkJ4Vk5JRU5lQ2p6M1k2aVdaM09tM1AzR2pMWkJHMmpKUmJONlRaWEI1aEdQcExaNjlnRmQ5d2RidHl1a3VCS0Z5a29IRy1udFA0V0dBVWhrLUppUE8yWm0waElKRzU5WTVOajBTN05ZLWkxYXRMM1c5OGdpVFVVbHVHbGc",
   "gas:CBMitAFBVV95cUxPNDZIOXFxM2w5RGNTNHlHRWcyYlJtUjJ5STZvZThmS3ZxaGh3ajJHcnN6bUZzTzFGT3FPbzZycDBVUXZ6MG5Fbmlxa1ZlclZONUNfbWF1SVVNVWhBaWR0cXZoWmtFMThDdlNGbDVpSWJSRXFPZzVRdzVYLVJrV3RnbThidl9lTTJlMjlJQTVPQktabF9sM0RZNWtPbS1yNGJ5NEZmUUo0OFc2VWpxUjNLbHlWdHk",
   "gas:CBMicEFVX3lxTE9hMWw3TUViNTI1RExqN0VENmF5bGY4ZEwtcnlTX0x6UlY0dmlfRDc0NHMzeUVfTGd2RmItS3QwTWhUYnVzb3VERU9ETFhnN1dTZDZrUmQ0Y1REdUNoalA0amhPY29PN1hVRWd1WTVZNXQ",
-  "gas:CBMiUkFVX3lxTE8yMnp4VzR1UU8yWUhHdDJoQzhYV2FhUFlxTVVjd0JEdzl5cnp6MGV5Nkl5X2lPVGIyZ0prV2FhVlVxdHQ3dkRjSEJHSE5jaG92VkE"
+  "gas:CBMiUkFVX3lxTE8yMnp4VzR1UU8yWUhHdDJoQzhYV2FhUFlxTVVjd0JEdzl5cnp6MGV5Nkl5X2lPVGIyZ0prV2FhVlVxdHQ3dkRjSEJHSE5jaG92VkE",
+  "gas:CBMiigFBVV95cUxNdUY0aWdRNWtJQ1RPZmNiZU82OGdUbmw4NlNwMUgyQWRGVFNVUjhmS0Z0emFMYVFwdGgwMEhpVDNSYVVrRS1jdml1c0lleU5NejlzcXJwVlR5dUEyUlVmOE5jb0poZ0dwaVhDRnBsOWE3S1Z4U2hSazNYUjFyMGJzMldhei1aTXhkVHc",
+  "gas:CBMiY0FVX3lxTE9qbmJucDJpYlZ3T05BNjJCenYxMnVEVzlmUEhtQ2ZuQ2k0OWNSbG9ra3E2eXZqblBnMEp3Ul9fSU1rc29reTRNQ2ppYUVhbkN4cjdMU05EeWQ4akdBOG9WT0Nkcw"
  ],
  "shows_last_day": "2026-12-02",
  "shows_init": "2026-10-22",
@@ -6836,10 +6839,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149640",
-  "tg:FinancialJuice/149639",
-  "tg:FinancialJuice/149638",
-  "tg:FinancialJuice/149637",
   "tg:FinancialJuice/149636",
   "tg:FinancialJuice/149635",
   "tg:FinancialJuice/149634",
@@ -7635,18 +7634,14 @@
   "tg:FinancialJuice/150900",
   "tg:FinancialJuice/150899",
   "tg:FinancialJuice/150898",
-  "tg:FinancialJuice/150902"
+  "tg:FinancialJuice/150902",
+  "tg:FinancialJuice/150906",
+  "tg:FinancialJuice/150905",
+  "tg:FinancialJuice/150904",
+  "tg:FinancialJuice/150903"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796063388.1852436,
-   "0日|11|19|1月|24|2亿|30|35|42|5亿|9家|P使|RP|RR|一1|上个|个交|为2|交易|亿美|使用|储隔|元交|协议|周一|回购|夜逆|家上|对手|手1|报3|日报|日美|易对|易日|月3|模为|用规|美元|美联|联储|规模|议R|购协|逆回|隔夜"
-  ],
-  [
-   1796063389.6460063,
-   "05|0日|0欧|10|11|12|13|18|1月|21|24|25|27|29|2报|30|32|34|35|36|3日|3欧|41|42|44|47|4报|4欧|4随|50|53|5周|5报|5日|5欧|5美|62|67|6日|72|73|75|7玉|85|97|9报|Eu|Ne|V形|ex|oN|ro|t制|ur|xt|一1|上扬|下跌|交易|以来|份法|份涨|伦敦|低跌|体呈|元以|元吨|元罗|出V|分失|制粉|势1|升油|可可|可期|后收|吨1|吨伦|吨整|呈现|周一|咖啡|啡期|回升|国小|国巴|在1|地持|塔咖|复部|大致|失地|小麦|尾盘|巴黎|市尾|布斯|平1|平缓|形走|所E|扬巴|报2|报4|报5|持平|持续|收复|敦可|整体|斯塔|日大|日平|日曾|日欧|日跌|易所|曾跌|最低|月1|月2|月3|月6|月份|期货|来平|来持|欧交|欧元|欧市|油菜|法国|泛欧|涨7|涨超|玉米|现出|盘报|米期|米跌|籽期|粉小|累涨|累跌|续上|续下|续回|缓地|罗布|美元|至2|至3|致持|菜籽|货在|货累|走势|超1|超7|跌1|跌3|跌7|跌最|跌至|跌超|部分|随后|麦期|黎泛|黎玉"
-  ],
   [
    1796063391.0866804,
    "0日|11|1月|30|不清|也传|了爆|事发|些声|伊朗|传出|克市|克据|兹甘|出爆|出的|击目|到了|前伊|前尚|及性|发出|发表|只发|可能|听到|告性|和贾|哈尔|地居|声1|声伊|声霍|声音|央视|官方|对此|对违|射击|尔和|尔市|尔木|尚不|尚未|居民|巴哈|市也|市当|当地|性射|性质|息称|恰巴|悉稍|据推|据称|推测|斯克|方尚|方面|日晚|早前|是针|晚获|月3|有消|朗官|朗恰|朗方|木兹|未对|来源|楚这|此事|民听|测这|消息|清楚|源及|炸声|爆炸|甘省|的来|的警|的贾|目前|省的|称传|称据|稍早|能是|船只|获悉|表评|规船|警告|论央|评论|质伊|贾斯|这些|这可|违规|针对|霍尔|面有|音的"
@@ -10838,12 +10833,17 @@
   [
    1796247594.3626184,
    "00|01|02|06|07|0E|0年|0指|10|11|12|14|19|1欧|1道|20|26|2日|2月|45|4与|50|5美|65|68|6恐|6新|6日|6纳|76|8大|9农|ET|F做|F周|F收|F罗|F美|F至|F跌|TF|三1|与布|产E|产品|产类|价基|伦特|债2|债E|做多|元做|元指|克1|克莱|兴市|农产|可转|周三|品基|国债|国可|国国|国布|国房|地产|场E|基金|多收|多涨|多美|多跌|大类|大豆|巴克|市场|布伦|布油|平标|年E|恐慌|慌指|房地|指E|指数|收平|收涨|数E|数做|数至|斯达|新兴|日元|日黄|普5|月2|标普|欧元|油价|油基|涨0|涨1|涨超|特油|类E|类资|素2|纳斯|罗素|美元|美国|美股|股大|至多|莱美|豆基|资产|超1|跌0|跌2|跑美|转债|达克|道指|金E|金巴|金涨|金跌|金领|领跑|黄金"
+  ],
+  [
+   1796247920.741065,
+   "67|7亿|事能|事装|于今|交德|亿欧|今年|元加|元研|关采|军事|军在|划于|划斥|前提|力德|力方|加强|发和|和采|国拟|国政|国联|国防|在太|填补|备填|太空|央视|审批|年年|年底|底前|府计|强太|德国|批央|拟斥|提交|攻能|政府|斥资|方案|方面|案计|欧元|白相|的空|相关|研发|空军|空白|空进|联邦|能力|补德|装备|计划|议院|购太|购方|资6|进攻|邦国|邦议|采购|防军|院审|面的"
+  ],
+  [
+   1796247980.6701114,
+   "Ex|Wa|am|as|er|gt|hi|in|mi|nE|ne|ng|on|sh|to|xa|利得|围绕|国白|多选|宫正|得的|总统|想法|按通|整资|普按|朗普|本利|正围|法研|特朗|白宫|的想|研究|究诸|绕总|统特|美国|胀调|诸多|调整|资本|选项|通胀|项W"
   ]
  ],
  "futu": [
-  "futu:1006164503",
-  "futu:1006164444",
-  "futu:1006164353",
   "futu:1006166267",
   "futu:1006166237",
   "futu:1006165496",
@@ -11640,17 +11640,12 @@
   "futu:1006295233",
   "futu:1006294862",
   "futu:1006294503",
-  "futu:1006294496"
+  "futu:1006294496",
+  "futu:1006294178",
+  "futu:1006295726",
+  "futu:1006295687"
  ],
  "news_recent": [
-  [
-   1794863834.9728537,
-   "$10 $51 $nvda 2016 according accumulated allow approximately attorneys barron before billion ceo downfall estate family federal filings followed former funded gains heirs his huang initially irrevocable jensen march million nearly nvidia pass planning preceded recent resignation reviewed say sec selloff shares stock strategy structure tax transfer transferred trust trusts using wife without worth year"
-  ],
-  [
-   1794863836.9635787,
-   "chase complete due issue jpmorgan longer some spokesperson taking technical transactions usual"
-  ],
   [
    1794863839.683894,
    "$msft affecting approximately began begin behind broader bug cascading caused cloud concerns copilot dependence deploying disruption enterprise failure failures fix fresh global hours identify incident infrastructure july last microsoft months november old other outage outlook overloaded peak problem raises rerouting resilience reveals routine servers services since software system teams took traffic triggered undetected unresponsive week when worldwide"
@@ -14842,6 +14837,14 @@
   [
    1796247655.9833558,
    "adviser discuss examiner friday hassett hold inflation meeting"
+  ],
+  [
+   1796247685.3303568,
+   "capital examiner eyes gains indexing inflation trump"
+  ],
+  [
+   1796248462.38706,
+   "back ban jefferies lawmakers own permitting stock won"
   ]
  ],
  "opt_daily_embed": {
