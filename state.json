@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3203586",
-  "wscn:3203585",
   "wscn:3203638",
   "wscn:3203635",
   "wscn:3203623",
@@ -1709,7 +1707,9 @@
   "wscn:3208997",
   "wscn:3209001",
   "wscn:3209000",
-  "wscn:3209005"
+  "wscn:3209005",
+  "wscn:3209017",
+  "wscn:3209016"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3121,7 +3121,8 @@
   "tg:WatcherGuru/16449",
   "tg:WatcherGuru/16451",
   "tg:WatcherGuru/16452",
-  "tg:WatcherGuru/16454"
+  "tg:WatcherGuru/16454",
+  "tg:WatcherGuru/16455"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3372,7 +3373,7 @@
   "market_close:2026-12-01",
   "movers_post:2026-12-01"
  ],
- "earnings_last_check": 1796172303.3845654,
+ "earnings_last_check": 1796173111.2404468,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6788,10 +6789,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/148878",
-  "tg:FinancialJuice/148877",
-  "tg:FinancialJuice/148876",
-  "tg:FinancialJuice/148875",
   "tg:FinancialJuice/148874",
   "tg:FinancialJuice/148941",
   "tg:FinancialJuice/148940",
@@ -7587,18 +7584,14 @@
   "tg:FinancialJuice/150644",
   "tg:FinancialJuice/150643",
   "tg:FinancialJuice/150642",
-  "tg:FinancialJuice/150641"
+  "tg:FinancialJuice/150641",
+  "tg:FinancialJuice/150648",
+  "tg:FinancialJuice/150647",
+  "tg:FinancialJuice/150646",
+  "tg:FinancialJuice/150645"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795642080.7561622,
-   "25|5日|一轮|上述|两次|为对|主导|也门|了两|了也|事行|二轮|于上|些时|以作|任何|体时|何针|作为|作出|候表|具体|军事|军空|军袭|出回|击也|击沙|击直|动了|动以|动均|动的|动针|即对|及行|发动|发表|台达|吉赞|吉达|和吉|回应|国联|地时|地点|均对|坏声|塞武|声明|多国|天早|央视|对于|对任|对吉|对沙|对目|对荷|导的|将立|应声|应央|应胡|当地|当天|成损|损坏|接作|提及|方面|无回|日晚|早些|时候|时间|明未|明称|明还|晚也|暂无|未提|标地|次军|次行|武装|沙特|法沙|港两|港发|港和|港对|港当|港的|港第|点造|特主|特吉|特方|的具|的回|的多|的袭|目标|直接|示沙|称第|称胡|称袭|称该|空袭|立即|第一|第二|组织|织对|联军|胡塞|荷台|行动|表声|表示|袭了|袭击|装发|装将|装当|装称|该组|说法|赞港|轮行|达港|还称|述说|造成|针对|门胡|门荷|间2|间声|面暂"
-  ],
-  [
-   1795642082.1872857,
-   "1股|A类|Sp|X将|ac|ce|eX|pa|下太|个特|予1|克旗|公S|向每|太空|将向|户授|授予|探索|斯克|旗下|普账|朗普|每个|特朗|空探|类股|索公|股A|账户|马斯"
-  ],
   [
    1795642083.5825095,
    "1受|AI|GL|IO|LP|NA|N的|N相|ON|P1|与司|与非|专论|业协|严重|丧失|之间|产企|企业|估其|但严|体激|余所|作更|关联|关警|其余|剂类|前正|前部|力丧|加拿|加非|动剂|动脉|协作|卫生|发现|发非|受体|变N|变风|可能|司美|告司|品专|品生|在关|在评|在非|增加|处方|大卫|大版|失风|存在|常罕|引发|性前|性视|所有|拿大|新加|方类|更新|有G|格鲁|正与|正在|激动|炎性|版药|物与|物存|物引|现处|生产|生部|病变|的视|的风|目前|相关|示发|神经|类司|类药|经病|缺血|罕见|美格|联目|肽类|肽药|能存|脉炎|药品|药物|血性|见但|视力|视神|警告|警示|论增|评估|部缺|部警|重的|间可|险之|险正|非动|非常|风险|鲁肽"
@@ -10790,13 +10783,17 @@
   [
    1796172419.3367572,
    "11|12|19|1月|2日|3点|9点|Ch|ET|El|F挂|IX|Mc|TF|VI|X进|ar|cE|eM|go|ha|ie|ig|li|ll|ot|rl|tt|t表|一步|一轮|上方|上涨|下跌|与股|中走|临近|为年|乐观|买入|产策|人工|从避|他们|以来|们相|低收|信市|做准|入与|入美|全面|准备|出来|券跨|前的|历史|史新|同时|回暖|国股|在从|在大|在正|场近|基本|大量|完成|将逐|局部|工智|已经|市同|市场|师C|平投|年底|底临|底前|底投|态中|恐慌|情做|情绪|慌指|成现|抄底|投资|押注|持续|挂钩|指数|收盘|数V|数自|整已|新高|方这|日以|时人|是该|智能|暖恐|最低|月1|期权|期的|本完|权押|村证|来他|来的|正为|正在|步下|步逼|水平|注随|涌入|涨期|涨行|点上|点降|状态|现在|略师|的一|的局|的最|的看|盘水|相信|看涨|着年|着抄|示投|票E|策略|经基|绪全|续涌|美国|美股|者持|者正|股将|股市|股票|能投|自1|至1|行情|表示|观情|证券|该指|调整|资乐|资产|资者|走出|跌近|跨资|轮上|近3|近历|近期|近美|这是|进一|逐步|逼近|避险|部调|野村|量买|钩的|降至|险状|随着|面回|高野"
+  ],
+  [
+   1796172562.6266665,
+   "AO|DA|NV|O事|VD|主席|事件|件作|会主|伟达|作证|克就|准备|制美|务部|卢特|参议|员会|商务|国参|国商|备强|委员|就英|尼克|席准|强制|特尼|美国|英伟|行委|议院|达N|部长|银行|长卢|院银"
+  ],
+  [
+   1796172986.0134661,
+   "00|0兆|30|AI|BE|En|In|I正|Ja|Op|SB|Th|al|ap|at|eI|en|eo|er|fo|gy|he|io|la|ma|nA|ne|nf|on|or|o人|pe|rg|rm|ti|y运|中心|人工|兆瓦|制款|在S|定制|工智|心部|据中|数据|智能|款J|正洽|洽谈|片T|瓦的|的定|的数|署3|能芯|芯片|营的|谈在|运营|部署"
   ]
  ],
  "futu": [
-  "futu:1006063059",
-  "futu:1006063048",
-  "futu:1006063043",
-  "futu:1006062514",
   "futu:1006062443",
   "futu:1006064438",
   "futu:1006064295",
@@ -11592,21 +11589,13 @@
   "futu:1006168493",
   "futu:1006168126",
   "futu:1006168080",
-  "futu:1006168056"
+  "futu:1006168056",
+  "futu:1006170479",
+  "futu:1006170223",
+  "futu:1006169186",
+  "futu:1006169120"
  ],
  "news_recent": [
-  [
-   1794583702.0570364,
-   "$macro 100 160 500 dow imbalance mag mln moo nasdaq"
-  ],
-  [
-   1794583704.351449,
-   "bank comment conference dallas does economic fed funding logan monetary not outlook policy remarks"
-  ],
-  [
-   1794583706.3673208,
-   "2023 access banks contingent enhancing fed funding logan making operational pleased progress readiness see since their"
-  ],
   [
    1794583708.3565602,
    "discount extend fed holidays logan operations should weekends window"
@@ -14794,6 +14783,18 @@
   [
    1796172060.9940293,
    "bond issuance korea parliament reduces south treasury trillion won yonhap"
+  ],
+  [
+   1796172565.3859992,
+   "banking chair compel lutnick nvidia prepared senate testify"
+  ],
+  [
+   1796172921.8392372,
+   "300 center chips data deploying discusses energy information jalapeno openai"
+  ],
+  [
+   1796173162.6016047,
+   "$18 $brk 000 1965 600 age away berkshire buffett charity control donate fortune hathaway his increase later legend million now passed pledged rip today took trillion warren when worth years"
   ]
  ],
  "opt_daily_embed": {
