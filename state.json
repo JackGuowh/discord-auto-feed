@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3205131",
-  "wscn:3205177",
   "wscn:3205175",
   "wscn:3205172",
   "wscn:3205169",
@@ -1709,7 +1707,9 @@
   "wscn:3209574",
   "wscn:3209573",
   "wscn:3209579",
-  "wscn:3209578"
+  "wscn:3209578",
+  "wscn:3209582",
+  "wscn:3209581"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3129,7 +3129,8 @@
   "tg:WatcherGuru/16460",
   "tg:WatcherGuru/16462",
   "tg:WatcherGuru/16465",
-  "tg:WatcherGuru/16463"
+  "tg:WatcherGuru/16463",
+  "tg:WatcherGuru/16466"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3382,7 +3383,7 @@
   "market_fg:2026-12-02",
   "movers_pre:2026-12-02"
  ],
- "earnings_last_check": 1796236291.6559558,
+ "earnings_last_check": 1796236928.6584563,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5852,7 +5853,9 @@
   "tg:disclosetv/22298",
   "tg:disclosetv/22300",
   "tg:disclosetv/22301",
-  "tg:disclosetv/22302"
+  "tg:disclosetv/22302",
+  "tg:disclosetv/22304",
+  "tg:disclosetv/22303"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45447",
@@ -6815,7 +6818,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149615",
   "tg:FinancialJuice/149614",
   "tg:FinancialJuice/149613",
   "tg:FinancialJuice/149612",
@@ -7614,14 +7616,11 @@
   "tg:FinancialJuice/150872",
   "tg:FinancialJuice/150871",
   "tg:FinancialJuice/150875",
-  "tg:FinancialJuice/150874"
+  "tg:FinancialJuice/150874",
+  "tg:FinancialJuice/150876"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796002339.7427442,
-   "11|1月|29|9日|Sp|X公|X发|X否|ac|ce|eX|pa|下卫|任何|伊朗|何证|使用|信系|全失|公司|其该|军发|军基|军队|击S|击当|利用|动袭|华盛|卫星|发动|发表|司S|司否|司旗|否认|回该|国太|地实|地时|基地|声明|太空|失实|完全|实施|实称|对美|并要|当地|打击|技术|报的|报道|据表|探索|撤回|施打|旗下|日美|时间|明伊|明称|星通|星链|曾使|曾利|月2|有任|朗使|朗军|术公|求撤|没有|用其|用星|用过|的这|盛顿|称华|称没|空探|篇报|系统|索技|统星|美军|美国|表声|表明|袭击|要求|认伊|证据|该公|该报|过星|这篇|通信|道完|邮报|链对|链并|间1|队曾|顿邮"
-  ],
   [
    1796002341.5306373,
    "02|20|26|6年|CE|C的|EO|GP|GT|O黄|PU|TC|U技|不会|举行|仁勋|会G|会出|伟达|公开|出席|动华|勋预|区举|华尔|华盛|即将|国华|在美|大会|将在|尔街|席即|年G|开活|技术|日报|术大|活动|特区|的公|的英|盛顿|美国|英伟|行的|街日|计不|达2|达C|顿特|预计|黄仁"
@@ -10817,11 +10816,13 @@
   [
    1796235514.237055,
    "17|6亿|76|7个|87|个对|中总|了1|亿美|作中|储在|利率|回购|固定|在固|定利|对手|总计|手方|接纳|操作|方的|率逆|的8|纳了|美元|美联|联储|计接|购操|逆回"
+  ],
+  [
+   1796237044.2730002,
+   "12|2频|一年|与正|且联|中再|中的|为内|为缺|主席|乏实|二与|亚胡|以色|任总|任执|任直|伊朗|会谈|会面|似提|但内|但遭|先留|党主|党埃|入现|内塔|内容|再次|出组|击伊|列时|列看|利用|利益|到拒|前已|势缓|势谋|即打|双方|取政|右翼|各执|合政|向埃|周二|和且|和极|图利|在会|埃森|塔尼|守政|实质|容报|将纳|将首|尼亚|局势|已拒|席埃|年但|府将|府总|府的|府轮|建联|建议|引第|总理|打击|执政|报援|报道|担任|拒绝|持立|据以|提出|提议|援引|支持|政一|政党|政府|政治|政联|方案|方轮|时再|时报|朗但|朗局|极右|极端|案建|森科|次向|次提|次游|正直|正统|此前|治利|派和|流担|游说|特会|特提|特支|特此|特认|现任|理内|理各|理据|用伊|留任|的方|的极|盟中|直党|直至|看守|科特|称内|立即|端正|第1|类似|纳入|组建|绝埃|绝类|统派|缓和|缺乏|翼政|联合|联盟|胡再|胡周|胡在|胡将|胡试|至伊|色列|认为|议双|议组|议认|试图|说埃|谈中|谋取|质内|轮流|还称|道以|道内|道报|道还|遭到|面时|频道|首先"
   ]
  ],
  "futu": [
-  "futu:1006155230",
-  "futu:1006155187",
   "futu:1006155151",
   "futu:1006154748",
   "futu:1006154661",
@@ -11619,13 +11620,11 @@
   "futu:1006284404",
   "futu:1006284349",
   "futu:1006284267",
-  "futu:1006283850"
+  "futu:1006283850",
+  "futu:1006285242",
+  "futu:1006284822"
  ],
  "news_recent": [
-  [
-   1794785599.7172916,
-   "amazon balance creation decries destruction exploitation leo peru pope rainforest threatens"
-  ],
   [
    1794785601.6075416,
    "amazon condemns conflicts indigenous killings land leaders meeting peoples pope tribal"
@@ -14821,6 +14820,10 @@
   [
    1796232207.8340106,
    "becoming buffett casino final his interviews market stock warned warren"
+  ],
+  [
+   1796236925.5314867,
+   "$nvda accountability china chips nbc nvidia received rubio secretary state vows"
   ]
  ],
  "opt_daily_embed": {
