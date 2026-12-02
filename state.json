@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3203638",
   "wscn:3203635",
   "wscn:3203623",
   "wscn:3203622",
@@ -1709,7 +1708,8 @@
   "wscn:3209000",
   "wscn:3209005",
   "wscn:3209017",
-  "wscn:3209016"
+  "wscn:3209016",
+  "wscn:3209021"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3298,7 +3298,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796172003.440732,
+ "congress_last_check": 1796173845.4877844,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3373,7 +3373,7 @@
   "market_close:2026-12-01",
   "movers_post:2026-12-01"
  ],
- "earnings_last_check": 1796173111.2404468,
+ "earnings_last_check": 1796173964.3598158,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3745,7 +3745,7 @@
   "er:2026-12-01:GTLB",
   "er:2026-12-01:TCOM"
  ],
- "gas_last_check": 1796172241.023008,
+ "gas_last_check": 1796173482.7562191,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3830,8 +3830,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi9AFBVV95cUxNeFZPcHBtZFBJbVpCblpUUFNPX3ZDeWt6T2NOc3JxeTBpUXQzNlpna3JFcFZiUzhTMFNmcHdzRHAzT05TLXg5R2RLaVoyaUc3QUcwZUNISlliTFBxTTJRSHlJSmczRFIxX3c5TkNMeE1NQ243RFdvazdEZHlBU2NDYWFGV2szNGtQZzlpQjNtRVpBaDRUWmFVMldJeU1lWEg3QlU3ZlB1WXFhaExZNFhLdmpqZUphYXNrQkRNLUZVQjNGTnYyUFZzWTV6YzBJcDd0Y251M2VsaTRLdHJYWmRrTm0xQmlRZ2p0WnR4bUs2eHFQaTkw0gH0AUFVX3lxTE14Vk9wcG1kUEltWkJuWlRQU09fdkN5a3pPY05zcnF5MGlRdDM2WmdrckVwVmJTOFMwU2Zwd3NEcDNPTlMteDlHZEtpWjJpRzdBRzBlQ0hKWWJMUHFNMlFIeUlKZzNEUjFfdzlOQ0x4TU1DbjdEV29rN0RkeUFTY0NhYUZXazM0a1BnOWlCM21FWkFoNFRaYVUyV0l5TWVYSDdCVTdmUHVZcWFoTFk0WEt2amplSmFhc2tCRE0tRlVCM0ZOdjJQVnNZNXpjMElwN3RjbnUzZWxpNEt0clhaZGtObTFCaVFnanRadHhtSzZ4cVBpOTA",
-  "gas:CBMivgFBVV95cUxQZDFRd2VhRE15ekVleWkzMko1b3J1M1h4MkNCbUE1S09NYkZEUjZhTWVBT0R3NzMzQTd1ckExTlBvTjZVWHpCbDNvcTRGTklteUNBSlVyWDlvMFoxTDVvVVd4dWNXQWQyVGhSc1lrZGVQUi13UUpRdmVNZHVKLTJwVU1OM19fMW80Nl94VHJaWFQta29xRk1jcWgtTVFtM1FiUUJYTVFuakl1Qlp2Ty15REt3TWdieXQ4NmdEVXdR",
   "gas:CBMiVkFVX3lxTE9iVkRqX2NucVRfTE12U1lKSkF6d0E4OHZ0dmVGZjhXdm9raW92QUpwaU1PVWxSQWQyVXdTUjBoQ19fYzJBSDZhdU0waGV1MFZJQThSQWRn",
   "gas:CBMi7wFBVV95cUxNTENfUXpUR2FxUXJnWnBleVo3ZWY2MjIwNWl5ZjFDdUdRai1YSGJhbVU3ZjlqZjlld2dtR3Y3ZGZXWFh0cHkzX3FiLXhxLWlMa3R0SVdSZ1VObnh5cDdONWs5b1FLaWo1Wm9WVndySGtiSWlvNHF6Yk1lOTU0ODYyaUhyT2RwUVVGeG96TXY4WnNsSVlCX2ZCb0d5eVFpRU16YmdWV19HcDQzTVB6MHZpYkJ0c1NKNFI3U2VJaGN0U0JfM0ZIWWxZUDFnblZtX1NocTZlUGVIOTJhMktyZXFCVHVacFFjaWQxWkFMekh2WdIB9AFBVV95cUxNeFZPcHBtZFBJbVpCblpUUFNPX3ZDeWt6T2NOc3JxeTBpUXQzNlpna3JFcFZiUzhTMFNmcHdzRHAzT05TLXg5R2RLaVoyaUc3QUcwZUNISlliTFBxTTJRSHlJSmczRFIxX3c5TkNMeE1NQ243RFdvazdEZHlBU2NDYWFGV2szNGtQZzlpQjNtRVpBaDRUWmFVMldJeU1lWEg3QlU3ZlB1WXFhaExZNFhLdmpqZUphYXNrQkRNLUZVQjNGTnYyUFZzWTV6YzBJcDd0Y251M2VsaTRLdHJYWmRrTm0xQmlRZ2p0WnR4bUs2eHFQaTkw",
   "gas:CBMirgFBVV95cUxOcFVlYnZHT2VKTEFCVkYzb2J3YnRDMklEQ1FMVGM2YzFXbnFOa1NQNy1BVnRubTFZc2t6WVdJdDZRWEtNQnpHNHhJRmRRODNNVWFTNkdNaldnS0p6RnBrcy1kVW1PUklWczFYblBaSjlCR2xfRGlHM0VjTjMxQi0tV0RvV1g2WDF4WG5BNEhGV3lWN0pkemZxUDZ6WHBoZGY0NEg2S0hRbHpPRjZGcWc",
@@ -4629,7 +4627,9 @@
   "gas:CBMif0FVX3lxTE8zZDN6SWRkWUlMSENTWF9QVDY4RUZIWFRiYVlVemdYMzVaRG1XUGttNlBodWp5QVRPYUJHc2JERGVXWmNlSHJPRDUtaDJlbGRvbXprcXVTTGRyY3pTZmNVYjE2dnlmOWo4UG45bFZ6ZXBXd1VCdWZwVXprd01SLW8",
   "gas:CBMihAJBVV95cUxPZ2l4OXQ2VGUwQWI3dEJzaE45R1dCVVhTZGMyZDlKRHltWFZpVFNXR2tvc3BfQ21NZ0UzeHVqV2kwdWZQaWlGVC13d0lNTWkyNUE1bTRMaUxzem11ckMwLUp6a0xEaHk1eTFQRHNOVlBzSXZ2bThUcHZuTzNwQ3dKMFl6QnJfdFhVd0Q3QjlIbzk1RDFCY2RKclRkdmZrdkNibE81Tm5lZVFiaWtOZXYzR1hCWDh5cE1DalZlVF8zZHRkRllWTl9RZUs0NTVnaXNpbGNDbWVILWhhckUxMjN0VTlhcDVzV2ljNGxkUHlWQzh5S0NhSnBabTMwYTdfWmFyd3I1Rg",
   "gas:CBMi2wFBVV95cUxNLURaMDM4TlhSenBzbkV3Mm9hVWVLVWwxRU45T2RkVUdkZGtYLU9ycjN2bzNqZHo5MjhoZHNmVllRMUZtYlBwRk5GeE9iOTVZLVlRcVU2bmYxWEQzVUoxcTVtZ1g5endoaHluaVc5d1ZkLTNrNFFfQ1FQNTBJYjVjby04c2lGV05pMkFiY1Y2Y0thYnFUOEpYVUlONU1Fc1FNOGhqTnFOVlpqZ3htcjVkZTNRb1MwellvRE1FOWNIQnNfU3FsYTRnRkl6NV9JWWZudV9faGVPOWo5RTQ",
-  "gas:CBMi5wFBVV95cUxPV3lFQVJmOGdfcjBWQkhrNUxOeW5fS1lldDhQdmdjRGJVU1FNQVVXcnc2VnZsMkwwSDZyeGRvZnpLRm5TSFFHTHV4UlJWZmtHcHg3eE1FeU5XQzhYYUctQjFWU3o3Rm5LaGNxaVRKQldZRVFCTk1yZ0hIemFJVFc4eFVBSTFNel9xdHhvMkNadVBkWEJBVjZOaUVuampWanZyMFZjb1hwWHJmMTUzQ2ptRWRLc3l1RF9qeVlXMWRKM3BzNGRTaDFYb2JsVWUwSFNQX004RWlsQm5RUFpRck45U1dRdDcxY2M"
+  "gas:CBMi5wFBVV95cUxPV3lFQVJmOGdfcjBWQkhrNUxOeW5fS1lldDhQdmdjRGJVU1FNQVVXcnc2VnZsMkwwSDZyeGRvZnpLRm5TSFFHTHV4UlJWZmtHcHg3eE1FeU5XQzhYYUctQjFWU3o3Rm5LaGNxaVRKQldZRVFCTk1yZ0hIemFJVFc4eFVBSTFNel9xdHhvMkNadVBkWEJBVjZOaUVuampWanZyMFZjb1hwWHJmMTUzQ2ptRWRLc3l1RF9qeVlXMWRKM3BzNGRTaDFYb2JsVWUwSFNQX004RWlsQm5RUFpRck45U1dRdDcxY2M",
+  "gas:CBMijgFBVV95cUxPSVhNdXZ5a3pYVDVBSmNscjFQOGYxOWJEQWxEMjYyaFBLU01KWGtlQUl5RlJicmRWYlZuM3ZDMVNXaTNHeWl2WnJ6el90aGVHNXVwRmRGRVpCWFlNSlQtMkZTWFRZcno4SkNrcGxneGdmX25YY1pDbHBScDd0QjBRaVJiOVlMcHhZSzFZWDR3",
+  "gas:CBMi2gFBVV95cUxPc282QmVGOFFCdzJHZ21xTzV2b003aTVocjlYeFY0ZHdyTkNqUVl1dG14VlVtUFNUVG9KNy1xaU56Y1lEendwSEtZZE5CZW9qQVhMTDQ5aHJvX0JmWjMtU3RlSW9lRjJ6MVJFVGxfQmtrYk0zTGs5TThPWnM5SGxHMnlDWC15VlNnUlg2U2xFT3VEdkpuakNtdDRDWVJ6RG5GTUxnRFltZ1Mtek53ZzNTbXluMVFnWWhwMG44a1ZKemktRU1YRDFEOGExVlRteXZ2U2ZPREdYdEJHQQ"
  ],
  "shows_last_day": "2026-12-01",
  "shows_init": "2026-10-22",
@@ -6789,7 +6789,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/148874",
   "tg:FinancialJuice/148941",
   "tg:FinancialJuice/148940",
   "tg:FinancialJuice/148939",
@@ -7588,14 +7587,11 @@
   "tg:FinancialJuice/150648",
   "tg:FinancialJuice/150647",
   "tg:FinancialJuice/150646",
-  "tg:FinancialJuice/150645"
+  "tg:FinancialJuice/150645",
+  "tg:FinancialJuice/150649"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795642083.5825095,
-   "1受|AI|GL|IO|LP|NA|N的|N相|ON|P1|与司|与非|专论|业协|严重|丧失|之间|产企|企业|估其|但严|体激|余所|作更|关联|关警|其余|剂类|前正|前部|力丧|加拿|加非|动剂|动脉|协作|卫生|发现|发非|受体|变N|变风|可能|司美|告司|品专|品生|在关|在评|在非|增加|处方|大卫|大版|失风|存在|常罕|引发|性前|性视|所有|拿大|新加|方类|更新|有G|格鲁|正与|正在|激动|炎性|版药|物与|物存|物引|现处|生产|生部|病变|的视|的风|目前|相关|示发|神经|类司|类药|经病|缺血|罕见|美格|联目|肽类|肽药|能存|脉炎|药品|药物|血性|见但|视力|视神|警告|警示|论增|评估|部缺|部警|重的|间可|险之|险正|非动|非常|风险|鲁肽"
-  ],
   [
    1795642085.0106163,
    "05|0报|20|58|8美|90|伦特|元桶|内涨|原油|布伦|幅达|报9|日内|油日|涨幅|特原|美元|达2"
@@ -10791,15 +10787,13 @@
   [
    1796172986.0134661,
    "00|0兆|30|AI|BE|En|In|I正|Ja|Op|SB|Th|al|ap|at|eI|en|eo|er|fo|gy|he|io|la|ma|nA|ne|nf|on|or|o人|pe|rg|rm|ti|y运|中心|人工|兆瓦|制款|在S|定制|工智|心部|据中|数据|智能|款J|正洽|洽谈|片T|瓦的|的定|的数|署3|能芯|芯片|营的|谈在|运营|部署"
+  ],
+  [
+   1796173601.498809,
+   "0第|10|3财|4C|4指|5Q|Cr|Lu|Q3|Q4|do|ed|en|me|m跟|nt|o跌|re|tu|um|上调|二财|于分|但毛|低于|分析|创历|利率|历史|史新|夜盘|威尔|季营|季财|尔科|师最|并上|引但|引低|技夜|报超|指引|收创|新高|最高|期L|期并|期逊|析师|毛利|率预|盘跌|科技|第二|营收|调指|财季|财报|超预|跌5|跌近|跌逾|跟跌|迈威|近1|逊色|逾4|预期|高Q|高预"
   ]
  ],
  "futu": [
-  "futu:1006062443",
-  "futu:1006064438",
-  "futu:1006064295",
-  "futu:1006064012",
-  "futu:1006063405",
-  "futu:1006063382",
   "futu:1006063137",
   "futu:1006063129",
   "futu:1006065500",
@@ -11593,7 +11587,13 @@
   "futu:1006170479",
   "futu:1006170223",
   "futu:1006169186",
-  "futu:1006169120"
+  "futu:1006169120",
+  "futu:1006172993",
+  "futu:1006172314",
+  "futu:1006172263",
+  "futu:1006172057",
+  "futu:1006171848",
+  "futu:1006171824"
  ],
  "news_recent": [
   [
