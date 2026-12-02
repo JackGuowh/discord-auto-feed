@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3203635",
-  "wscn:3203623",
   "wscn:3203622",
   "wscn:3203693",
   "wscn:3203692",
@@ -1709,7 +1707,9 @@
   "wscn:3209005",
   "wscn:3209017",
   "wscn:3209016",
-  "wscn:3209021"
+  "wscn:3209021",
+  "wscn:3209031",
+  "wscn:3209024"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3122,7 +3122,8 @@
   "tg:WatcherGuru/16451",
   "tg:WatcherGuru/16452",
   "tg:WatcherGuru/16454",
-  "tg:WatcherGuru/16455"
+  "tg:WatcherGuru/16455",
+  "tg:WatcherGuru/16456"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3373,7 +3374,7 @@
   "market_close:2026-12-01",
   "movers_post:2026-12-01"
  ],
- "earnings_last_check": 1796173964.3598158,
+ "earnings_last_check": 1796174833.8124409,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3745,7 +3746,7 @@
   "er:2026-12-01:GTLB",
   "er:2026-12-01:TCOM"
  ],
- "gas_last_check": 1796173482.7562191,
+ "gas_last_check": 1796174717.1942005,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3830,7 +3831,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiVkFVX3lxTE9iVkRqX2NucVRfTE12U1lKSkF6d0E4OHZ0dmVGZjhXdm9raW92QUpwaU1PVWxSQWQyVXdTUjBoQ19fYzJBSDZhdU0waGV1MFZJQThSQWRn",
   "gas:CBMi7wFBVV95cUxNTENfUXpUR2FxUXJnWnBleVo3ZWY2MjIwNWl5ZjFDdUdRai1YSGJhbVU3ZjlqZjlld2dtR3Y3ZGZXWFh0cHkzX3FiLXhxLWlMa3R0SVdSZ1VObnh5cDdONWs5b1FLaWo1Wm9WVndySGtiSWlvNHF6Yk1lOTU0ODYyaUhyT2RwUVVGeG96TXY4WnNsSVlCX2ZCb0d5eVFpRU16YmdWV19HcDQzTVB6MHZpYkJ0c1NKNFI3U2VJaGN0U0JfM0ZIWWxZUDFnblZtX1NocTZlUGVIOTJhMktyZXFCVHVacFFjaWQxWkFMekh2WdIB9AFBVV95cUxNeFZPcHBtZFBJbVpCblpUUFNPX3ZDeWt6T2NOc3JxeTBpUXQzNlpna3JFcFZiUzhTMFNmcHdzRHAzT05TLXg5R2RLaVoyaUc3QUcwZUNISlliTFBxTTJRSHlJSmczRFIxX3c5TkNMeE1NQ243RFdvazdEZHlBU2NDYWFGV2szNGtQZzlpQjNtRVpBaDRUWmFVMldJeU1lWEg3QlU3ZlB1WXFhaExZNFhLdmpqZUphYXNrQkRNLUZVQjNGTnYyUFZzWTV6YzBJcDd0Y251M2VsaTRLdHJYWmRrTm0xQmlRZ2p0WnR4bUs2eHFQaTkw",
   "gas:CBMirgFBVV95cUxOcFVlYnZHT2VKTEFCVkYzb2J3YnRDMklEQ1FMVGM2YzFXbnFOa1NQNy1BVnRubTFZc2t6WVdJdDZRWEtNQnpHNHhJRmRRODNNVWFTNkdNaldnS0p6RnBrcy1kVW1PUklWczFYblBaSjlCR2xfRGlHM0VjTjMxQi0tV0RvV1g2WDF4WG5BNEhGV3lWN0pkemZxUDZ6WHBoZGY0NEg2S0hRbHpPRjZGcWc",
   "gas:CBMiqwFBVV95cUxPZGpLMTRKV1kzRlZ1QUZsSldTS1JTRm1QN1dqNHg2QjZlSHFKXzJlNUhObVJJSTQxczdvWGNscVpfZ1VlVVBZQktBb1RYNThSTF8zRjFQM2Q3ajE3MVh5Rmtjd3JySW5pTWRPdTl0bDM5R3FaMDR4WTlYWTJlOXI3RlFHMDUwb1F2NG1pWl9saldma1lvNWhzVS05NnlRLUdMN0ZJRGtHYWwwM0k",
@@ -4629,7 +4629,8 @@
   "gas:CBMi2wFBVV95cUxNLURaMDM4TlhSenBzbkV3Mm9hVWVLVWwxRU45T2RkVUdkZGtYLU9ycjN2bzNqZHo5MjhoZHNmVllRMUZtYlBwRk5GeE9iOTVZLVlRcVU2bmYxWEQzVUoxcTVtZ1g5endoaHluaVc5d1ZkLTNrNFFfQ1FQNTBJYjVjby04c2lGV05pMkFiY1Y2Y0thYnFUOEpYVUlONU1Fc1FNOGhqTnFOVlpqZ3htcjVkZTNRb1MwellvRE1FOWNIQnNfU3FsYTRnRkl6NV9JWWZudV9faGVPOWo5RTQ",
   "gas:CBMi5wFBVV95cUxPV3lFQVJmOGdfcjBWQkhrNUxOeW5fS1lldDhQdmdjRGJVU1FNQVVXcnc2VnZsMkwwSDZyeGRvZnpLRm5TSFFHTHV4UlJWZmtHcHg3eE1FeU5XQzhYYUctQjFWU3o3Rm5LaGNxaVRKQldZRVFCTk1yZ0hIemFJVFc4eFVBSTFNel9xdHhvMkNadVBkWEJBVjZOaUVuampWanZyMFZjb1hwWHJmMTUzQ2ptRWRLc3l1RF9qeVlXMWRKM3BzNGRTaDFYb2JsVWUwSFNQX004RWlsQm5RUFpRck45U1dRdDcxY2M",
   "gas:CBMijgFBVV95cUxPSVhNdXZ5a3pYVDVBSmNscjFQOGYxOWJEQWxEMjYyaFBLU01KWGtlQUl5RlJicmRWYlZuM3ZDMVNXaTNHeWl2WnJ6el90aGVHNXVwRmRGRVpCWFlNSlQtMkZTWFRZcno4SkNrcGxneGdmX25YY1pDbHBScDd0QjBRaVJiOVlMcHhZSzFZWDR3",
-  "gas:CBMi2gFBVV95cUxPc282QmVGOFFCdzJHZ21xTzV2b003aTVocjlYeFY0ZHdyTkNqUVl1dG14VlVtUFNUVG9KNy1xaU56Y1lEendwSEtZZE5CZW9qQVhMTDQ5aHJvX0JmWjMtU3RlSW9lRjJ6MVJFVGxfQmtrYk0zTGs5TThPWnM5SGxHMnlDWC15VlNnUlg2U2xFT3VEdkpuakNtdDRDWVJ6RG5GTUxnRFltZ1Mtek53ZzNTbXluMVFnWWhwMG44a1ZKemktRU1YRDFEOGExVlRteXZ2U2ZPREdYdEJHQQ"
+  "gas:CBMi2gFBVV95cUxPc282QmVGOFFCdzJHZ21xTzV2b003aTVocjlYeFY0ZHdyTkNqUVl1dG14VlVtUFNUVG9KNy1xaU56Y1lEendwSEtZZE5CZW9qQVhMTDQ5aHJvX0JmWjMtU3RlSW9lRjJ6MVJFVGxfQmtrYk0zTGs5TThPWnM5SGxHMnlDWC15VlNnUlg2U2xFT3VEdkpuakNtdDRDWVJ6RG5GTUxnRFltZ1Mtek53ZzNTbXluMVFnWWhwMG44a1ZKemktRU1YRDFEOGExVlRteXZ2U2ZPREdYdEJHQQ",
+  "gas:CBMipgFBVV95cUxNZ0VxS3p5OWhiQm1jNVgtMkNWSm85aEtGVERuUmhLaThSa29mTkRxQVBHSzA0UkEycU9XN0I1SlhKc3NiMXZzRnNhLXh5WVFhUTRvREZZVnVUV1JvbndORDdudmlBYkdDRWNTeER0TlJpZTJxYkdhQjNOMVNWWGd0ajZ4dTBUSTBFRnFVMmdneVAxbVB6Vkpwby1wbkdVZC0zM3U3djhn"
  ],
  "shows_last_day": "2026-12-01",
  "shows_init": "2026-10-22",
@@ -6789,8 +6790,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/148941",
-  "tg:FinancialJuice/148940",
   "tg:FinancialJuice/148939",
   "tg:FinancialJuice/148938",
   "tg:FinancialJuice/148937",
@@ -7588,18 +7587,12 @@
   "tg:FinancialJuice/150647",
   "tg:FinancialJuice/150646",
   "tg:FinancialJuice/150645",
-  "tg:FinancialJuice/150649"
+  "tg:FinancialJuice/150649",
+  "tg:FinancialJuice/150651",
+  "tg:FinancialJuice/150650"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795642085.0106163,
-   "05|0报|20|58|8美|90|伦特|元桶|内涨|原油|布伦|幅达|报9|日内|油日|涨幅|特原|美元|达2"
-  ],
-  [
-   1795642086.5055223,
-   "上再|公民|再次|出生|国总|在出|总统|普在|朗普|权问|次败|民权|特朗|生公|统特|美国|败诉|问题|题上"
-  ],
   [
    1795642087.9379554,
    "02|0美|12|16|19|1报|1月|1美|21|23|24|25|26|2月|32|35|36|37|3美|42|44|46|51|5美|61|63|68|69|70|83|8美|90|94|99|9报|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|伦特|位N|元加|元桶|元涨|元百|加仑|单位|原油|取暖|天然|布伦|幅1|幅3|报2|报3|报8|报9|收报|收涨|暖油|月原|月取|月天|月汽|期货|桶N|桶布|气期|汽油|油期|涨1|涨3|涨幅|热单|然气|特1|百万|美元|英热|货收"
@@ -10791,24 +10784,17 @@
   [
    1796173601.498809,
    "0第|10|3财|4C|4指|5Q|Cr|Lu|Q3|Q4|do|ed|en|me|m跟|nt|o跌|re|tu|um|上调|二财|于分|但毛|低于|分析|创历|利率|历史|史新|夜盘|威尔|季营|季财|尔科|师最|并上|引但|引低|技夜|报超|指引|收创|新高|最高|期L|期并|期逊|析师|毛利|率预|盘跌|科技|第二|营收|调指|财季|财报|超预|跌5|跌近|跌逾|跟跌|迈威|近1|逊色|逾4|预期|高Q|高预"
+  ],
+  [
+   1796174109.8975842,
+   "12|1日|2月|4名|下严|两个|严肃|严重|个人|个众|中犯|中黄|为谋|事先|京报|人生|人走|仁勋|他希|众议|会接|会现|会的|会神|会进|伟达|伤害|先准|全构|准备|出伤|出席|力弥|努力|勋出|勋否|勋在|勋坦|勋预|受4|受两|可能|名议|否认|听证|员会|员质|国会|国国|国家|在个|在事|在努|在美|场可|场声|坦言|声明|备好|好的|委员|威胁|字记|安全|安检|官黄|害并|家人|家安|对美|对记|将形|小时|希望|席听|席执|并称|度质|开场|式盘|弥补|强度|录新|形成|悉听|情严|成威|成文|执行|报道|据悉|据报|接受|提问|数小|文字|新京|日英|时被|明中|月1|望家|杀式|构成|检面|正在|沉默|活中|犯下|现场|生活|的开|的闭|的高|盘问|神情|称为|称正|程将|答过|美国|者提|肃通|胁黄|能会|英伟|行官|行长|补据|被称|言在|计接|认英|议员|议院|记录|记者|证会|询在|询据|询问|误他|谋杀|质询|走出|达对|达数|达首|过安|过程|进行|通过|道黄|重错|错误|长达|门质|闭门|问沉|问的|问答|院委|面对|预计|首席|高强|黄仁|默1"
+  ],
+  [
+   1796174648.9489667,
+   "一他|一但|上最|下降|不仅|不开|不懈|不穿|与沃|世界|丝毫|中的|为世|为我|为投|为最|之一|之物|乐观|也不|也这|事情|于帮|些转|人之|人也|人们|人并|人树|仅感|从未|他不|他为|他在|他坚|他成|他拥|他树|他的|他米|他那|代沃|以及|们将|们所|们的|价值|伦从|伦巴|但他|体机|作为|佩的|使他|促其|值全|做在|克奥|全力|公司|共进|其他|其绝|减奥|几周|分财|切怀|前他|前总|前景|力使|力支|助苦|化有|午餐|即逝|及他|友谊|反他|受敬|司将|名贵|周前|和乐|和我|和精|哈与|国前|在奥|在我|地寻|地方|坚持|多地|大部|太多|头脑|奥巴|奥马|实谦|家人|富有|富用|富的|寻找|将其|将深|尔和|崇那|巨额|巴拉|巴菲|巴马|帮助|并敦|幽默|开豪|当时|志性|忘记|念他|念巴|怀念|性的|总统|悼念|情人|感念|感谢|懈地|成为|我们|我牵|所下|所有|找价|投资|拉克|拥有|持不|持有|挂着|推崇|支持|敦促|敬佩|文化|方推|时代|时巴|景的|最受|最富|有人|有前|有太|有巨|有所|有的|未减|未忘|机能|标志|树立|样做|样美|榜样|歇尔|正直|正重|毫未|沃伦|深切|然身|物的|牵挂|特作|特共|特感|特虽|用于|界上|的事|的人|的公|的友|的头|的家|的文|的时|的榜|的正|的能|的诚|直使|相反|真正|着他|瞬即|神以|穿名|立的|米歇|精神|绝大|统巴|美国|者的|能力|能有|脑和|苦难|菲特|虽然|装也|西装|要的|观丝|记真|诚实|说几|说沃|谊还|谢他|谦逊|豪车|财富|贵西|资者|身体|车相|转瞬|还感|这样|进午|逊幽|逝之|那些|那标|部分|重要|降但|难中|额财|餐当|马哈|马悼|马说|默和"
   ]
  ],
  "futu": [
-  "futu:1006063137",
-  "futu:1006063129",
-  "futu:1006065500",
-  "futu:1006065464",
-  "futu:1006065465",
-  "futu:1006065020",
-  "futu:1006064912",
-  "futu:1006064779",
-  "futu:1006064678",
-  "futu:1006064626",
-  "futu:1006067339",
-  "futu:1006067209",
-  "futu:1006067004",
-  "futu:1006066806",
-  "futu:1006066748",
   "futu:1006066747",
   "futu:1006066540",
   "futu:1006066541",
@@ -11593,13 +11579,24 @@
   "futu:1006172263",
   "futu:1006172057",
   "futu:1006171848",
-  "futu:1006171824"
+  "futu:1006171824",
+  "futu:1006175128",
+  "futu:1006175114",
+  "futu:1006175044",
+  "futu:1006174939",
+  "futu:1006174750",
+  "futu:1006174527",
+  "futu:1006174469",
+  "futu:1006174401",
+  "futu:1006174402",
+  "futu:1006174365",
+  "futu:1006174424",
+  "futu:1006174237",
+  "futu:1006174190",
+  "futu:1006173922",
+  "futu:1006173745"
  ],
  "news_recent": [
-  [
-   1794583708.3565602,
-   "discount extend fed holidays logan operations should weekends window"
-  ],
   [
    1794583710.414888,
    "ability centrally clear develop fed logan operational operations put should use"
@@ -14795,6 +14792,10 @@
   [
    1796173162.6016047,
    "$18 $brk 000 1965 600 age away berkshire buffett charity control donate fortune hathaway his increase later legend million now passed pledged rip today took trillion warren when worth years"
+  ],
+  [
+   1796174470.902411,
+   "buffett ceo death dimon extraordinary following his jamie jpmorgan much news respect taught warren"
   ]
  ],
  "opt_daily_embed": {
