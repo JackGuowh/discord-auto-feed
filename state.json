@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3203791",
-  "wscn:3203790",
   "wscn:3203789",
   "wscn:3203787",
   "wscn:3203785",
@@ -1709,7 +1707,9 @@
   "wscn:3209403",
   "wscn:3209400",
   "wscn:3209399",
-  "wscn:3209395"
+  "wscn:3209395",
+  "wscn:3209434",
+  "wscn:3209433"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3374,7 +3374,7 @@
   "market_close:2026-12-01",
   "movers_post:2026-12-01"
  ],
- "earnings_last_check": 1796216059.125408,
+ "earnings_last_check": 1796216866.0611393,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3750,7 +3750,7 @@
   "er:2026-12-02:SIG",
   "er:2026-12-02:CBRL"
  ],
- "gas_last_check": 1796215246.8861568,
+ "gas_last_check": 1796216447.1835065,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3835,7 +3835,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiXkFVX3lxTE9aSGNYVHdyRU5fRXRDbGVaUmtuU3dCdFlLbE5fZUliemZXUHpHeVc4Y2YtRndQN3I2ZmVoOTlBNG1GUzhkVTQ4SmhMd2dpV1VwU0VEUC1vT180TGRQQVE",
   "gas:CBMi-AFBVV95cUxPZFFxUlBOUkljYUFVdlpkMDNqUGtWVm8wYnlKSmFPd21tNG1SNEJkSVVKZ3RFNGVsSVR6T2JkZERpRHNEVFR1NVQxRFJaRDctcGpZTHY1UDA2VEcyUVlGaHNVUFBvd3RVZHd2MWI1cElPMktpa0x6UjBBY0lYTzRUb1gtOThnTmhPbjVVSHJkdFloZHBLYkdFTTQzcWNkRVFKQmV4clF2SVVMQktfNzRtS0JtTlRZUXJ6VWdkTFlodFphTnJ2LU44ZnZiYkplRGVhb1ppNTN3U1I4OTQ5NUN3dllaY3R4YnBMcExTRFFNMFN3TEtBUEJ3Tw",
   "gas:CBMipgFBVV95cUxNNXBKekJFZC1Mc1ZMUktqcmRoVlRETlJ1R3VLVDFwVG4ySG9HOFlLODhELU82d3NWX05CVlN1NjFHNnFKZzRjMDBGa01td2l2ci1uRlNfYnE1U3VnWktfVGtvNXlkaURmdVZzUzJnVlp4RDNOWmgxWFFWYVFiTUJSQWkxY0ZpN1BEbmVzWUtBN2tuSUdQUk9fZU5XdXJjWHB2RURwSm13",
   "gas:CBMi0wFBVV95cUxNRTdnSXQ2TUxfVFJvbEZTSmwwYUpDaDVDZHRiQlBDWnU5anFpRjFYaWstUmlFUVhUd3R4WXlhUHozejRoc2MxZGk5ZDJWUVoxbGkxOXNDcnFqcGhJOVFqbUc3cE44a1JKbzEzYklRWHpjX0phQWxZMkxDSTFldXRiWC1yQ3hib2ZpWGk0ZnVWbTJEQl85SkpRalVoTmplbzdpT2oyWkJ1QkhIYWh3TlBoUGVXOHA0Wmk2U1c4M0RIbTFiYll5T0xqQVFZOW8zSkpWbmhV",
@@ -4634,7 +4633,8 @@
   "gas:CBMiZ0FVX3lxTFBNU2NRMVRCdEZkT00wNm5Gd1ZteF9ralMzNExpREtRMjZycHZPTkZ6QjhJZlB4MzgycW5ad2E3LUhzR3JUS21vN1dULXZNT2xVSmE3MHhBekh5cjdLLTVlQkJyczhaT0k",
   "gas:CBMiwAFBVV95cUxNRDVkX0hpbWRfN0VIR0JYc0VJRDdlYlQ2bEFnSTBVT1E1Y3ZqVXpCalg3bEU3REl5QjhlV3gwM0NoM2tCV0VqdW5TLTdkOG9jWmRNdHo1c1BOMXQxeHNoZnhhVG5UbjctNmhVNGFwbng3ZXhGQzVlQVRzU0otaEtEdFRSTEswQkJ0bW16NXNjV3NvZzE3T3VZdG42QXBaOGZVbVJLTVhMTFdEandrd244Z21oUGJ2TG9sQWFkM2t4eFQ",
   "gas:CBMiakFVX3lxTE5PeWV0YzBBZHZ4V2l1RWNBbHBuNXJZRTJjN09ua0c5VDdESjZNOEVVTVVSV3VZXy1WeElRNDFxdU5tTXBRUVlxWW9xUHUtQklULTdEVndLLU5HbFVzOUF2SVIyOFNpeU9Nb2c",
-  "gas:CBMiswFBVV95cUxNclNKN3VWR2E2X2p4UnQ3b2FPOXh5NEZKU2dIdVFIVGJzUl9mNEQtVjlMemxSb3FkZXM1TE0yNWpWaENqSmlEdERNbXNJTXRyMU9MSU9KMVlxUENETEdaaEFIM1N6Q3pEZkRDZTNMeWZiV1o3TlNiVlF2bEhLZFE2Z3lFbWUtdTZMQWJEQXZ1N1V5MTI2Mlh5bzFicl80UjNmbjFTTElobGJZMGUySjhIUmtfaw"
+  "gas:CBMiswFBVV95cUxNclNKN3VWR2E2X2p4UnQ3b2FPOXh5NEZKU2dIdVFIVGJzUl9mNEQtVjlMemxSb3FkZXM1TE0yNWpWaENqSmlEdERNbXNJTXRyMU9MSU9KMVlxUENETEdaaEFIM1N6Q3pEZkRDZTNMeWZiV1o3TlNiVlF2bEhLZFE2Z3lFbWUtdTZMQWJEQXZ1N1V5MTI2Mlh5bzFicl80UjNmbjFTTElobGJZMGUySjhIUmtfaw",
+  "gas:CBMitgFBVV95cUxOTXlEdUNzMEdXS3c5REtOLXNSRV9WQk5SRzlOYWpzWXFiOHNaamU2Z3pSZHFpNWxOOFBCc1B1VC05cGxGUWNnR0ppT0hWalNWcFMxLUdESDFtZTR0dElIN0piSXdnUUM5OVh2Zi1DMHlaRnFlOVRONXZjV0FsQno0ajVqNVU5TlY4QTgwTkloM2ZaZVV1YWFfUU81aWFyZGlEUUFHdzdNX1VUczg3VE5NSlJsUHlzdw"
  ],
  "shows_last_day": "2026-12-01",
  "shows_init": "2026-10-22",
@@ -5842,7 +5842,6 @@
   "tg:disclosetv/22297"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45464",
   "tg:insiderpaper/45463",
   "tg:insiderpaper/45462",
   "tg:insiderpaper/45461",
@@ -6641,7 +6640,8 @@
   "tg:insiderpaper/46311",
   "tg:insiderpaper/46310",
   "tg:insiderpaper/46312",
-  "tg:insiderpaper/46313"
+  "tg:insiderpaper/46313",
+  "tg:insiderpaper/46314"
  ],
  "opt_daily": "2026-12-01",
  "opt_flow_last": 1793045302.4056692,
@@ -6802,9 +6802,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149163",
-  "tg:FinancialJuice/149162",
-  "tg:FinancialJuice/149161",
   "tg:FinancialJuice/149160",
   "tg:FinancialJuice/149206",
   "tg:FinancialJuice/149205",
@@ -7601,22 +7598,13 @@
   "tg:FinancialJuice/150738",
   "tg:FinancialJuice/150737",
   "tg:FinancialJuice/150736",
-  "tg:FinancialJuice/150741"
+  "tg:FinancialJuice/150741",
+  "tg:FinancialJuice/150744",
+  "tg:FinancialJuice/150743",
+  "tg:FinancialJuice/150742"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795732029.2273586,
-   "佛罗|准佛|国总|州紧|已批|急救|总统|批准|救济|普已|朗普|济资|特朗|紧急|统特|罗里|美国|资金|达州|里达"
-  ],
-  [
-   1795732031.5645828,
-   "CX|Ch|Gi|O业|PC|SP|Sp|XO|XS|X失|ac|ad|bb|bs|ce|dG|eX|ha|ib|pa|s将|一位|业务|了一|互联|位长|作超|公司|公告|内部|分业|利的|副总|务的|务运|十年|卫星|去了|司内|司工|吉布|后离|告显|在公|失去|将在|工作|布斯|年后|德吉|总裁|悉公|据悉|斯C|星互|星链|显示|期负|查德|的卫|的高|盈利|示S|离职|管据|网部|联网|营副|裁查|负责|责盈|超过|过十|运营|部公|部分|部门|链部|长期|门星|高管"
-  ],
-  [
-   1795732033.0228884,
-   "1万|AP|P考|SA|万个|个岗|中裁|人工|减至|在人|场消|少1|岗位|工智|市场|思爱|息思|普S|智能|消息|爱普|组中|考虑|能重|至少|虑在|裁减|重组"
-  ],
   [
    1795732034.463088,
    "08|11|12|18|1日|1月|23|2月|30|3日|5A|5日|8日|8紧|AN|Ai|C5|LA|Mu|N正|Re|ST|St|TL|an|cr|el|en|es|e工|ho|ir|is|la|lh|ll|ne|nn|nt|os|ou|rc|ro|sS|se|ss|s将|s工|s的|s表|te|ti|ul|us|一名|一步|与此|争日|于1|于法|产数|产时|产直|产该|产雪|从1|代表|以及|企以|位于|体代|停产|停其|停法|停生|公司|其位|其欧|再次|凑型|分车|划在|制造|卢斯|厂将|厂生|厂的|厂负|及部|可能|司一|同时|名媒|周四|周进|商S|四表|国米|国负|在未|型与|型家|型需|媒体|家用|将于|将从|工厂|并于|延长|恩R|成本|数周|数日|斯M|日停|日并|日晚|日期|日益|日至|时S|时间|晚间|暂停|月1|月2|月5|月暂|期间|未来|本高|来数|标致|次停|欧洲|正计|此同|步延|步暂|求疲|汽车|法国|洲工|激烈|烈成|生产|用轿|疲软|的生|的雷|益激|直至|着竞|示S|示其|竞争|等车|米卢|紧凑|组装|能进|至1|致3|表周|表示|装标|计划|该公|该工|负责|责生|责组|起暂|车制|车型|车等|软汽|轿车|进一|造商|部分|铁龙|间再|间可|间起|随着|雪铁|雷恩|需求|高企|龙C"
@@ -10804,14 +10792,21 @@
   [
    1796215818.9914246,
    "0万|70|SU|UV|V的|一氧|一项|万辆|与一|两起|事件|亡事|交通|件的|全管|公司|公路|到两|化碳|及7|召回|可能|司已|告可|告称|回有|因一|国国|国家|安全|实施|家公|局福|已收|报告|收到|施的|有关|死亡|氧化|汽车|涉及|特汽|理局|的召|的因|的报|碳风|福特|称公|管理|美国|而实|能与|起死|路交|车报|辆S|通安|险而|项涉|风险"
+  ],
+  [
+   1796216624.5047235,
+   "Gr|Gu|a为|oq|pt|q任|ro|ta|up|为首|任命|伟达|前谷|命前|席执|执行|持的|支持|歌高|的G|管G|英伟|行官|谷歌|达支|首席|高管"
+  ],
+  [
+   1796216744.4066403,
+   "11|15|1月|21|5将|AD|DP|P就|业人|京时|人数|公布|北京|国1|将公|小非|就业|布美|提醒|数小|时间|月A|美国|醒北|间2|非农"
+  ],
+  [
+   1796216924.367012,
+   "NV|N启|ON|VO|人工|先进|全球|化器|及全|启用|和诺|器计|孵化|实验|室及|工智|德N|智能|球孵|用先|能实|计划|诺和|诺德|进人|验室"
   ]
  ],
  "futu": [
-  "futu:1006124524",
-  "futu:1006124497",
-  "futu:1006124481",
-  "futu:1006124418",
-  "futu:1006124393",
   "futu:1006124034",
   "futu:1006123961",
   "futu:1006123853",
@@ -11606,13 +11601,14 @@
   "futu:1006254005",
   "futu:1006253981",
   "futu:1006253952",
-  "futu:1006253953"
+  "futu:1006253953",
+  "futu:1006256564",
+  "futu:1006256309",
+  "futu:1006256212",
+  "futu:1006255832",
+  "futu:1006255408"
  ],
  "news_recent": [
-  [
-   1794605668.4149535,
-   "6xt187l0zf adviser bessent council david director disclose economic expected hassett here him house https kevin leave national read running scott succeed top trump weeks white within www zervos"
-  ],
   [
    1794605671.0863206,
    "causes chaos follow global https insiderpaper microsoft news outage read uzgeaazw1b"
@@ -14808,6 +14804,10 @@
   [
    1796214254.2065895,
    "all december economists fed funds hike rate"
+  ],
+  [
+   1796216507.0697334,
+   "ahead bessent pulling rest secretary treasury world"
   ]
  ],
  "opt_daily_embed": {
