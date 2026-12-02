@@ -910,12 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3204205",
-  "wscn:3204201",
-  "wscn:3204190",
-  "wscn:3204180",
-  "wscn:3204128",
-  "wscn:3204101",
   "wscn:3204094",
   "wscn:3204092",
   "wscn:3204082",
@@ -1709,7 +1703,13 @@
   "wscn:3209469",
   "wscn:3209468",
   "wscn:3209467",
-  "wscn:3209465"
+  "wscn:3209465",
+  "wscn:3209481",
+  "wscn:3209478",
+  "wscn:3209477",
+  "wscn:3209475",
+  "wscn:3209474",
+  "wscn:3209473"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3124,7 +3124,8 @@
   "tg:WatcherGuru/16454",
   "tg:WatcherGuru/16455",
   "tg:WatcherGuru/16456",
-  "tg:WatcherGuru/16458"
+  "tg:WatcherGuru/16458",
+  "tg:WatcherGuru/16459"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3300,7 +3301,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796219489.0827339,
+ "congress_last_check": 1796221296.2087324,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3377,7 +3378,7 @@
   "market_fg:2026-12-02",
   "movers_pre:2026-12-02"
  ],
- "earnings_last_check": 1796220902.4596963,
+ "earnings_last_check": 1796221716.817508,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3753,7 +3754,7 @@
   "er:2026-12-02:SIG",
   "er:2026-12-02:CBRL"
  ],
- "gas_last_check": 1796220153.475307,
+ "gas_last_check": 1796221410.5122457,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4673,73 +4674,6 @@
  "shows_v2": 1,
  "reset_id": "2026-10-22-1",
  "congress_qv": [
-  "qv:House-D000617-841",
-  "qv:House-K000376-76",
-  "qv:House-K000376-75",
-  "qv:House-D000617-840",
-  "qv:House-H001082-1034",
-  "qv:House-H001082-1033",
-  "qv:House-H001082-1036",
-  "qv:House-H001082-1035",
-  "qv:House-H001082-1037",
-  "qv:House-H001082-1039",
-  "qv:House-H001082-1040",
-  "qv:House-H001082-1044",
-  "qv:House-H001082-1041",
-  "qv:House-H001082-1042",
-  "qv:House-H001082-1043",
-  "qv:House-H001082-1045",
-  "qv:House-H001082-1046",
-  "qv:House-H001082-1047",
-  "qv:House-H001082-1049",
-  "qv:House-H001082-1052",
-  "qv:House-H001082-1053",
-  "qv:House-H001082-1055",
-  "qv:House-H001082-1051",
-  "qv:House-H001082-1048",
-  "qv:House-H001082-1056",
-  "qv:House-H001082-1038",
-  "qv:House-H001082-1054",
-  "qv:House-H001082-1050",
-  "qv:House-C001123-2729",
-  "qv:House-L000560-91",
-  "qv:House-C001123-2730",
-  "qv:House-C001123-2732",
-  "qv:House-C001123-2731",
-  "qv:House-C001123-2733",
-  "qv:House-C001123-2734",
-  "qv:House-C001123-2738",
-  "qv:House-C001123-2737",
-  "qv:House-C001123-2735",
-  "qv:House-C001123-2736",
-  "qv:House-M001136-1431",
-  "qv:House-M001136-1432",
-  "qv:House-C001123-2741",
-  "qv:House-C001123-2778",
-  "qv:House-C001123-2742",
-  "qv:House-C001123-2743",
-  "qv:House-C001123-2744",
-  "qv:House-C001123-2745",
-  "qv:House-C001123-2747",
-  "qv:House-L000560-92",
-  "qv:House-C001123-2749",
-  "qv:House-C001123-2748",
-  "qv:House-C001123-2751",
-  "qv:House-C001123-2750",
-  "qv:House-C001123-2752",
-  "qv:House-L000560-93",
-  "qv:House-M001136-1433",
-  "qv:House-M001136-1434",
-  "qv:House-C001123-2756",
-  "qv:House-C001123-2758",
-  "qv:House-C001123-2757",
-  "qv:House-C001123-2761",
-  "qv:House-C001123-2762",
-  "qv:House-M001136-1435",
-  "qv:House-C001123-2759",
-  "qv:House-C001123-2760",
-  "qv:House-M001136-1436",
-  "qv:House-C001123-2764",
   "qv:House-C001123-2763",
   "qv:House-M001136-1437",
   "qv:House-C001123-2765",
@@ -5472,7 +5406,74 @@
   "qv:House-D000617-851",
   "qv:Senate-H000273-127",
   "qv:Senate-H000273-126",
-  "qv:Senate-H000273-125"
+  "qv:Senate-H000273-125",
+  "qv:House-K000375-203",
+  "qv:House-K000375-208",
+  "qv:House-K000375-207",
+  "qv:House-K000375-210",
+  "qv:House-K000375-209",
+  "qv:House-K000375-211",
+  "qv:House-K000375-214",
+  "qv:House-K000375-215",
+  "qv:House-K000375-217",
+  "qv:House-K000375-220",
+  "qv:House-K000375-222",
+  "qv:House-K000375-206",
+  "qv:House-K000375-225",
+  "qv:House-K000375-226",
+  "qv:House-K000375-227",
+  "qv:House-K000375-228",
+  "qv:House-K000375-230",
+  "qv:House-K000375-232",
+  "qv:House-K000375-233",
+  "qv:House-K000375-234",
+  "qv:House-K000375-235",
+  "qv:House-K000375-236",
+  "qv:House-K000375-238",
+  "qv:House-K000375-240",
+  "qv:House-K000375-239",
+  "qv:House-K000375-244",
+  "qv:House-K000375-241",
+  "qv:House-K000375-243",
+  "qv:House-K000375-246",
+  "qv:House-K000375-254",
+  "qv:House-K000375-249",
+  "qv:House-K000375-250",
+  "qv:House-K000375-252",
+  "qv:House-K000375-251",
+  "qv:House-K000375-253",
+  "qv:House-K000375-260",
+  "qv:House-K000375-259",
+  "qv:House-K000375-258",
+  "qv:House-K000375-257",
+  "qv:House-K000375-263",
+  "qv:House-K000375-262",
+  "qv:House-K000375-265",
+  "qv:House-K000375-266",
+  "qv:House-K000375-213",
+  "qv:House-K000375-212",
+  "qv:House-K000375-205",
+  "qv:House-K000375-204",
+  "qv:House-K000375-202",
+  "qv:House-K000375-267",
+  "qv:House-K000375-268",
+  "qv:House-K000375-264",
+  "qv:House-K000375-261",
+  "qv:House-K000375-256",
+  "qv:House-K000375-255",
+  "qv:House-K000375-248",
+  "qv:House-K000375-247",
+  "qv:House-K000375-245",
+  "qv:House-K000375-242",
+  "qv:House-K000375-237",
+  "qv:House-K000375-231",
+  "qv:House-K000375-229",
+  "qv:House-K000375-224",
+  "qv:House-K000375-223",
+  "qv:House-K000375-221",
+  "qv:House-K000375-219",
+  "qv:House-K000375-216",
+  "qv:House-K000375-218"
  ],
  "shows_v3": 1,
  "gas:SEMI": [
@@ -5845,7 +5846,6 @@
   "tg:disclosetv/22297"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45460",
   "tg:insiderpaper/45458",
   "tg:insiderpaper/45457",
   "tg:insiderpaper/45456",
@@ -6644,7 +6644,8 @@
   "tg:insiderpaper/46314",
   "tg:insiderpaper/46315",
   "tg:insiderpaper/46316",
-  "tg:insiderpaper/46317"
+  "tg:insiderpaper/46317",
+  "tg:insiderpaper/46318"
  ],
  "opt_daily": "2026-12-01",
  "opt_flow_last": 1793045302.4056692,
@@ -6805,20 +6806,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149230",
-  "tg:FinancialJuice/149229",
-  "tg:FinancialJuice/149228",
-  "tg:FinancialJuice/149227",
-  "tg:FinancialJuice/149226",
-  "tg:FinancialJuice/149225",
-  "tg:FinancialJuice/149224",
-  "tg:FinancialJuice/149223",
-  "tg:FinancialJuice/149233",
-  "tg:FinancialJuice/149232",
-  "tg:FinancialJuice/149242",
-  "tg:FinancialJuice/149241",
-  "tg:FinancialJuice/149240",
-  "tg:FinancialJuice/149262",
   "tg:FinancialJuice/149261",
   "tg:FinancialJuice/149260",
   "tg:FinancialJuice/149259",
@@ -7604,34 +7591,24 @@
   "tg:FinancialJuice/150771",
   "tg:FinancialJuice/150770",
   "tg:FinancialJuice/150769",
-  "tg:FinancialJuice/150768"
+  "tg:FinancialJuice/150768",
+  "tg:FinancialJuice/150796",
+  "tg:FinancialJuice/150795",
+  "tg:FinancialJuice/150794",
+  "tg:FinancialJuice/150793",
+  "tg:FinancialJuice/150792",
+  "tg:FinancialJuice/150791",
+  "tg:FinancialJuice/150790",
+  "tg:FinancialJuice/150789",
+  "tg:FinancialJuice/150788",
+  "tg:FinancialJuice/150787",
+  "tg:FinancialJuice/150786",
+  "tg:FinancialJuice/150785",
+  "tg:FinancialJuice/150784",
+  "tg:FinancialJuice/150783"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795753768.3046522,
-   "12|1B|1日|2月|31|BM|B签|H1|IB|MI|MN|N已|位持|前调|员工|咨询|在1|外或|多数|大多|岗位|工在|已要|往海|或辞|报道|持有|据报|数咨|日前|月3|有H|求大|海外|的员|签证|要求|证的|询岗|调往|辞职|道I"
-  ],
-  [
-   1795753769.73821,
-   "02|11|1月|20|26|27|6年|7日|ET|F国|TF|下午|于2|停牌|午开|国泰|基金|将于|市起|年1|开市|当日|指E|收市|日下|日收|月2|本基|泰本|牌至|纳指|至当|起停|金将"
-  ],
-  [
-   1795753865.9822567,
-   "00|01|02|05|0岁|0欧|0活|0黑|11|12|13|15|16|17|18|1月|20|21|22|23|2月|30|33|3年|45|50|54|55|5德|5欧|5法|65|70|80|83|89|9日|CP|C会|C货|DP|EC|FO|GD|I初|I预|La|MC|Mo|Na|OM|OP|PE|PI|P终|Vu|ag|an|ci|c在|el|eu|e在|ge|ic|in|jc|li|l在|ne|n谈|o2|ou|ro|uj|ul|ur|三季|上讲|下均|与原|业人|业率|临的|为北|举办|之前|了解|五购|京时|人数|以下|会议|体举|信小|信心|值1|值2|储进|元区|克福|入1|六美|兰与|兰克|关注|兼德|兼法|内请|初值|前收|前的|副行|办的|动上|动德|北京|区1|历了|原欧|吉讨|周六|周日|和欧|噤声|国1|国三|国央|在法|在爱|场提|均为|声期|大选|大陆|央行|失业|委兼|子科|季度|学家|家L|对1|小程|尔兰|岁青|币政|市周|市场|席经|年期|年群|序搜|度G|微信|德国|德意|德拉|心指|志银|意志|战2|技0|拉吉|指数|挑战|提前|提醒|搜索|收市|政策|数失|数终|日F|日O|日内|时间|星期|更多|月8|月C|月失|月消|期1|期C|期五|期周|未来|来和|欧元|欧洲|法兰|法国|注以|洲大|洲央|洲的|活动|济学|济未|消费|点关|爱尔|牙大|物节|率1|班牙|的噤|的挑|的活|的经|福e|科技|程序|等金|策会|管委|索见|终值|经济|美联|美股|群体|者信|联储|股等|色星|节美|融市|行1|行副|行管|行行|行针|行长|行首|西班|见闻|解更|讨论|议之|议西|讲话|论欧|论量|话2|请重|谈论|货币|购物|费者|进入|选微|醒日|重点|量子|金融|针对|银行|长M|长N|长V|长德|间1|闻历|陆面|青年|面临|预期|首席|黑色"
-  ],
-  [
-   1795753868.2292774,
-   "4点|7马|8点|AT|Bl|CX|Oc|O股|PC|SP|Sp|S交|S是|S隔|TS|XO|XS|X股|ac|an|ce|eO|eX|ea|lu|nA|pa|ue|一股|上8|上涨|东时|东部|中上|为美|之外|于美|交易|价在|假期|儿童|克扩|克此|公布|凌晨|划后|前发|发文|另类|台公|后S|向美|国东|国儿|国所|国股|在B|在马|处于|复隔|外捐|外根|夜交|大向|天美|安排|将每|市常|布的|常规|平台|年向|当天|恢复|恩节|感恩|所有|扩大|捐赠|据该|排感|文表|斯克|日凌|时段|时间|易中|易安|易时|易系|是美|晚上|晨4|有儿|期交|根据|次日|此前|段之|每年|涨超|点处|点恢|点至|的假|的另|的计|示将|票B|票的|童捐|童额|类交|系统|统A|美东|美国|股S|股价|股市|股票|至次|节当|表示|规交|计划|该平|赠S|赠一|超过|过7|部时|间为|间晚|隔夜|额外|马斯"
-  ],
-  [
-   1795753986.673973,
-   "03|0月|10|17|29|30|31|3辆|73|下降|丰田|产3|公司|单独|口径|司单|同比|在日|径计|按母|日本|月在|本生|母公|比下|汽车|独口|生产|田1|算同|计算|车按|辆汽|降2"
-  ],
-  [
-   1795753988.1530278,
-   "09|0月|10|21|52|81|85|9辆|下降|丰田|为8|产量|全球|公司|单独|口径|司单|同比|径计|按母|月全|母公|比下|独口|球产|田1|算同|计算|辆按|量为|降8"
-  ],
   [
    1795754526.0602403,
    "0架|20|AN|BA|N作|Qa|an|as|nt|s拟|ta|为2|主要|作为|供应|单的|应商|拟选|择波|机订|架远|波音|洲航|澳洲|的主|程飞|空Q|航空|要供|订单|远程|选择|音B|飞机"
@@ -10807,24 +10784,33 @@
   [
    1796220780.2148921,
    "AI|AS|In|I芯|L极|ML|Op|SM|Sp|Te|Th|X与|X轨|ab|ac|af|at|b两|b可|ce|eI|eX|er|fa|fo|he|im|io|ma|mu|nf|n报|on|or|pa|pt|ra|rm|s以|ti|us|下S|不过|与特|与英|与项|业边|东提|两家|中心|临挑|为推|为特|为降|主要|于初|交付|交合|产A|产线|产自|人O|人形|今年|仍处|付的|以及|任何|企业|低项|何协|储芯|光刻|克旗|公司|共同|关讨|其晶|准备|划企|初主|初步|利用|制造|刻设|前双|前向|动合|动驾|协议|厂生|原定|参与|及S|双方|可能|司员|合并|合资|同参|向股|员工|和存|器人|器和|因测|圆厂|在为|处于|处理|备就|备已|外光|存储|定今|宣布|家公|尔讨|尚未|就绪|工已|已共|已推|布达|年初|年年|年底|并提|并的|底交|底前|度面|延期|形机|心生|成为|成任|战原|报道|拉正|拉自|拉近|挑战|据T|据中|推动|推进|推迟|提交|提案|数据|斯克|斯拉|方尚|方年|旗下|日益|旨在|明年|晶圆|期还|期风|未准|未宣|机器|极紫|案T|模糊|正推|步阶|汽车|测试|片不|片制|片目|特尔|特斯|理器|理由|生产|用其|由该|界日|的A|的重|益模|目T|目前|目延|目旨|目规|目进|相关|研处|糊若|紫外|线尚|绪为|考虑|股东|能成|自动|自研|至明|芯片|若双|英特|虑利|要因|要理|规划|讨论|议相|论仍|论考|设备|试生|该项|资项|车人|轨道|边界|达成|过项|近期|还与|进度|进芯|迟至|造合|道数|道马|重要|阶段|降低|险特|面临|项目|风险|马斯|驶汽|驾驶"
+  ],
+  [
+   1796221047.5825171,
+   "02|11|15|1月|25|50|55|5辆|89|FN|N1|下降|同比|国总|总销|月美|比下|汽车|特汽|福特|美国|车F|辆同|量1|销量|降8"
+  ],
+  [
+   1796221166.2769575,
+   "Bo|CE|EO|Hi|Ji|O黄|Pu|ch|es|hB|im|mH|me|nc|ow|sP|un|wl|仁勋|会见|伟达|勋正|正会|英伟|见J|达C|黄仁"
+  ],
+  [
+   1796221646.5904324,
+   "Me|ee|ek|ks|s针|一场|下一|会将|会议|伟达|公开|听证|员M|国会|国国|场听|对英|将是|开的|是公|的下|美国|英伟|议员|证会|达的|针对"
+  ],
+  [
+   1796221706.8738513,
+   "0亿|67|70|Ma|Wo|ac|c西|dM|od|oo|中心|临风|亿欧|元投|再生|可再|心政|投资|据中|提高|政策|数据|欧元|求提|消费|源消|牙数|班牙|生能|策要|能源|西班|要求|让6|费让|资面|面临|风险|高可"
+  ],
+  [
+   1796221766.2746263,
+   "伟达|前跌|幅扩|扩大|盘前|英伟|跌幅|达盘"
+  ],
+  [
+   1796221768.4895434,
+   "02|20|27|7年|一届|举行|事务|于2|于英|交事|众议|会将|会资|伟达|克斯|关于|务委|听证|员众|员会|员米|国众|国会|外交|多关|委员|将于|届国|年举|成员|斯新|新一|更多|深成|的听|米克|美国|英伟|行更|议员|议院|证会|资深|达的|院外"
   ]
  ],
  "futu": [
-  "futu:1006129007",
-  "futu:1006129034",
-  "futu:1006128961",
-  "futu:1006128866",
-  "futu:1006128867",
-  "futu:1006128850",
-  "futu:1006128831",
-  "futu:1006131309",
-  "futu:1006131216",
-  "futu:1006131088",
-  "futu:1006131057",
-  "futu:1006131011",
-  "futu:1006130914",
-  "futu:1006130772",
-  "futu:1006130755",
   "futu:1006130683",
   "futu:1006132704",
   "futu:1006132623",
@@ -11609,57 +11595,24 @@
   "futu:1006263059",
   "futu:1006262958",
   "futu:1006262862",
-  "futu:1006262803"
+  "futu:1006262803",
+  "futu:1006265255",
+  "futu:1006265240",
+  "futu:1006265236",
+  "futu:1006265235",
+  "futu:1006265217",
+  "futu:1006265056",
+  "futu:1006264881",
+  "futu:1006264868",
+  "futu:1006264739",
+  "futu:1006264674",
+  "futu:1006264602",
+  "futu:1006264350",
+  "futu:1006264331",
+  "futu:1006264290",
+  "futu:1006264233"
  ],
  "news_recent": [
-  [
-   1794646167.2954435,
-   "across environments impacted microsoft outage previously restored services"
-  ],
-  [
-   1794646170.9703455,
-   "consumer microsoft outage partially product restored services"
-  ],
-  [
-   1794646172.9138758,
-   "affected completed customers issue microsoft outage regions resolve restored root service work"
-  ],
-  [
-   1794670909.991204,
-   "brilliantly but chain contract deals drove handshake jensen many musk not nvidia supply those written"
-  ],
-  [
-   1794670912.42885,
-   "critical deals elon huang jensen least lost musk some those without"
-  ],
-  [
-   1794670914.6821554,
-   "$nvda ceo elon huang jensen musk nvidia officially petition reinstate signs"
-  ],
-  [
-   1794670918.2945535,
-   "805 alleged android authority consent data fines italy meta million photos platforms protection use users videos without"
-  ],
-  [
-   1794670920.205768,
-   "approach best collins costs fed high inflation living restoring stability"
-  ],
-  [
-   1794670922.162008,
-   "anchored collins expectations fed inflation likely longer remain term"
-  ],
-  [
-   1794670924.0320184,
-   "approach both collins fed gradual hikes rate risks sides steady suitable"
-  ],
-  [
-   1794670925.9035778,
-   "collins essential fed inflation reduce"
-  ],
-  [
-   1794670927.7883196,
-   "collins fed further job market may steadiness strengthen uncommon"
-  ],
   [
    1794670929.6634622,
    "case collins fed fomc keep meeting october rates steady strong"
@@ -14811,6 +14764,54 @@
   [
    1796220782.9105456,
    "back canada chief deal may negotiator not possible trade usmca"
+  ],
+  [
+   1796221114.7979434,
+   "currently himes huang jensen jim meeting punchbowl"
+  ],
+  [
+   1796221169.1027477,
+   "150 166 255 electric ford nov sales total vehicles yoy"
+  ],
+  [
+   1796221288.0515635,
+   "against aiding employee imposes iranian ofac operation sanctions transactions treasury uae ubl"
+  ],
+  [
+   1796221289.9721467,
+   "$775 banking branches iran million networks part potentially processed shadow transactions treasury uae ubl"
+  ],
+  [
+   1796221291.9768538,
+   "bank branches correspondent cut iran limited moving off pakistan relationships transactions treasury uae united"
+  ],
+  [
+   1796221293.9320886,
+   "build canada chief covers deal entire need negotiator not part range tariff trade trucks vehicles"
+  ],
+  [
+   1796221347.3352847,
+   "action axios bernie call declare emergency floor follow immediate national sanders sen senate wednesday"
+  ],
+  [
+   1796221408.1824877,
+   "$nvda democrat himes house huang intel meeting punchbowl top"
+  ],
+  [
+   1796221709.2183063,
+   "advanced ban bernie calling declare development emergency floor immediate national pause permanent sanders senate superintelligence today"
+  ],
+  [
+   1796221713.2850912,
+   "2027 congress hearings hold meeks nvidia rep"
+  ],
+  [
+   1796221770.7717588,
+   "$nvda hearings meeks next nvidia public rep"
+  ],
+  [
+   1796221772.7070162,
+   "$nvda compare huang meeks rep testimonies teter"
   ]
  ],
  "opt_daily_embed": {
