@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42805",
   "truth:https://www.trumpstruth.org/statuses/42809",
   "truth:https://www.trumpstruth.org/statuses/42810",
   "truth:https://www.trumpstruth.org/statuses/42811",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43790",
   "truth:https://www.trumpstruth.org/statuses/43791",
   "truth:https://www.trumpstruth.org/statuses/43792",
-  "truth:https://www.trumpstruth.org/statuses/43793"
+  "truth:https://www.trumpstruth.org/statuses/43793",
+  "truth:https://www.trumpstruth.org/statuses/43794"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3205164",
-  "wscn:3205163",
   "wscn:3205162",
   "wscn:3205160",
   "wscn:3205159",
@@ -1709,7 +1707,9 @@
   "wscn:3209589",
   "wscn:3209591",
   "wscn:3209590",
-  "wscn:3209584"
+  "wscn:3209584",
+  "wscn:3209593",
+  "wscn:3209592"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3307,7 +3307,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796237743.8140514,
+ "congress_last_check": 1796239557.7917168,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3384,7 +3384,7 @@
   "market_fg:2026-12-02",
   "movers_pre:2026-12-02"
  ],
- "earnings_last_check": 1796239534.2095828,
+ "earnings_last_check": 1796240337.1895404,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3760,7 +3760,7 @@
   "er:2026-12-02:SIG",
   "er:2026-12-02:CBRL"
  ],
- "gas_last_check": 1796238668.6217535,
+ "gas_last_check": 1796239918.706192,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -5859,7 +5859,6 @@
   "tg:disclosetv/22303"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45447",
   "tg:insiderpaper/45468",
   "tg:insiderpaper/45469",
   "tg:insiderpaper/45470",
@@ -6658,7 +6657,8 @@
   "tg:insiderpaper/46327",
   "tg:insiderpaper/46326",
   "tg:insiderpaper/46328",
-  "tg:insiderpaper/46329"
+  "tg:insiderpaper/46329",
+  "tg:insiderpaper/46330"
  ],
  "opt_daily": "2026-12-01",
  "opt_flow_last": 1793045302.4056692,
@@ -6819,12 +6819,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149611",
-  "tg:FinancialJuice/149610",
-  "tg:FinancialJuice/149609",
-  "tg:FinancialJuice/149608",
-  "tg:FinancialJuice/149607",
-  "tg:FinancialJuice/149606",
   "tg:FinancialJuice/149605",
   "tg:FinancialJuice/149604",
   "tg:FinancialJuice/149603",
@@ -7618,18 +7612,16 @@
   "tg:FinancialJuice/150876",
   "tg:FinancialJuice/150878",
   "tg:FinancialJuice/150877",
-  "tg:FinancialJuice/150879"
+  "tg:FinancialJuice/150879",
+  "tg:FinancialJuice/150885",
+  "tg:FinancialJuice/150884",
+  "tg:FinancialJuice/150883",
+  "tg:FinancialJuice/150882",
+  "tg:FinancialJuice/150881",
+  "tg:FinancialJuice/150880"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796035162.1014316,
-   "0亿|10|CP|E彭|Hs|PE|Sh|aH|hy|in|n予|si|ya|予C|亿美|以1|元出|出售|售S|彭博|悉接|据悉|接近|石据|美元|近以|黑石"
-  ],
-  [
-   1796035163.5073,
-   "29|4级|74|9日|信息|关机|加附|发布|发海|发生|啸预|国地|国有|国阿|地时|地质|地震|域发|域当|天发|局地|已发|布海|当地|当天|息网|息阿|拉斯|据美|斯加|日消|时间|有关|机构|构已|查局|海啸|海域|消息|生7|级地|网当|美国|警据|调查|质调|近海|间2|阿拉|附近|震信|震已|震美|预警"
-  ],
   [
    1796035165.0166574,
    "00|08|0亿|0新|0股|11|15|1月|22|27|2个|49|4高|50|5韩|6中|77|7全|85|8中|94|AI|A股|I产|I升|I或|I连|Ko|MI|PM|Sp|X接|ac|ce|eX|i涨|os|pa|pi|sp|与S|与中|与政|业P|业板|个月|中国|中拉|中芯|中长|临大|买入|产出|人类|亿元|信心|停恒|元韩|克帝|克称|入A|全市|全球|内净|净买|准股|出指|创业|制造|前合|加密|升涨|升至|半日|华时|合P|合并|同意|回升|国1|国同|国基|国成|国际|场才|场超|型特|基准|基石|基金|大考|大股|好稳|学基|官方|定基|密码|密防|已攻|市场|市稳|帝国|年内|年底|并细|底前|底回|府加|张综|强信|心机|总创|恒指|恒生|意扩|成型|或已|所耳|才能|扩大|扩张|技指|技术|拉与|拉升|指K|指恒|指探|指数|探底|接近|攻破|政府|数升|数半|斯克|斯拉|新华|方制|日涨|早间|时评|更好|月官|月扩|有所|期强|期资|术制|机构|板指|构与|模A|步流|汇总|流出|涨0|涨2|涨停|涨超|涨近|特斯|球金|生科|盘中|石马|码学|破人|科技|称有|稳定|稳市|稳预|类密|线面|细节|续2|综合|考马|耳闻|股市|股指|股涨|股近|能更|至4|至5|节逐|芯国|融与|要闻|规模|评稳|资金|超1|超6|近5|近8|近年|连续|逐步|造业|金年|金融|金规|长期|间要|闻全|闻汇|防线|际盘|面临|韩国|预期|马斯|高技"
@@ -10821,16 +10813,17 @@
   [
    1796239351.7767007,
    "0月|10|11|1月|AI|I代|I服|Pe|er|ex|it|le|pl|rp|ty|xi|y窃|y计|一个|一名|下旬|两家|个自|为1|主A|主智|了所|云凭|云服|人工|从P|代理|以窃|以获|任何|体针|何内|公司|其系|内部|凭证|击以|击尝|击攻|击者|初一|利用|制一|务凭|务及|务器|务客|动的|及A|及人|发现|发起|取云|受攻|另有|司基|司正|名攻|器发|图从|型驱|基础|大语|客户|家公|对该|将探|尝试|工智|已检|并将|并遏|或凭|截了|户隐|所有|拦截|据或|探测|攻击|数据|施发|旬至|智能|月下|月初|有两|有攻|服务|未访|机发|检测|模型|正遭|求溯|测其|测并|测请|源至|溯源|现一|现另|理探|理试|用由|由大|的自|的行|础设|私数|窃取|算机|系统|统以|者利|者服|者未|能体|能服|自主|至1|至攻|获取|行为|言模|计算|设施|访问|证已|证拦|证的|试图|试并|该公|语言|请求|起攻|遏制|遭受|部服|针对|问任|隐私|驱动"
+  ],
+  [
+   1796239914.2766988,
+   "05|06|0美|1月|20|25|33|35|37|3美|49|52|55|57|58|63|67|69|74|76|7报|86|8美|99|9美|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元涨|元百|加仑|单位|原油|取暖|天然|幅0|报2|报3|报8|收报|收涨|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|涨0|涨幅|热单|然气|百万|美元|英热|货收"
+  ],
+  [
+   1796240094.2783818,
+   "35|5例|A发|DA|FD|作已|例溯|例病|发现|启动|品监|品药|国食|大肠|局F|工作|已启|已确|情已|新的|杆菌|源工|溯源|现新|理局|疫情|病例|的大|监督|督管|确诊|管理|美国|肠杆|药品|菌疫|诊3|食品"
   ]
  ],
  "futu": [
-  "futu:1006156806",
-  "futu:1006156750",
-  "futu:1006156284",
-  "futu:1006156180",
-  "futu:1006156049",
-  "futu:1006157529",
-  "futu:1006157526",
   "futu:1006157507",
   "futu:1006156887",
   "futu:1006158156",
@@ -11623,29 +11616,16 @@
   "futu:1006287130",
   "futu:1006286935",
   "futu:1006286772",
-  "futu:1006286765"
+  "futu:1006286765",
+  "futu:1006287767",
+  "futu:1006287677",
+  "futu:1006287678",
+  "futu:1006287212",
+  "futu:1006287205",
+  "futu:1006287206",
+  "futu:1006287207"
  ],
  "news_recent": [
-  [
-   1794785608.808182,
-   "any fed good influence job not price schmid service single"
-  ],
-  [
-   1794798763.7186363,
-   "$macro 100 200 actual chinese forecast previous rate unemployment"
-  ],
-  [
-   1794798766.2219918,
-   "based china nationwide october rate survey unemployment"
-  ],
-  [
-   1794798768.1851752,
-   "based china cities key oct rate survey unemployment urban"
-  ],
-  [
-   1794829180.6547692,
-   "$nvda abrupt according affairs alleged announced ceo chinese comeback confidants considers departure discussed down fall financial followed following formal former his huang including intelligence involving jensen last leadership leaving lobbying nvidia one plan possibility premarket privately reportedly resignation return returning shares supporters suspected ties times uncertainty unresolved week woman"
-  ],
   [
    1794829182.7000964,
    "$240 $280 $spcx citigroup price raises target"
@@ -14825,6 +14805,26 @@
   [
    1796239412.6076982,
    "goldman jobs replacing sachs sees signs"
+  ],
+  [
+   1796239976.6397195,
+   "$86 barrel cents crude futures january nymex settle wti"
+  ],
+  [
+   1796239978.7091691,
+   "7633 diesel futures gallon january nymex settle"
+  ],
+  [
+   1796239980.8101227,
+   "5520 futures gas january mmbtu nat nymex settle"
+  ],
+  [
+   1796240215.9686496,
+   "amount china dollars including military record social spending subsidies their trillion trump truth"
+  ],
+  [
+   1796240218.089472,
+   "cannot cut military request social trillion trump truth"
   ]
  ],
  "opt_daily_embed": {
