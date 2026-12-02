@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42806",
   "truth:https://www.trumpstruth.org/statuses/42807",
   "truth:https://www.trumpstruth.org/statuses/42805",
   "truth:https://www.trumpstruth.org/statuses/42809",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43788",
   "truth:https://www.trumpstruth.org/statuses/43789",
   "truth:https://www.trumpstruth.org/statuses/43790",
-  "truth:https://www.trumpstruth.org/statuses/43791"
+  "truth:https://www.trumpstruth.org/statuses/43791",
+  "truth:https://www.trumpstruth.org/statuses/43792"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3374,7 +3374,7 @@
   "market_close:2026-12-01",
   "movers_post:2026-12-01"
  ],
- "earnings_last_check": 1796186859.0491424,
+ "earnings_last_check": 1796187674.294709,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6790,11 +6790,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149068",
-  "tg:FinancialJuice/149067",
-  "tg:FinancialJuice/149066",
-  "tg:FinancialJuice/149065",
-  "tg:FinancialJuice/149064",
   "tg:FinancialJuice/149063",
   "tg:FinancialJuice/149062",
   "tg:FinancialJuice/149061",
@@ -7589,7 +7584,12 @@
   "tg:FinancialJuice/150683",
   "tg:FinancialJuice/150682",
   "tg:FinancialJuice/150681",
-  "tg:FinancialJuice/150680"
+  "tg:FinancialJuice/150680",
+  "tg:FinancialJuice/150689",
+  "tg:FinancialJuice/150688",
+  "tg:FinancialJuice/150687",
+  "tg:FinancialJuice/150686",
+  "tg:FinancialJuice/150685"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10795,16 +10795,6 @@
   ]
  ],
  "futu": [
-  "futu:1006081177",
-  "futu:1006080023",
-  "futu:1006079969",
-  "futu:1006079824",
-  "futu:1006079531",
-  "futu:1006079327",
-  "futu:1006079244",
-  "futu:1006079245",
-  "futu:1006079200",
-  "futu:1006079000",
   "futu:1006084445",
   "futu:1006083859",
   "futu:1006083697",
@@ -11594,13 +11584,19 @@
   "futu:1006195102",
   "futu:1006195004",
   "futu:1006195655",
-  "futu:1006197055"
+  "futu:1006197055",
+  "futu:1006198234",
+  "futu:1006198103",
+  "futu:1006198072",
+  "futu:1006197987",
+  "futu:1006197988",
+  "futu:1006197973",
+  "futu:1006197965",
+  "futu:1006197958",
+  "futu:1006197949",
+  "futu:1006197919"
  ],
  "news_recent": [
-  [
-   1794605636.7500596,
-   "$nvda ahead approached arm board buck but ceo colette confirmed emerged favor frontrunner haas huang ian interim jensen kress lead markets now nvidia offer prediction rene succeeding succession takes"
-  ],
   [
    1794605640.094552,
    "$arm $nvda 2022 acceptance according approached approaches approximately arm backed board candidates ceo close colette consideration familiar guarantee haas huang interim jensen kress led maintaining matter members nvidia offer one people permanent potential previously remains rene replacement search searches seven several since softbank spent successor ties under years"
@@ -14796,6 +14792,10 @@
   [
    1796185017.3803773,
    "alibaba also alternatives budgets bytedance chip local nvidia part redirect sources"
+  ],
+  [
+   1796187183.7055979,
+   "established facilities firms leaders made once open products right tariffs there these trump"
   ]
  ],
  "opt_daily_embed": {
