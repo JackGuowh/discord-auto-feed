@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3203692",
-  "wscn:3203690",
   "wscn:3203689",
   "wscn:3203688",
   "wscn:3203687",
@@ -1709,7 +1707,9 @@
   "wscn:3209031",
   "wscn:3209024",
   "wscn:3209042",
-  "wscn:3209037"
+  "wscn:3209037",
+  "wscn:3209051",
+  "wscn:3209049"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3374,7 +3374,7 @@
   "market_close:2026-12-01",
   "movers_post:2026-12-01"
  ],
- "earnings_last_check": 1796175656.262526,
+ "earnings_last_check": 1796176474.7979054,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3746,7 +3746,7 @@
   "er:2026-12-01:GTLB",
   "er:2026-12-01:TCOM"
  ],
- "gas_last_check": 1796174717.1942005,
+ "gas_last_check": 1796175931.1244106,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6790,11 +6790,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/148938",
-  "tg:FinancialJuice/148937",
-  "tg:FinancialJuice/148936",
-  "tg:FinancialJuice/148935",
-  "tg:FinancialJuice/148934",
   "tg:FinancialJuice/148933",
   "tg:FinancialJuice/148932",
   "tg:FinancialJuice/148931",
@@ -7589,22 +7584,15 @@
   "tg:FinancialJuice/150649",
   "tg:FinancialJuice/150651",
   "tg:FinancialJuice/150650",
-  "tg:FinancialJuice/150652"
+  "tg:FinancialJuice/150652",
+  "tg:FinancialJuice/150657",
+  "tg:FinancialJuice/150656",
+  "tg:FinancialJuice/150655",
+  "tg:FinancialJuice/150654",
+  "tg:FinancialJuice/150653"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1795642090.8641386,
-   "Me|Pl|aP|at|et|fo|la|ms|or|rm|s涨|ta|tf|涨3"
-  ],
-  [
-   1795642092.277693,
-   "00|01|02|03|04|0点|10|11|12|14|15|1月|21|24|25|29|2报|2点|2高|32|35|36|37|40|41|42|43|48|49|4点|54|5报|5日|64|66|72|81|90|9急|9点|CE|E美|IC|三1|下彭|下跌|为1|亚太|交投|以来|位持|位震|元指|内交|分时|初以|区间|博美|后短|周三|在0|大部|太盘|尾盘|彭博|急转|情在|投区|报1|持稳|持续|指数|数跌|日内|日纽|时间|显著|月2|来持|点亚|点大|点日|盘I|盘初|直下|短线|稳随|约尾|纽约|线显|续走|美元|荡行|著下|行情|走高|跌0|转直|部分|间为|间高|随后|震荡|高1|高位"
-  ],
-  [
-   1795642093.7803576,
-   "不会|乌克|争如|什纳|以及|们不|任何|会作|何决|作出|克兰|兰战|兰的|决定|出任|及乌|同意|女婿|如果|婿库|库什|意我|我们|战争|普女|有欧|朗普|果没|欧洲|没有|洲以|特朗|的同|纳谈|谈乌"
-  ],
   [
    1795642095.1736732,
    "Co|an|g的|ng|ou|pa|up|克斯|务院|员透|回应|国务|国国|国对|字版|官员|对C|应韩|府考|度福|态度|据美|政府|数字|斯新|新闻|普政|朗普|特朗|的态|福克|美国|考虑|虑回|透露|闻数|院官|露特|韩国"
@@ -10792,20 +10780,21 @@
   [
    1796175546.7909865,
    "CE|EO|O受|于巴|受益|国运|巴菲|建议|明智|智建|特的|的明|益于|美国|菲特|运通|通C"
+  ],
+  [
+   1796176229.4328706,
+   "AO|DA|NV|O将|VD|一届|与新|会充|伟达|充分|分接|国会|将继|届国|接触|新一|继续|续与|英伟|达N"
+  ],
+  [
+   1796176407.5209835,
+   "一届|与国|与新|中就|享自|仁勋|会保|会分|会的|会英|会面|伟达|保持|充分|公开|分享|分沟|勋与|发表|国会|在声|声明|将继|就黄|届国|开沟|感谢|持充|新一|明中|有机|机会|次公|此次|沟通|点将|的会|的机|继续|续与|自身|英伟|表评|观点|论感|评论|谢有|谢此|身观|达在|达感|通的|面发|黄仁"
+  ],
+  [
+   1796176468.523061,
+   "02|20|27|7年|IR|N完|N将|N现|ON|RO|下半|不受|专项|于2|交付|产品|人I|人出|人形|人相|付小|全球|关总|关政|关物|关键|其关|出口|分析|分腿|制新|制相|力总|务部|动力|半年|博表|及其|发布|受影|口不|口管|合新|启全|品及|商务|器人|回应|在微|完成|实施|对人|对分|对商|对部|将于|小鹏|已对|布的|年下|年开|应机|开启|式机|形机|影响|微博|总成|总监|总署|成专|成高|指标|捷在|捷称|政策|整机|新规|施出|有产|机出|机器|析顾|标符|比对|求整|汽车|海关|物项|现有|球交|的对|监管|监顾|相关|示针|称I|符合|策小|管制|管指|级总|署发|腿式|表示|要求|规I|规要|车动|部分|部海|针对|键监|项实|项比|顾捷|高级|鹏回|鹏已|鹏汽"
   ]
  ],
  "futu": [
-  "futu:1006066430",
-  "futu:1006066299",
-  "futu:1006066105",
-  "futu:1006066056",
-  "futu:1006066057",
-  "futu:1006062173",
-  "futu:1006068497",
-  "futu:1006068209",
-  "futu:1006068174",
-  "futu:1006068173",
-  "futu:1006067901",
   "futu:1006067751",
   "futu:1006067739",
   "futu:1006067740",
@@ -11594,21 +11583,20 @@
   "futu:1006175902",
   "futu:1006175836",
   "futu:1006175184",
-  "futu:1006175161"
+  "futu:1006175161",
+  "futu:1006178628",
+  "futu:1006178506",
+  "futu:1006178412",
+  "futu:1006178452",
+  "futu:1006178115",
+  "futu:1006178116",
+  "futu:1006177787",
+  "futu:1006177788",
+  "futu:1006177211",
+  "futu:1006177009",
+  "futu:1006176621"
  ],
  "news_recent": [
-  [
-   1794583712.374204,
-   "designated develop fed financial further lend logan market operational readiness should utilities"
-  ],
-  [
-   1794583714.3594058,
-   "economic fed fomc functioning logan market providing prudent stimulus strengthen supporting tools unnecessary without"
-  ],
-  [
-   1794583716.5991147,
-   "allow broader central clearing efficiently fed flow funding logan market operations repo"
-  ],
   [
    1794583718.582408,
    "currently even fed functioning logan market proceeding rate smoothly substantial trading treasury very volatility well"
@@ -14796,6 +14784,18 @@
   [
    1796175168.545866,
    "before commerce congress course directive dispute house lutnick nvidia reverses secretary semafor testify white"
+  ],
+  [
+   1796176290.8536375,
+   "congress engaging fully keep nvidia"
+  ],
+  [
+   1796176410.8179777,
+   "grilling hours house huang nearly nvidia wraps"
+  ],
+  [
+   1796176472.2831633,
+   "affairs alice chairman don foreign house huang key mast megaspeed nvidia questions recall repeatedly"
   ]
  ],
  "opt_daily_embed": {
