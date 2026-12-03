@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3205976",
-  "wscn:3205972",
-  "wscn:3205971",
-  "wscn:3205965",
   "wscn:3205962",
   "wscn:3205961",
   "wscn:3205959",
@@ -1709,7 +1705,11 @@
   "wscn:3210104",
   "wscn:3210103",
   "wscn:3210102",
-  "wscn:3210099"
+  "wscn:3210099",
+  "wscn:3210111",
+  "wscn:3210110",
+  "wscn:3210109",
+  "wscn:3210108"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3152,7 +3152,8 @@
   "tg:WatcherGuru/16488",
   "tg:WatcherGuru/16489",
   "tg:WatcherGuru/16491",
-  "tg:WatcherGuru/16495"
+  "tg:WatcherGuru/16495",
+  "tg:WatcherGuru/16497"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3328,7 +3329,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796305457.5488784,
+ "congress_last_check": 1796307265.988215,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3409,7 +3410,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796306694.02074,
+ "earnings_last_check": 1796307326.3040202,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5911,7 +5912,6 @@
   "tg:disclosetv/22311"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45478",
   "tg:insiderpaper/45477",
   "tg:insiderpaper/45479",
   "tg:insiderpaper/45481",
@@ -6710,7 +6710,8 @@
   "tg:insiderpaper/46336",
   "tg:insiderpaper/46337",
   "tg:insiderpaper/46338",
-  "tg:insiderpaper/46339"
+  "tg:insiderpaper/46339",
+  "tg:insiderpaper/46340"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6871,8 +6872,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150034",
-  "tg:FinancialJuice/150054",
   "tg:FinancialJuice/150062",
   "tg:FinancialJuice/150061",
   "tg:FinancialJuice/150060",
@@ -7670,26 +7669,12 @@
   "tg:FinancialJuice/151028",
   "tg:FinancialJuice/151027",
   "tg:FinancialJuice/151026",
-  "tg:FinancialJuice/151025"
+  "tg:FinancialJuice/151025",
+  "tg:FinancialJuice/151030",
+  "tg:FinancialJuice/151029"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796120521.6711593,
-   "00|0N|0名|0整|20|2集|30|6G|72|AA|AI|AN|AO|Ae|B3|Co|DA|DI|GB|G超|IA|ID|I原|L7|NC|NV|O与|RA|VD|VI|VL|al|er|eu|ia|lR|lo|l开|m2|mp|ol|om|os|pu|ri|r系|se|ss|te|um|ut|三年|与美|东北|两分|于训|人员|件G|仿真|伟达|传统|内完|内通|分钟|划建|前三|务3|北大|原生|及A|可服|可能|台C|合N|名研|员有|和无|国东|国无|在两|在数|在运|型的|多可|大学|天内|字孪|学计|学预|孪生|完成|实网|小时|平台|年最|并在|建设|开源|成新|或数|拟美|拟英|数天|数字|数小|数月|整合|新模|施在|无线|时或|最多|月东|有望|服务|望在|模型|模拟|流程|测试|源软|生6|生模|用于|的真|真和|真实|研究|示研|程可|究人|算测|系统|线网|练仿|络并|络模|络验|统流|统用|网络|美国|群及|而传|能需|英伟|营前|表示|要数|计划|计该|训练|设A|设施|证而|试平|该设|超算|软件|达N|达表|过数|运营|通过|钟内|集群|需要|预计|验证"
-  ],
-  [
-   1796120640.6738036,
-   "以重|伊谈|卡塔|启美|塔尔|尔正|持续|正持|沟通|续沟|美伊|谈判|通以|重启"
-  ],
-  [
-   1796120719.1318889,
-   "AI|AO|AS|Co|DA|DI|Ga|IA|ID|I推|Ky|NV|O推|Sp|VD|VI|ac|al|ax|be|ce|eC|er|g全|in|la|mp|ng|om|pa|pu|rG|ti|ut|xy|yb|y为|中丰|中心|丰富|为轨|件承|任务|伟达|传输|供计|全栈|减少|出N|利用|加速|务同|卫星|及辐|可利|台通|同时|在卫|地面|基础|处理|太空|太阳|头附|富的|射散|少数|平台|延迟|心可|心提|承接|据中|据传|据采|接地|推出|推理|提供|散热|数据|施英|时在|星数|条件|栈加|源头|热条|理任|理减|用太|的太|础设|示轨|空中|算基|算平|能及|英伟|行处|表示|计算|设施|轨道|辐射|输延|达N|达表|过K|近进|进行|通过|速计|道数|采集|阳能|附近|集源|面A"
-  ],
-  [
-   1796120778.5689025,
-   "AI|Be|I模|Mo|Ri|ch|de|el|en|h模|h联|is|kB|lR|nc|od|sk|与微|业生|业评|于英|件该|企业|伙伴|伟达|估A|估体|估工|伴的|体系|作并|共同|具基|具套|出M|助开|及潜|发者|合微|合行|同开|和企|和评|在缓|型风|基于|套件|展的|工作|工具|帮助|并结|建A|开发|开展|微软|态伙|推出|措施|构建|模型|潜在|献帮|理和|生态|的贡|的风|管理|系英|结合|缓解|者和|联合|英伟|行业|解措|评估|该工|贡献|软共|软构|达与|达推|险及|险管|险评|风险"
-  ],
   [
    1796120898.5865762,
    "AX|CU|DA|En|Fu|Ge|In|Mi|Pa|Pl|UD|X计|aE|ac|as|a用|a计|cF|ci|cu|en|er|es|fi|ia|ic|if|io|is|la|ma|nI|ne|nt|n计|on|pr|ri|rp|rt|sM|se|si|sm|ss|s劳|te|ti|uP|us|与美|中的|于模|人员|以加|伟达|伦斯|体对|体物|作推|全新|共同|其参|具由|凡纳|出c|出全|划的|利弗|加快|加速|助科|劳伦|参与|及新|及普|及的|发旨|发英|变所|变研|合P|同开|员更|和研|和辐|响应|国家|国能|在帮|场和|大其|子体|实验|宣布|室共|室及|室萨|家实|对磁|射的|尔国|工作|工具|布扩|帮助|库c|库加|应以|开发|弗莫|快核|快模|所涉|扩大|拟和|拟等|推出|斯利|斯顿|新的|新能|旨在|普林|更快|条件|极端|林斯|核聚|模拟|河国|涉及|源开|源部|物理|理实|理条|用于|由英|的C|的响|的工|的极|的计|研人|研究|磁场|离子|科研|程该|究中|究及|究核|端物|等离|算库|算进|纳河|美国|联合|聚变|能源|英伟|莫尔|萨凡|计划|计算|该工|辐射|达宣|达推|达联|进程|速核|部G|顿等|验室"
@@ -10873,15 +10858,25 @@
   [
    1796306571.950875,
    "AD|DG|GM|H在|LT|M设|TH|WL|一步|人资|体办|全球|公室|办公|向私|在阿|场A|场的|基础|媒体|字基|字媒|室随|市场|布扎|建设|扎比|推进|数字|施建|本市|机构|构阿|正进|步推|比全|比数|比正|球市|的数|着W|础设|私人|立机|设施|设立|资本|进一|进面|阿布|随着|面向"
+  ],
+  [
+   1796306963.4327114,
+   "00|02|03|0美|12|20|26|27|2个|37|3个|42|43|44|45|46|47|50|5美|60|61|6年|70|75|7年|80|下调|个月|中表|从4|从每|以及|价格|元下|元以|元将|元花|元该|其2|分别|别从|及从|司3|司4|司5|告中|和2|品市|商品|在其|场展|均价|大宗|宗商|将0|将2|将6|将短|展望|已将|市场|平均|年和|年大|年的|报告|旗将|旗银|月的|月黄|望报|期黄|标下|标从|格目|格预|每盎|测分|的平|的黄|盎司|目标|短期|示已|美元|至4|至每|花旗|行在|行还|表示|该行|调8|调至|还将|金价|银行|预测|黄金"
+  ],
+  [
+   1796306965.0355868,
+   "BM|GI|IB|IX|Io|M和|Qu|Q技|X互|X实|an|mX|nQ|nt|on|tu|ua|um|互联|全的|利用|加密|召利|号召|和I|响应|国政|子网|安全|实验|室响|密技|展示|应美|府推|技术|抗量|推进|政府|术展|术突|用I|的号|示加|突破|络安|网Q|网络|美国|联网|进抗|量子|验室"
+  ],
+  [
+   1796307023.8313618,
+   "Po|co|ic|it|li|ol|ti|两院|主党|仁勋|众两|党议|勋在|化P|参众|变化|员称|国民|在参|在变|存在|民主|法存|的说|称黄|美国|议员|说法|院的|黄仁"
+  ],
+  [
+   1796307383.3174098,
+   "08|1版|80|81|Du|Gl|Li|Ph|as|dG|eD|ho|iP|id|iq|la|ne|on|o微|o的|qu|ss|s液|ui|uo|下的|不仅|与多|专属|了全|了界|交与|仅重|任务|优化|体验|信推|入专|全面|务体|化了|升级|双屏|叠双|多任|大屏|对i|局更|屏下|屏形|属的|布局|引入|形态|微信|态玻|态进|折叠|推送|新不|新优|新适|新针|更引|更新|本更|构此|次更|此次|液态|澎湃|版本|玻璃|璃视|界面|的L|的大|的社|社交|级澎|行了|视觉|觉设|计让|让折|设计|进行|送8|送更|适配|配i|重新|重构|针对|面布|面重|验升"
   ]
  ],
  "futu": [
-  "futu:1006260931",
-  "futu:1006260913",
-  "futu:1006260884",
-  "futu:1006260847",
-  "futu:1006260835",
-  "futu:1006260745",
   "futu:1006260600",
   "futu:1006260568",
   "futu:1006260084",
@@ -11675,13 +11670,15 @@
   "futu:1006392580",
   "futu:1006392474",
   "futu:1006392266",
-  "futu:1006392206"
+  "futu:1006392206",
+  "futu:1006394356",
+  "futu:1006394335",
+  "futu:1006394051",
+  "futu:1006393775",
+  "futu:1006393290",
+  "futu:1006393191"
  ],
  "news_recent": [
-  [
-   1794921054.4469142,
-   "china chip commerce curb export ministry opposes strongly"
-  ],
   [
    1794921056.8326738,
    "$45 500 573 768 accelerate another attracting average billion buying citi covering current demand downside drawing driven entry equities euro european face forced fresh futures largely liquidation long longs markets meanwhile momentum not positioning positions rebound recent recovery reversal risks selling short stoxx stronger struggle sustain their trigger underwater warns"
@@ -14877,6 +14874,10 @@
   [
    1796306574.861228,
    "$299 $meta available charm device lab muse now stores"
+  ],
+  [
+   1796306845.8779542,
+   "changes dems eye huang jensen politico testimony"
   ]
  ],
  "opt_daily_embed": {
