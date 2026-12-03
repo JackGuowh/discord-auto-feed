@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42810",
   "truth:https://www.trumpstruth.org/statuses/42811",
   "truth:https://www.trumpstruth.org/statuses/42816",
   "truth:https://www.trumpstruth.org/statuses/42814",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43792",
   "truth:https://www.trumpstruth.org/statuses/43793",
   "truth:https://www.trumpstruth.org/statuses/43794",
-  "truth:https://www.trumpstruth.org/statuses/43795"
+  "truth:https://www.trumpstruth.org/statuses/43795",
+  "truth:https://www.trumpstruth.org/statuses/43796"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3205529",
-  "wscn:3205523",
   "wscn:3205507",
   "wscn:3205498",
   "wscn:3205497",
@@ -1709,7 +1707,9 @@
   "wscn:3209687",
   "wscn:3209686",
   "wscn:3209685",
-  "wscn:3209684"
+  "wscn:3209684",
+  "wscn:3209700",
+  "wscn:3209698"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3389,7 +3389,7 @@
   "market_close:2026-12-02",
   "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796256495.0876935,
+ "earnings_last_check": 1796257353.5269334,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3770,7 +3770,7 @@
   "er:2026-12-02:FIVE",
   "er:2026-12-02:AEO"
  ],
- "gas_last_check": 1796255834.2836518,
+ "gas_last_check": 1796257054.7906427,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6842,9 +6842,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149822",
-  "tg:FinancialJuice/149821",
-  "tg:FinancialJuice/149820",
   "tg:FinancialJuice/149819",
   "tg:FinancialJuice/149818",
   "tg:FinancialJuice/149817",
@@ -7641,14 +7638,13 @@
   "tg:FinancialJuice/150924",
   "tg:FinancialJuice/150923",
   "tg:FinancialJuice/150922",
-  "tg:FinancialJuice/150921"
+  "tg:FinancialJuice/150921",
+  "tg:FinancialJuice/150927",
+  "tg:FinancialJuice/150926",
+  "tg:FinancialJuice/150925"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796071307.9669416,
-   "00|02|03|06|08|0指|11|13|16|19|1月|20|24|26|35|38|3份|4日|50|58|59|65|66|6份|6年|70|82|8份|90|93|97|CF|CM|C截|E净|FT|ME|TC|交易|份合|份股|会C|净多|净空|减标|削减|加标|合约|员会|周基|品期|商品|国商|基金|增加|多头|头头|头寸|委员|寸1|年1|当周|截至|投机|指数|数C|日当|易委|普5|月2|期货|机者|标普|理增|票基|空头|约至|经理|美国|者削|股票|至1|至2|至9|货交|金投|金经"
-  ],
   [
    1796071367.4395247,
    "Ba|Da|Me|Sc|an|ar|au|ch|el|er|et|ha|hw|ie|kh|lS|le|ni|nk|rz|r分|sM|tz|us|wa|zl|z德|业务|众汽|其金|分其|分析|务业|国大|大众|师D|应当|当拆|德国|拆分|服务|析师|汽车|融服|车应|金融"
@@ -10844,12 +10840,13 @@
   [
    1796256251.4098365,
    "两党|党协|全法|协议|参议|国参|安全|宣布|就车|布就|成两|案达|法案|美国|议院|车辆|辆安|达成|院宣"
+  ],
+  [
+   1796257051.168721,
+   "Gr|Me|Te|ee|eg|ek|er|et|go|ks|or|re|ry|r对|sT|s指|te|yM|一事|与特|主党|付分|众议|伟达|党众|出口|分成|协议|口许|可向|向美|员G|国政|国纽|对英|就芯|州民|府支|府达|得出|意见|成一|成的|指的|支付|政府|是英|普政|有意|朗普|民主|注M|片获|特朗|的协|的是|约州|纽约|美国|芯片|英伟|获得|见注|议员|议有|许可|达与|达就|达成"
   ]
  ],
  "futu": [
-  "futu:1006174939",
-  "futu:1006174750",
-  "futu:1006174527",
   "futu:1006174469",
   "futu:1006174401",
   "futu:1006174402",
@@ -11646,17 +11643,12 @@
   "futu:1006305370",
   "futu:1006305329",
   "futu:1006304999",
-  "futu:1006304748"
+  "futu:1006304748",
+  "futu:1006306444",
+  "futu:1006306180",
+  "futu:1006306032"
  ],
  "news_recent": [
-  [
-   1794863859.8954535,
-   "bond cast james next officially pattinson robert"
-  ],
-  [
-   1794863862.1450763,
-   "all america bank chase disclose downdetector experiencing fargo gimyvvfvuc here https major morgan outages problems read reported reportedly showing spike user wells www"
-  ],
   [
    1794863865.084623,
    "apec china elon follow musk president shenzhen summit travel trump"
@@ -14848,6 +14840,14 @@
   [
    1796256197.0495927,
    "anthropic chinese clampdown firms gemini information models openai refine rush"
+  ],
+  [
+   1796256812.358397,
+   "bessent comment finmin japan katayama meeting secretary treasury yet"
+  ],
+  [
+   1796257292.6126237,
+   "1400gmt around chief finance govt hold japan katayama minister online source talks treasury"
   ]
  ],
  "opt_daily_embed": {
