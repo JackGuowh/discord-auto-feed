@@ -3392,7 +3392,7 @@
   "market_close:2026-12-02",
   "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796271045.1496575,
+ "earnings_last_check": 1796271844.2302978,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3774,7 +3774,7 @@
   "er:2026-12-02:AEO",
   "er:2026-12-02:BNS"
  ],
- "gas_last_check": 1796270565.4853268,
+ "gas_last_check": 1796271782.8968077,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6847,7 +6847,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149943",
   "tg:FinancialJuice/149942",
   "tg:FinancialJuice/149941",
   "tg:FinancialJuice/149940",
@@ -7646,7 +7645,8 @@
   "tg:FinancialJuice/150959",
   "tg:FinancialJuice/150958",
   "tg:FinancialJuice/150960",
-  "tg:FinancialJuice/150961"
+  "tg:FinancialJuice/150961",
+  "tg:FinancialJuice/150962"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10852,7 +10852,6 @@
   ]
  ],
  "futu": [
-  "futu:1006197988",
   "futu:1006197973",
   "futu:1006197965",
   "futu:1006197958",
@@ -11651,13 +11650,10 @@
   "futu:1006330082",
   "futu:1006329732",
   "futu:1006329733",
-  "futu:1006329713"
+  "futu:1006329713",
+  "futu:1006331104"
  ],
  "news_recent": [
-  [
-   1794888032.0877836,
-   "$ual airlines experiences outage system united widespread"
-  ],
   [
    1794888034.7147195,
    "$googl arrived attacks autonomous era google"
@@ -14853,6 +14849,10 @@
   [
    1796269633.334461,
    "bank florida fund group heads international inviting monetary not south summit upcoming world"
+  ],
+  [
+   1796271363.1815383,
+   "arabia composite global november october pmi saudi versus"
   ]
  ],
  "opt_daily_embed": {
