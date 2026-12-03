@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42816",
   "truth:https://www.trumpstruth.org/statuses/42814",
   "truth:https://www.trumpstruth.org/statuses/42815",
   "truth:https://www.trumpstruth.org/statuses/42812",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43794",
   "truth:https://www.trumpstruth.org/statuses/43795",
   "truth:https://www.trumpstruth.org/statuses/43796",
-  "truth:https://www.trumpstruth.org/statuses/43797"
+  "truth:https://www.trumpstruth.org/statuses/43797",
+  "truth:https://www.trumpstruth.org/statuses/43798"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3205908",
   "wscn:3205907",
   "wscn:3205906",
   "wscn:3205903",
@@ -1709,7 +1708,8 @@
   "wscn:3210051",
   "wscn:3210064",
   "wscn:3210062",
-  "wscn:3210068"
+  "wscn:3210068",
+  "wscn:3210081"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3150,7 +3150,8 @@
   "tg:WatcherGuru/16486",
   "tg:WatcherGuru/16487",
   "tg:WatcherGuru/16488",
-  "tg:WatcherGuru/16489"
+  "tg:WatcherGuru/16489",
+  "tg:WatcherGuru/16491"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3405,7 +3406,7 @@
   "market_close:2026-12-02",
   "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796302644.3993983,
+ "earnings_last_check": 1796303330.0987515,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6866,9 +6867,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150051",
-  "tg:FinancialJuice/150050",
-  "tg:FinancialJuice/150049",
   "tg:FinancialJuice/150048",
   "tg:FinancialJuice/150047",
   "tg:FinancialJuice/150046",
@@ -7665,14 +7663,13 @@
   "tg:FinancialJuice/151007",
   "tg:FinancialJuice/151009",
   "tg:FinancialJuice/151011",
-  "tg:FinancialJuice/151010"
+  "tg:FinancialJuice/151010",
+  "tg:FinancialJuice/151014",
+  "tg:FinancialJuice/151013",
+  "tg:FinancialJuice/151012"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796117019.5172603,
-   "02|20|25|27|5个|79|7个|7年|9个|9月|EG|G数|LS|SE|一份|一季|一步|一银|下周|个基|中表|为为|为避|乎已|于是|于此|于采|以及|份报|会倾|似乎|倾向|储下|储将|储明|免过|再加|到明|前景|前的|前预|加息|即是|及收|取少|可能|后2|后还|向于|否还|告中|周加|在一|在下|在于|场似|场目|基本|基点|增长|多少|多的|季度|学家|定美|家西|将在|少L|少即|已基|巴拉|币市|币政|市场|布扎|席经|幅度|年9|年可|年第|度再|度拖|度阿|当前|德在|德表|息2|息7|息当|扎比|报告|拉德|拖累|据显|收紧|政策|数据|明年|是否|是多|显示|景美|更重|月累|本确|此后|步收|比第|济增|济学|点到|点后|点巴|的幅|的策|的问|目前|确定|示市|示更|示货|第一|策以|策多|策略|紧政|紧的|紧货|累经|累计|经济|美联|联储|能会|蒙巴|行认|行首|表示|西蒙|要收|要的|要进|计加|计美|认为|货币|过度|还需|进一|避免|采取|重要|银行|长前|问题|阿布|需要|预计|题在|首席"
-  ],
   [
    1796117519.0571423,
    "01|0亿|13|17|1亿|20|28|30|33|36|3亿|43|55|59|62|6亿|7亿|8亿|9亿|W康|W长|中国|中芯|为4|为6|买入|亿元|亿港|今日|元1|元3|元中|元港|光纤|光缆|入1|入2|入5|净买|净卖|出额|分别|别获|卖出|南向|向资|团W|国银|国际|小米|居首|巴W|巴巴|康方|方生|方面|日净|沪方|深方|港元|港股|物分|生物|米集|纤光|缆分|股通|芯国|获净|行净|资金|通沪|通深|里巴|金今|金额|银行|长飞|阿里|际净|集团|面小|面阿|额为|额居|飞光|首金"
@@ -10868,22 +10865,13 @@
   [
    1796302220.7822046,
    "14|2美|45|4现|52|55|伟达|前跌|报1|现报|盘前|美元|美股|股盘|英伟|超4|跌超|达美"
+  ],
+  [
+   1796303448.9316413,
+   "作非|国国|国总|国防|塞斯|对美|工作|常满|总统|我对|斯的|普我|朗普|格塞|满意|特朗|的工|统特|美国|赫格|部长|长赫|防部|非常"
   ]
  ],
  "futu": [
-  "futu:1006253169",
-  "futu:1006253160",
-  "futu:1006253098",
-  "futu:1006253067",
-  "futu:1006253023",
-  "futu:1006252961",
-  "futu:1006252785",
-  "futu:1006252641",
-  "futu:1006252591",
-  "futu:1006252680",
-  "futu:1006252677",
-  "futu:1006252438",
-  "futu:1006254721",
   "futu:1006254460",
   "futu:1006254421",
   "futu:1006254407",
@@ -11670,7 +11658,20 @@
   "futu:1006385250",
   "futu:1006385249",
   "futu:1006385239",
-  "futu:1006385161"
+  "futu:1006385161",
+  "futu:1006387562",
+  "futu:1006387442",
+  "futu:1006387387",
+  "futu:1006387335",
+  "futu:1006387030",
+  "futu:1006386994",
+  "futu:1006386980",
+  "futu:1006386916",
+  "futu:1006386722",
+  "futu:1006386665",
+  "futu:1006386666",
+  "futu:1006386507",
+  "futu:1006386320"
  ],
  "news_recent": [
   [
