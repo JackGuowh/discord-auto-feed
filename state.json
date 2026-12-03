@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207452",
   "wscn:3207451",
   "wscn:3207442",
   "wscn:3207441",
@@ -1709,7 +1708,8 @@
   "wscn:3210297",
   "wscn:3210302",
   "wscn:3210299",
-  "wscn:3210305"
+  "wscn:3210305",
+  "wscn:3210306"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3171,7 +3171,8 @@
   "tg:WatcherGuru/16516",
   "tg:WatcherGuru/16517",
   "tg:WatcherGuru/16518",
-  "tg:WatcherGuru/16519"
+  "tg:WatcherGuru/16519",
+  "tg:WatcherGuru/16523"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3430,7 +3431,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796336681.9679751,
+ "earnings_last_check": 1796337319.0614643,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3823,7 +3824,7 @@
   "er:2026-12-03:IOT",
   "er:2026-12-03:GWRE"
  ],
- "gas_last_check": 1796335753.4766383,
+ "gas_last_check": 1796336956.7049642,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6750,7 +6751,7 @@
   "tg:insiderpaper/46363",
   "tg:insiderpaper/46364"
  ],
- "opt_daily": "2026-12-02",
+ "opt_daily": "2026-12-03",
  "opt_flow_last": 1793045302.4056692,
  "opt_flow": [
   "2026-10-23:META:2026-10-26:C:647.5",
@@ -6909,8 +6910,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150437",
-  "tg:FinancialJuice/150436",
   "tg:FinancialJuice/150446",
   "tg:FinancialJuice/150445",
   "tg:FinancialJuice/150444",
@@ -7708,14 +7707,12 @@
   "tg:FinancialJuice/151235",
   "tg:FinancialJuice/151234",
   "tg:FinancialJuice/151233",
-  "tg:FinancialJuice/151236"
+  "tg:FinancialJuice/151236",
+  "tg:FinancialJuice/151238",
+  "tg:FinancialJuice/151237"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796147312.9935107,
-   "AI|AM|Am|Er|I模|MZ|NO|O推|ZN|az|go|ma|nE|on|o这|rg|zo|一款|亚马|件工|体工|作流|出A|前沿|向软|和智|工作|工程|开放|推出|放权|是一|智能|权重|模型|款面|沿开|流的|的前|程和|能体|软件|这是|逊A|重A|面向|马逊"
-  ],
   [
    1796147314.473318,
    "1美|3美|AM|Am|Be|Er|MZ|NO|OE|ZN|az|ck|dr|ed|go|k上|ma|nB|oc|on|o在|rg|ro|zo|万输|上的|为每|亚马|价为|元1|元3|元每|入词|出词|在A|定价|每百|百万|的定|美元|词元|输入|输出|逊A|马逊"
@@ -10911,10 +10908,13 @@
   [
    1796336679.1755328,
    "0月|10|11|1月|22|25|2日|5日|AS|DA|Da|Do|HN|N表|SH|as|hD|h在|h称|oo|or|rD|sh|一起|不过|个人|中窃|中表|了受|了未|了用|了相|事件|于1|人信|人员|人工|从公|们于|们随|件中|件信|件导|份证|信息|信用|修补|全事|公司|关信|关闭|具获|击者|分客|利用|到影|到未|加拿|包括|卖配|卡信|即展|及用|发现|发生|发的|发给|取了|受到|受影|台D|号码|司强|司报|司系|员利|和配|响的|在发|地址|址D|址和|均未|外卖|大广|子邮|安全|客户|密码|导致|展开|工具|工智|平台|并迅|广播|府签|开调|强调|影响|息不|息及|息我|息遭|息银|我们|户个|户信|户密|户的|报道|括电|拿大|据加|授权|播公|攻击|政府|日期|日至|智能|月2|月发|期发|期间|未受|未经|权的|查关|渠道|现未|生的|用人|用卡|用户|电子|电话|的一|的人|的电|的系|的访|的身|相关|码均|码电|示我|示近|称攻|窃取|签发|箱地|系统|经授|给客|络安|统D|统中|网络|者于|能工|至1|致部|获取|行账|补了|表示|访问|证件|话号|调政|调查|账户|起网|身份|迅速|过公|近期|送地|送平|速修|道外|道并|遭到|邮件|邮箱|部分|配送|银行|闭了|问包|问渠|间从|随即"
+  ],
+  [
+   1796337076.5151088,
+   "00|0印|0月|0欧|0美|10|11|12|13|16|18|1月|20|21|22|23|2月|30|62|80|AI|I的|La|Mo|Na|Vu|ag|an|ci|c在|el|e参|e讲|ge|ic|in|jc|li|l欧|ne|n参|ou|uj|ul|一场|上发|下均|与一|业人|业报|业率|为北|了解|于A|于经|于金|京时|人口|以下|以往|信小|信心|值周|元区|全球|关于|关注|兼德|兼法|内请|农就|初值|利率|前景|副行|加拿|动上|动性|北京|区1|印度|危机|历了|参与|发表|口失|告就|周日|售2|售销|回购|国1|国央|国巴|在法|场关|场白|均为|均每|大1|大学|央行|失业|委兼|学家|学消|家L|密歇|小时|小程|就业|工资|巴黎|币政|带来|席经|平均|序搜|度央|开场|往危|微信|德国|心指|性全|报告|拿大|指数|提醒|搜索|政策|教训|数初|日0|日内|时工|时间|景以|景货|更多|月密|月就|月零|月非|机带|机的|来教|根大|欧元|欧洲|歇根|每小|法国|波动|注以|洲央|活动|济前|济学|消费|炉边|点关|率1|率2|率平|球危|白讲|的活|的炉|的讨|程序|策前|管委|索见|经济|美国|者信|聊2|融波|行副|行回|行管|行行|行长|行首|表开|见闻|解更|讨论|训的|讲话|论微|话1|话2|请重|货币|购利|费者|资加|边闲|醒日|重点|金融|销售|长M|长N|长V|闲聊|间1|闻历|零售|非农|首席|黎一"
   ]
  ],
  "futu": [
-  "futu:1006291360",
   "futu:1006290402",
   "futu:1006290825",
   "futu:1006290797",
@@ -11713,13 +11713,10 @@
   "futu:1006426516",
   "futu:1006428230",
   "futu:1006427703",
-  "futu:1006427642"
+  "futu:1006427642",
+  "futu:1006428905"
  ],
  "news_recent": [
-  [
-   1795115550.5584142,
-   "$81 acting amodei anthropic billion both breaking chief commitment company dario debut executive finances follow https initial insiderpaper market news offering public raised read record responsibly stock strengthen thursday ugie58pchf"
-  ],
   [
    1795115552.5813465,
    "breaking cyberattack follow insiderpaper jpmorgan news party targeted third vendors"
@@ -14915,12 +14912,16 @@
   [
    1796334714.1137676,
    "but don elon follow future musk star terminator trek view want"
+  ],
+  [
+   1796337316.486668,
+   "awards employees market nvidia offering one slump some stock time"
   ]
  ],
  "opt_daily_embed": {
   "color": 8141549,
-  "title": "📊 昨日期权情绪（12月02日收盘）",
-  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.56** → 中性\n全市场 0.88 · 指数期权 1.1\n\n**VIX 恐慌指数** 18.38（-4.6%）\n期限结构：9 天 17.76 → 30 天 18.38 → 3 个月 20.25\n正常（远期高于近期，市场平稳）",
+  "title": "📊 昨日期权情绪（12月03日收盘）",
+  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.55** → 中性\n全市场 0.81 · 指数期权 1.0\n\n**VIX 恐慌指数** 18.46（+0.4%）\n期限结构：9 天 17.99 → 30 天 18.46 → 3 个月 20.31\n正常（远期高于近期，市场平稳）",
   "footer": {
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
