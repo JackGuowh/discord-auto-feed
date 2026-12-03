@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207458",
-  "wscn:3207457",
   "wscn:3207455",
   "wscn:3207454",
   "wscn:3207453",
@@ -1709,7 +1707,9 @@
   "wscn:3210289",
   "wscn:3210296",
   "wscn:3210295",
-  "wscn:3210294"
+  "wscn:3210294",
+  "wscn:3210298",
+  "wscn:3210297"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3347,7 +3347,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796332922.6183138,
+ "congress_last_check": 1796334774.5986085,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3427,9 +3427,10 @@
   "movers_post:2026-12-02",
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03",
-  "market_close:2026-12-03"
+  "market_close:2026-12-03",
+  "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796334208.6155815,
+ "earnings_last_check": 1796335074.3247848,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3822,7 +3823,7 @@
   "er:2026-12-03:IOT",
   "er:2026-12-03:GWRE"
  ],
- "gas_last_check": 1796333282.7628613,
+ "gas_last_check": 1796334534.613884,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3923,7 +3924,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiywFBVV95cUxOTmZyb3NSM1p0Uk84ek92c1lGY2xMdDhqS1U0R253YnFQbVR0eWxrRUJ2WWhtLXN3Wk9xcm5XVHVsSjBWakV1dEI3bUxJU2V5ZlI0dHY3c0NQTWFHcGxkQU52Vk4xRHBVUEt1czktX1hRSE8wVUt4Sm5lajBPTExQazN0SGRxeHBINDVVNVpyMFdaMkZBYU1hdF9DNDdNbjY3dlZhYXBGUWZYQ1djSTlhYlRVbjJjdFVldGRWSVcwRVFtaE1uNllkRzR0Yw",
   "gas:CBMi0gFBVV95cUxNYmVydDhRREp5TENjOERWM29Ha0lTWEQtLVMwalhBZmJGakRTY2RoakhPQnBSSGR0cEFHMHNzUjc4RjBUTXdqNTkzTWk0X0NpVjk4RmNiRWdleHplbXkxdERUbFVrX3ViNWlNRUxycDc2eDV1bmNtUVdHYnl0REFUZ3Y2U3l1UmpsY0Y1N2I2VnBZN3BXR2Zab2NxNzJQOVV0eU5NdWRlYm50NE92THJHX1htMGk1WVZzOW8ybEVBdXZQS3hjc0hDcEJMb0dUV05ZREE",
   "gas:CBMioAFBVV95cUxQTEZPTHZWM29sb0lqUUxJOXgzYmVJcEpLRkdGVzBtYkp6Njh3MmgycEJCQlFTZXNYdlNYY0l2SWNuZHlBYnlNNlJsOVlDMEpDTTBTcE1oTlhjcUhmcTZLRTlwZlIxdkZnUGxWc1JIckdHNnpqZ012aHc0cmlaTnMxT2VTNjZiN1lfOE40bmdoSng2ZVJnUUJBRk53NmlrUjR2",
   "gas:CBMif0FVX3lxTE5mZU9XRjRMR3lYaDcwSkZveDNNMmFJUmFZczdLNFNreUxUUG9uNUU5VmIxNFFoR1E2QmhscVBOTm51MFcyUThSc2lPbldQa0tlQjlFTlRWQWNaRnM4b0tHMnRYZXhrcERNdklVMHlIeFVtbUowTWt6VERnQUxxTzA",
@@ -4722,7 +4722,8 @@
   "gas:CBMioAFBVV95cUxOM1FtdzNROWVnWWhsblRhMzZEWlo5OFpDZzJVVUVwSWR6NFc1MU8yVFJ1QVRBY1p4c3MyMUd2UnpUTVpqYXlJcTdJVFZGT3JLbUJFd2tWREpvU0FVelI5VWJxVy04akJBdWVHNXUySXF1NTFUazNiZmU5QzhBNnJFd240dGxhQUl5bG9iTlp2UUVIUlNZdHNvNVFiTE82OTM1",
   "gas:CBMiqAFBVV95cUxNbENNZkt0YzhKa2RUdDNCOHZCRVpLbkIwT2pkcUtaYmlSVE5JYm9BSi1Wb1QxVTRzZWxSNGVpWms3UnhBS2hzeEQteDJRUkpkaXkzRVc5OGZndVh0ZURnSWZFX3ltZ0NfT1dWR05MSnFYdEhRRlMxN1JaM0hqaG1jWnp5ZWdPc3l2dUExRVRFWGdsdDhVZFBrSkthNWVDZUpTMFdkUDRGUks",
   "gas:CBMipwFBVV95cUxOMjZjenZ1bzFfbHZHRzFvMTdjU2xNSVhvaHhnVzlSRXBiZUpoWXZmYVk4bHNrN2ZqemMxSWtDQkhFc3h5QXg2QnoxaTB3YXhLWHJ2alJxTXRCTFkwWGNqalg0VnR4WmFfNGhXdXEtNjhUOW50ZXBCdXM5SWpySTZIY3NfMHNoMW9hM0VOek84U1I1RDBTSHRsWE1paEdBOW1lREQ4R3N0MA",
-  "gas:CBMiTkFVX3lxTFB3VjktaW12VW13Q3hxeVdDVHJrSUJPSzFnb2VhTDltc3ZBckFmd0VJQm1pT1lsT05UUVVuSmxpS3lCMDBLeFRUWHdaYzlwUQ"
+  "gas:CBMiTkFVX3lxTFB3VjktaW12VW13Q3hxeVdDVHJrSUJPSzFnb2VhTDltc3ZBckFmd0VJQm1pT1lsT05UUVVuSmxpS3lCMDBLeFRUWHdaYzlwUQ",
+  "gas:CBMiVEFVX3lxTFBsZE8tY3ZVVUc5bnZBUHNEX1BRbHpsNmNaYkdoTHBVM25reEFBaEhEVFEwcWVSdkQ3Z2ZYVmNSSkNqd3ZHT0lYSzNFOHVTMFlZVUFwNg"
  ],
  "shows_last_day": "2026-12-03",
  "shows_init": "2026-10-22",
@@ -5948,7 +5949,6 @@
   "tg:disclosetv/22316"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45502",
   "tg:insiderpaper/45504",
   "tg:insiderpaper/45503",
   "tg:insiderpaper/45505",
@@ -6747,7 +6747,8 @@
   "tg:insiderpaper/46361",
   "tg:insiderpaper/46360",
   "tg:insiderpaper/46362",
-  "tg:insiderpaper/46363"
+  "tg:insiderpaper/46363",
+  "tg:insiderpaper/46364"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6908,7 +6909,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150438",
   "tg:FinancialJuice/150437",
   "tg:FinancialJuice/150436",
   "tg:FinancialJuice/150446",
@@ -7707,18 +7707,11 @@
   "tg:FinancialJuice/151229",
   "tg:FinancialJuice/151235",
   "tg:FinancialJuice/151234",
-  "tg:FinancialJuice/151233"
+  "tg:FinancialJuice/151233",
+  "tg:FinancialJuice/151236"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796146144.758596,
-   "CE|EO|O黄|一名|主张|仁勋|众议|会时|伟达|勋在|名白|向众|听证|员称|国白|在向|官员|宫官|宫并|并没|张行|彭博|政特|时主|有要|权彭|求英|没有|特权|白宫|称美|美国|英伟|行政|行闭|要求|议院|证会|达C|进行|门听|闭门|院进|黄仁"
-  ],
-  [
-   1796146444.595304,
-   "与亚|争结|亚战|亚美|关阿|国总|塞拜|宣言|尼亚|总统|战争|拜疆|普签|有关|朗普|束的|特朗|疆与|的宣|签署|结束|统特|署有|美国|美尼|阿塞"
-  ],
   [
    1796146446.0935657,
    "与阿|业往|允许|商业|国总|塞拜|声明|展商|开展|往来|总统|拜疆|明允|普签|朗普|特朗|疆开|签署|统特|署声|美国|许与|阿塞"
@@ -10910,12 +10903,17 @@
   [
    1796334263.7587564,
    "12|2的|4延|后涨|延续|收盘|涨1|涨4|的表|盘后|盘涨|续收|表现|迪盘|闪迪"
+  ],
+  [
+   1796334593.2334917,
+   "AI|I合|业人|人工|企业|发布|司法|合规|国司|工智|布企|指引|智能|法部|美国|能A|规指|部发"
+  ],
+  [
+   1796334595.2412233,
+   "为共|人应|仁勋|他们|们想|任何|伟达|何他|做任|做的|党人|共和|勋和|和党|和英|国总|对黄|应该|总统|想做|报针|据纽|时报|普认|朗普|查美|特朗|的事|的调|约时|纽约|统特|美国|英伟|认为|该做|调查|达的|针对|黄仁"
   ]
  ],
  "futu": [
-  "futu:1006287205",
-  "futu:1006287206",
-  "futu:1006287207",
   "futu:1006288337",
   "futu:1006288326",
   "futu:1006288175",
@@ -11712,13 +11710,12 @@
   "futu:1006423504",
   "futu:1006425579",
   "futu:1006425569",
-  "futu:1006425120"
+  "futu:1006425120",
+  "futu:1006426331",
+  "futu:1006425856",
+  "futu:1006425790"
  ],
  "news_recent": [
-  [
-   1795115548.0240924,
-   "anthropic cygmcc8hxm debuts disclose here https nasdaq read www"
-  ],
   [
    1795115550.5584142,
    "$81 acting amodei anthropic billion both breaking chief commitment company dario debut executive finances follow https initial insiderpaper market news offering public raised read record responsibly stock strengthen thursday ugie58pchf"
@@ -14914,6 +14911,10 @@
   [
    1796334205.5959013,
    "2026 annual elon follow happening meeting musk now shareholder stage takes tesla"
+  ],
+  [
+   1796334714.1137676,
+   "but don elon follow future musk star terminator trek view want"
   ]
  ],
  "opt_daily_embed": {
