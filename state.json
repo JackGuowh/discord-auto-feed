@@ -3392,7 +3392,7 @@
   "market_close:2026-12-02",
   "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796269363.7989056,
+ "earnings_last_check": 1796270173.3676364,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6847,7 +6847,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149944",
   "tg:FinancialJuice/149943",
   "tg:FinancialJuice/149942",
   "tg:FinancialJuice/149941",
@@ -7646,7 +7645,8 @@
   "tg:FinancialJuice/150956",
   "tg:FinancialJuice/150959",
   "tg:FinancialJuice/150958",
-  "tg:FinancialJuice/150960"
+  "tg:FinancialJuice/150960",
+  "tg:FinancialJuice/150961"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10852,8 +10852,6 @@
   ]
  ],
  "futu": [
-  "futu:1006193989",
-  "futu:1006193775",
   "futu:1006195102",
   "futu:1006195004",
   "futu:1006195655",
@@ -11651,13 +11649,11 @@
   "futu:1006328112",
   "futu:1006327952",
   "futu:1006327852",
-  "futu:1006327796"
+  "futu:1006327796",
+  "futu:1006328820",
+  "futu:1006328821"
  ],
  "news_recent": [
-  [
-   1794864515.7488308,
-   "$jpm chase customers cyber evidence issues longer related service some taking there today usual"
-  ],
   [
    1794888032.0877836,
    "$ual airlines experiences outage system united widespread"
@@ -14853,6 +14849,10 @@
   [
    1796268501.4667664,
    "backed billion challenges chip faces lender loan marketing nvidia"
+  ],
+  [
+   1796269633.334461,
+   "bank florida fund group heads international inviting monetary not south summit upcoming world"
   ]
  ],
  "opt_daily_embed": {
