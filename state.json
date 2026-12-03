@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206903",
-  "wscn:3206885",
   "wscn:3206846",
   "wscn:3206819",
   "wscn:3207284",
@@ -1709,7 +1707,9 @@
   "wscn:3210238",
   "wscn:3210243",
   "wscn:3210241",
-  "wscn:3210240"
+  "wscn:3210240",
+  "wscn:3210246",
+  "wscn:3210245"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3423,7 +3423,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796324367.253867,
+ "earnings_last_check": 1796325244.1640089,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3810,7 +3810,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796323493.540493,
+ "gas_last_check": 1796324705.429536,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3868,7 +3868,8 @@
   "gas:https://gawdamedia.com/?p=25315",
   "gas:https://gawdamedia.com/?p=25346",
   "gas:https://gawdamedia.com/?p=25379",
-  "gas:https://gawdamedia.com/?p=25348"
+  "gas:https://gawdamedia.com/?p=25348",
+  "gas:https://gawdamedia.com/?p=25349"
  ],
  "gas:GAWDA": [
   "gas:https://www.gawda.org/?p=13304",
@@ -6891,10 +6892,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150402",
-  "tg:FinancialJuice/150401",
-  "tg:FinancialJuice/150400",
-  "tg:FinancialJuice/150399",
   "tg:FinancialJuice/150398",
   "tg:FinancialJuice/150397",
   "tg:FinancialJuice/150396",
@@ -7690,14 +7687,14 @@
   "tg:FinancialJuice/151182",
   "tg:FinancialJuice/151189",
   "tg:FinancialJuice/151188",
-  "tg:FinancialJuice/151190"
+  "tg:FinancialJuice/151190",
+  "tg:FinancialJuice/151194",
+  "tg:FinancialJuice/151193",
+  "tg:FinancialJuice/151192",
+  "tg:FinancialJuice/151191"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796140025.298907,
-   "00|07|0报|0指|10|19|50|5标|75|97|IX|VI|X波|内跌|前涨|动率|幅达|报1|指数|数目|日内|普5|标普|波动|涨0|率日|目前|跌幅|达1"
-  ],
   [
    1796140110.9246986,
    "03|0现|1成|21|23|30|3亿|3张|43|80|CR|Co|RW|S盘|US|VU|V期|WV|We|av|eC|eW|ea|or|re|ve|上涨|中上|为2|交量|交额|亿美|价格|保贷|元担|击查|到2|动较|参考|受4|可参|响C|大请|幅为|张详|影响|情可|意风|成交|担保|排行|最高|期权|权价|权排|权涨|权链|权页|查看|格波|模影|款认|求超|波动|注意|涨8|涨期|涨跌|点击|现最|的期|的看|盘中|看C|看涨|美元|考期|融资|行期|规模|认购|详情|请注|购需|贷款|资规|超过|跌幅|较大|达到|过融|量达|险点|需求|面的|页面|额的|风险|高成"
@@ -10893,6 +10890,10 @@
   [
    1796324125.0188708,
    "EX|ME|NY|X天|YM|天然|期货|气期|涨超|然气|货涨|超4"
+  ],
+  [
+   1796324762.1309443,
+   "0报|30|38|43|84|8美|I原|TI|WT|元桶|内跌|原油|幅达|报8|日内|油日|美元|跌幅|达3"
   ]
  ],
  "futu": [
@@ -11698,14 +11699,6 @@
   "futu:1006415535"
  ],
  "news_recent": [
-  [
-   1795035145.2150764,
-   "$macro 100 1024 239 389 500 760 dow imbalance mag mln moc nasdaq"
-  ],
-  [
-   1795055206.8938775,
-   "$83 anthropic ipo price share"
-  ],
   [
    1795055209.475998,
    "$83 anthropic bloomberg com company https ipo share tomorrow trillion valuing watcherguru"
@@ -14897,6 +14890,14 @@
   [
    1796322433.8009932,
    "$nvda call democratic internal investigation nvidia senators"
+  ],
+  [
+   1796324766.1176662,
+   "$12 $25 2027 2028 653b accepts buyback coupons debt eligible issues maturing offers receives targets treasury"
+  ],
+  [
+   1796325304.066249,
+   "$googl base increasing plan price techcrunch youtube"
   ]
  ],
  "opt_daily_embed": {
