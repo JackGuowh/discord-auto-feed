@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206652",
-  "wscn:3206649",
-  "wscn:3206648",
   "wscn:3206645",
   "wscn:3206643",
   "wscn:3206641",
@@ -1709,7 +1706,10 @@
   "wscn:3210213",
   "wscn:3210212",
   "wscn:3210211",
-  "wscn:3210216"
+  "wscn:3210216",
+  "wscn:3210221",
+  "wscn:3210218",
+  "wscn:3210217"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3337,7 +3337,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796318273.131865,
+ "congress_last_check": 1796320124.7380486,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3418,7 +3418,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796319554.8321605,
+ "earnings_last_check": 1796320427.9465823,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3805,7 +3805,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796318572.6823783,
+ "gas_last_check": 1796319827.8486505,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -5920,7 +5920,8 @@
   "tg:disclosetv/22311",
   "tg:disclosetv/22313",
   "tg:disclosetv/22312",
-  "tg:disclosetv/22314"
+  "tg:disclosetv/22314",
+  "tg:disclosetv/22315"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45494",
@@ -6883,13 +6884,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150365",
-  "tg:FinancialJuice/150373",
-  "tg:FinancialJuice/150372",
-  "tg:FinancialJuice/150371",
-  "tg:FinancialJuice/150370",
-  "tg:FinancialJuice/150369",
-  "tg:FinancialJuice/150368",
   "tg:FinancialJuice/150367",
   "tg:FinancialJuice/150377",
   "tg:FinancialJuice/150376",
@@ -7682,34 +7676,17 @@
   "tg:FinancialJuice/151159",
   "tg:FinancialJuice/151158",
   "tg:FinancialJuice/151157",
-  "tg:FinancialJuice/151156"
+  "tg:FinancialJuice/151156",
+  "tg:FinancialJuice/151172",
+  "tg:FinancialJuice/151171",
+  "tg:FinancialJuice/151170",
+  "tg:FinancialJuice/151169",
+  "tg:FinancialJuice/151168",
+  "tg:FinancialJuice/151167",
+  "tg:FinancialJuice/151166"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796137108.1613064,
-   "AO|DA|NV|O首|VD|为算|云服|伟达|估其|供资|公司|其资|力及|力在|力提|加审|务商|务官|务客|及为|变得|司对|商方|在支|在评|型云|官公|实力|审慎|客户|对新|席财|得更|必须|慎正|户正|所选|持新|提供|支持|新型|方面|更加|有所|服务|本实|正变|正在|的能|算力|能力|英伟|评估|财务|资本|资金|达N|选择|金的|面必|须有|首席"
-  ],
-  [
-   1796137109.6005714,
-   "3触|43|AO|DA|NV|O股|VD|上涨|中高|价上|伟达|及盘|涨4|盘中|股价|英伟|触及|达N|高点"
-  ],
-  [
-   1796137222.6463609,
-   "11|1月|4预|54|55|5前|IS|M制|SM|业指|值5|制造|前值|国1|指数|数5|月I|期5|美国|造业|预期"
-  ],
-  [
-   1796137224.1966784,
-   "07|0月|10|17|19|7前|7预|值1|出环|前值|国1|建支|支出|月营|期0|比1|环比|美国|营建|预期"
-  ],
-  [
-   1796137225.6891801,
-   "0月|10|23|2万|32|39|3万|43|52|73|74|75|77|9万|JO|LT|OL|S职|TS|万人|人前|人预|位空|值7|前值|国1|月J|期7|空缺|缺7|美国|职位|预期"
-  ],
-  [
-   1796137228.4969962,
-   "AO|DA|NV|O首|VD|上涨|了部|价将|伟达|供应|公司|分供|分成|务官|化了|司消|嫁给|官公|定价|客户|将部|席财|并通|应链|成本|本上|本转|消化|涨并|给客|英伟|财务|转嫁|达N|过定|通过|部分|链成|首席"
-  ],
   [
    1796137401.5996351,
    "AO|ET|ME|Me|O在|Pl|TA|Th|aP|ad|at|ds|ea|et|fo|hr|la|ms|or|re|rm|sM|s上|ta|tf|上推|出新|功能|区功|在T|推出|新的|的社|社区"
@@ -10885,15 +10862,33 @@
   [
    1796319670.693039,
    "不认|乌克|俄罗|克兰|兰和|务卿|北约|华尔|卿鲁|员表|和平|国务|国国|奥对|官员|对乌|对北|尔街|平并|并不|报美|据华|斯对|日报|比奥|示俄|约官|罗斯|美国|街日|表示|认真|鲁比"
+  ],
+  [
+   1796319823.0660777,
+   "AO|DA|NV|O华|RT|Sp|TX|VD|XS|ar|k紧|pa|rk|今日|伟达|凑型|华硕|发售|台式|和微|型台|尔和|式机|微星|戴尔|新款|日起|星的|机今|款英|的新|硕戴|紧凑|英伟|起发|达N|达R"
+  ],
+  [
+   1796319882.8955572,
+   "Ba|Sc|Ta|ar|as|at|ce|ci|dT|eB|ed|en|et|ge|ia|ie|in|it|iv|nc|ni|rg|se|si|ti|ts|ve|伟达|倡议|出科|学碳|标倡|目标|碳目|科学|英伟|议S|达退|退出"
+  ],
+  [
+   1796320062.7090547,
+   "00|03|05|08|0D|0亿|0元|0超|1美|20|27|2和|31|3D|3元|4万|4拥|4算|4能|4都|50|5元|5美|60|66|74|89|8美|90|95|A2|AI|AP|BM|Co|DT|D建|Fl|Gr|HB|In|I定|I模|I芯|KV|M4|M8|MF|MS|Ma|Mi|M容|PI|RS|SA|SI|To|T和|Us|V降|as|ax|c推|en|er|e上|hK|iM|in|ke|la|mp|nc|ni|n上|n激|n输|ok|om|ou|pI|pu|rU|ro|se|sh|te|up|ut|xG|xM|x推|一代|万T|万亿|上M|上下|上包|下文|下的|专业|业知|业设|为每|为的|也是|了国|产芯|亿参|今训|代A|以及|们能|们迄|价为|任务|低对|作以|依赖|元海|元缓|元输|充分|入0|入5|内A|内模|出2|出3|出新|出最|分利|分我|利用|制作|前沿|力利|力约|务上|包括|化算|华为|单T|原生|参数|及C|取0|和商|和平|和开|和配|哥的|商业|国产|国内|在了|在大|型M|型也|型和|型在|型的|型结|基础|外A|多模|大化|大部|头哥|套的|存读|定价|容量|对H|平头|建模|开源|态模|戏视|我们|拥有|括华|括编|持百|推出|支持|效率|数单|数支|文的|新一|新基|新的|是我|智能|最大|最新|最智|有2|束下|构M|模型|模态|模游|武M|每百|沿M|沿通|活6|测的|海外|游戏|源模|激活|点国|片包|片设|率M|生多|用国|用效|百万|的9|的M|的任|的依|的原|的智|的最|的模|的真|真武|知识|础模|程专|站在|算力|约束|练过|结构|缓存|编程|美元|能充|能前|能的|能观|节点|芯片|融和|观测|视频|计3|计金|训练|设计|识R|读取|赖最|超节|输入|输出|迄今|过新|过的|通过|部分|都站|配套|量的|金融|降低|频制"
+  ],
+  [
+   1796320362.7910018,
+   "CE|EO|O黄|仁勋|伟达|公司|勋我|司走|向新|将带|带领|我将|新的|的高|英伟|走向|达C|领公|高度|黄仁"
+  ],
+  [
+   1796320422.8512132,
+   "00|0个|13|1个|30|41|44|AS|LO|ML|O目|SM|个岗|为裁|位此|兰技|减1|减4|划在|前目|前计|在荷|岗位|技术|斯麦|术部|标为|此前|目前|目标|荷兰|裁减|计划|部门|门裁|阿斯|麦A"
+  ],
+  [
+   1796320483.1176267,
+   "00|0美|10|12|15|18|20|24|28|35|39|3美|42|45|49|4美|55|56|57|58|5美|66|6美|79|83|85|88|8美|95|98|9美|E期|LM|ME|元吨|元报|吨L|平报|报1|报2|报3|报4|收平|收涨|收跌|期钴|期铅|期铜|期铝|期锌|期锡|期镍|涨2|涨3|涨6|涨8|美元|跌1|跌8|钴收|铅收|铜收|铝收|锌收|锡收|镍收"
   ]
  ],
  "futu": [
-  "futu:1006276234",
-  "futu:1006276223",
-  "futu:1006276183",
-  "futu:1006276174",
-  "futu:1006277596",
-  "futu:1006277515",
   "futu:1006277148",
   "futu:1006277028",
   "futu:1006277006",
@@ -11687,37 +11682,15 @@
   "futu:1006412101",
   "futu:1006411845",
   "futu:1006411797",
-  "futu:1006411784"
+  "futu:1006411784",
+  "futu:1006412972",
+  "futu:1006412948",
+  "futu:1006412625",
+  "futu:1006412556",
+  "futu:1006412542",
+  "futu:1006412533"
  ],
  "news_recent": [
-  [
-   1795035082.5067139,
-   "according action available avoid believes benjamin briefed chief cia competing concerning conflict consider director discussions during economic effective escalation fearing gofman gulf house however intelligence iran iranian israel israeli john joint leaders meetings met military minister mossad narrowing netanyahu nuclear officials options positions presented president pressure prime program pushes ratcliffe regional remain remains renewed reportedly retaliation risk roman say sources strikes trump underscore urged urging washington while white window"
-  ],
-  [
-   1795035084.5542994,
-   "aggressive ahead altman anthropic anticipated approach becomes between but cautioned ceo come comments companies company competition confirmed consequences continuing dealbook during expects four highly his human increasingly industry intensifying ipo next offered openai oversight plans point powerful prepares public reaffirms rival safety sam serious some summit technology timeline times undermine warned years york"
-  ],
-  [
-   1795035087.6408672,
-   "august barrel clc1 crude fall futures lowest outlook since supply surplus"
-  ],
-  [
-   1795035090.1414478,
-   "2027 adjust among before down earlier estimate fever finds forecast gen gta hits launch markets meanwhile million off plan prediction rising schedules sold survey take time units workers workforce zety"
-  ],
-  [
-   1795035093.311241,
-   "$44 740 885 accelerates across analysts broader chinese concerns copper demand dollar driven dropped expectations extended falling fresh futures gold high industrial interest investment losses lows market meanwhile metals momentum ounce persistently plunge plunged policy pound precious pressure pressured rates sank selling selloff silver spreading stronger trade warn weakness while year"
-  ],
-  [
-   1795035096.1620708,
-   "$16 459 469 appetite auction below bid bidders billion bonds clearing clears continued cover cycle demand despite direct duration elevated every federal indicating indirect investor long offered previous ratio recorded reserve results sale secured slightly sold solid suggest tightening took treasuries treasury uncertainty while year yield yields"
-  ],
-  [
-   1795035098.1430063,
-   "$10 $20 according anthropic approximately aschenbrenner awareness before bets billion capital citadel collapsed comeback concentration destroyed dubbed emergency financial founder four fresh fund hedge his including investor involve leopold leverage leveraged managed management months nearly old oversees plan planning plans previously proposed questions raises relaunch renewed reportedly requiring rescue risk sector situational stake still stock times year"
-  ],
   [
    1795035102.3769133,
    "additional american backs barr basis bringing business citing comments consumer december described develops economy expect expected fed federal funds further governor hawkish high hike hikes his households increases increasingly inflation interest investment low markets michael need outlook point policy pressure putting range rate reinforce remains reserve resilient return robust signaled significant spending stressed strong support target too unemployment warned widely"
@@ -14889,6 +14862,34 @@
   [
    1796319672.9689465,
    "accuses chief com country democratic follow having his https insiderpaper news nvidia out read senator sold"
+  ],
+  [
+   1796319764.1059303,
+   "$nvda all america huang important nvidia race very wins"
+  ],
+  [
+   1796319766.0299428,
+   "$nvda agrees arms china huang modernized nvidia race"
+  ],
+  [
+   1796319825.4369764,
+   "$dell $nvda asus available compact dell desktops msi nvidia rtx spark today"
+  ],
+  [
+   1796319945.4414687,
+   "$nvda drafted gallego going lutnick senator soon subpoena take vote"
+  ],
+  [
+   1796320066.1025255,
+   "$nvda clearance huang nvidia security still unsure"
+  ],
+  [
+   1796320365.298639,
+   "$nvda company heights huang nvidia take"
+  ],
+  [
+   1796320425.1354501,
+   "$nvda comply huang nvidia policy set wants"
   ]
  ],
  "opt_daily_embed": {
