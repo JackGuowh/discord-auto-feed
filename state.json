@@ -910,13 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206475",
-  "wscn:3206464",
-  "wscn:3206435",
-  "wscn:3206335",
-  "wscn:3206334",
-  "wscn:3206265",
-  "wscn:3206263",
   "wscn:3206260",
   "wscn:3206231",
   "wscn:3206228",
@@ -1709,7 +1702,14 @@
   "wscn:3210130",
   "wscn:3210128",
   "wscn:3210127",
-  "wscn:3210126"
+  "wscn:3210126",
+  "wscn:3210141",
+  "wscn:3210140",
+  "wscn:3210138",
+  "wscn:3210136",
+  "wscn:3210135",
+  "wscn:3210134",
+  "wscn:3210133"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3154,7 +3154,8 @@
   "tg:WatcherGuru/16491",
   "tg:WatcherGuru/16495",
   "tg:WatcherGuru/16497",
-  "tg:WatcherGuru/16498"
+  "tg:WatcherGuru/16498",
+  "tg:WatcherGuru/16499"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3411,7 +3412,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796309140.9489586,
+ "earnings_last_check": 1796309828.0467825,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5913,8 +5914,6 @@
   "tg:disclosetv/22311"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45477",
-  "tg:insiderpaper/45479",
   "tg:insiderpaper/45481",
   "tg:insiderpaper/45480",
   "tg:insiderpaper/45482",
@@ -6712,7 +6711,9 @@
   "tg:insiderpaper/46337",
   "tg:insiderpaper/46338",
   "tg:insiderpaper/46339",
-  "tg:insiderpaper/46340"
+  "tg:insiderpaper/46340",
+  "tg:insiderpaper/46342",
+  "tg:insiderpaper/46341"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6873,16 +6874,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150063",
-  "tg:FinancialJuice/150082",
-  "tg:FinancialJuice/150081",
-  "tg:FinancialJuice/150080",
-  "tg:FinancialJuice/150079",
-  "tg:FinancialJuice/150078",
-  "tg:FinancialJuice/150077",
-  "tg:FinancialJuice/150076",
-  "tg:FinancialJuice/150087",
-  "tg:FinancialJuice/150086",
   "tg:FinancialJuice/150085",
   "tg:FinancialJuice/150084",
   "tg:FinancialJuice/150083",
@@ -7672,34 +7663,20 @@
   "tg:FinancialJuice/151044",
   "tg:FinancialJuice/151043",
   "tg:FinancialJuice/151042",
-  "tg:FinancialJuice/151041"
+  "tg:FinancialJuice/151041",
+  "tg:FinancialJuice/151060",
+  "tg:FinancialJuice/151059",
+  "tg:FinancialJuice/151058",
+  "tg:FinancialJuice/151057",
+  "tg:FinancialJuice/151056",
+  "tg:FinancialJuice/151055",
+  "tg:FinancialJuice/151054",
+  "tg:FinancialJuice/151053",
+  "tg:FinancialJuice/151052",
+  "tg:FinancialJuice/151051"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796126558.678257,
-   "0亿|13|20|30|AM|MZ|NO|O宣|ZN|买最|予投|亚马|亿美|优先|债券|元可|元票|先债|券预|发行|可转|外购|多2|宣布|将授|布拟|投资|拟发|择权|换优|据的|授予|最多|的选|票据|美元|者额|行1|计将|购买|资者|转换|选择|逊A|预计|额外|马逊"
-  ],
-  [
-   1796126615.104971,
-   "05|亚马|价转|前股|现跌|盘前|股价|跌0|跌现|转跌|逊盘|马逊"
-  ],
-  [
-   1796126677.1402113,
-   "03|0年|15|1月|20|30|5日|AM|MZ|NO|O预|ZN|一次|上述|于2|亚马|交易|付一|使用|分发|利息|到期|半年|发行|封顶|将使|将每|年1|年支|并于|得资|息并|所得|据将|支付|日到|月1|期将|期权|权交|次利|每半|涨期|用部|看涨|票据|行封|行所|计上|资金|进行|述票|逊A|部分|金进|顶看|预计|马逊"
-  ],
-  [
-   1796126678.569559,
-   "Bi|LL|LY|N与|YN|c达|ic|io|ji|lo|oj|ol|与B|共同|协议|发多|同开|多特|开发|异性|性抗|成协|抗体|来L|特异|礼来|议共|达成"
-  ],
-  [
-   1796126680.067627,
-   "AM|MZ|NO|O计|ZN|下协|与交|亚马|交易|协商|商的|对手|封顶|将与|展封|开展|式开|手通|方式|易对|期权|权交|涨期|的方|看涨|私下|计将|过私|逊A|通过|顶看|马逊"
-  ],
-  [
-   1796126736.1695654,
-   "00|05|08|0指|50|5纳|分涨|前部|吐此|回吐|幅现|幅至|指数|指期|收窄|数期|普5|期货|标普|此前|涨0|涨幅|现涨|窄涨|纳指|至0|货回|货收|部分"
-  ],
   [
    1796126856.357047,
    "00|0美|1拆|24|30|40|8股|DK|KO|ND|O目|SN|下调|从2|以反|价从|元下|元以|公司|券将|反映|司实|实施|将闪|布拉|拆8|拆分|拉特|施的|映公|标价|森布|特证|的1|目标|票拆|罗森|美元|股票|至3|证券|调至|迪S|闪迪"
@@ -10875,16 +10852,33 @@
   [
    1796309136.854866,
    "11|1月|37|46|47|53|54|7初|7预|I终|MI|PM|值5|全球|初值|合P|国1|普全|月标|期5|标普|球综|终值|综合|美国|预期"
+  ],
+  [
+   1796309341.399872,
+   "8台|AI|I硬|件股|台积|多数|数走|涨超|电涨|硬件|积电|美股|股A|股多|走高|超3|超8|迪涨|闪迪|高闪"
+  ],
+  [
+   1796309401.1153631,
+   "00|02|0指|0日|11|15|1月|20|22|25|26|30|4亿|50|54|59|5年|5数|6年|82|9万|AI|As|Bi|I基|I支|Je|Ru|Ya|al|at|bi|ci|eR|ef|es|ey|ff|fr|iA|ia|in|ir|le|ny|n的|oc|re|ri|so|ss|s总|te|ub|yY|yi|一热|万亿|三季|上的|下同|业在|业宣|业股|了创|人工|亿美|今年|企业|但这|依然|元创|元较|入的|出1|出美|出达|分股|创下|创纪|到8|到了|到创|前三|前高|升至|却被|历史|史新|史最|同期|向A|向人|回购|国企|在股|基础|增长|头却|头向|季度|完成|宣布|少数|尽管|工智|巨头|巨额|已完|布的|平但|年1|年前|年同|年的|年美|度标|录比|录的|总裁|成分|成的|截至|所掩|技巨|投入|指数|据显|掩盖|支出|数成|数据|数科|新高|施投|日美|显示|普5|智能|最高|月3|期历|期增|机构|构B|标普|模达|比2|水平|涌向|潮的|热潮|然飙|的1|的前|的回|的巨|的支|的数|的水|的股|的风|盖研|研究|础设|示2|示截|票回|科技|究机|管资|纪录|美元|美国|股已|股票|能A|至今|至历|被少|裁J|规模|设施|购上|购依|购规|购金|资金|较2|达到|这一|金所|金涌|金额|长2|额资|额达|风头|飙升|高今|高出|高纪|高高"
+  ],
+  [
+   1796309462.0313046,
+   "00|0将|0月|10|11|1月|23|30|IS|M非|SM|业指|京时|仁勋|值工|出席|制造|勋将|北京|单终|单黄|厂订|参议|发布|听证|品订|国1|国参|将出|将发|工厂|布美|席美|指数|提醒|数1|时间|月I|月耐|用品|终值|美国|耐用|订单|议院|证会|造业|醒北|间2|院听|非制|黄仁"
+  ],
+  [
+   1796309763.2944863,
+   "0天|0至|30|4万|5万|60|7左|87|FT|TX|Vo|X崩|ex|lm|me|ol|x隐|一个|一步|一项|万美|下四|下跌|个加|个焦|为价|为期|交易|仓布|以来|价格|做准|元一|元成|元比|准备|创下|剧4|加剧|加密|动率|动的|升至|升逾|单日|右创|后所|向4|含波|员正|员警|品市|四年|场对|备比|多来|大单|天价|密货|对未|对防|局的|崩盘|左右|币V|币暴|币期|币衍|币跌|市场|布局|幅该|平交|年多|恐慌|惕比|慌指|成为|所见|持仓|指数|指标|据比|接近|数飙|整个|日涨|易员|暴跌|最大|最高|期整|期权|未来|权价|权持|来3|来最|标升|标根|根据|格波|格计|格进|正为|步下|比特|水平|求加|波动|涨幅|焦点|特币|率指|生品|的一|的水|的需|的预|盘以|盘后|算衡|美元|至8|至F|至接|范进|衍生|衡量|见的|警惕|计算|该指|货币|跌做|跌向|跌的|跌至|近5|进一|逾6|量市|防范|隐含|需求|项恐|预期|飙升|高交"
+  ],
+  [
+   1796309821.6483777,
+   "与日|了外|务大|双方|国财|外汇|大臣|市场|披露|政部|方讨|日本|本财|森特|汇市|特与|的通|稿双|美国|臣通|讨论|论了|话的|贝森|财务|财政|财长|通稿|通话|部披|长贝|露财"
+  ],
+  [
+   1796309943.3414094,
+   "02|0股|20|27|30|3业|7财|AW|Ne|Q3|S合|WS|et|e飙|ko|op|pe|sk|ts|上调|与亚|业绩|亚马|价创|作再|全面|公司|再升|再获|创新|升级|司Q|合作|喜2|年指|引再|报喜|指引|新高|涨3|绩全|股价|获上|该公|调与|财年|逊A|面报|飙涨|马逊|高该"
   ]
  ],
  "futu": [
-  "futu:1006263059",
-  "futu:1006262958",
-  "futu:1006262862",
-  "futu:1006262803",
-  "futu:1006265255",
-  "futu:1006265240",
-  "futu:1006265236",
   "futu:1006265235",
   "futu:1006265217",
   "futu:1006265056",
@@ -11677,37 +11671,16 @@
   "futu:1006395984",
   "futu:1006395975",
   "futu:1006395892",
-  "futu:1006395881"
+  "futu:1006395881",
+  "futu:1006398768",
+  "futu:1006398693",
+  "futu:1006398358",
+  "futu:1006397768",
+  "futu:1006397485",
+  "futu:1006397443",
+  "futu:1006397426"
  ],
  "news_recent": [
-  [
-   1794921068.666875,
-   "allowing amounts based blockchain four fractional funds invest launch markets plans private revolut users"
-  ],
-  [
-   1794921070.9407952,
-   "africa company confirms country demanded elon give his invest musk south"
-  ],
-  [
-   1794921073.9530294,
-   "affecting airlines all bank big chase downplays fine follow happen life like microsoft money outages powerful recent saying things trump united when you"
-  ],
-  [
-   1794921076.486406,
-   "$amzn amazon anthropic capital hold outstanding stock"
-  ],
-  [
-   1794921080.153729,
-   "anthropic filing ipo price range recent unchanged"
-  ],
-  [
-   1794921082.6776662,
-   "bond doubts fed musalem public resolve rise yields"
-  ],
-  [
-   1794921084.8119164,
-   "fed high inflation meaningful musalem persist risk see"
-  ],
   [
    1794921087.2057192,
    "conditions fed financial monetary musalem policy remain tailwinds"
@@ -14879,6 +14852,34 @@
   [
    1796309017.9821324,
    "bessent defence discussion fin japan katayama min spending there"
+  ],
+  [
+   1796309167.8437395,
+   "$macro actual final forecast pmi previous services"
+  ],
+  [
+   1796309224.4346707,
+   "final novbember pmi services"
+  ],
+  [
+   1796309584.363461,
+   "$nvda before ceo live nvidia senate testifies watch"
+  ],
+  [
+   1796309825.449159,
+   "alliance bessent confidence fin his japan katayama min reaffirmed secretary spoke statement strong treasury"
+  ],
+  [
+   1796309886.4219582,
+   "bessent currency discuss japan katayama markets outlook secretary treasury yen"
+  ],
+  [
+   1796309888.461715,
+   "bessent chain engagement japan minerals secretary supply treasury welcomed"
+  ],
+  [
+   1796309946.770526,
+   "$nvda arrives ceo hearing huang nvidia panel room senate testimony"
   ]
  ],
  "opt_daily_embed": {
