@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206734",
-  "wscn:3206733",
-  "wscn:3206671",
   "wscn:3206670",
   "wscn:3206669",
   "wscn:3206656",
@@ -1709,7 +1706,10 @@
   "wscn:3210204",
   "wscn:3210201",
   "wscn:3210200",
-  "wscn:3210199"
+  "wscn:3210199",
+  "wscn:3210209",
+  "wscn:3210208",
+  "wscn:3210205"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3418,7 +3418,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796317259.9728832,
+ "earnings_last_check": 1796318068.9051907,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3805,7 +3805,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796316142.0733998,
+ "gas_last_check": 1796317347.7585742,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -5923,7 +5923,6 @@
   "tg:disclosetv/22314"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45490",
   "tg:insiderpaper/45491",
   "tg:insiderpaper/45492",
   "tg:insiderpaper/45494",
@@ -6722,7 +6721,8 @@
   "tg:insiderpaper/46345",
   "tg:insiderpaper/46350",
   "tg:insiderpaper/46351",
-  "tg:insiderpaper/46352"
+  "tg:insiderpaper/46352",
+  "tg:insiderpaper/46353"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6883,13 +6883,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150338",
-  "tg:FinancialJuice/150351",
-  "tg:FinancialJuice/150350",
-  "tg:FinancialJuice/150349",
-  "tg:FinancialJuice/150348",
-  "tg:FinancialJuice/150347",
-  "tg:FinancialJuice/150346",
   "tg:FinancialJuice/150345",
   "tg:FinancialJuice/150344",
   "tg:FinancialJuice/150343",
@@ -7682,42 +7675,17 @@
   "tg:FinancialJuice/151130",
   "tg:FinancialJuice/151137",
   "tg:FinancialJuice/151136",
-  "tg:FinancialJuice/151135"
+  "tg:FinancialJuice/151135",
+  "tg:FinancialJuice/151144",
+  "tg:FinancialJuice/151143",
+  "tg:FinancialJuice/151142",
+  "tg:FinancialJuice/151141",
+  "tg:FinancialJuice/151140",
+  "tg:FinancialJuice/151139",
+  "tg:FinancialJuice/151138"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796135855.6123621,
-   "35|5亿|5公|83|88|上涨|亿美|体科|偿还|元未|全部|公司|可转|司已|回购|团上|媒体|完成|对全|已完|成对|技集|换票|据的|普媒|朗普|未偿|涨5|特朗|的回|票据|科技|美元|转换|还可|部8|集团"
-  ],
-  [
-   1796135914.9169106,
-   "1财|21|IR|N不|ON|RO|一位|一是|一样|下半|不使|与小|之一|人I|人卸|人士|人起|今年|从多|他表|代替|但今|位知|低2|使用|光雷|初利|利用|动驾|半年|卸掉|原因|取纯|向纯|器人|因之|士处|士称|处获|多位|小鹏|就已|已卸|年下|年就|底转|度相|彻底|悉小|情人|成本|掉深|掉激|方案|是普|普通|更低|替激|本更|机代|机原|机器|机彻|机的|样使|案一|案从|案他|深度|激光|甚至|用深|用激|用纯|的成|相机|知情|示小|称小|纯视|自动|至深|获悉|行越|表示|视觉|觉方|财经|起初|越障|转向|达与|达甚|达进|达采|进行|通相|采取|障但|雷达|驶一|驾驶|鹏机|鹏自"
-  ],
-  [
-   1796135975.1512246,
-   "AO|DA|NV|O首|VD|人工|伟达|公司|出正|划和|务官|司的|和增|增长|好无|完好|官没|工智|席财|据表|支出|无损|明人|智能|有证|正见|没有|的计|能公|能支|英伟|表明|见顶|计划|证据|财务|达N|长完|顶人|首席"
-  ],
-  [
-   1796135998.0579212,
-   "02|20|29|77|7F|8架|9年|Ex|FS|Fe|S飞|dE|ed|x到|到2|将采|年这|快递|时期|期将|架波|段时|波音|联邦|购8|这段|递F|邦快|采购|音7|飞机"
-  ],
-  [
-   1796136361.3023229,
-   "11|1月|38|45|53|54|5初|8预|I终|MI|PM|业P|值5|全球|初值|制造|国1|普全|月标|期5|标普|球制|终值|美国|造业|预期"
-  ],
-  [
-   1796136363.4956625,
-   "AO|DA|NV|O首|VD|一财|下一|仍然|伟达|供应|公司|出口|出台|制措|前市|务官|变公|口管|台的|司对|国新|场需|增长|官美|对下|市场|席财|年的|并未|应能|措施|改变|新出|施并|未改|求仍|测目|然超|的出|的增|目前|管制|美国|能力|英伟|财务|财年|超过|达N|过供|长预|需求|预测|首席"
-  ],
-  [
-   1796136417.2211506,
-   "11|1月|一步|业产|于高|产出|价格|但增|供应|全球|出和|制造|剧价|力持|加剧|单均|压力|和新|国1|均继|增速|增长|处于|应端|所放|持续|放缓|新订|普全|月制|有所|标普|格压|步加|球美|短缺|端短|继续|续增|续处|缓供|缺进|美国|订单|进一|速有|造业|长但|高位"
-  ],
-  [
-   1796136656.815656,
-   "00|0将|0月|10|11|1月|23|30|IS|JO|LT|M制|OL|SM|S职|TS|业指|京时|位空|制造|北京|发布|国1|将发|布美|建支|指数|提醒|支出|数1|时间|月I|月J|月营|空缺|缺1|美国|职位|营建|造业|醒北|间2"
-  ],
   [
    1796136776.2561042,
    "05|0万|0创|0此|0的|10|20|27|29|2奈|30|40|5亿|62|68|70|79|82|8万|98|9奈|AN|Al|DA|Da|EF|FL|GR|G周|IP|LG|NG|O中|O估|O纪|PO|Pe|RE|Re|an|eP|ef|er|et|eu|e在|fi|go|ik|in|ko|le|li|mR|ne|ng|oD|ol|ot|ro|ry|te|tr|um|y股|一度|一步|万亿|万桶|上市|下的|业已|业界|中成|中最|丹格|为止|了其|了新|二在|亚丹|亚企|亚股|亚证|交易|人A|亿奈|亿美|今为|代码|价一|价飙|企业|估值|位按|位非|值的|值计|元股|公司|公开|关联|其创|创始|创非|利亚|制路|券交|前尼|前该|力达|功上|功筹|加工|募股|升3|占该|厂D|厂上|厂成|厂正|及6|取消|右在|司在|合2|后涨|员表|周二|回落|固了|国股|在尼|在该|在非|地位|大的|大规|奈拉|始人|富旗|尼日|工能|左右|巩固|已占|市值|市总|市挂|市进|市首|幅有|幅限|度飙|座日|开募|式挂|录丹|总市|成功|所取|所收|拉左|拉约|拉随|挂牌|按I|收窄|新股|旗下|日1|日利|日加|日股|易前|易员|易所|显示|最大|最高|有所|格特|桶的|模I|模最|次公|止规|正式|此前|步巩|油厂|油炼|洲最|洲迄|洲首|测算|消了|涨幅|涨跌|炼油|然地|牌交|牌首|特炼|特石|界的|的关|的涨|的炼|的约|的超|的首|盘中|石油|码D|示该|示这|社测|票交|票代|窄回|筹资|算显|算这|约4|约合|纪录|美元|联企|股I|股上|股价|股市|股盘|股票|能力|至6|落至|表示|规模|触及|计算|证券|该公|该国|该炼|该股|资2|超然|跌幅|路透|达7|迄今|这位|这座|进一|透社|限制|随后|非洲|飙升|首富|首日|首次|高触"
@@ -10885,20 +10853,41 @@
   [
    1796317255.4907632,
    "0年|1前|21|30|72|上周|值7|利率|前值|周3|国上|地美|年期|房地|抵押|押贷|按揭|揭贷|期按|款利|款抵|率7|美国|美美|贷款"
+  ],
+  [
+   1796317344.4271305,
+   "AO|ET|Ki|ME|Me|OM|Pl|TA|aP|at|ds|en|er|es|et|fo|ge|id|la|ms|ng|or|rK|rm|r内|sM|se|ss|s正|ta|tf|为M|从独|体验|内的|变为|应用|正从|独立|用转|的体|立应|转变"
+  ],
+  [
+   1796317463.3146553,
+   "Ki|Me|Pl|aP|at|a账|ds|en|er|es|et|fo|ge|id|la|ms|ng|or|rK|rm|r应|sM|se|ss|s家|s账|ta|tf|中心|在家|多消|女的|子女|家庭|家长|将把|将能|并监|应用|庭中|心查|息并|户未|户迁|所有|把现|数月|更多|月将|有子|有的|未来|来数|查看|消息|现有|的M|监管|看更|移至|管所|能在|至M|账户|迁移|长将"
+  ],
+  [
+   1796317643.4716604,
+   "Ar|m控|rm|幅收|控股|收窄|涨幅|窄至|股涨|至2"
+  ],
+  [
+   1796317826.3595166,
+   "AO|Ch|ET|ME|Me|Mu|O新|Pl|TA|aP|ar|at|eC|et|fo|ha|la|ms|m人|or|rm|sM|se|ta|tf|us|人工|出首|场消|备销|官预|工智|市场|席技|息M|技术|新款|智能|术官|款M|消息|能设|设备|超出|量超|销量|预期|首席"
+  ],
+  [
+   1796317884.7049768,
+   "AR|Ar|Hu|MO|RM|br|er|k资|mA|nt|ok|oo|rb|rm|ro|te|un|做空|宣布|布做|本宣|空A|资本"
+  ],
+  [
+   1796318004.2983363,
+   "45|5此|AR|Ar|MO|O股|RM|mA|rm|一度|前一|吐涨|回吐|幅现|度涨|收窄|此前|涨幅|涨超|现收|票回|窄至|股票|至4|超6"
+  ],
+  [
+   1796318063.364911,
+   "03|05|06|09|0个|0区|0年|10|12|13|16|17|18|19|1希|20|21|22|23|24|25|29|2个|2意|2月|30|31|32|33|36|38|3个|3日|41|43|46|49|4个|4刷|50|54|5个|5西|60|61|64|69|79|7个|82|83|84|8个|93|98|99|9以|9区|9日|V形|上扬|下挫|两年|个基|于3|交投|京时|以来|价格|低3|体呈|债价|债收|内交|冲高|出V|初微|利1|利差|刷新|势两|北京|区间|呈现|周四|四1|回落|国1|国债|在2|基点|大利|尾盘|差涨|市尾|希腊|幅上|年期|形走|微幅|德债|德国|意大|扬北|投于|报1|报3|报4|持续|挫在|收益|整体|新日|日低|日内|日欧|时间|月3|期国|期德|来持|格冲|欧市|法国|涨0|涨1|涨2|涨3|点报|点法|牙1|率利|率涨|率跌|现出|班牙|益率|盘初|盘德|续下|腊1|落周|西班|走势|跌1|跌2|间1|间整|间盘|高回"
+  ],
+  [
+   1796318065.4797635,
+   "AI|GO|Ge|I模|Me|OG|OO|O推|a2|dG|ed|em|ma|mm|出开|医疗|型M|开放|推出|放医|模型|歌G|疗A|谷歌"
   ]
  ],
  "futu": [
-  "futu:1006273866",
-  "futu:1006273822",
-  "futu:1006273237",
-  "futu:1006273220",
-  "futu:1006276121",
-  "futu:1006276122",
-  "futu:1006276095",
-  "futu:1006276086",
-  "futu:1006276076",
-  "futu:1006276070",
-  "futu:1006276046",
   "futu:1006276045",
   "futu:1006275974",
   "futu:1006275550",
@@ -11687,29 +11676,20 @@
   "futu:1006409515",
   "futu:1006409423",
   "futu:1006409322",
-  "futu:1006408831"
+  "futu:1006408831",
+  "futu:1006410799",
+  "futu:1006410630",
+  "futu:1006410219",
+  "futu:1006410065",
+  "futu:1006410039",
+  "futu:1006410000",
+  "futu:1006409904",
+  "futu:1006409817",
+  "futu:1006409801",
+  "futu:1006409776",
+  "futu:1006409676"
  ],
  "news_recent": [
-  [
-   1794972694.4054208,
-   "accelerating china creation market open president"
-  ],
-  [
-   1794972747.3521836,
-   "apec ceo dollar plunges russian share sharply summit trade"
-  ],
-  [
-   1794973282.4624484,
-   "auctions bonds china finance ministry special traders treasury year yield"
-  ],
-  [
-   1794973284.7093794,
-   "1061 bills china finance ministry month offers traders yield"
-  ],
-  [
-   1795004325.4855442,
-   "$170 $185 $205 $210 $220 $225 $230 $240 $250 $260 $267 $280 $300 $nvda aletheia barclays bofa buy cantor capital citi cut downgraded downgrades fargo fitzgerald goldman hold hsbc insights jefferies keybanc market melius morgan movers overweight piper price rating reiterated reiterations removed sachs sandler sector securities stanley stifel summit target ubs weight wells"
-  ],
   [
    1795004327.8996792,
    "administration chinese companies disclose models mulled requiring sources their trump use websites"
@@ -14889,6 +14869,26 @@
   [
    1796317138.8524663,
    "alibaba chinese huang kim military nvidia presses senator ties"
+  ],
+  [
+   1796317407.53304,
+   "$nvda allows china government huang nvidia only sell should"
+  ],
+  [
+   1796317765.1887934,
+   "$nvda 2023 alice end huang met"
+  ],
+  [
+   1796317767.5488915,
+   "$neta charm cto device expectations meta muse sales tops"
+  ],
+  [
+   1796317831.3627424,
+   "$nvda alice asset chinese found huang intelligence may news nvidia nyt out story"
+  ],
+  [
+   1796318006.9581084,
+   "$arm arm capital hunterbrook short"
   ]
  ],
  "opt_daily_embed": {
