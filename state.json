@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206579",
-  "wscn:3206762",
-  "wscn:3206760",
-  "wscn:3206753",
   "wscn:3206734",
   "wscn:3206733",
   "wscn:3206671",
@@ -1709,7 +1705,11 @@
   "wscn:3210197",
   "wscn:3210196",
   "wscn:3210195",
-  "wscn:3210194"
+  "wscn:3210194",
+  "wscn:3210204",
+  "wscn:3210201",
+  "wscn:3210200",
+  "wscn:3210199"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3160,7 +3160,8 @@
   "tg:WatcherGuru/16500",
   "tg:WatcherGuru/16503",
   "tg:WatcherGuru/16504",
-  "tg:WatcherGuru/16505"
+  "tg:WatcherGuru/16505",
+  "tg:WatcherGuru/16506"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3417,7 +3418,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796316325.3453872,
+ "earnings_last_check": 1796317259.9728832,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6882,9 +6883,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150334",
-  "tg:FinancialJuice/150333",
-  "tg:FinancialJuice/150337",
   "tg:FinancialJuice/150338",
   "tg:FinancialJuice/150351",
   "tg:FinancialJuice/150350",
@@ -7681,18 +7679,13 @@
   "tg:FinancialJuice/151133",
   "tg:FinancialJuice/151132",
   "tg:FinancialJuice/151131",
-  "tg:FinancialJuice/151130"
+  "tg:FinancialJuice/151130",
+  "tg:FinancialJuice/151137",
+  "tg:FinancialJuice/151136",
+  "tg:FinancialJuice/151135"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796135675.2413075,
-   "中国|克金|初转|国指|指数|数美|斯达|盘初|纳斯|美股|股盘|转涨|达克|金龙|龙中"
-  ],
-  [
-   1796135736.1227837,
-   "02|05|10|12|1日|20|26|2月|3业|4亿|5亿|6年|84|Q3|三季|上其|上的|业绩|业链|了1|于蔚|于长|产业|亿是|亿的|他部|会上|其他|其首|分来|务官|向投|回报|在三|在蔚|季度|官曲|实现|对于|席财|年Q|度实|技的|投资|收益|日晚|星的|是来|晚间|曲玉|月1|有8|来2|来在|来对|来比|来自|正向|比较|玉表|现了|电话|的产|的投|的正|益这|示蔚|科技|绩电|自于|蔚来|表示|话会|财务|资其|资回|资收|较零|这里|部分|里面|鑫科|链上|长鑫|间在|零星|面有|首席"
-  ],
   [
    1796135855.6123621,
    "35|5亿|5公|83|88|上涨|亿美|体科|偿还|元未|全部|公司|可转|司已|回购|团上|媒体|完成|对全|已完|成对|技集|换票|据的|普媒|朗普|未偿|涨5|特朗|的回|票据|科技|美元|转换|还可|部8|集团"
@@ -10884,13 +10877,17 @@
   [
    1796316380.3345697,
    "0亿|13|2张|37|3亿|3现|43|48|7成|80|82|83|88|CR|Co|RW|S盘|US|VU|V期|WV|We|av|eC|eW|ea|or|re|ve|上涨|中上|为1|交量|交额|亿美|价格|保贷|元担|元超|击查|到4|动较|参考|受4|可参|响C|大请|幅为|张详|影响|情可|意风|成交|担保|排行|最高|期权|权价|权排|权涨|权链|权页|查看|格波|款获|波动|注意|涨8|涨期|涨跌|点击|现最|的期|的看|盘中|看C|看涨|美元|考期|获逾|行期|认购|详情|请注|购影|贷款|超额|跌幅|较大|达到|逾8|量达|险点|面的|页面|额的|额认|风险|高成"
+  ],
+  [
+   1796317014.6908872,
+   "17|7创|AN|NW|PA|W涨|三年|中表|佳盘|创三|大至|幅扩|年来|扩大|拓网|最佳|来最|派拓|涨幅|盘中|络P|网络|至1|表现"
+  ],
+  [
+   1796317255.4907632,
+   "0年|1前|21|30|72|上周|值7|利率|前值|周3|国上|地美|年期|房地|抵押|押贷|按揭|揭贷|期按|款利|款抵|率7|美国|美美|贷款"
   ]
  ],
  "futu": [
-  "futu:1006274119",
-  "futu:1006273984",
-  "futu:1006273903",
-  "futu:1006273882",
   "futu:1006273866",
   "futu:1006273822",
   "futu:1006273237",
@@ -11686,17 +11683,13 @@
   "futu:1006407942",
   "futu:1006407911",
   "futu:1006407889",
-  "futu:1006407882"
+  "futu:1006407882",
+  "futu:1006409515",
+  "futu:1006409423",
+  "futu:1006409322",
+  "futu:1006408831"
  ],
  "news_recent": [
-  [
-   1794972688.9731698,
-   "apple bypassed disclose flaw here hn76lguykc https indicator iphones microphone orange permissions read recording researchers sometimes triggering uncovered without www"
-  ],
-  [
-   1794972691.696228,
-   "board breaking chairman chief follow huang jensen not nvidia reinstate"
-  ],
   [
    1794972694.4054208,
    "accelerating china creation market open president"
@@ -14888,6 +14881,14 @@
   [
    1796316382.6974666,
    "$nvda chinese code conduct having huang nvidia our relationship spy violation"
+  ],
+  [
+   1796317136.858051,
+   "$baba $nvda alibaba client delighted huang megaspeed nvidia"
+  ],
+  [
+   1796317138.8524663,
+   "alibaba chinese huang kim military nvidia presses senator ties"
   ]
  ],
  "opt_daily_embed": {
