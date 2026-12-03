@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206609",
-  "wscn:3206606",
-  "wscn:3206604",
-  "wscn:3206601",
   "wscn:3206600",
   "wscn:3206599",
   "wscn:3206597",
@@ -1709,7 +1705,11 @@
   "wscn:3210177",
   "wscn:3210176",
   "wscn:3210174",
-  "wscn:3210173"
+  "wscn:3210173",
+  "wscn:3210184",
+  "wscn:3210183",
+  "wscn:3210182",
+  "wscn:3210181"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3335,7 +3335,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796312727.4947753,
+ "congress_last_check": 1796314586.6023676,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3416,7 +3416,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796313907.4662151,
+ "earnings_last_check": 1796314823.8628426,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5917,10 +5917,10 @@
   "tg:disclosetv/22310",
   "tg:disclosetv/22311",
   "tg:disclosetv/22313",
-  "tg:disclosetv/22312"
+  "tg:disclosetv/22312",
+  "tg:disclosetv/22314"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45488",
   "tg:insiderpaper/45489",
   "tg:insiderpaper/45490",
   "tg:insiderpaper/45491",
@@ -6719,7 +6719,8 @@
   "tg:insiderpaper/46347",
   "tg:insiderpaper/46346",
   "tg:insiderpaper/46345",
-  "tg:insiderpaper/46350"
+  "tg:insiderpaper/46350",
+  "tg:insiderpaper/46351"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6880,13 +6881,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150326",
-  "tg:FinancialJuice/150325",
-  "tg:FinancialJuice/150324",
-  "tg:FinancialJuice/150323",
-  "tg:FinancialJuice/150322",
-  "tg:FinancialJuice/150321",
-  "tg:FinancialJuice/150320",
   "tg:FinancialJuice/150319",
   "tg:FinancialJuice/150318",
   "tg:FinancialJuice/150317",
@@ -7679,30 +7673,17 @@
   "tg:FinancialJuice/151108",
   "tg:FinancialJuice/151107",
   "tg:FinancialJuice/151106",
-  "tg:FinancialJuice/151105"
+  "tg:FinancialJuice/151105",
+  "tg:FinancialJuice/151115",
+  "tg:FinancialJuice/151114",
+  "tg:FinancialJuice/151113",
+  "tg:FinancialJuice/151112",
+  "tg:FinancialJuice/151111",
+  "tg:FinancialJuice/151110",
+  "tg:FinancialJuice/151109"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796133073.1293359,
-   "CE|EO|O黄|些风|仁勋|伟达|做出|决策|出知|判断|助政|勋表|帮助|并帮|府做|情决|我的|承认|政府|断承|是解|的判|的职|知情|示我|职责|英伟|表示|解释|认这|责是|达C|这些|释我|险并|风险|黄仁"
-  ],
-  [
-   1796133131.5934706,
-   "仁勋|伟达|允许|出口|制并|勋英|口管|售都|守所|已遵|并非|应被|所有|有适|有销|用的|的出|管制|英伟|被允|达已|适用|遵守|都应|销售|非所|黄仁"
-  ],
-  [
-   1796133133.6893606,
-   "CE|EO|O黄|人工|仁勋|伟达|全球|全至|关重|勋美|国国|国家|国赢|安全|家安|对美|工智|得全|智能|球人|竞赛|美国|能竞|至关|英伟|赛对|赢得|达C|重要|黄仁"
-  ],
-  [
-   1796133191.901348,
-   "CE|EO|O黄|与国|仁勋|会与|会开|伟达|勋欢|合作|国会|展建|建设|开展|性合|有机|机会|欢迎|英伟|设性|达C|迎有|黄仁"
-  ],
-  [
-   1796133193.548712,
-   "1财|21|一个|一些|三季|上坦|下一|业务|业绩|个版|临约|为明|亏损|些亏|人士|会上|但是|依然|元模|公司|出下|出资|刘炽|力依|力都|务为|司要|吃紧|在三|坦承|型2|士表|季度|平在|年采|度业|建算|总裁|情人|才能|承无|损业|据接|掉一|接近|推出|无论|时间|明年|是算|是自|更长|本的|束需|模型|混元|源但|炽平|然吃|片腾|版本|的混|的知|知情|砍掉|示公|租赁|算力|紧腾|约束|绩会|能推|腾出|腾讯|自建|芯片|表示|裁刘|要更|要砍|讯总|讯的|论租|财经|购芯|赁还|资源|近腾|还是|都面|采购|长时|间才|需要|面临"
-  ],
   [
    1796133251.9399714,
    "CE|EO|O黄|仁勋|任并|伟达|全部|勋表|对错|并深|承担|担全|歉意|深表|示对|英伟|表歉|表示|误承|责任|达C|部责|错误|黄仁"
@@ -10882,20 +10863,29 @@
   [
    1796313840.026211,
    "00|0指|10|11|19|1创|1月|9日|中新|以来|克1|创1|指数|数涨|斯达|新高|日以|月1|来盘|涨1|盘中|纳斯|达克"
+  ],
+  [
+   1796314104.3772974,
+   "AO|DA|NV|O转|VD|一度|伟达|前一|度跌|此前|涨此|英伟|超3|跌超|转涨|达N"
+  ],
+  [
+   1796314341.2096438,
+   "Lu|Oi|il|kO|l国|uk|一年|交易|产的|会耗|俄罗|公司|可能|司L|吞并|国支|国际|年美|并俄|持的|支持|斯石|时一|易可|油公|由美|的交|的吞|石油|罗斯|美国|美联|耗时|联社|能会|资产|际资"
+  ],
+  [
+   1796314401.3914497,
+   "02|20|26|27|6年|7年|Fr|Si|ap|ce|en|et|ey|im|mo|nF|ne|on|ps|re|sw|s走|t在|wa|yc|一份|下这|与定|中写|为推|为更|主导|主权|主要|于掉|今年|仍将|他条|件相|价格|价的|价相|价高|份客|会促|但信|低即|使债|供应|便宜|促使|信用|债券|债务|元区|关在|其他|再次|写道|况下|利差|券供|券利|券相|务发|动利|动力|动率|动的|区政|即利|卷土|发行|变便|可能|同的|告中|因素|土重|在2|在一|在其|定价|宜但|客户|对于|导欧|将与|将在|尽管|差定|差波|差的|差走|师S|师表|年主|年信|应量|府债|很可|情况|情绪|成为|户报|报告|掉期|推动|政府|明在|明尽|是主|更重|期s|权债|权风|条件|来表|格变|模策|次成|欧元|波动|率的|用风|略师|的主|的卷|的可|的定|的情|的驱|盛策|盛预|相关|相同|相对|示今|策略|管债|素这|绪而|而非|能成|能是|行规|表明|表示|要因|要的|规模|计主|走低|走阔|这会|这表|道2|重来|重要|量仍|阔价|险再|险将|险很|险情|非债|预计|风险|驱动|高盛"
+  ],
+  [
+   1796314461.3217177,
+   "也门|击沙|利雅|塞武|打击|武装|沙特|特首|胡塞|装打|都利|门胡|雅得|首都"
+  ],
+  [
+   1796314761.213398,
+   "A正|Co|De|Di|IT|LO|Lu|Or|Pe|SA|TC|Ur|Yo|al|an|ay|ba|ca|cs|eP|ea|ec|eo|et|e以|he|ht|ic|io|is|iv|lS|le|me|nD|n所|on|op|os|ot|ou|pl|rb|re|ry|si|sm|s的|th|ti|to|ur|ut|ux|vi|xu|yD|yY|上述|下部|与欧|业绩|为选|了富|于旗|人士|以及|位数|位该|体稳|佳欧|保持|健的|公司|其高|内的|减U|减其|分品|分美|分职|削减|包括|化妆|北美|区均|及I|司正|员据|员被|品牌|品部|售疲|团L|团在|团整|国品|在内|在削|在包|在缩|在美|地区|均保|增长|士透|妆品|容为|富有|对比|将在|属美|岗位|形容|形成|彭博|性的|情人|成鲜|所属|所有|报道|择性|括北|持了|据知|数量|整体|旗下|明对|有地|有韧|档化|欠佳|次裁|欧莱|正在|此次|比该|牌业|牌的|牌裁|现形|现欠|由于|疲软|的上|的业|的增|的岗|的所|的部|的销|知情|稳健|绩表|缩减|美国|美在|职位|莱雅|表现|被形|裁员|该公|该集|软与|述部|选择|透露|道欧|部L|部分|量此|销售|长彭|雅将|雅集|集团|露由|韧性|高档|鲜明"
   ]
  ],
  "futu": [
-  "futu:1006271457",
-  "futu:1006271441",
-  "futu:1006271216",
-  "futu:1006270873",
-  "futu:1006270772",
-  "futu:1006270527",
-  "futu:1006270360",
-  "futu:1006273105",
-  "futu:1006273083",
-  "futu:1006273057",
-  "futu:1006272992",
   "futu:1006272894",
   "futu:1006272887",
   "futu:1006272867",
@@ -11684,29 +11674,20 @@
   "futu:1006405954",
   "futu:1006405868",
   "futu:1006405100",
-  "futu:1006405040"
+  "futu:1006405040",
+  "futu:1006406851",
+  "futu:1006406798",
+  "futu:1006406759",
+  "futu:1006406727",
+  "futu:1006406679",
+  "futu:1006406652",
+  "futu:1006406624",
+  "futu:1006406495",
+  "futu:1006406401",
+  "futu:1006406243",
+  "futu:1006406133"
  ],
  "news_recent": [
-  [
-   1794952225.6307719,
-   "apple breaking caused cyberattack follow outage wasn"
-  ],
-  [
-   1794952228.1524434,
-   "across apple blames cyberattack internal not outages services update widespread"
-  ],
-  [
-   1794952230.5199127,
-   "breaking but company couldn disclosures focus immediately includes investigating investigation investors learned misled nvidia people sec some whether wsj"
-  ],
-  [
-   1794952232.8395712,
-   "$aapl $googl available google ios now wallet"
-  ],
-  [
-   1794952235.6326838,
-   "$aapl $googl functionality google ios isn pay supported tap"
-  ],
   [
    1794952237.8708377,
    "$10 $101 $106 $107 $109 $114 $115 $125 $127 $130b $132 $150b $47 $60 $98 $nvda 17th 25b 27b 33b 84b 87b 99b additional adjusted approved authorization beats board buyback center clouds compute computing consecutive consensus data earnings edge enterprise eps equivalent est estimate expenses graphics gross highest hyperscale industrial margin midpoint networking nvidia operating quarter revenue sees september share tops"
@@ -14886,6 +14867,26 @@
   [
    1796313902.081845,
    "$nvda anything believe ceo expects getting huang not nvidia reinstated return trump"
+  ],
+  [
+   1796314344.547243,
+   "admin against assure board called ceo doj evidence found him his huang jensen national not now nvidia offering pose return risk security trump vance"
+  ],
+  [
+   1796314464.4042401,
+   "$ibm 2027 across communication exchange ibm introduce key plans post protocols quantum"
+  ],
+  [
+   1796314466.3731265,
+   "$nvda 2024 2026 affair alice began ceo early ended huang late nvidia"
+  ],
+  [
+   1796314523.7367914,
+   "$nvda alice always ceo chips get huang not nvidia supplies true"
+  ],
+  [
+   1796314584.105002,
+   "$10 bids bills bln fed total week"
   ]
  ],
  "opt_daily_embed": {
