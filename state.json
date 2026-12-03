@@ -3343,7 +3343,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796325637.0347426,
+ "congress_last_check": 1796327485.0077133,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3424,7 +3424,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796326922.3854718,
+ "earnings_last_check": 1796327604.7586877,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3811,7 +3811,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796325937.3076348,
+ "gas_last_check": 1796327186.6000507,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6894,7 +6894,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150391",
   "tg:FinancialJuice/150390",
   "tg:FinancialJuice/150405",
   "tg:FinancialJuice/150404",
@@ -7693,7 +7692,8 @@
   "tg:FinancialJuice/151199",
   "tg:FinancialJuice/151198",
   "tg:FinancialJuice/151197",
-  "tg:FinancialJuice/151196"
+  "tg:FinancialJuice/151196",
+  "tg:FinancialJuice/151202"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10899,9 +10899,6 @@
   ]
  ],
  "futu": [
-  "futu:1006281488",
-  "futu:1006281480",
-  "futu:1006282618",
   "futu:1006282591",
   "futu:1006282563",
   "futu:1006282454",
@@ -11698,13 +11695,12 @@
   "futu:1006417740",
   "futu:1006417733",
   "futu:1006417536",
-  "futu:1006417448"
+  "futu:1006417448",
+  "futu:1006418663",
+  "futu:1006418210",
+  "futu:1006418161"
  ],
  "news_recent": [
-  [
-   1795055225.1034274,
-   "breaking chief elon exit former huang jensen jordan kicking like michael musk nvidia off streak team when winning you your"
-  ],
   [
    1795055625.7336254,
    "fell inflation last level months three trump unexpected"
@@ -14900,6 +14896,10 @@
   [
    1796326560.3144455,
    "$spcx $tsla aiming announce christmas cnbc merger spacex tesla"
+  ],
+  [
+   1796327184.132607,
+   "$92 bbl brent crude down futures settle"
   ]
  ],
  "opt_daily_embed": {
