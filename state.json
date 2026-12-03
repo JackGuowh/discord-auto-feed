@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207274",
-  "wscn:3207272",
-  "wscn:3207268",
-  "wscn:3207267",
   "wscn:3207265",
   "wscn:3207264",
   "wscn:3207261",
@@ -1709,7 +1705,11 @@
   "wscn:3210256",
   "wscn:3210255",
   "wscn:3210254",
-  "wscn:3210253"
+  "wscn:3210253",
+  "wscn:3210260",
+  "wscn:3210259",
+  "wscn:3210258",
+  "wscn:3210257"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3424,7 +3424,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796327604.7586877,
+ "earnings_last_check": 1796328414.597354,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3811,7 +3811,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796327186.6000507,
+ "gas_last_check": 1796328414.8095052,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6894,13 +6894,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150390",
-  "tg:FinancialJuice/150405",
-  "tg:FinancialJuice/150404",
-  "tg:FinancialJuice/150406",
-  "tg:FinancialJuice/150409",
-  "tg:FinancialJuice/150408",
-  "tg:FinancialJuice/150407",
   "tg:FinancialJuice/150410",
   "tg:FinancialJuice/150414",
   "tg:FinancialJuice/150413",
@@ -7693,26 +7686,17 @@
   "tg:FinancialJuice/151198",
   "tg:FinancialJuice/151197",
   "tg:FinancialJuice/151196",
-  "tg:FinancialJuice/151202"
+  "tg:FinancialJuice/151202",
+  "tg:FinancialJuice/151209",
+  "tg:FinancialJuice/151208",
+  "tg:FinancialJuice/151207",
+  "tg:FinancialJuice/151206",
+  "tg:FinancialJuice/151205",
+  "tg:FinancialJuice/151204",
+  "tg:FinancialJuice/151203"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796142214.5604825,
-   "与他|主党|人已|他联|任参|党人|党领|参议|国总|多参|已致|应继|总统|担任|普舒|朗普|民主|特朗|电与|统特|继续|续担|美国|联系|致电|舒默|袖许|议院|许多|院民|领袖|默应"
-  ],
-  [
-   1796142394.6921918,
-   "丹麦|产品|和诺|品战|在丹|德在|战略|略部|的产|裁员|诺和|诺德|部门|门裁|麦的"
-  ],
-  [
-   1796142483.06481,
-   "一局|以结|们将|伊朗|何发|值我|前处|势如|发展|只要|可以|国总|国愿|境非|处境|如何|将看|局势|局面|展只|币贬|常糟|总统|意随|愿意|我们|时可|普伊|朗局|朗普|朗目|朗货|束这|特朗|目前|看伊|看看|糕伊|糟糕|结束|统特|美国|要美|货币|贬值|这一|随时|非常"
-  ],
-  [
-   1796142543.6886477,
-   "00|0万|10|MN|N寻|OM|XO|万桶|产1|伊拉|克扩|克森|发日|在伊|场消|埃克|孚石|寻求|市场|开发|张拟|息埃|扩张|拉克|拟开|日产|桶的|森美|求在|油X|油田|消息|的油|石油|美孚"
-  ],
   [
    1796142842.837772,
    "AI|AW|I公|Op|S扩|WS|en|nA|pe|与亚|亚马|伙伴|伴关|作伙|公司|关系|司与|合作|大合|扩大|逊A|马逊"
@@ -10896,18 +10880,25 @@
   [
    1796326918.8604217,
    "AM|AW|MZ|NO|OP|On|Pi|S物|WS|ZN|el|er|e平|ix|ks|lw|ne|rk|sO|we|xe|亚马|人工|分析|及人|台采|工智|平台|智能|服务|析及|物联|用A|算分|缘计|网边|联网|能服|计算|边缘|逊A|采用|马逊"
+  ],
+  [
+   1796327871.7160833,
+   "主席|什的|今早|储主|到美|国总|席沃|总统|接到|早接|普今|朗普|沃什|特朗|电话|的电|统特|美国|美联|联储"
+  ],
+  [
+   1796328170.4713104,
+   "Wa|ar|en|n传|re|rr|一个|个绝|主党|主意|事会|会是|伟达|传唤|党成|参议|员W|唤英|国参|妙的|成员|是一|民主|的主|绝妙|美国|英伟|董事|议院|达董|院民"
+  ],
+  [
+   1796328410.3779023,
+   "02|03|05|06|10|12|25|26|29|2月|38|39|3日|59|5美|60|6报|8点|93|99|9C|9报|BO|CB|OT|T大|T小|T玉|元蒲|分类|博谷|周四|四1|大豆|小麦|尾盘|平C|式耳|彭博|报1|报2|持平|指数|数跌|日纽|月3|期货|点C|物分|玉米|盘彭|米期|类指|约尾|纽约|美元|蒲式|谷物|豆期|货持|货跌|跌0|跌1|麦期"
+  ],
+  [
+   1796328530.4055514,
+   "加快|可法|国总|审批|快能|总统|普签|朗普|案加|法案|源项|特朗|目审|签署|统特|署许|美国|能源|许可|项目"
   ]
  ],
  "futu": [
-  "futu:1006282591",
-  "futu:1006282563",
-  "futu:1006282454",
-  "futu:1006282439",
-  "futu:1006282414",
-  "futu:1006282406",
-  "futu:1006282383",
-  "futu:1006282093",
-  "futu:1006282059",
   "futu:1006282050",
   "futu:1006283310",
   "futu:1006283303",
@@ -11698,17 +11689,18 @@
   "futu:1006417448",
   "futu:1006418663",
   "futu:1006418210",
-  "futu:1006418161"
+  "futu:1006418161",
+  "futu:1006419189",
+  "futu:1006419159",
+  "futu:1006419151",
+  "futu:1006419152",
+  "futu:1006419145",
+  "futu:1006419035",
+  "futu:1006418796",
+  "futu:1006418717",
+  "futu:1006418708"
  ],
  "news_recent": [
-  [
-   1795055625.7336254,
-   "fell inflation last level months three trump unexpected"
-  ],
-  [
-   1795055686.0540097,
-   "almost aspects bad but cautious completely elements good managing must negative some trump very"
-  ],
   [
    1795055688.0288975,
    "almost apec aspects but entirely includes negative positive some trump"
@@ -14900,6 +14892,14 @@
   [
    1796327184.132607,
    "$92 bbl brent crude down futures settle"
+  ],
+  [
+   1796327874.4129066,
+   "called morning trump warsh"
+  ],
+  [
+   1796327992.0983133,
+   "high job numbers projected told trump warsh"
   ]
  ],
  "opt_daily_embed": {
