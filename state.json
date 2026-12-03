@@ -910,12 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3205903",
-  "wscn:3205902",
-  "wscn:3206106",
-  "wscn:3206087",
-  "wscn:3206084",
-  "wscn:3206078",
   "wscn:3206000",
   "wscn:3205998",
   "wscn:3205987",
@@ -1709,7 +1703,13 @@
   "wscn:3210068",
   "wscn:3210081",
   "wscn:3210085",
-  "wscn:3210084"
+  "wscn:3210084",
+  "wscn:3210088",
+  "wscn:3210086",
+  "wscn:3210092",
+  "wscn:3210090",
+  "wscn:3210089",
+  "wscn:3210044"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3404,9 +3404,10 @@
   "market_fg:2026-12-02",
   "movers_pre:2026-12-02",
   "market_close:2026-12-02",
-  "movers_post:2026-12-02"
+  "movers_post:2026-12-02",
+  "market_fg:2026-12-03"
  ],
- "earnings_last_check": 1796304190.747696,
+ "earnings_last_check": 1796305009.0237482,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6867,12 +6868,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150048",
-  "tg:FinancialJuice/150047",
-  "tg:FinancialJuice/150046",
-  "tg:FinancialJuice/150045",
-  "tg:FinancialJuice/150044",
-  "tg:FinancialJuice/150043",
   "tg:FinancialJuice/150042",
   "tg:FinancialJuice/150041",
   "tg:FinancialJuice/150040",
@@ -7666,34 +7661,16 @@
   "tg:FinancialJuice/151010",
   "tg:FinancialJuice/151014",
   "tg:FinancialJuice/151013",
-  "tg:FinancialJuice/151012"
+  "tg:FinancialJuice/151012",
+  "tg:FinancialJuice/151020",
+  "tg:FinancialJuice/151019",
+  "tg:FinancialJuice/151018",
+  "tg:FinancialJuice/151017",
+  "tg:FinancialJuice/151016",
+  "tg:FinancialJuice/151015"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796118320.697222,
-   "00|02|0个|20|25|28|50|8年|NT|TV|V周|V补|个工|中前|中心|举预|二报|于德|产报|产部|件生|位N|位于|作岗|停止|充称|其位|前停|厂的|发中|台N|周二|和研|响2|国新|国科|在2|在科|将在|将影|将继|岗位|工作|工厂|年中|年年|影响|德国|心将|总部|报道|政总|整车|新闻|止其|此举|汽车|特在|特汽|生产|电视|的工|的整|的行|研发|福特|科隆|称此|称福|继续|续运|行政|补充|视台|计将|车将|车生|运营|道称|部件|部门|部零|门和|闻电|隆的|零部|预计"
-  ],
-  [
-   1796118921.0977397,
-   "02|20|28|8年|于2|产汽|停止|厂生|国科|在德|将于|工厂|年停|德国|止在|汽车|特将|生产|福特|科隆|隆工"
-  ],
-  [
-   1796119360.0209646,
-   "2报|伟达|入股|前拉|升涨|国政|宫美|府入|报道|拉升|政府|普正|朗普|正认|涨超|特朗|白宫|盘前|真考|称特|美国|考虑|股英|英伟|虑让|认真|让白|超2|达盘|道称"
-  ],
-  [
-   1796119599.104419,
-   "De|Se|ee|ek|ep|k密|pS|一个|一些|三季|上坦|下一|业务|业绩|个决|个版|临约|为明|了一|亏损|些亏|人士|会上|但是|依然|做了|元模|公司|内部|决定|出下|出招|出资|刘炽|力依|力告|力都|务为|司要|吃紧|告急|告诉|在三|坦承|士告|字节|季度|定据|密集|平在|年采|度业|建算|急腾|总裁|情人|才能|承无|招腾|损业|据接|掉一|接近|推出|无论|时间|明年|是算|是自|更长|最近|本的|束需|模型|混元|源但|炽平|然吃|片腾|版本|的混|的知|知情|砍掉|租赁|算力|紧腾|约束|绩会|者公|能推|腾出|腾讯|自建|节D|芯片|裁刘|要更|要砍|讯内|讯总|讯的|讯阿|记者|论租|诉记|购芯|赁还|资源|近做|近腾|还是|部最|都面|采购|里字|长时|间才|阿里|集出|需要|面临"
-  ],
-  [
-   1796119719.668093,
-   "00|0亿|50|AI|Am|Co|I基|I数|Lu|en|er|he|ko|mC|me|mk|nt|oh|or|re|r等|tu|t及|um|与台|中心|产价|亿美|价值|伙伴|伟达|伴在|体制|作伙|值最|元的|先进|公司|关布|划与|创康|制造|务器|半导|及A|台积|司计|合作|器组|国生|在美|基础|士康|宁L|富士|导体|封装|局涵|布局|康宁|康纬|建设|心建|据中|数据|施相|最高|服务|涵盖|生产|电富|的A|盖半|相关|础设|示公|积电|等合|纬创|组装|美元|美国|英伟|表示|装及|装服|计划|设施|达表|进封|造先|高5"
-  ],
-  [
-   1796120039.415788,
-   "02|0英|14|20|28|3L|4倍|5倍|8年|Gr|LP|PU|PX|U在|X实|X语|oq|q3|ro|中取|中所|于推|价值|伟达|使量|倍并|倍英|倍解|倍速|值的|元L|关成|其G|具有|准确|减少|出的|助于|升1|单元|取得|国能|在实|在量|处理|子比|子纠|子计|学应|实现|实际|容错|少约|年实|并有|应用|度提|度最|得突|成果|所需|推进|提出|提升|提高|数量|最高|有助|有望|有科|望使|机在|果有|模应|比特|源部|特数|率提|率最|现具|现量|理单|用中|用价|的2|的容|的量|目标|相关|码准|码速|研究|破解|确率|示其|科学|称相|究中|突破|算机|算目|纠错|约2|美国|能源|英伟|表示|规模|解码|言处|计算|语言|达G|达称|达表|进美|速度|部提|量减|量子|错研|错突|错量|际规|需的|高5|高提"
-  ],
   [
    1796120040.8122783,
    "00|0N|2机|30|3系|72|AI|B3|CS|Ce|Dy|En|GB|I智|L7|NV|Pr|S3|Sc|To|VL|Wa|af|al|am|as|br|ca|eE|eb|en|er|es|fe|gi|in|ke|le|mo|mp|na|ne|ng|n生|ok|om|o软|pt|rS|ra|re|ro|sC|s加|s合|s宣|s晶|t处|yn|不同|与C|与人|两个|个阶|为不|人工|件协|件及|任务|伟达|体推|作初|作加|作通|供差|公司|初期|加速|务双|化服|协调|及机|双方|双阶|司C|合作|合工|合英|同计|围绕|圆级|处理|实现|宣布|将围|将采|展联|工智|工程|差异|布合|并为|并搭|开展|异化|引擎|成由|技术|推理|提供|提示|搭配|擎W|整合|方将|方案|晶圆|智能|服务|期部|术与|机架|构英|架处|架构|架级|案将|段并|段的|段计|片公|现高|理并|理提|理软|理采|理阶|生成|用双|用英|由英|的计|示词|程合|算任|算技|算架|算负|系统|级引|级系|绕推|统实|统开|署方|联合|能体|能芯|芯片|英伟|计算|词P|调两|负载|软件|载提|达D|达G|达与|达加|过整|通过|速A|速T|速计|部署|配C|采用|阶段|高速"
@@ -10869,25 +10846,33 @@
   [
    1796304249.6557312,
    "AN|LA|N首|ST|St|TL|an|el|is|la|ll|nt|sS|te|ti|专注|于降|低固|公司|司将|固定|官公|定成|将专|席执|成本|执行|注于|行官|降低|首席"
+  ],
+  [
+   1796304465.1533568,
+   "00|03|0亿|0台|0年|10|20|30|40|4亿|AS|EU|In|L传|L在|L的|L采|ML|SM|Te|Th|UV|V光|ab|af|at|b考|b近|eI|er|fa|fo|he|io|ma|nf|n报|on|or|ra|rm|ti|一旦|下T|中几|乎未|产能|亿美|价估|传达|估算|信号|值得|元值|元的|光刻|克旗|入考|其内|内部|冲击|几乎|分潜|划构|刻机|前可|单落|单金|可能|台E|台约|号表|向A|味着|售价|在2|在其|在需|多达|大冲|实将|对A|将对|将这|已向|年前|得注|总订|意味|意的|成重|报道|按每|据T|斯克|旗下|旦订|是A|期已|未将|机按|机据|构成|每台|求信|求纳|注意|测中|潜在|的产|的售|的是|着一|示在|算总|约4|约达|纳入|美元|考虑|考量|能规|能需|落实|虑向|表示|要多|规划|订单|购光|达1|达4|达需|近期|这意|这部|道T|部分|部预|采购|重大|量这|金额|需求|需要|预测|额约|马斯"
+  ],
+  [
+   1796304525.4168699,
+   "00|02|0家|0货|0预|10|20|26|6年|8周|9家|AI|I服|三季|与此|中有|为负|主要|买家|交货|付1|付最|付款|价促|伟达|位出|供应|促销|入发|全部|准订|出口|出现|分供|列与|前三|力持|加剧|务器|升至|单取|单迟|压力|压缩|发货|取消|口合|可进|合规|同时|周供|周导|周期|和交|商中|商已|商要|器供|器合|多年|存升|季度|审核|客户|家2|家主|家库|家最|导致|已批|已要|年前|年高|并行|库存|应商|应链|度累|户支|批准|折价|报道|持续|据报|支付|方可|无法|时订|最高|有9|服务|期压|期超|核周|核超|款据|款方|此同|求买|求客|法发|流为|消折|现A|现象|现金|由现|等现|累计|续加|缩等|自由|至多|致已|英伟|行出|要A|要求|规审|计自|订单|象并|负全|货周|货款|货部|货队|超8|超过|达1|达A|过8|进入|迟无|迟迟|道英|部1|部分|金流|链压|销和|队列|预付|高1|高位|高预"
+  ],
+  [
+   1796304706.0724807,
+   "08|11|16|17|1日|1月|21|3万|69|70|73|7万|8万|97|万人|业救|人前|人数|人预|值1|前值|周续|国1|失业|当周|救济|数1|日当|月2|期1|济人|续请|美国|请失|预期"
+  ],
+  [
+   1796304707.4904203,
+   "00|01|05|0亿|0次|0点|0美|0货|0颗|10|11|12|13|16|1恒|1月|20|22|25|2月|37|3创|40|56|5万|5基|5指|6沪|70|75|8周|AI|AS|In|I安|I恐|I服|I芯|L采|ML|SM|Te|ab|af|at|b考|er|fa|fo|io|ma|nf|n特|on|or|ra|rm|ti|一代|万人|上1|上3|上会|下T|下一|下跌|业1|两年|举行|买家|了解|于北|亚马|京时|人创|亿美|仁勋|仍难|付1|代汽|任务|企业|会A|会议|伟达|低多|体屠|你需|供应|元八|元大|元汇|光刻|克旗|全恐|全球|全网|八大|再上|再战|准7|划日|划裁|创两|创四|判断|刻机|刻重|前你|前普|加息|加购|务器|务瞄|动摇|势仍|勋再|北京|单马|卫星|卷币|发射|发计|取消|可能|右举|合声|合规|同期|向A|向蓝|员逾|周供|周四|商要|器合|四年|四晚|四美|国企|国会|圈比|在动|基点|声明|多头|大单|大科|央行|头联|头遭|委1|子计|学全|学纳|安全|审核|家最|密码|射任|将于|屠杀|左右|巨头|币圈|币重|席卷|年新|年来|年走|应商|开发|很高|御必|必须|性很|恐慌|恐颠|恒指|息2|慌席|战国|技巨|报道|拉取|指收|指数|指期|挫1|挫黄|摇现|收涨|收跌|数收|断美|斯克|斯拉|新低|旗下|日元|日经|日美|时间|明年|明超|星网|晚上|普涨|智能|最高|月加|月计|有密|服务|期最|期货|机I|杀欧|来同|构A|核超|次发|欧洲|款4|正在|比特|求买|汇率|汽车|沪指|洲央|消下|涨1|涨比|源加|点可|点左|片的|特币|特斯|率亚|现有|球要|的全|的开|盘前|瞄准|码学|科技|立刻|算盘|管委|级智|纳指|线上|经2|络报|网络|网防|美元|美国|美股|美财|考虑|联合|股盘|能性|能正|色起|芯片|英伟|蓝色|虑向|行管|行线|裁员|要了|要求|要闻|覆密|规审|解的|计划|计算|讨论|议讨|论日|财长|货下|货款|购1|购光|走势|起源|超8|超级|跌0|跌量|车A|达A|逊向|逾7|遇集|道日|道英|遭遇|采购|重挫|重构|量子|金再|长将|间周|闻黄|防御|难判|集体|需要|须立|预付|颗卫|颠覆|马斯|马逊|高报|高明|高预|黄仁|黄金"
+  ],
+  [
+   1796304826.5903666,
+   "11|16|3报|43|57|65|7美|AN|An|IP|NT|O上|O盘|PO|TO|cA|hr|ic|nt|op|pi|ro|th|上市|上涨|元突|前上|后的|市后|报1|最高|水平|涨4|的最|盘前|破I|突破|美元|高水"
+  ],
+  [
+   1796305005.422421,
+   "00|07|09|0指|50|78|8标|三大|上涨|公布|初请|后美|大股|布后|幅收|指数|指期|据公|收窄|数据|数期|普5|期货|标普|涨纳|短线|窄至|纳指|线上|美股|股三|股指|至0|请数|货短|货跌|跌幅"
   ]
  ],
  "futu": [
-  "futu:1006254207",
-  "futu:1006254063",
-  "futu:1006254005",
-  "futu:1006253981",
-  "futu:1006253952",
-  "futu:1006253953",
-  "futu:1006256564",
-  "futu:1006256309",
-  "futu:1006256212",
-  "futu:1006255832",
-  "futu:1006255408",
-  "futu:1006257891",
-  "futu:1006257735",
-  "futu:1006257619",
-  "futu:1006257587",
-  "futu:1006257579",
   "futu:1006257561",
   "futu:1006257557",
   "futu:1006257454",
@@ -11671,25 +11656,25 @@
   "futu:1006388961",
   "futu:1006388321",
   "futu:1006388199",
-  "futu:1006387915"
+  "futu:1006387915",
+  "futu:1006390281",
+  "futu:1006390203",
+  "futu:1006390024",
+  "futu:1006389968",
+  "futu:1006389927",
+  "futu:1006389783",
+  "futu:1006389724",
+  "futu:1006389567",
+  "futu:1006389262",
+  "futu:1006389267",
+  "futu:1006389264",
+  "futu:1006389214",
+  "futu:1006389097",
+  "futu:1006389087",
+  "futu:1006389056",
+  "futu:1006388989"
  ],
  "news_recent": [
-  [
-   1794921034.1617708,
-   "$11b $25 $26b $9b $dis 18b 84b 95b 97b adj attendance beat buybacks capex capital content digit dividend domestic double entertainment eps est experiences fcf fy27 gaap growth guidance headwind high income international key lower operating parks planned reaffirmed results return revenue segment share single spending sports"
-  ],
-  [
-   1794921036.8500853,
-   "$461 169 2006 according america bank believe biggest billion bofa bubble capital companies concern concerns covered cut equities expect exposure fastest fund growing high hyperscaler investors june manager managing market monthly months net overinvesting overweight pace plunged rank record related risks selling sentiment sharp shift shows signaling since six slashed spending stock survey tech technology toward within"
-  ],
-  [
-   1794921039.8532987,
-   "america autos bank bofa catalyst citing earnings equities european expect favored february forecast france fund gains germany highest hits industrials investors key lead level low managers markets months net next october optimism positioning record remain rise sector shows since stock survey switzerland underweight upgrades while"
-  ],
-  [
-   1794921042.1039486,
-   "america bank biggest boom bubble capital cite concerned concerns credit crisis debt exposure financial findings finds fund global growing heavy highlight identify increasingly investment investors manager market markets november potential related risk risks second see shocks shows significant spending survey tail threat threats tied tops valuations"
-  ],
   [
    1794921044.6269064,
    "$70 $78 anthropic changes ipo pricing share"
@@ -14873,6 +14858,22 @@
   [
    1796299506.706258,
    "announces anthropic applied benefit focused frontier india lab plans public statement"
+  ],
+  [
+   1796304667.074118,
+   "$macro 181k 189k 191 actual claims forecast initial jobless previous"
+  ],
+  [
+   1796304711.2904093,
+   "$macro 697m 7075m 73m actual claims continued forecast jobless previous"
+  ],
+  [
+   1796304768.4630742,
+   "above access china chips cotton doubt h200 nvidia senator"
+  ],
+  [
+   1796304829.5572522,
+   "1969 claims fall initial jobless lowest since"
   ]
  ],
  "opt_daily_embed": {
