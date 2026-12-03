@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207442",
-  "wscn:3207441",
-  "wscn:3207440",
   "wscn:3207438",
   "wscn:3207434",
   "wscn:3207522",
@@ -1709,7 +1706,10 @@
   "wscn:3210299",
   "wscn:3210305",
   "wscn:3210306",
-  "wscn:3210311"
+  "wscn:3210311",
+  "wscn:3210317",
+  "wscn:3210314",
+  "wscn:3210313"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3172,7 +3172,8 @@
   "tg:WatcherGuru/16517",
   "tg:WatcherGuru/16518",
   "tg:WatcherGuru/16519",
-  "tg:WatcherGuru/16523"
+  "tg:WatcherGuru/16523",
+  "tg:WatcherGuru/16525"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3348,7 +3349,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796336620.6651351,
+ "congress_last_check": 1796338459.7472546,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3431,7 +3432,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796338193.5882785,
+ "earnings_last_check": 1796339066.0581322,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6910,8 +6911,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150446",
-  "tg:FinancialJuice/150445",
   "tg:FinancialJuice/150444",
   "tg:FinancialJuice/150443",
   "tg:FinancialJuice/150442",
@@ -7709,14 +7708,12 @@
   "tg:FinancialJuice/151233",
   "tg:FinancialJuice/151236",
   "tg:FinancialJuice/151238",
-  "tg:FinancialJuice/151237"
+  "tg:FinancialJuice/151237",
+  "tg:FinancialJuice/151240",
+  "tg:FinancialJuice/151239"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796147348.711388,
-   "02|20|27|4预|7年|AM|MZ|NO|OT|Tr|ZN|ai|in|iu|m4|ni|ra|um|上市|下半|于2|亚马|半年|将于|年上|年下|计将|逊A|预计|马逊"
-  ],
   [
    1796147350.0832934,
    "3S|3与|AI|AM|I推|MZ|M的|NO|O发|RA|R将|SR|Tr|ZN|ai|in|iu|m3|ni|ra|um|与基|于S|亚马|以加|加快|发布|合以|基于|将T|布T|快A|推理|片相|理速|的芯|相结|结合|芯片|逊A|速度|马逊"
@@ -10912,11 +10909,13 @@
   [
    1796337830.6541932,
    "CE|EO|Ma|O黄|Wa|ar|er|kW|ne|rk|rn|r我|仁勋|今天|伟达|到失|勋今|博电|参议|国参|天的|失望|对英|彭博|感到|我对|望彭|电视|的证|美国|英伟|议院|证词|词感|达C|院M|黄仁"
+  ],
+  [
+   1796338876.8206983,
+   "02|05|12|20|22|25|26|2日|2月|52|5美|6年|AO|ET|ME|Me|O宣|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|为每|于2|元将|季度|宣布|将于|布季|年1|度现|息为|支付|日支|月2|每股|现金|美元|股0|股息|金股"
   ]
  ],
  "futu": [
-  "futu:1006290797",
-  "futu:1006290784",
   "futu:1006290785",
   "futu:1006292040",
   "futu:1006291936",
@@ -11714,17 +11713,11 @@
   "futu:1006427642",
   "futu:1006428905",
   "futu:1006429761",
-  "futu:1006429074"
+  "futu:1006429074",
+  "futu:1006430772",
+  "futu:1006430276"
  ],
  "news_recent": [
-  [
-   1795115552.5813465,
-   "breaking cyberattack follow insiderpaper jpmorgan news party targeted third vendors"
-  ],
-  [
-   1795115554.7530339,
-   "belonging breaking customer customers data hackers incident involved jpmorgan leaked mastercard thousands visa wsj"
-  ],
   [
    1795115557.6905072,
    "4zzabkz anthropic bit breaking day first follow insiderpaper news percent soars street trillion valuation wall"
@@ -14916,6 +14909,14 @@
   [
    1796337316.486668,
    "awards employees market nvidia offering one slump some stock time"
+  ],
+  [
+   1796338396.6417625,
+   "elon musk singularity welcome"
+  ],
+  [
+   1796338937.9086416,
+   "2026 525 cash dec declares dividend meta payable quarterly share"
   ]
  ],
  "opt_daily_embed": {
