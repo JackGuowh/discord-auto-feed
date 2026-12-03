@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3205417",
   "wscn:3205416",
   "wscn:3205407",
   "wscn:3205392",
@@ -1709,7 +1708,8 @@
   "wscn:3209711",
   "wscn:3209766",
   "wscn:3209776",
-  "wscn:3209778"
+  "wscn:3209778",
+  "wscn:3209787"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3136,7 +3136,8 @@
   "tg:WatcherGuru/16469",
   "tg:WatcherGuru/16470",
   "tg:WatcherGuru/16472",
-  "tg:WatcherGuru/16473"
+  "tg:WatcherGuru/16473",
+  "tg:WatcherGuru/16474"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3391,7 +3392,7 @@
   "market_close:2026-12-02",
   "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796267808.1419213,
+ "earnings_last_check": 1796268680.5395803,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3773,7 +3774,7 @@
   "er:2026-12-02:AEO",
   "er:2026-12-02:BNS"
  ],
- "gas_last_check": 1796266938.4539948,
+ "gas_last_check": 1796268139.7158966,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6846,8 +6847,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149895",
-  "tg:FinancialJuice/149894",
   "tg:FinancialJuice/149893",
   "tg:FinancialJuice/149944",
   "tg:FinancialJuice/149943",
@@ -7645,14 +7644,12 @@
   "tg:FinancialJuice/150954",
   "tg:FinancialJuice/150953",
   "tg:FinancialJuice/150957",
-  "tg:FinancialJuice/150956"
+  "tg:FinancialJuice/150956",
+  "tg:FinancialJuice/150959",
+  "tg:FinancialJuice/150958"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796074439.450546,
-   "3吉|43|Bl|CX|En|O计|PC|SP|Sp|St|XO|XS|X在|ac|ar|as|ba|ce|d轨|eX|er|e计|gy|in|lo|mE|mi|m燃|nd|ne|om|oo|pa|rb|rg|rm|se|ta|y公|一份|一座|一款|上传|中心|中披|中表|为4|为其|于公|于四|于得|于星|于训|交给|人工|以上|份提|传统|位于|供电|克萨|公司|其位|划部|划采|力S|务于|卫星|反应|发电|可申|司的|司计|吉瓦|四座|国得|在许|地S|型将|型该|基地|堆的|容量|将服|将用|州的|州监|工智|应堆|座以|座超|当于|得克|心卫|心将|思维|总装|披露|据一|据中|提交|数据|料电|斯州|新数|施位|施供|星网|星际|智能|服务|机容|机构|构的|核反|模型|款人|气质|池总|源系|燃料|瓦相|用B|用于|申请|电S|电池|电能|的B|的一|的发|的星|的空|的能|监管|相当|示该|空气|算设|管机|系统|约为|级计|练一|给美|统为|统核|维S|网络|署的|美国|能力|能模|能源|萨斯|表示|装机|计划|计算|训练|许可|设施|该模|该设|请S|请中|质量|超级|轨道|道数|部署|采用|量约|量许|际基|际思|露新"
-  ],
   [
    1796074498.9004388,
    "02|20|24|4年|三个|个月|以来|兴市|创2|场股|市场|年以|指数|数连|新兴|最长|月创|月数|来最|票指|股票|跌三|跌月|连跌|长连"
@@ -10848,16 +10845,13 @@
   [
    1796267506.3078275,
    "EN|FE|N中|PF|中国|内辉|准在|创新|南阿|厂生|品监|国境|国宣|国家|在中|坦钠|境内|宣布|家药|射用|局批|工厂|巴坦|布创|思福|批准|抗菌|新抗|无锡|日辉|曲南|氨曲|注射|物思|理局|瑞P|瑞无|生产|用氨|监督|督管|福诺|管理|维巴|药品|药物|获国|菌药|诺注|辉瑞|近日|钠获|锡工|阿维"
+  ],
+  [
+   1796268259.2372787,
+   "AI|AN|C亚|EN|HR|IC|I发|NA|NT|OP|PE|PI|RO|TH|亚马|发布|合声|声明|布联|果谷|歌O|联合|苹果|谷歌|逊苹|马逊"
   ]
  ],
  "futu": [
-  "futu:1006188785",
-  "futu:1006190590",
-  "futu:1006190579",
-  "futu:1006189559",
-  "futu:1006191930",
-  "futu:1006191889",
-  "futu:1006191834",
   "futu:1006191628",
   "futu:1006191445",
   "futu:1006191173",
@@ -11650,17 +11644,16 @@
   "futu:1006326629",
   "futu:1006326476",
   "futu:1006326386",
-  "futu:1006326074"
+  "futu:1006326074",
+  "futu:1006327507",
+  "futu:1006327491",
+  "futu:1006327368",
+  "futu:1006327274",
+  "futu:1006327107",
+  "futu:1006327041",
+  "futu:1006326794"
  ],
  "news_recent": [
-  [
-   1794864509.0070515,
-   "market out stock today trillion wiped"
-  ],
-  [
-   1794864512.7631118,
-   "accessing accounts banks caused chase customers difficulty effects financial follow issue jpmorgan major monday money online reported ripple service several system technical thousands throughout transfer zelle"
-  ],
   [
    1794864515.7488308,
    "$jpm chase customers cyber evidence issues longer related service some taking there today usual"
@@ -14852,6 +14845,14 @@
   [
    1796267567.213915,
    "2025 august below bonds china dips government lowest point since year yield"
+  ],
+  [
+   1796268447.139811,
+   "amazon anthropic apple cloudflare companies encryption google government guidance immediately issue joint microsoft migrate openai oracle quantum resistant statement strongly supporting systems tech top"
+  ],
+  [
+   1796268501.4667664,
+   "backed billion challenges chip faces lender loan marketing nvidia"
   ]
  ],
  "opt_daily_embed": {
