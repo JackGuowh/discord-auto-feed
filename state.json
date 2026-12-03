@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207280",
-  "wscn:3207279",
-  "wscn:3207278",
-  "wscn:3207277",
   "wscn:3207274",
   "wscn:3207272",
   "wscn:3207268",
@@ -1709,7 +1705,11 @@
   "wscn:3210251",
   "wscn:3210250",
   "wscn:3210249",
-  "wscn:3210248"
+  "wscn:3210248",
+  "wscn:3210256",
+  "wscn:3210255",
+  "wscn:3210254",
+  "wscn:3210253"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3166,7 +3166,8 @@
   "tg:WatcherGuru/16511",
   "tg:WatcherGuru/16509",
   "tg:WatcherGuru/16512",
-  "tg:WatcherGuru/16513"
+  "tg:WatcherGuru/16513",
+  "tg:WatcherGuru/16515"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3423,7 +3424,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796326057.5388575,
+ "earnings_last_check": 1796326922.3854718,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6893,12 +6894,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150397",
-  "tg:FinancialJuice/150396",
-  "tg:FinancialJuice/150395",
-  "tg:FinancialJuice/150394",
-  "tg:FinancialJuice/150393",
-  "tg:FinancialJuice/150392",
   "tg:FinancialJuice/150391",
   "tg:FinancialJuice/150390",
   "tg:FinancialJuice/150405",
@@ -7692,38 +7687,16 @@
   "tg:FinancialJuice/151193",
   "tg:FinancialJuice/151192",
   "tg:FinancialJuice/151191",
-  "tg:FinancialJuice/151195"
+  "tg:FinancialJuice/151195",
+  "tg:FinancialJuice/151201",
+  "tg:FinancialJuice/151200",
+  "tg:FinancialJuice/151199",
+  "tg:FinancialJuice/151198",
+  "tg:FinancialJuice/151197",
+  "tg:FinancialJuice/151196"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796140531.4114466,
-   "事鲍|储理|前敲|在年|塞尔|定巴|将在|尔银|巴塞|年底|底前|敲定|曼预|本规|理事|美联|联储|行资|规则|计将|资本|银行|预计|鲍曼"
-  ],
-  [
-   1796140590.7184148,
-   "06|69|9亿|亿立|允许|出口|化天|协定|及自|口最|口许|可允|向非|国家|国液|国能|外出|多0|天然|定国|家及|家额|尺日|方英|日的|易协|最多|液化|源部|然气|由贸|的美|立方|美国|能源|自由|英尺|许可|许向|贸易|部出|非自|额外"
-  ],
-  [
-   1796140592.8463213,
-   "35|5的|F3|LM|MT|N首|TN|丁L|会对|依然|克希|国际|官国|对F|希德|席执|常强|强劲|德马|执行|求依|洛克|然非|的需|社会|行官|际社|需求|非常|首席|马丁"
-  ],
-  [
-   1796140771.406755,
-   "AM|DA|DO|MD|O与|Wa|ay|mo|o达|ym|与W|作协|入式|协议|合作|多年|嵌入|年嵌|式计|成多|算合|计算|达成"
-  ],
-  [
-   1796140986.5823498,
-   "16|4此|An|c股|hr|ic|nt|op|pi|ro|th|一个|上涨|个交|交易|价上|前一|幅接|接近|日涨|易日|此前|涨4|涨幅|股价|近1"
-  ],
-  [
-   1796141346.5449314,
-   "00|0万|10|一份|一晚|一项|万美|下的|与已|中华|中胜|了诽|事务|交的|他们|付1|付超|令其|们有|件中|份法|体在|佛罗|保护|元的|克旗|公共|公司|共事|关系|其与|其支|其母|其进|兼性|判令|制针|前指|务受|区法|华尔|及其|受保|司道|后已|后要|向迈|周一|和鲁|回法|团向|国总|在周|在报|在美|在胜|在遏|地区|坦的|多克|媒体|官判|官达|家兼|密联|对公|对其|尔斯|尔街|州一|已故|已请|师费|庭文|弗里|律他|律师|律费|性犯|总统|护言|报及|报在|报道|指控|据佛|控该|提交|提起|支付|故金|文件|斯和|斯坦|斯表|新闻|旗下|日报|旨在|时对|晚间|普提|普支|普此|有权|朗普|权追|杰弗|林盖|根据|此前|母公|求法|求特|法官|法庭|法律|泼斯|爱泼|特朗|特默|犯罪|珀特|琼斯|的一|的关|的律|的新|的法|的诉|盖尔|示根|系时|统特|罗里|罪者|美元|美国|者杰|联邦|胜诉|融家|行了|街日|表示|要求|言论|论的|讼中|讼的|诉后|诉讼|该媒|请求|诽谤|谤在|费华|费特|费用|起的|超过|达州|达林|过1|迈阿|进行|追回|遏制|道其|道琼|邦地|里爱|里达|金融|针对|间提|闻集|阿密|集团|项旨|鲁珀|默多"
-  ],
-  [
-   1796141854.577209,
-   "一份|一笔|上最|今天|份重|协议|历史|史上|国总|塞拜|大一|大贸|天将|将是|将签|总统|拜疆|易协|是阿|普今|最大|朗普|特朗|疆历|笔贸|签署|统特|署一|美国|议这|贸易|这将|重大|阿塞"
-  ],
   [
    1796142214.5604825,
    "与他|主党|人已|他联|任参|党人|党领|参议|国总|多参|已致|应继|总统|担任|普舒|朗普|民主|特朗|电与|统特|继续|续担|美国|联系|致电|舒默|袖许|议院|许多|院民|领袖|默应"
@@ -10895,17 +10868,37 @@
   [
    1796326114.850813,
    "00|02|0个|0亿|10|25|30|3个|3亿|43|5个|5美|75|87|98|AI|Co|In|I芯|Me|Pl|We|aP|at|av|c合|c正|eI|eW|ea|et|e下|fo|la|ms|nc|or|re|rm|sI|ta|tf|ve|一笔|三菱|下调|下达|与M|与银|且基|个基|个百|中值|丹利|为基|主导|了2|了此|了超|于与|于初|交易|人士|人需|亿美|以每|价为|价区|价发|价收|供担|保且|借贷|值水|元9|元C|元投|元的|元贷|六年|准利|分点|分的|分销|初始|利和|利率|利用|前正|加3|劲的|区间|单摩|单突|发行|合同|同部|和三|团分|团牵|基于|基准|基点|士丹|士透|处于|头主|始定|定价|定定|对这|导了|平投|年期|强劲|彭博|情人|成本|投资|折价|担保|拟定|据知|提供|摩根|收紧|日联|易下|最终|期融|本C|本据|根士|次营|款发|款目|款融|正以|正利|此次|每美|水平|求下|点0|点3|点最|点这|片提|牵头|率加|用强|由A|百分|的中|的交|的借|的投|的折|的拟|的订|目前|知情|破1|程彭|突破|笔4|笔六|笔由|笔贷|紧了|级贷|终定|署的|美元|美分|者对|联金|芯片|菱日|营销|融资|融集|行处|行的|订单|调4|调一|贷成|贷款|资人|资成|资的|资级|资者|超过|达了|过1|过程|这笔|透露|部署|金融|银团|销与|销过|间的|集团|需求|露这"
+  ],
+  [
+   1796326256.4969397,
+   "Sp|X之|ac|ce|eX|pa|下这|与S|两家|之间|交易|人士|体援|克旗|公司|判正|前宣|加紧|司正|合并|圣诞|在圣|士消|媒体|定合|宣布|家公|布交|并条|并谈|引知|息报|情人|报道|拉与|据媒|提速|援引|敲定|斯克|斯拉|旗下|是在|显著|条款|标是|款目|正加|正显|消息|特斯|的合|目标|知情|紧敲|节前|著提|诞节|谈判|这两|速据|道马|间的|马斯"
+  ],
+  [
+   1796326258.1227765,
+   "00|0亿|14|40|Wa|ay|mo|o洽|ym|亿美|估值|元估|大约|得大|洽谈|约1|美元|获得|谈获"
+  ],
+  [
+   1796326496.4532287,
+   "CP|I期|Ka|PI|al|hi|i推|ls|sh|交易|供C|推迟|提供|期货|货交|迟提"
+  ],
+  [
+   1796326557.3784192,
+   "AO|BC|CN|CX|C特|LA|NB|O与|O力|PC|SL|SP|Sp|TS|XO|XS|ac|ce|eX|pa|与S|争在|前宣|力争|合并|圣诞|在圣|宣布|布合|拉T|据C|斯拉|特斯|节前|诞节"
+  ],
+  [
+   1796326857.2800753,
+   "AM|AW|MZ|NO|OP|On|Pi|S作|WS|ZN|el|er|e的|ix|ks|lw|ne|rk|sO|s选|we|xe|为P|云基|亚马|作为|供商|基础|择A|提供|施提|的云|础设|设施|选择|逊A|马逊"
+  ],
+  [
+   1796326917.3587391,
+   "AM|MZ|NO|O与|Pi|ZN|el|er|ix|ks|lw|rk|s合|we|xe|与P|个人|亚马|人出|作共|共同|出行|华个|合作|同打|品类|打造|行品|豪华|逊A|造豪|马逊"
+  ],
+  [
+   1796326918.8604217,
+   "AM|AW|MZ|NO|OP|On|Pi|S物|WS|ZN|el|er|e平|ix|ks|lw|ne|rk|sO|we|xe|亚马|人工|分析|及人|台采|工智|平台|智能|服务|析及|物联|用A|算分|缘计|网边|联网|能服|计算|边缘|逊A|采用|马逊"
   ]
  ],
  "futu": [
-  "futu:1006280960",
-  "futu:1006280888",
-  "futu:1006280767",
-  "futu:1006280750",
-  "futu:1006280699",
-  "futu:1006281989",
-  "futu:1006281894",
-  "futu:1006281566",
   "futu:1006281488",
   "futu:1006281480",
   "futu:1006282618",
@@ -11697,33 +11690,17 @@
   "futu:1006415535",
   "futu:1006417327",
   "futu:1006417267",
-  "futu:1006417176"
+  "futu:1006417176",
+  "futu:1006418129",
+  "futu:1006417979",
+  "futu:1006417947",
+  "futu:1006417862",
+  "futu:1006417740",
+  "futu:1006417733",
+  "futu:1006417536",
+  "futu:1006417448"
  ],
  "news_recent": [
-  [
-   1795055209.475998,
-   "$83 anthropic bloomberg com company https ipo share tomorrow trillion valuing watcherguru"
-  ],
-  [
-   1795055212.1685648,
-   "$nvda can com elon founder https huang jensen musk nvidia one replace watcherguru"
-  ],
-  [
-   1795055214.8220813,
-   "$tsla com driving elon fully https launch model musk pedals self steering tesla watcherguru wheel"
-  ],
-  [
-   1795055217.4157498,
-   "$nvda brilliant can founder huang jensen man nvidia president replaced trump"
-  ],
-  [
-   1795055220.7050304,
-   "all anthropic eventually follow humans interview lin make nearly palisade permanently research researcher tao unemployable warns"
-  ],
-  [
-   1795055223.1509633,
-   "according buying cbs consumers costco emergency follow following generators major mizuho news outages panic securities series supplies technology"
-  ],
   [
    1795055225.1034274,
    "breaking chief elon exit former huang jensen jordan kicking like michael musk nvidia off streak team when winning you your"
@@ -14899,6 +14876,30 @@
   [
    1796325304.066249,
    "$googl base increasing plan price techcrunch youtube"
+  ],
+  [
+   1796326318.3470404,
+   "$140 bln offer talks tender value waymo"
+  ],
+  [
+   1796326377.897628,
+   "anthropic asks cryptography firms halt including nsa openai research restrict"
+  ],
+  [
+   1796326381.1666565,
+   "$84 barrel crude down futures nymex settle wti"
+  ],
+  [
+   1796326383.152042,
+   "6590 futures gas jan mmbtu nat nymex settle"
+  ],
+  [
+   1796326385.1805012,
+   "5901 diesel futures gallon jan nymex settle"
+  ],
+  [
+   1796326560.3144455,
+   "$spcx $tsla aiming announce christmas cnbc merger spacex tesla"
   ]
  ],
  "opt_daily_embed": {
