@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206113",
-  "wscn:3206112",
-  "wscn:3206577",
-  "wscn:3206635",
   "wscn:3206631",
   "wscn:3206630",
   "wscn:3206623",
@@ -1709,7 +1705,11 @@
   "wscn:3210160",
   "wscn:3210159",
   "wscn:3210157",
-  "wscn:3210155"
+  "wscn:3210155",
+  "wscn:3210167",
+  "wscn:3210165",
+  "wscn:3210164",
+  "wscn:3210163"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3415,7 +3415,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796311570.4927337,
+ "earnings_last_check": 1796312393.7209895,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5919,11 +5919,6 @@
   "tg:disclosetv/22312"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45482",
-  "tg:insiderpaper/45483",
-  "tg:insiderpaper/45484",
-  "tg:insiderpaper/45485",
-  "tg:insiderpaper/45486",
   "tg:insiderpaper/45487",
   "tg:insiderpaper/45488",
   "tg:insiderpaper/45489",
@@ -6718,7 +6713,12 @@
   "tg:insiderpaper/46342",
   "tg:insiderpaper/46341",
   "tg:insiderpaper/46343",
-  "tg:insiderpaper/46344"
+  "tg:insiderpaper/46344",
+  "tg:insiderpaper/46349",
+  "tg:insiderpaper/46348",
+  "tg:insiderpaper/46347",
+  "tg:insiderpaper/46346",
+  "tg:insiderpaper/46345"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6879,17 +6879,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150105",
-  "tg:FinancialJuice/150104",
-  "tg:FinancialJuice/150198",
-  "tg:FinancialJuice/150197",
-  "tg:FinancialJuice/150196",
-  "tg:FinancialJuice/150195",
-  "tg:FinancialJuice/150194",
-  "tg:FinancialJuice/150193",
-  "tg:FinancialJuice/150192",
-  "tg:FinancialJuice/150191",
-  "tg:FinancialJuice/150190",
   "tg:FinancialJuice/150189",
   "tg:FinancialJuice/150188",
   "tg:FinancialJuice/150187",
@@ -7678,34 +7667,21 @@
   "tg:FinancialJuice/151077",
   "tg:FinancialJuice/151076",
   "tg:FinancialJuice/151075",
-  "tg:FinancialJuice/151074"
+  "tg:FinancialJuice/151074",
+  "tg:FinancialJuice/151095",
+  "tg:FinancialJuice/151094",
+  "tg:FinancialJuice/151093",
+  "tg:FinancialJuice/151092",
+  "tg:FinancialJuice/151091",
+  "tg:FinancialJuice/151090",
+  "tg:FinancialJuice/151089",
+  "tg:FinancialJuice/151088",
+  "tg:FinancialJuice/151087",
+  "tg:FinancialJuice/151086",
+  "tg:FinancialJuice/151085"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796130765.1775804,
-   "0亿|50|AW|CR|Cr|DO|Ma|O近|RW|SM|St|WD|WS|ac|ar|ce|dS|eC|et|e的|ik|ke|la|ow|pl|ri|rk|ro|tp|tr|wd|亿美|售额|在A|已突|期在|的累|破5|突破|累计|美元|计销|近期|销售|额已"
-  ],
-  [
-   1796130825.3176692,
-   "CR|Cr|DO|O将|RW|St|WD|dS|eC|ik|ke|ow|ri|ro|tr|wd|全领|加快|双方|合市|在网|场推|域的|安全|将加|工作|市场|广工|快双|推广|方在|的联|络安|网络|联合|领域"
-  ],
-  [
-   1796130826.6618307,
-   "02|20|27|7年|上调|业快|中将|人工|企业|使盈|其2|利增|力有|加广|告中|国企|在其|增长|将美|展望|工智|年展|广泛|德投|快速|性配|战术|投资|报告|智能|更加|有望|望使|望报|术性|用人|的战|的能|盈利|研究|称美|究院|级上|置评|美国|美股|股的|能力|能的|至超|莱德|评级|调至|贝莱|资研|超配|速采|配称|配置|采用|长更|院在"
-  ],
-  [
-   1796130883.4821107,
-   "AI|AW|Cr|I安|St|S扩|WS|dS|e与|ik|ke|ow|ri|ro|tr|wd|与A|亿美|以保|作达|保障|元承|全球|十亿|合作|大战|安全|成数|战略|扩大|承诺|数十|球A|略合|美元|诺以|达成|障全"
-  ],
-  [
-   1796130884.8518252,
-   "Sa|al|ce|es|e宣|fo|le|or|rc|sf|与英|伟达|作协|协议|合作|大与|宣布|布扩|扩大|的合|英伟|达的"
-  ],
-  [
-   1796130887.3045504,
-   "AN|CR|DI|Fo|IA|ID|MN|Mi|NV|Ne|N推|RM|Sa|VI|al|ce|dr|eC|eF|em|es|fo|io|is|le|mo|nd|nf|n系|on|or|ot|ou|rc|ro|ry|sf|si|ss|tr|un|y平|与英|伟达|出M|列模|台与|型集|将把|平台|成至|把N|推出|模型|系列|至F|英伟|达将|集成"
-  ],
   [
    1796130944.1596832,
    "CE|EO|O黄|主党|了解|事务|事实|交事|仁勋|们想|众议|会民|伟达|克斯|党方|关的|务委|勋相|员会|员米|国众|外交|委员|席成|想了|成员|我们|斯表|方面|民主|的事|的首|相关|示我|米克|美国|英伟|表示|解英|议院|达C|院外|面的|首席|黄仁"
@@ -10881,20 +10857,33 @@
   [
    1796311563.9684284,
    "0会|20|2日|G2|一做|一步|不明|与法|与美|业阿|中国|主义|主持|举是|举行|义做|了自|二十|于美|他计|企业|会前|会期|会正|体说|做法|克龙|兰企|兰首|共同|出了|出口|出台|划在|创造|制荷|制造|制阿|前对|十国|华出|华社|单边|口据|口芯|台法|同主|团峰|国会|国出|国国|国巴|国总|国拟|国此|国迈|国集|在与|在本|在法|备这|天在|媒体|密举|对中|对华|对媒|峰G|峰会|巴黎|布耶|当天|总统|批评|技创|报道|拟进|持科|据新|斯麦|新华|日在|明智|是单|普讨|智耶|月于|朗普|期间|本月|权他|极不|案进|正酝|此举|此事|步限|法国|法极|法案|法超|滕2|滕当|片制|特朗|的二|相批|相罗|示美|社报|科技|管辖|统特|统马|罗布|美国|者峰|耶滕|自身|芯片|荷兰|行的|表示|计划|讨论|论此|设备|评美|说美|超出|身管|辖权|边主|迈阿|这一|进一|造者|造设|道荷|酝酿|酿出|间与|阿密|阿斯|限制|集团|首相|马克|麦对|黎表|龙共"
+  ],
+  [
+   1796311608.1012495,
+   "Mo|Sa|al|am|au|da|d准|ed|ha|lS|me|mm|oh|ud|一处|一起|中死|中身|之列|也在|事件|事基|亚官|亚海|亚高|亡或|亡沙|人士|令及|令穆|件中|伤但|但未|体细|体表|供具|具体|军事|军军|军司|军官|准将|击导|列此|利亚|前有|动的|华尔|及多|发动|发生|受伤|叙利|司令|名军|名叙|员表|周四|和叙|四在|在事|在沙|在遇|地发|基地|塞武|士称|士透|处军|多名|媒体|官员|官周|官在|官方|官死|导致|将也|尔街|德沙|情人|或受|报知|报道|据华|提供|方媒|日报|有报|未提|此前|武装|死亡|沙特|海军|特M|特一|特和|生的|的一|的袭|知情|示多|示胡|称叙|穆罕|级军|细节|罕默|者之|胡塞|致多|节知|街日|表示|袭击|装发|起事|身亡|透露|遇难|道称|难者|露叙|高级|默德"
+  ],
+  [
+   1796311667.4528978,
+   "CE|EO|O黄|仁勋|伟达|供有|信息|关芯|出货|勋英|将提|提供|有关|片出|的信|芯片|英伟|货的|达C|达将|黄仁"
+  ],
+  [
+   1796311728.2054293,
+   "CE|EO|O黄|东提|为了|了给|仁勋|伟达|供便|便利|勋调|告方|式是|报告|提供|收报|整营|方式|是为|给股|股东|英伟|营收|调整|达C|黄仁"
+  ],
+  [
+   1796311847.3846152,
+   "0亿|24|40|A天|EI|IA|亿立|值2|前值|动2|变动|国E|天然|存变|尺前|库存|方英|气库|然气|立方|美国|英尺"
+  ],
+  [
+   1796312087.8354278,
+   "CE|EO|O黄|仁勋|伟达|作的|勋我|实的|我所|所作|是真|的陈|真实|英伟|达C|述是|陈述|黄仁"
+  ],
+  [
+   1796312148.51686,
+   "00|02|0亿|0吉|0的|15|20|25|27|28|29|50|7年|82|8吉|9年|EV|GE|GW|Ve|W随|a首|er|no|ov|rn|va|上表|上风|业务|于8|交付|亿美|付完|付量|代表|会议|低于|元到|利润|到2|到至|前交|前已|力合|务利|升在|单在|单将|压订|发电|发货|合同|吉瓦|同代|同收|同的|回逾|团电|在2|在发|在手|在高|增长|备交|大幅|完毕|官在|容量|将在|将增|将显|将达|少1|少2|就日|已就|席执|幅爬|年底|年总|年间|底前|底预|总积|手合|执行|提升|收回|日本|明年|显著|本软|机容|机需|款项|毕风|气发|求略|海上|润率|燃气|爬坡|率将|现金|瓦G|瓦软|电业|电力|电积|电装|略低|的燃|的现|的装|的设|盛会|目的|着海|示预|积压|美元|至少|至至|著提|行官|表的|表示|装机|计在|计明|订单|议上|设备|货前|软银|达到|逾5|量将|金款|银电|银集|银项|长至|间大|随着|集团|需求|项目|项软|预计|风电|首席|高盛"
   ]
  ],
  "futu": [
-  "futu:1006268012",
-  "futu:1006267898",
-  "futu:1006267824",
-  "futu:1006267612",
-  "futu:1006267545",
-  "futu:1006267505",
-  "futu:1006267315",
-  "futu:1006270345",
-  "futu:1006270310",
-  "futu:1006270236",
-  "futu:1006270017",
   "futu:1006270007",
   "futu:1006269990",
   "futu:1006269981",
@@ -11683,57 +11672,20 @@
   "futu:1006401198",
   "futu:1006401154",
   "futu:1006401023",
-  "futu:1006400959"
+  "futu:1006400959",
+  "futu:1006403159",
+  "futu:1006403123",
+  "futu:1006403026",
+  "futu:1006403027",
+  "futu:1006402953",
+  "futu:1006402891",
+  "futu:1006402634",
+  "futu:1006402395",
+  "futu:1006402240",
+  "futu:1006402204",
+  "futu:1006402162"
  ],
  "news_recent": [
-  [
-   1794952170.3878703,
-   "apple confirms outages services some"
-  ],
-  [
-   1794952173.1589468,
-   "apple attacks caused cyber not outage"
-  ],
-  [
-   1794952175.1757603,
-   "apple caused internal outage service update"
-  ],
-  [
-   1794952177.4376333,
-   "account apple icloud issue resolved sign"
-  ],
-  [
-   1794952179.5634782,
-   "$nvda muddy nvidia short waters"
-  ],
-  [
-   1794952182.0599723,
-   "$nvda according adds chipmaker civil crisis departure disclosure established following huang investigation investor jensen journal launched laws leadership nvidia pressure probe probes regulatory sec street violated wall whether wrongdoing"
-  ],
-  [
-   1794952184.7533298,
-   "$101 $107 $109 $115 $125 $130b $65 $nvda 21b 33b 87b above adj beat center consensus data eps est estimates gross guidance income margin net results revenue"
-  ],
-  [
-   1794952187.037613,
-   "$150b $nvda approved board boost buyback nvidia share"
-  ],
-  [
-   1794952189.433528,
-   "$nvda 1st before congress december founder huang jensen nvidia testify"
-  ],
-  [
-   1794952192.0835268,
-   "$nvda answer asks board calls ceo company founder him honored huang jensen nvidia return these willing"
-  ],
-  [
-   1794952194.35268,
-   "breaks com feed guru headlines https live market moving news now officially one second sign terminal watcher watcherguru"
-  ],
-  [
-   1794952196.938963,
-   "000 500 auto before days estimated grand gta official release revenue surpasses theft two"
-  ],
   [
    1794952199.4702587,
    "allowing apple control devices discovers flaws hackers including iphones macs model openai take vulnerabilities"
@@ -14885,6 +14837,54 @@
   [
    1796311567.9137592,
    "$nvda being believe ceo chips computers huang nvidia our smuggled"
+  ],
+  [
+   1796311611.4818232,
+   "blames ceo chains complex huang leaks nvidia supply"
+  ],
+  [
+   1796311670.4498322,
+   "accounting asks malaysia nvidia scott sen singapore"
+  ],
+  [
+   1796311672.530285,
+   "ceo chips huang info nvidia provide shipped"
+  ],
+  [
+   1796311730.8480957,
+   "advanced against american between boss breaking chief china chips choose com cover crew follow helping hindering https huang insiderpaper jensen joining news nvidia probe read republican senator senior smuggling suspected thursday warned warns wisely"
+  ],
+  [
+   1796311733.4133503,
+   "ceo change helpful huang nvidia reporting revenue shareholders"
+  ],
+  [
+   1796311851.1059694,
+   "bottom ceo chip get huang nvidia potential smuggling"
+  ],
+  [
+   1796312090.7647614,
+   "$meta considers device driven hardware like meta muse phone revamp"
+  ],
+  [
+   1796312152.248041,
+   "alice asset believe breaking briefing ceo chinese defensive did during follow her huang insiderpaper intelligence interactions jensen never news not nvidia received she spy"
+  ],
+  [
+   1796312208.539073,
+   "ceo follow huang insiderpaper jensen news nvidia unfaithful wife"
+  ],
+  [
+   1796312329.2659833,
+   "$nvda ceo done evidence found huang megaspeed nvidia site visits"
+  ],
+  [
+   1796312388.8134425,
+   "affair breaking calls com corruption democrat follow https huge insiderpaper national news nvidia read scandal security top"
+  ],
+  [
+   1796312391.185051,
+   "affiliates ceo companies holding huang megaspeed nvidia possibly"
   ]
  ],
  "opt_daily_embed": {
