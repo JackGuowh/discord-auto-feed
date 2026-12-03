@@ -910,14 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207265",
-  "wscn:3207264",
-  "wscn:3207261",
-  "wscn:3207260",
-  "wscn:3207255",
-  "wscn:3207254",
-  "wscn:3207253",
-  "wscn:3207258",
   "wscn:3207249",
   "wscn:3207248",
   "wscn:3207247",
@@ -1709,7 +1701,15 @@
   "wscn:3210260",
   "wscn:3210259",
   "wscn:3210258",
-  "wscn:3210257"
+  "wscn:3210257",
+  "wscn:3210268",
+  "wscn:3210267",
+  "wscn:3210266",
+  "wscn:3210265",
+  "wscn:3210264",
+  "wscn:3210263",
+  "wscn:3210262",
+  "wscn:3210261"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3167,7 +3167,8 @@
   "tg:WatcherGuru/16509",
   "tg:WatcherGuru/16512",
   "tg:WatcherGuru/16513",
-  "tg:WatcherGuru/16515"
+  "tg:WatcherGuru/16515",
+  "tg:WatcherGuru/16516"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3343,7 +3344,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796327485.0077133,
+ "congress_last_check": 1796329285.5099833,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3424,7 +3425,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796328414.597354,
+ "earnings_last_check": 1796329230.5117211,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6894,18 +6895,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150410",
-  "tg:FinancialJuice/150414",
-  "tg:FinancialJuice/150413",
-  "tg:FinancialJuice/150412",
-  "tg:FinancialJuice/150411",
-  "tg:FinancialJuice/150415",
-  "tg:FinancialJuice/150416",
-  "tg:FinancialJuice/150417",
-  "tg:FinancialJuice/150420",
-  "tg:FinancialJuice/150419",
-  "tg:FinancialJuice/150418",
-  "tg:FinancialJuice/150421",
   "tg:FinancialJuice/150423",
   "tg:FinancialJuice/150422",
   "tg:FinancialJuice/150425",
@@ -7693,38 +7682,22 @@
   "tg:FinancialJuice/151206",
   "tg:FinancialJuice/151205",
   "tg:FinancialJuice/151204",
-  "tg:FinancialJuice/151203"
+  "tg:FinancialJuice/151203",
+  "tg:FinancialJuice/151221",
+  "tg:FinancialJuice/151220",
+  "tg:FinancialJuice/151219",
+  "tg:FinancialJuice/151218",
+  "tg:FinancialJuice/151217",
+  "tg:FinancialJuice/151216",
+  "tg:FinancialJuice/151215",
+  "tg:FinancialJuice/151214",
+  "tg:FinancialJuice/151213",
+  "tg:FinancialJuice/151212",
+  "tg:FinancialJuice/151211",
+  "tg:FinancialJuice/151210"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796142842.837772,
-   "AI|AW|I公|Op|S扩|WS|en|nA|pe|与亚|亚马|伙伴|伴关|作伙|公司|关系|司与|合作|大合|扩大|逊A|马逊"
-  ],
-  [
-   1796142844.29438,
-   "14|27|41|4投|79|倍数|债得|六周|利率|卖六|周期|国债|国财|得标|投标|拍卖|政部|数2|期国|标倍|标利|率4|美国|财政|部拍"
-  ],
-  [
-   1796142962.820409,
-   "一致|上我|不能|与以|与内|为伊|也认|亚胡|人艾|以色|伊朗|似立|党领|内塔|列正|器在|国总|在伊|场一|塔尼|导人|尼亚|总统|我与|拥有|持相|普与|有核|朗不|朗普|朗问|核武|森科|正直|武器|特也|特朗|特立|直党|相似|科特|立场|统特|美国|胡持|能拥|致艾|色列|艾森|认为|问题|领导|题上"
-  ],
-  [
-   1796143082.838793,
-   "不可|与黄|两款|了即|仁勋|他有|出的|勋告|勋讨|即将|可思|告诉|国总|将推|将问|思议|总统|我他|推出|普与|有两|朗普|款不|片即|片黄|特朗|的芯|统特|美国|芯片|讨论|议的|论了|诉我|问世|黄仁"
-  ],
-  [
-   1796143142.8532186,
-   "0创|10|8月|Sn|ap|na|p股|上涨|中涨|以来|价上|创8|大盘|最大|月以|来最|涨1|涨幅|盘中|股价"
-  ],
-  [
-   1796143144.6813974,
-   "AO|DA|NV|O干|VD|一场|了一|们阻|伟达|国总|场崩|场市|崩盘|市场|干预|总统|我们|普谈|朗普|止了|特朗|统特|美国|英伟|谈英|达N|阻止|预我"
-  ],
-  [
-   1796143146.1655,
-   "AO|DA|NV|O即|VD|两款|人难|仁勋|令人|以置|伟达|信的|出两|勋告|即将|告诉|国总|将推|总统|我英|推出|普黄|朗普|款令|特朗|的芯|统特|置信|美国|芯片|英伟|诉我|达N|难以|黄仁"
-  ],
   [
    1796143202.8365054,
    "22|2亿|F表|NR|RF|业组|人在|亿人|今年|关的|周期|国感|在美|年约|恩节|感恩|有2|期间|物周|的网|相关|示今|约有|组织|织N|络购|网络|网购|美国|节相|行业|表示|购物|间网"
@@ -10896,18 +10869,37 @@
   [
    1796328530.4055514,
    "加快|可法|国总|审批|快能|总统|普签|朗普|案加|法案|源项|特朗|目审|签署|统特|署许|美国|能源|许可|项目"
+  ],
+  [
+   1796328624.214729,
+   "AI|An|IA|Op|c披|en|hr|ic|nA|nt|op|pe|pi|ro|th|信息|全预|加密|发美|国加|安全|密安|息触|披露|的信|美国|触发|露的|预警"
+  ],
+  [
+   1796328922.6517794,
+   "与政|于与|仁勋|伟达|公司|力于|勋的|司致|合作|府合|政府|政策|明公|的政|策表|致力|英伟|表明|达黄|黄仁"
+  ],
+  [
+   1796328924.1148233,
+   "00|0美|10|11|17|31|51|53|70|98|上扬|从5|体跌|元整|元附|升从|币短|幅收|扬至|拉升|收窄|整体|比特|特币|短线|窄至|线拉|美元|至5|至9|跌幅|近上|附近"
+  ],
+  [
+   1796329222.3128958,
+   "07|6万|76|80|CI|IC|I数|万亿|产达|亿美|会I|公司|创纪|到创|协会|司协|国投|场基|基金|币市|市场|录的|投资|据显|数据|显示|的8|示货|纪录|美元|美国|货币|资产|资公|达到|金资"
+  ],
+  [
+   1796329223.7760777,
+   "01|02|03|04|05|07|09|10|11|12|13|15|17|18|1月|1点|20|22|24|25|28|2报|2月|31|3刷|3日|3月|3点|41|46|48|4点|50|51|53|54|57|5年|5日|61|64|66|6点|70|73|76|77|80|82|84|8日|8点|9开|CE|E美|IC|一波|上涨|下挫|中最|为1|亚太|交投|京时|以来|位1|低随|元指|内交|创去|刷新|北京|区间|升继|博美|去年|后震|启一|周四|四1|回升|太早|尾盘|年1|年2|年3|开启|当年|彭博|情1|投区|报1|持续|指数|挫行|数涨|数继|新日|新高|日低|日内|日盘|日纽|日顶|早盘|时间|最高|月1|月2|月3|月5|月以|来新|波下|涨0|涨北|点亚|点当|点彭|点日|盘I|盘中|盘持|约尾|纽约|继续|续上|续创|续逼|美元|荡回|行情|近2|逼近|部1|间1|间为|随后|震荡|顶部|高位|高周"
+  ],
+  [
+   1796329342.1022124,
+   "C警|EC|SE|交易|人工|会S|依赖|券交|务报|告称|告领|员会|国证|在风|域过|委员|存在|工智|度依|报告|易委|智能|称财|美国|能存|警告|证券|财务|赖人|过度|领域|风险"
+  ],
+  [
+   1796329343.566501,
+   "不属|与部|于出|于美|代表|公室|关于|出口|分关|制不|制方|前达|办公|包含|协议|参与|口的|口管|各方|合作|含执|围已|国贸|在出|室的|尔出|展合|属于|已包|已参|开展|当前|成的|执行|方在|方面|易代|易协|权范|条款|格里|款美|求各|的职|的讨|的贸|管制|美国|职权|范围|行条|表办|表格|要求|讨论|议已|议要|论当|贸易|达成|部分|里尔|面开"
   ]
  ],
  "futu": [
-  "futu:1006282050",
-  "futu:1006283310",
-  "futu:1006283303",
-  "futu:1006283302",
-  "futu:1006283290",
-  "futu:1006283283",
-  "futu:1006283281",
-  "futu:1006282884",
-  "futu:1006282876",
   "futu:1006282846",
   "futu:1006283819",
   "futu:1006283416",
@@ -11698,41 +11690,18 @@
   "futu:1006419035",
   "futu:1006418796",
   "futu:1006418717",
-  "futu:1006418708"
+  "futu:1006418708",
+  "futu:1006420027",
+  "futu:1006420017",
+  "futu:1006420002",
+  "futu:1006419696",
+  "futu:1006419526",
+  "futu:1006419580",
+  "futu:1006419549",
+  "futu:1006419516",
+  "futu:1006419337"
  ],
  "news_recent": [
-  [
-   1795055688.0288975,
-   "almost apec aspects but entirely includes negative positive some trump"
-  ],
-  [
-   1795055690.1052914,
-   "allow happen industry opposes regulation stifle trump won"
-  ],
-  [
-   1795084908.47243,
-   "$150m chips deal ends indonesia information moonshot nvidia"
-  ],
-  [
-   1795085064.032739,
-   "china chip following restrictions samsung shipments some suspend tsmc"
-  ],
-  [
-   1795115507.6887681,
-   "2026 2027 400 500 7700 8200 cuts end expects hit index outlook partners points research seaport target year"
-  ],
-  [
-   1795115509.9743829,
-   "$110 $83 anthropic debut indicated ipo nasdaq open price share shares"
-  ],
-  [
-   1795115512.1467335,
-   "anthropic debut nasdaq track trillion valuation"
-  ],
-  [
-   1795115514.3700159,
-   "acquisitions aerospace affecting airbus aircraft base border businesses calls certify china chinese committee companies continue contract contracts cross european faa face faces firms french funded heightened house implications industrial industry investing investment lose made manufacturers not other panel policy potentially proposals restrict restrictions scrutiny sector should signal significant sweeping targets taxpayer they threat tougher toward treasury"
-  ],
   [
    1795115516.5492206,
    "conference deals discussing giving news others philippines thailand tomorrow trade trump"
@@ -14900,6 +14869,38 @@
   [
    1796327992.0983133,
    "high job numbers projected told trump warsh"
+  ],
+  [
+   1796328628.8207858,
+   "$ant anthropic disclosures encryption openai triggered warning"
+  ],
+  [
+   1796328684.125146,
+   "$ant anthropic collaborated openai response"
+  ],
+  [
+   1796328744.0197556,
+   "2048 anthropic compromise did encryption findings not openai rsa"
+  ],
+  [
+   1796328803.9896507,
+   "076 assets fund hit ici market money record trillion"
+  ],
+  [
+   1796329164.055198,
+   "$nvda chips company created fleet identity intelligence location nvidia technology verify"
+  ],
+  [
+   1796329166.1217093,
+   "$nvda chain established global intelligence monitoring nvidia organization supply"
+  ],
+  [
+   1796329227.939217,
+   "financial overreliance reporting risk sec warns"
+  ],
+  [
+   1796329404.178928,
+   "controls cooperation deals export greer require trade ustr"
   ]
  ],
  "opt_daily_embed": {
