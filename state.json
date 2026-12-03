@@ -910,12 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3205947",
-  "wscn:3205946",
-  "wscn:3205944",
-  "wscn:3205943",
-  "wscn:3205942",
-  "wscn:3205941",
   "wscn:3206475",
   "wscn:3206464",
   "wscn:3206435",
@@ -1709,7 +1703,13 @@
   "wscn:3210118",
   "wscn:3210115",
   "wscn:3210114",
-  "wscn:3210112"
+  "wscn:3210112",
+  "wscn:3210132",
+  "wscn:3210131",
+  "wscn:3210130",
+  "wscn:3210128",
+  "wscn:3210127",
+  "wscn:3210126"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3153,7 +3153,8 @@
   "tg:WatcherGuru/16489",
   "tg:WatcherGuru/16491",
   "tg:WatcherGuru/16495",
-  "tg:WatcherGuru/16497"
+  "tg:WatcherGuru/16497",
+  "tg:WatcherGuru/16498"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3329,7 +3330,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796307265.988215,
+ "congress_last_check": 1796309075.0811508,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3410,7 +3411,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796308323.9953578,
+ "earnings_last_check": 1796309140.9489586,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3797,7 +3798,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796307542.026848,
+ "gas_last_check": 1796308774.6218648,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4727,7 +4728,6 @@
  "shows_v2": 1,
  "reset_id": "2026-10-22-1",
  "congress_qv": [
-  "qv:House-C001123-2763",
   "qv:House-M001136-1437",
   "qv:House-C001123-2765",
   "qv:House-C001123-2766",
@@ -5526,7 +5526,8 @@
   "qv:House-K000375-221",
   "qv:House-K000375-219",
   "qv:House-K000375-216",
-  "qv:House-K000375-218"
+  "qv:House-K000375-218",
+  "qv:House-D000624-280"
  ],
  "shows_v3": 1,
  "gas:SEMI": [
@@ -6872,16 +6873,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150073",
-  "tg:FinancialJuice/150072",
-  "tg:FinancialJuice/150071",
-  "tg:FinancialJuice/150070",
-  "tg:FinancialJuice/150069",
-  "tg:FinancialJuice/150068",
-  "tg:FinancialJuice/150067",
-  "tg:FinancialJuice/150066",
-  "tg:FinancialJuice/150065",
-  "tg:FinancialJuice/150064",
   "tg:FinancialJuice/150063",
   "tg:FinancialJuice/150082",
   "tg:FinancialJuice/150081",
@@ -7671,70 +7662,20 @@
   "tg:FinancialJuice/151034",
   "tg:FinancialJuice/151033",
   "tg:FinancialJuice/151032",
-  "tg:FinancialJuice/151031"
+  "tg:FinancialJuice/151031",
+  "tg:FinancialJuice/151050",
+  "tg:FinancialJuice/151049",
+  "tg:FinancialJuice/151048",
+  "tg:FinancialJuice/151047",
+  "tg:FinancialJuice/151046",
+  "tg:FinancialJuice/151045",
+  "tg:FinancialJuice/151044",
+  "tg:FinancialJuice/151043",
+  "tg:FinancialJuice/151042",
+  "tg:FinancialJuice/151041"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796124185.2138464,
-   "0天|30|AL|LO|O列|UA|上行|催化|入未|列入|化因|合航|名单|因素|团将|国联|天上|察名|将美|旗集|未来|来3|空U|素观|美国|联合|航空|花旗|行催|观察|集团"
-  ],
-  [
-   1796124305.6646771,
-   "GO|OG|OO|O将|业物|人工|制造|区项|印度|和人|在印|安得|将在|工智|度安|得拉|拉邦|新的|智能|歌G|流和|点社|物流|的制|社区|立新|能重|设立|谷歌|造业|邦设|重点|项目"
-  ],
-  [
-   1796124425.4201899,
-   "GO|OG|OO|O相|专业|业化|举措|人工|件制|供应|关举|制造|包括|化的|及供|工智|应链|打造|括打|措包|智能|歌G|的人|相关|硬件|能力|能硬|谷歌|造专|造及|链能"
-  ],
-  [
-   1796124609.300648,
-   "1月|人威|众汽|动警|劳工|势将|升级|发起|告称|国发|在德|大众|大规|威胁|将升|将在|局势|工行|工负|年1|张局|德国|明年|月起|模罢|汽车|称自|紧张|罢工|胁将|自明|行动|规模|警告|负责|责人|起大|起紧|车劳"
-  ],
-  [
-   1796124926.8472822,
-   "3此|93|Co|ar|op|pa|rt|t美|一季|下跌|不及|利润|前下|前第|及预|季度|度利|此前|润不|盘前|第一|美股|股盘|跌9|预期"
-  ],
-  [
-   1796124986.8073814,
-   "2亿|72|89|8股|9此|HU|T8|UT|上涨|亿美|价上|元租|前签|协议|此前|涨8|租赁|签署|署7|美元|股价|赁协"
-  ],
-  [
-   1796124988.2403588,
-   "34|35|4公|5亿|83|88|上涨|亿美|价上|体科|债券|偿还|元未|全部|公司|前股|可转|司完|回购|团盘|媒体|完成|成回|技集|换债|普媒|朗普|未偿|涨3|特朗|盘前|科技|美元|股价|购全|转换|还可|部8|集团"
-  ],
-  [
-   1796125046.8593493,
-   "AO|DA|NV|O美|VD|伟达|前涨|涨5|盘前|美股|股盘|英伟|达N"
-  ],
-  [
-   1796125346.5990767,
-   "CO|IN|NT|O盘|TC|上涨|前上|尔I|涨3|特尔|盘前|英特"
-  ],
-  [
-   1796125559.9932,
-   "02|0亿|20|29|50|55|9年|JN|NJ|N到|亿美|到2|制造|发领|和研|国制|在美|域投|将在|年将|强生|投资|生J|研发|美元|美国|资5|造和|领域"
-  ],
-  [
-   1796125680.523703,
-   "1亿|5亿|75|JN|NJ|N已|一项|三处|于美|亚州|亿美|以扩|位于|元的|其位|利福|加利|动一|各三|启动|国加|在波|处设|多黎|大其|将在|尔湾|尼亚|州尔|工程|已启|市的|建工|强生|扩大|扩建|投资|施将|施投|波多|湾市|生J|的扩|的运|福尼|程以|约7|美元|美国|营设|设施|资约|资超|超过|过1|运营|项投|黎各"
-  ],
-  [
-   1796125739.990788,
-   "09|10|11|19|1月|31|3辆|7达|93|97|AC|AN|AO|C1|FA|LA|NF|O新|SL|TS|会A|册量|到3|制造|协会|同比|商协|增长|拉T|斯拉|新车|月西|比增|汽车|注册|牙汽|牙特|特斯|班牙|西班|车制|车注|达到|造商|量同|长1"
-  ],
-  [
-   1796126375.910806,
-   "Po|co|ic|it|li|ol|o法|ti|不存|为黄|仁勋|他正|以确|任何|伟达|何安|克龙|全风|勋不|勋是|否对|国总|国构|国而|在任|在等|存在|安全|官黄|对美|就法|席执|待澄|总统|成安|我认|执行|据P|是否|构成|正在|法国|清以|澄清|确认|示他|示就|等待|统马|美国|而言|英伟|行官|表示|言我|认为|认英|达首|险马|风险|首席|马克|黄仁|龙表"
-  ],
-  [
-   1796126496.3896224,
-   "00|0万|15|50|AC|BA|CN|D追|ED|N宣|RE|万美|作总|使双|元使|公益|到5|加承|双方|合作|向抗|国银|宣布|布向|总金|承诺|抗艾|捐赠|方合|益组|组织|织R|美元|美国|艾公|行B|诺捐|赠1|达到|追加|金额|银行|额达"
-  ],
-  [
-   1796126556.282978,
-   "0亿|13|30|亚马|亿美|价值|优先|值1|元的|先票|划发|发行|可转|换优|的可|票据|美元|行价|计划|转换|逊计|马逊"
-  ],
   [
    1796126558.678257,
    "0亿|13|20|30|AM|MZ|NO|O宣|ZN|买最|予投|亚马|亿美|优先|债券|元可|元票|先债|券预|发行|可转|外购|多2|宣布|将授|布拟|投资|拟发|择权|换优|据的|授予|最多|的选|票据|美元|者额|行1|计将|购买|资者|转换|选择|逊A|预计|额外|马逊"
@@ -10874,32 +10815,69 @@
   [
    1796308320.3329391,
    "11|1月|47|48|77|7前|81|I4|MI|PM|业P|值4|全球|前值|加拿|务业|大1|拿大|普全|月标|服务|标普|球服"
+  ],
+  [
+   1796308413.450586,
+   "14|47|中国|克金|初跌|国指|指数|数美|斯达|盘初|纳斯|美股|股盘|跌1|达克|金龙|龙中"
+  ],
+  [
+   1796308415.4446297,
+   "11|12|2此|CR|MN|N股|RM|Sa|al|ce|eC|es|fo|le|or|rc|sf|下跌|于预|价下|其第|前其|四季|季度|度营|弱于|收预|此前|测弱|第四|股价|营收|跌1|预期|预测"
+  ],
+  [
+   1796308416.881224,
+   "00|04|05|06|07|09|0指|10|11|12|13|1点|21|24|28|2报|2月|35|37|3日|41|45|46|4点|50|51|55|56|5点|68|69|6报|73|74|77|78|82|88|8报|8点|91|92|下跌|克综|合指|周四|四开|幅0|开盘|报2|报5|报7|指数|数1|斯指|斯达|日周|普5|月3|标普|点标|点跌|点道|琼斯|盘下|纳斯|综合|跌1|跌4|跌5|跌幅|达克|道琼"
+  ],
+  [
+   1796308472.9518318,
+   "35|5两|65|AO|DA|NV|O盘|VD|下跌|两日|伟达|初下|幅达|日累|盘初|累计|英伟|计跌|跌3|跌幅|达6|达N"
+  ],
+  [
+   1796308474.3456378,
+   "23|32|3a|C3|ai|i撤|下跌|业绩|价下|后股|回年|年度|度业|撤回|测后|绩预|股价|跌2|预测"
+  ],
+  [
+   1796308478.9623857,
+   "15|57|6股|7万|An|c盘|hr|ic|nt|op|pi|ro|th|万亿|上市|为1|亿美|以来|价创|值为|创上|初涨|市以|市值|总市|新高|来新|涨超|盘初|美元|股价|超6|高总"
+  ],
+  [
+   1796308653.3728516,
+   "12|14|37|45|4I|4P|5S|7Q|9C|AL|Al|Ar|Cl|Co|Cr|EA|Io|LS|Ne|Pa|QC|Qu|Q涨|SE|SQ|St|al|an|ar|dS|df|et|e涨|fl|ik|in|it|ks|k涨|la|lo|lt|m张|m涨|nQ|nt|nu|oA|oN|on|or|ou|ow|p涨|qi|re|ri|rk|ro|rp|rq|sC|tQ|ti|to|tr|tu|tw|ua|ud|um|uu|wd|wo|全线|子计|安股|张超|强A|涨超|涨近|算网|线走|网安|美股|股全|股量|计算|走强|超1|超3|超4|超9|近1|量子"
+  ],
+  [
+   1796308654.7704782,
+   "CO|IN|NT|O盘|TC|上涨|初上|尔I|涨3|特尔|盘初|英特"
+  ],
+  [
+   1796308714.3809822,
+   "与美|务大|合作|国合|大臣|将带|带着|感与|日本|本财|着紧|紧迫|美国|臣将|财务|迫感"
+  ],
+  [
+   1796308716.9417288,
+   "0成|0现|29|32|3张|70|80|93|AN|CE|DK|D现|D需|EO|KU|K期|NA|ND|O淡|SD|SN|SS|S盘|US|上涨|业级|中上|为7|交量|交额|价担|价格|企业|击查|到3|动较|化N|参考|受C|可参|响闪|大请|幅为|并强|张详|强调|影响|忧并|情可|意风|成交|担忧|排行|最高|期权|权价|权排|权涨|权链|权页|查看|格波|求影|波动|注意|涨8|涨期|涨跌|淡化|点击|现最|现货|的期|的看|盘中|看S|看涨|级S|考期|行期|详情|请注|调企|货跌|跌价|跌幅|较大|达到|迪S|量达|闪迪|险点|需求|面的|页面|额的|风险|高成"
+  ],
+  [
+   1796308833.7098243,
+   "02|20|25|27|42|45|54|7年|一季|上调|储将|利率|前把|在2|季度|将在|年第|度前|把利|明银|率上|第一|美联|联储|至4|行预|计美|调至|道明|银行|预计"
+  ],
+  [
+   1796308892.4465318,
+   "BC|CN|NB|仁勋|会C|会山|出席|勋抵|参议|听证|国会|国国|将出|山将|席参|抵达|美国|议院|证会|达美|院听|黄仁"
+  ],
+  [
+   1796308953.2637362,
+   "5美|5闪|6迈|7S|K海|Lu|SK|en|me|m拉|nt|tu|um|信存|储概|光科|光通|初走|力士|升涨|士涨|威尔|存储|尔科|念股|技涨|拉升|概念|海力|涨超|涨近|盘初|科技|美光|美股|股光|股盘|走高|超4|超5|超6|超7|迈威|近5|迪涨|通信|闪迪|高L"
+  ],
+  [
+   1796309012.5100057,
+   "03|05|06|07|09|16|27|30|3全|3领|4网|55|5科|63|64|6半|76|77|7金|94|ET|F涨|F美|F跌|F银|TF|业E|体E|全球|初跌|半导|导体|技股|技行|指数|数E|涨0|球科|盘初|科技|络股|网络|美股|股指|股盘|融业|行业|跌0|跌1|跌2|跌3|跌行|金融|银行|领跌"
+  ],
+  [
+   1796309136.854866,
+   "11|1月|37|46|47|53|54|7初|7预|I终|MI|PM|值5|全球|初值|合P|国1|普全|月标|期5|标普|球综|终值|综合|美国|预期"
   ]
  ],
  "futu": [
-  "futu:1006261982",
-  "futu:1006261973",
-  "futu:1006261896",
-  "futu:1006261867",
-  "futu:1006261738",
-  "futu:1006261722",
-  "futu:1006261658",
-  "futu:1006261629",
-  "futu:1006261586",
-  "futu:1006261329",
-  "futu:1006261198",
-  "futu:1006261133",
-  "futu:1006264111",
-  "futu:1006264004",
-  "futu:1006263935",
-  "futu:1006263908",
-  "futu:1006263901",
-  "futu:1006263350",
-  "futu:1006263305",
-  "futu:1006263126",
-  "futu:1006263250",
-  "futu:1006263171",
-  "futu:1006263134",
   "futu:1006263059",
   "futu:1006262958",
   "futu:1006262862",
@@ -11676,21 +11654,32 @@
   "futu:1006395132",
   "futu:1006394638",
   "futu:1006394504",
-  "futu:1006394435"
+  "futu:1006394435",
+  "futu:1006397344",
+  "futu:1006397105",
+  "futu:1006396829",
+  "futu:1006396689",
+  "futu:1006396567",
+  "futu:1006396411",
+  "futu:1006396412",
+  "futu:1006396369",
+  "futu:1006396345",
+  "futu:1006396298",
+  "futu:1006396291",
+  "futu:1006396235",
+  "futu:1006396287",
+  "futu:1006396220",
+  "futu:1006396174",
+  "futu:1006396208",
+  "futu:1006396104",
+  "futu:1006396103",
+  "futu:1006396024",
+  "futu:1006395984",
+  "futu:1006395975",
+  "futu:1006395892",
+  "futu:1006395881"
  ],
  "news_recent": [
-  [
-   1794921061.379886,
-   "$jpm $msft affecting ahead americans assured aviation banking billions chase concerns control cost delays dismissed disruption disruptions dollars donald downplays duffy economy equipment estimated faa failure flights four global grounded hours incidents included jpmorgan major manila microsoft outage outages president recent remains safe sean secretary speaking system systems thanksgiving transaction transportation travel trump under"
-  ],
-  [
-   1794921063.7620149,
-   "2027 before economy fed increases likely musalem needs rate several spring"
-  ],
-  [
-   1794921066.1234875,
-   "$td 000 601 adults among anxiety bank believe c$100 canadian canadians challenges demand faces feel financial financially findings finds gen generation generations greater growing highlight insecure invest investment investments millennials motivated nearly ones planning previous provide reveals savings say security solutions survey their widespread young younger"
-  ],
   [
    1794921068.666875,
    "allowing amounts based blockchain four fractional funds invest launch markets plans private revolut users"
@@ -14878,6 +14867,18 @@
   [
    1796308141.3716886,
    "$meta findings flat meta out reject spokesperson"
+  ],
+  [
+   1796308597.5365984,
+   "bessent finance held japan katayama meeting minister online secretary treasury"
+  ],
+  [
+   1796308836.576964,
+   "bessent criticized fin fiscal hasn issues japan katayama min"
+  ],
+  [
+   1796309017.9821324,
+   "bessent defence discussion fin japan katayama min spending there"
   ]
  ],
  "opt_daily_embed": {
