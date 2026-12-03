@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207332",
-  "wscn:3207322",
-  "wscn:3207387",
   "wscn:3207458",
   "wscn:3207457",
   "wscn:3207455",
@@ -1709,7 +1706,10 @@
   "wscn:3210292",
   "wscn:3210291",
   "wscn:3210290",
-  "wscn:3210289"
+  "wscn:3210289",
+  "wscn:3210296",
+  "wscn:3210295",
+  "wscn:3210294"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3170,7 +3170,8 @@
   "tg:WatcherGuru/16515",
   "tg:WatcherGuru/16516",
   "tg:WatcherGuru/16517",
-  "tg:WatcherGuru/16518"
+  "tg:WatcherGuru/16518",
+  "tg:WatcherGuru/16519"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3428,7 +3429,7 @@
   "movers_pre:2026-12-03",
   "market_close:2026-12-03"
  ],
- "earnings_last_check": 1796333402.4741662,
+ "earnings_last_check": 1796334208.6155815,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5947,7 +5948,6 @@
   "tg:disclosetv/22316"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45501",
   "tg:insiderpaper/45502",
   "tg:insiderpaper/45504",
   "tg:insiderpaper/45503",
@@ -6746,7 +6746,8 @@
   "tg:insiderpaper/46359",
   "tg:insiderpaper/46361",
   "tg:insiderpaper/46360",
-  "tg:insiderpaper/46362"
+  "tg:insiderpaper/46362",
+  "tg:insiderpaper/46363"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6907,9 +6908,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150432",
-  "tg:FinancialJuice/150431",
-  "tg:FinancialJuice/150430",
   "tg:FinancialJuice/150438",
   "tg:FinancialJuice/150437",
   "tg:FinancialJuice/150436",
@@ -7706,22 +7704,13 @@
   "tg:FinancialJuice/151232",
   "tg:FinancialJuice/151231",
   "tg:FinancialJuice/151230",
-  "tg:FinancialJuice/151229"
+  "tg:FinancialJuice/151229",
+  "tg:FinancialJuice/151235",
+  "tg:FinancialJuice/151234",
+  "tg:FinancialJuice/151233"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796145643.5088804,
-   "一个|上存|上帝|与一|世界|个人|个问|为上|为善|乎与|于该|人则|人常|人是|人有|以说|们个|们的|似乎|体即|体是|克我|关心|关系|则是|创造|即为|却长|厄运|另一|可以|否为|否关|善并|在大|处可|大量|好人|存在|宇宙|宙必|宙的|实体|对应|帝至|常遭|并无|应关|心我|必然|恶人|我们|接对|斯克|无直|时却|是另|是否|有时|某处|源自|然源|界上|的宇|的实|直接|系好|而恶|自某|至于|苦难|该实|说创|运而|这似|造宇|遭厄|量苦|长寿|问题|难这|题世|马斯"
-  ],
-  [
-   1796145964.9814188,
-   "04|05|0关|12|16|18|25|2月|39|47|5上|5至|60|63|7创|7月|8日|99|9M|Mo|ex|ne|on|x外|一度|一步|上考|上调|下周|下跌|与美|业数|业活|二一|交易|今年|从目|以来|会议|但预|低水|信号|储下|储决|元一|元兑|元周|元因|元构|先观|兑美|关口|关注|决议|准利|出手|切关|创7|利差|利率|制造|前的|力尽|加息|动和|劲进|压力|发市|口引|可能|号日|合干|员表|周二|周加|和就|因此|固市|国今|国制|在1|场密|场对|场已|基准|外日|外汇|央行|密切|察美|对日|对汇|对美|将在|将基|就业|尽管|局可|局干|巩固|差持|已重|市场|市当|市的|干预|平跌|年7|底以|底曾|度下|度跌|引发|强劲|当局|当时|影响|得支|息的|惕日|惕美|成压|手干|持续|据表|撑此|支撑|放可|政策|数据|新警|日元|日本|日结|日美|时日|易员|曾联|最低|月1|月底|期美|本与|本可|本央|本当|束的|来最|构成|此外|此获|步巩|水平|汇交|汇市|汇率|注的|活动|率从|率的|现强|的1|的信|的影|的政|的警|的预|目前|破市|示市|策会|管日|结束|续对|美元|美利|美国|美联|考虑|联储|联合|能先|能出|能加|至1|获得|虑将|行释|行预|表现|表示|观察|警惕|计将|计日|议上|议对|调日|跌0|跌破|跌至|进一|造业|释放|重新|险但|预期|预汇|预计|预风|风险"
-  ],
-  [
-   1796146025.673123,
-   "为疯|了因|你可|你确|信自|克必|到自|可能|因为|坚信|失常|如果|始终|子总|完了|就完|己可|己没|常的|必须|性如|总是|斯克|是坚|有疯|果你|没有|没疯|疯子|疯那|的可|确信|神失|精神|终考|考虑|能就|能性|能精|自己|虑到|那你|须始|马斯"
-  ],
   [
    1796146144.758596,
    "CE|EO|O黄|一名|主张|仁勋|众议|会时|伟达|勋在|名白|向众|听证|员称|国白|在向|官员|宫官|宫并|并没|张行|彭博|政特|时主|有要|权彭|求英|没有|特权|白宫|称美|美国|英伟|行政|行闭|要求|议院|证会|达C|进行|门听|闭门|院进|黄仁"
@@ -10909,12 +10898,21 @@
   [
    1796333461.3830988,
    "00|02|03|06|07|0涨|12|22|27|28|2纳|34|4标|50|57|6成|6美|76|78|82|8A|8闪|An|c涨|hr|ic|nt|op|pi|ro|th|个股|中英|交额|伟达|光科|前个|居前|成交|技涨|指收|指涨|收跌|普5|标普|涨0|涨1|涨5|涨8|科技|纳指|美光|股中|英伟|跌0|达跌|迪涨|道指|闪迪|额居"
+  ],
+  [
+   1796333844.3320153,
+   "D批|FS|SD|克本|可能|在欧|得F|批准|斯克|月可|本月|欧盟|盟获|能在|获得|马斯"
+  ],
+  [
+   1796333963.7367058,
+   "事故|全事|可能|安全|控股|查可|正调|氏控|的网|络安|网络|罗氏|股正|能的|调查"
+  ],
+  [
+   1796334263.7587564,
+   "12|2的|4延|后涨|延续|收盘|涨1|涨4|的表|盘后|盘涨|续收|表现|迪盘|闪迪"
   ]
  ],
  "futu": [
-  "futu:1006287677",
-  "futu:1006287678",
-  "futu:1006287212",
   "futu:1006287205",
   "futu:1006287206",
   "futu:1006287207",
@@ -11711,25 +11709,12 @@
   "futu:1006424238",
   "futu:1006423992",
   "futu:1006423950",
-  "futu:1006423504"
+  "futu:1006423504",
+  "futu:1006425579",
+  "futu:1006425569",
+  "futu:1006425120"
  ],
  "news_recent": [
-  [
-   1795115538.889728,
-   "chase customers cyberattack data following hackers jpmorgan leak mastercard personal thousands visa"
-  ],
-  [
-   1795115540.8835976,
-   "$ant anthropic begins breaking cap claude developer following ipo market officially trading trillion"
-  ],
-  [
-   1795115543.0720134,
-   "$100 $20 $40 $ant 000 400 anthropic average billion each employee employees following founders ipo million now seven worth"
-  ],
-  [
-   1795115545.5340824,
-   "alone american amodei anthropic august claude clinicians daniela founder medical million month powered research times tool turned"
-  ],
   [
    1795115548.0240924,
    "anthropic cygmcc8hxm debuts disclose here https nasdaq read www"
@@ -14913,6 +14898,22 @@
   [
    1796332803.6757557,
    "accounts asks bank gallego regulators risk rogue senator"
+  ],
+  [
+   1796333906.042423,
+   "$tsla approval ceo china elon fsd get month musk probably tesla"
+  ],
+  [
+   1796334026.061667,
+   "anthropic bill billionaire elon gates government limited much musk must openai power too"
+  ],
+  [
+   1796334087.0700507,
+   "compliance corporate doj guidance issues"
+  ],
+  [
+   1796334205.5959013,
+   "2026 annual elon follow happening meeting musk now shareholder stage takes tesla"
   ]
  ],
  "opt_daily_embed": {
