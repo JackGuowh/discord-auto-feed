@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207438",
   "wscn:3207434",
   "wscn:3207522",
   "wscn:3207503",
@@ -1709,7 +1708,8 @@
   "wscn:3210311",
   "wscn:3210317",
   "wscn:3210314",
-  "wscn:3210313"
+  "wscn:3210313",
+  "wscn:3210320"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3349,7 +3349,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796338459.7472546,
+ "congress_last_check": 1796340313.9014869,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3432,7 +3432,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796339922.241325,
+ "earnings_last_check": 1796340554.3209279,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3825,7 +3825,7 @@
   "er:2026-12-03:IOT",
   "er:2026-12-03:GWRE"
  ],
- "gas_last_check": 1796339440.522564,
+ "gas_last_check": 1796340670.1963966,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7715,10 +7715,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1796147350.0832934,
-   "3S|3与|AI|AM|I推|MZ|M的|NO|O发|RA|R将|SR|Tr|ZN|ai|in|iu|m3|ni|ra|um|与基|于S|亚马|以加|加快|发布|合以|基于|将T|布T|快A|推理|片相|理速|的芯|相结|结合|芯片|逊A|速度|马逊"
-  ],
-  [
    1796147408.4446473,
    "5实|6款|7以|AM|Gr|MZ|NO|Ni|O推|V7|ZN|av|it|n5|oV|on|ra|ro|to|tr|vi|亚马|以提|价比|例和|全新|出6|升性|和N|实例|性价|推出|提升|新G|款全|逊A|马逊"
   ],
@@ -10913,10 +10909,13 @@
   [
    1796338876.8206983,
    "02|05|12|20|22|25|26|2日|2月|52|5美|6年|AO|ET|ME|Me|O宣|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|为每|于2|元将|季度|宣布|将于|布季|年1|度现|息为|支付|日支|月2|每股|现金|美元|股0|股息|金股"
+  ],
+  [
+   1796340185.29575,
+   "Sc|Ti|co|im|mS|ot|tt|t不|一致|上达|不认|与民|为黄|主党|了全|事会|人与|人在|仁勋|今天|会发|伟达|传票|党人|全部|全问|共和|出了|出传|勋今|参议|发出|向英|员T|和党|国参|国家|在国|在讨|天讲|安全|实情|家安|情正|成一|正在|民主|票共|美国|英伟|董事|认为|讨论|议员|讲出|论向|达成|达董|部实|问题|题上|黄仁"
   ]
  ],
  "futu": [
-  "futu:1006292040",
   "futu:1006291936",
   "futu:1006291815",
   "futu:1006291716",
@@ -11715,7 +11714,8 @@
   "futu:1006429074",
   "futu:1006430772",
   "futu:1006430276",
-  "futu:1006431838"
+  "futu:1006431838",
+  "futu:1006432629"
  ],
  "news_recent": [
   [
