@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206653",
   "wscn:3206652",
   "wscn:3206649",
   "wscn:3206648",
@@ -1709,7 +1708,8 @@
   "wscn:3210214",
   "wscn:3210213",
   "wscn:3210212",
-  "wscn:3210211"
+  "wscn:3210211",
+  "wscn:3210216"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3418,7 +3418,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796318750.0726144,
+ "earnings_last_check": 1796319554.8321605,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5923,7 +5923,6 @@
   "tg:disclosetv/22314"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45492",
   "tg:insiderpaper/45494",
   "tg:insiderpaper/45495",
   "tg:insiderpaper/45496",
@@ -6722,7 +6721,8 @@
   "tg:insiderpaper/46351",
   "tg:insiderpaper/46352",
   "tg:insiderpaper/46353",
-  "tg:insiderpaper/46354"
+  "tg:insiderpaper/46354",
+  "tg:insiderpaper/46355"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6883,16 +6883,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150353",
-  "tg:FinancialJuice/150352",
-  "tg:FinancialJuice/150359",
-  "tg:FinancialJuice/150358",
-  "tg:FinancialJuice/150360",
-  "tg:FinancialJuice/150361",
-  "tg:FinancialJuice/150362",
-  "tg:FinancialJuice/150364",
-  "tg:FinancialJuice/150363",
-  "tg:FinancialJuice/150366",
   "tg:FinancialJuice/150365",
   "tg:FinancialJuice/150373",
   "tg:FinancialJuice/150372",
@@ -7682,22 +7672,20 @@
   "tg:FinancialJuice/151148",
   "tg:FinancialJuice/151147",
   "tg:FinancialJuice/151146",
-  "tg:FinancialJuice/151145"
+  "tg:FinancialJuice/151145",
+  "tg:FinancialJuice/151165",
+  "tg:FinancialJuice/151164",
+  "tg:FinancialJuice/151163",
+  "tg:FinancialJuice/151162",
+  "tg:FinancialJuice/151161",
+  "tg:FinancialJuice/151160",
+  "tg:FinancialJuice/151159",
+  "tg:FinancialJuice/151158",
+  "tg:FinancialJuice/151157",
+  "tg:FinancialJuice/151156"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796137044.6278467,
-   "13|2亿|3签|72|8涨|9C|BI|Co|EB|EN|HU|IR|IU|NE|N涨|RE|SI|T8|US|UT|We|av|eW|ea|e涨|or|re|ve|云计|亿美|元租|务商|协议|商续|新云|服务|涨H|涨超|租赁|签署|算服|续涨|署7|美元|美股|股新|计算|议N|赁协|超1|超5|超9"
-  ],
-  [
-   1796137101.0220292,
-   "3刷|43|Kr|es|re|ss|s正|一场|伟达|公司|刷新|加瑞|务官|参加|司英|场活|官K|席财|新日|日高|正参|活动|涨4|瑞银|英伟|该公|财务|达涨|达首|银一|首席|高该"
-  ],
-  [
-   1796137102.4495726,
-   "0Q|10|Q文|件即|伟达|务官|即将|后1|在完|外风|完成|官在|审查|将完|席财|成额|披露|文件|查后|英伟|财务|达首|险披|露审|额外|风险|首席"
-  ],
   [
    1796137108.1613064,
    "AO|DA|NV|O首|VD|为算|云服|伟达|估其|供资|公司|其资|力及|力在|力提|加审|务商|务官|务客|及为|变得|司对|商方|在支|在评|型云|官公|实力|审慎|客户|对新|席财|得更|必须|慎正|户正|所选|持新|提供|支持|新型|方面|更加|有所|服务|本实|正变|正在|的能|算力|能力|英伟|评估|财务|资本|资金|达N|选择|金的|面必|须有|首席"
@@ -10885,17 +10873,21 @@
   [
    1796318629.2602403,
    "02|17|20|23|3年|7创|8月|AI|AN|Al|An|A及|CR|Cr|DO|FT|Fo|I可|I和|NS|NT|NW|Ne|Op|O和|O盘|O等|PA|Pa|RW|SA|St|TN|TO|WD|WO|al|c均|dS|eC|en|et|hr|ic|ik|in|ke|ks|lo|lt|nA|ne|nt|oA|oN|op|or|ow|pe|pi|ri|rk|ro|rt|sP|tF|th|ti|to|tr|tw|wd|wo|一倡|一度|三敦|上涨|与此|业加|业研|业迎|中一|中涨|为此|举可|也令|也同|人工|令银|以应|以来|企业|体系|促国|保险|倡议|全体|全公|全及|全威|全局|全系|全行|公司|关股|击的|分析|创2|削弱|加密|加快|动网|升级|及保|及多|及量|发展|可能|司也|司呼|吁企|同时|同步|周三|周期|呼吁|和A|和C|和量|商加|国国|国家|场对|均支|型加|型科|多家|够抵|大型|大涨|大盘|威胁|子计|字安|安全|家大|家安|密技|对A|对人|局N|局周|展带|工智|市场|师认|带来|幅F|年8|年的|应对|度大|弱现|御量|微软|忧也|快升|快采|承压|技公|技术|抵御|担忧|持续|持这|推动|支持|攻击|敦促|数字|数年|新型|时市|智能|最大|月以|有数|期与|术以|术升|术苹|来持|来最|来的|析师|果微|此举|此同|步走|涨1|涨P|涨幅|现有|用能|的安|的技|的担|的新|盘中|相关|研究|票上|科技|究分|等网|算发|算攻|算相|系的|系统|级加|级周|络安|统运|续数|网络|美国|股承|股票|胁推|能削|能和|能够|能推|苹果|营商|行业|行及|计算|认为|议行|走高|软O|迎来|运营|这一|采用|量子|银行|险股|高美"
+  ],
+  [
+   1796319489.5694444,
+   "C的|C讨|EC|SE|不知|个问|交易|仁勋|以免|会S|但不|体细|免受|具体|券交|勋美|受美|可以|员会|国白|国证|委员|宫并|并没|承诺|易委|有承|查知|没有|白宫|的调|知道|细节|美国|讨论|论这|证券|诺可|调查|这个|道S|道具|问题|题但|黄仁"
+  ],
+  [
+   1796319549.8702433,
+   "CE|C调|EC|EO|O黄|SE|交易|仁勋|会S|伟达|使我|免受|券交|勋白|受美|员会|国证|委员|宫未|我免|承诺|易委|未承|白宫|美国|英伟|证券|诺使|调查|达C|黄仁"
+  ],
+  [
+   1796319670.693039,
+   "不认|乌克|俄罗|克兰|兰和|务卿|北约|华尔|卿鲁|员表|和平|国务|国国|奥对|官员|对乌|对北|尔街|平并|并不|报美|据华|斯对|日报|比奥|示俄|约官|罗斯|美国|街日|表示|认真|鲁比"
   ]
  ],
  "futu": [
-  "futu:1006274573",
-  "futu:1006274408",
-  "futu:1006274362",
-  "futu:1006276938",
-  "futu:1006276524",
-  "futu:1006276485",
-  "futu:1006276424",
-  "futu:1006276293",
   "futu:1006276234",
   "futu:1006276223",
   "futu:1006276183",
@@ -11687,37 +11679,17 @@
   "futu:1006411240",
   "futu:1006411137",
   "futu:1006411064",
-  "futu:1006410844"
+  "futu:1006410844",
+  "futu:1006412353",
+  "futu:1006412223",
+  "futu:1006412211",
+  "futu:1006412202",
+  "futu:1006412101",
+  "futu:1006411845",
+  "futu:1006411797",
+  "futu:1006411784"
  ],
  "news_recent": [
-  [
-   1795004336.799792,
-   "199 according activity affordability applications association average bankers basis borrower climbed declined demand dropped elevated ended falls fell further housing increasing index loan market mortgage november overall persistently points pressures purchase rate rates refinancing reflecting slipped slow surge threatening total weakening week while year"
-  ],
-  [
-   1795004338.9200473,
-   "can competing destroy economies longer nations president putin russian tariffs"
-  ],
-  [
-   1795004341.07151,
-   "$nvda actively advanced capabilities chinese chips military nvidia seeking strengthen"
-  ],
-  [
-   1795004343.8925445,
-   "admin china disclose firms sources trump use weighs"
-  ],
-  [
-   1795004345.85801,
-   "$26 $27 $tgt 07b 2026 53b adj comp earnings eps est gross margin rev sales target"
-  ],
-  [
-   1795004348.2345364,
-   "$macro actual forecast mba mortgage previous rate"
-  ],
-  [
-   1795005025.0221517,
-   "ambulances anthropic based civilians com developers during eight evaluator flag francisco https insiderpaper marked military models other read san school soldiers surrendering targets tests vals"
-  ],
   [
    1795035082.5067139,
    "according action available avoid believes benjamin briefed chief cia competing concerning conflict consider director discussions during economic effective escalation fearing gofman gulf house however intelligence iran iranian israel israeli john joint leaders meetings met military minister mossad narrowing netanyahu nuclear officials options positions presented president pressure prime program pushes ratcliffe regional remain remains renewed reportedly retaliation risk roman say sources strikes trump underscore urged urging washington while white window"
@@ -14889,6 +14861,34 @@
   [
    1796318569.6813366,
    "$nvda devices huang nvidia"
+  ],
+  [
+   1796319012.8774266,
+   "$nvda acquisition banks huang mellanox nvidia presses sen"
+  ],
+  [
+   1796319311.3814585,
+   "$nvda dinners each huang jinping met nvidia state time twice"
+  ],
+  [
+   1796319371.1766346,
+   "$nvda calls came huang nvidia phone probe sec trump vance"
+  ],
+  [
+   1796319432.3841505,
+   "$nvda ceo did house huang not nvidia probe promise protect sec white"
+  ],
+  [
+   1796319434.388531,
+   "$nvda aware but details discussions don huang know nvidia sec there"
+  ],
+  [
+   1796319613.708066,
+   "$nvda alsobrooks huang nvidia questions reporting sales sen singapore"
+  ],
+  [
+   1796319672.9689465,
+   "accuses chief com country democratic follow having his https insiderpaper news nvidia out read senator sold"
   ]
  ],
  "opt_daily_embed": {
