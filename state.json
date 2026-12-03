@@ -910,12 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206177",
-  "wscn:3206176",
-  "wscn:3206174",
-  "wscn:3206159",
-  "wscn:3206126",
-  "wscn:3206114",
   "wscn:3206113",
   "wscn:3206112",
   "wscn:3206577",
@@ -1709,7 +1703,13 @@
   "wscn:3210146",
   "wscn:3210145",
   "wscn:3210144",
-  "wscn:3210143"
+  "wscn:3210143",
+  "wscn:3210162",
+  "wscn:3210161",
+  "wscn:3210160",
+  "wscn:3210159",
+  "wscn:3210157",
+  "wscn:3210155"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3157,7 +3157,8 @@
   "tg:WatcherGuru/16498",
   "tg:WatcherGuru/16499",
   "tg:WatcherGuru/16502",
-  "tg:WatcherGuru/16500"
+  "tg:WatcherGuru/16500",
+  "tg:WatcherGuru/16503"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3333,7 +3334,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796309075.0811508,
+ "congress_last_check": 1796310910.162966,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3414,7 +3415,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796310761.360533,
+ "earnings_last_check": 1796311570.4927337,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3801,7 +3802,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796309978.7973645,
+ "gas_last_check": 1796311212.7008545,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -5913,10 +5914,11 @@
   "tg:disclosetv/22308",
   "tg:disclosetv/22309",
   "tg:disclosetv/22310",
-  "tg:disclosetv/22311"
+  "tg:disclosetv/22311",
+  "tg:disclosetv/22313",
+  "tg:disclosetv/22312"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45480",
   "tg:insiderpaper/45482",
   "tg:insiderpaper/45483",
   "tg:insiderpaper/45484",
@@ -6715,7 +6717,8 @@
   "tg:insiderpaper/46340",
   "tg:insiderpaper/46342",
   "tg:insiderpaper/46341",
-  "tg:insiderpaper/46343"
+  "tg:insiderpaper/46343",
+  "tg:insiderpaper/46344"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6876,17 +6879,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150116",
-  "tg:FinancialJuice/150115",
-  "tg:FinancialJuice/150114",
-  "tg:FinancialJuice/150113",
-  "tg:FinancialJuice/150112",
-  "tg:FinancialJuice/150111",
-  "tg:FinancialJuice/150110",
-  "tg:FinancialJuice/150109",
-  "tg:FinancialJuice/150108",
-  "tg:FinancialJuice/150107",
-  "tg:FinancialJuice/150106",
   "tg:FinancialJuice/150105",
   "tg:FinancialJuice/150104",
   "tg:FinancialJuice/150198",
@@ -7675,54 +7667,21 @@
   "tg:FinancialJuice/151064",
   "tg:FinancialJuice/151063",
   "tg:FinancialJuice/151062",
-  "tg:FinancialJuice/151061"
+  "tg:FinancialJuice/151061",
+  "tg:FinancialJuice/151084",
+  "tg:FinancialJuice/151083",
+  "tg:FinancialJuice/151082",
+  "tg:FinancialJuice/151081",
+  "tg:FinancialJuice/151080",
+  "tg:FinancialJuice/151079",
+  "tg:FinancialJuice/151078",
+  "tg:FinancialJuice/151077",
+  "tg:FinancialJuice/151076",
+  "tg:FinancialJuice/151075",
+  "tg:FinancialJuice/151074"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796127936.3040688,
-   "BS|CE|EO|Er|NC|OE|SN|UB|i未|mo|ot|rm|ti|tt|任何|任期|何时|定任|对任|时间|期设|未对|瑞银|设定|银U|间表"
-  ],
-  [
-   1796127990.9048436,
-   "BS|CE|EO|Er|NC|OE|SN|UB|i瑞|mo|ot|rm|ti|tt|不相|且具|具有|士的|对性|并不|提案|有针|案并|瑞士|瑞银|的提|相称|称且|针对|银U"
-  ],
-  [
-   1796128170.6500733,
-   "BS|CE|EO|Er|NC|OE|SN|UB|i我|mo|ot|rm|ti|tt|从瑞|们的|关注|团能|士开|够从|展运|开展|我们|是瑞|注点|点是|瑞士|瑞银|的关|能够|运营|银U|银集|集团"
-  ],
-  [
-   1796128590.594158,
-   "07|75|AM|MZ|NO|O可|ZN|为0|亚马|债券|利率|券的|可转|场消|市场|息亚|换债|最高|消息|率最|的票|票面|转换|逊A|面利|马逊|高为"
-  ],
-  [
-   1796128650.7082667,
-   "0现|38|44|4张|50|8成|LU|L期|MR|RV|S盘|US|VL|上涨|为3|交量|交额|价格|击查|到4|前上|动较|参考|可参|大请|威尔|尔科|幅为|张详|情可|意风|成交|技M|排行|最高|期权|权价|权排|权涨|权链|权页|查看|格波|波动|注意|涨5|涨期|涨跌|点击|现最|的期|的看|盘前|看M|看涨|科技|考期|行期|详情|请注|跌幅|较大|达到|迈威|量达|险点|面的|页面|额的|风险|高成"
-  ],
-  [
-   1796128729.5406513,
-   "NV|N调|ON|VO|与组|丹麦|产品|合战|和诺|品与|德N|战略|整丹|略部|组合|诺和|诺德|调整|部门|麦产"
-  ],
-  [
-   1796128788.4224825,
-   "BS|CE|EO|Er|NC|OE|SN|UB|i私|mo|ot|rm|ti|tt|信贷|加透|募信|变得|得更|更加|瑞银|私募|要变|贷需|透明|银U|需要"
-  ],
-  [
-   1796128848.254138,
-   "NV|N拒|ON|VO|位数|受影|和诺|响岗|就受|岗位|影响|德N|拒绝|数量|绝就|置评|诺和|诺德|量置"
-  ],
-  [
-   1796129834.7796893,
-   "02|0年|15|17|20|26|5万|61|6年|79|90|AE|EI|I和|一项|万人|上首|下降|与离|业研|主因|之差|亡人|人口|人尽|人数|今年|仍可|仍将|以来|企业|会最|但到|入境|净流|减少|出6|出成|出现|出生|到年|前数|前预|十年|历史|受特|口今|口仍|口以|可能|史上|和布|响美|因受|国人|国企|国开|国总|国移|境与|境人|始统|学会|将是|将超|少这|尽管|差计|布鲁|年可|年底|年料|年美|底美|开始|影响|总人|成主|所A|按入|提前|政策|数之|数但|数十|数预|料出|斯学|新的|时间|是自|显示|普移|最新|朗普|期的|来首|次下|次出|次萎|此前|死亡|比此|民净|民政|流出|特朗|现下|现历|生人|的一|的时|研究|示按|离境|移民|究所|究显|策影|算预|管出|统计|缩比|美国|能减|能出|自1|萎缩|计2|计人|计仍|计算|超过|过死|这将|金斯|间提|降移|项研|预期|预计|首次|鲁金"
-  ],
-  [
-   1796130523.955955,
-   "00|06|08|09|0指|0月|10|11|13|1月|20|3德|50|6随|8年|9标|AI|I影|一直|上涨|下的|下跌|不佳|不断|不过|业盈|个交|中上|临熊|为主|主的|乐观|也普|也濒|二美|于市|交易|产正|人工|仁勋|仍下|他还|以来|以科|价走|任首|企业|会人|会听|伟达|佳的|例如|克1|入回|公司|关注|关股|其复|几个|出人|出席|出现|刚刚|刚录|创下|初创|利因|前失|前并|前标|前纳|势反|勋即|区间|升温|即将|反弹|反转|发看|受A|司股|吉姆|听证|周二|响最|回暖|回调|因此|因素|国会|场关|场对|场情|场此|域的|复任|复此|大他|失地|如疲|姆里|官的|对科|将出|工智|差的|市场|市目|师吉|席国|席执|常引|年以|并未|引发|弹不|弹英|强势|录得|影响|很大|得2|德意|德表|志银|情绪|意志|或不|执行|技股|持续|指出|指数|据或|收复|数也|数刚|数据|数期|数较|数进|断升|斯达|日持|易日|普5|普遍|智能|暖美|最差|最深|月初|月指|期货|未出|来表|标普|正持|此前|此市|注其|济数|涨0|涨以|涨情|涨科|深的|温受|濒临|点仍|熊市|现最|现通|略师|疲软|的1|的乐|的企|的因|的看|的空|的纳|的经|的资|的高|的黄|盈利|盘中|目前|直很|相关|看涨|看跌|着市|示鉴|票也|科技|空间|策略|素例|纳斯|经济|绪不|绪反|绪回|绪的|续反|续收|美股|股为|股价|股强|股期|股的|股票|股近|能相|能领|英伟|行官|行策|表现|表示|观情|证会|调区|货上|货盘|资产|走高|跌1|跌情|转的|软的|较1|达克|达公|过此|近几|还指|进入|通常|遍上|里德|鉴于|银行|间一|间纳|随着|领域|首席|高市|高点|黄仁"
-  ],
-  [
-   1796130705.9466653,
-   "AW|CR|Cr|DO|O扩|RW|St|S的|WD|WS|dS|eC|ik|ke|ow|ri|ro|tr|wd|与亚|云服|亚马|作协|务A|协议|合作|大与|扩大|服务|的合|逊云|马逊"
-  ],
   [
    1796130765.1775804,
    "0亿|50|AW|CR|Cr|DO|Ma|O近|RW|SM|St|WD|WS|ac|ar|ce|dS|eC|et|e的|ik|ke|la|ow|pl|ri|rk|ro|tp|tr|wd|亿美|售额|在A|已突|期在|的累|破5|突破|累计|美元|计销|近期|销售|额已"
@@ -10878,23 +10837,53 @@
   [
    1796310758.6472702,
    "不作|与美|为之|主党|之间|伟达|伦暗|作为|党参|关联|务部|参议|可能|员沃|商务|国商|国民|在关|存在|捐款|政治|暗示|款与|民主|沃伦|治捐|的不|的政|示英|美国|能存|英伟|议员|达的|部的|间可"
+  ],
+  [
+   1796310845.2888048,
+   "02|15|20|25|2是|59|5年|92|9亿|An|Fa|In|Me|St|ac|ag|am|a传|a未|a驳|bo|ce|dy|eb|et|e我|gr|k和|m用|nd|ne|ns|ok|on|oo|ra|st|ta|to|yS|一切|一指|下架|不见|与全|中9|举报|之前|了超|人举|亿条|们下|们所|们断|们还|任何|传播|何人|作例|作打|例如|侵害|保护|做的|充分|免受|全球|其中|击犯|分考|切合|切用|到我|前就|副总|受诈|合作|告其|和I|团伙|在2|在任|如在|害这|密切|就被|工作|年我|并未|广告|总裁|我们|户免|户看|所做|所谓|打击|执法|护F|报之|拒绝|指控|控M|控欧|播副|斥欧|断然|是在|未充|未能|机构|条诈|构并|架了|欧盟|法部|然拒|犯罪|球执|用户|的一|的工|的我|的指|监管|盟所|盟的|盟监|看不|移除|管机|绝欧|罪诈|考虑|者侵|能保|虑到|被移|裁A|见的|诈骗|谓M|超过|过1|还与|这一|部门|门密|除的|驳斥|骗团|骗广|骗者"
+  ],
+  [
+   1796311024.3411884,
+   "CE|EO|O黄|上时|之上|人工|仁勋|伟达|佳服|全球|勋全|国才|国技|在美|工智|建立|得最|才能|技术|时美|智能|最佳|服务|术之|球人|立在|美国|能建|能获|英伟|获得|达C|黄仁"
+  ],
+  [
+   1796311025.7970054,
+   "CE|EO|O黄|仁勋|优先|伟达|先获|勋重|国应|好的|应优|得最|最好|申美|的芯|美国|芯片|英伟|获得|达C|重申|黄仁"
+  ],
+  [
+   1796311027.1792407,
+   "CE|EO|O黄|仁勋|伟达|保护|全至|关重|出口|勋出|口合|合规|国家|安全|家安|对保|护国|至关|英伟|规对|达C|重要|黄仁"
+  ],
+  [
+   1796311083.3403015,
+   "AI|CE|EO|I建|O黄|上时|之上|仁勋|伟达|全球|勋当|国最|国科|在美|基础|对美|建立|当全|才对|技基|时才|最有|有利|球A|础之|科技|立在|美国|英伟|达C|黄仁"
+  ],
+  [
+   1796311085.3187904,
+   "CE|EO|O黄|仁勋|伟达|勋英|合规|在合|已在|投资|方面|英伟|行投|规方|达C|达已|进行|面进|黄仁"
+  ],
+  [
+   1796311205.552888,
+   "CE|EO|O黄|一个|一选|不受|与推|个月|中将|中心|中期|为选|主党|丽莎|举期|举结|之一|了强|了支|事件|人工|仁勋|以及|们需|件发|伊丽|众已|伟达|伦在|伦明|伦表|党参|关数|其C|制人|制的|力行|动人|动更|动的|勋的|参议|及其|及由|及相|反对|发展|发生|取强|受限|后人|员伊|国中|国民|国马|在开|在美|场陈|塞州|头推|审查|对人|对英|对预|将对|将牵|展以|展美|州民|工智|已经|年将|广泛|开场|强有|强烈|心成|心表|成为|我们|持采|据中|推动|支持|数据|明年|明确|智能|更广|月后|有力|期选|期间|束约|来此|查与|次英|此次|民主|民众|民对|沃伦|泛的|烈反|片驱|牵头|生在|由英|白沃|的人|的发|的审|的数|的立|的重|监管|相关|确表|示我|立场|管沃|管联|系起|约一|经明|结束|美国|联系|能不|能及|能发|能监|芯片|英伟|莎白|萨诸|行动|表示|表达|要议|要遏|计沃|议员|议题|诸塞|起来|达了|达事|达及|达芯|述中|选举|选民|遏制|采取|重要|间的|陈述|限制|需要|预计|题之|马萨|驱动|黄仁"
+  ],
+  [
+   1796311323.3333552,
+   "02|20|27|7年|IP|Ns|O计|PO|al|ca|e将|le|sc|公司|划推|力增|压力|司资|后至|味着|增加|定的|将既|年意|意味|推后|既定|的I|着该|至2|计划|该公|资金|金压"
+  ],
+  [
+   1796311325.6545954,
+   "00|05|0指|10|一度|中高|克1|及盘|幅一|度达|指数|数触|斯达|涨幅|点涨|盘中|纳斯|触及|达0|达克|高点"
+  ],
+  [
+   1796311443.3325622,
+   "Sc|co|ot|tt|t商|上作|会上|作证|克已|公开|务部|卢特|参议|听证|商务|国参|在公|尼克|已经|应在|开听|特尼|答应|经答|美国|议院|证会|部长|长卢|院S"
+  ],
+  [
+   1796311563.9684284,
+   "0会|20|2日|G2|一做|一步|不明|与法|与美|业阿|中国|主义|主持|举是|举行|义做|了自|二十|于美|他计|企业|会前|会期|会正|体说|做法|克龙|兰企|兰首|共同|出了|出口|出台|划在|创造|制荷|制造|制阿|前对|十国|华出|华社|单边|口据|口芯|台法|同主|团峰|国会|国出|国国|国巴|国总|国拟|国此|国迈|国集|在与|在本|在法|备这|天在|媒体|密举|对中|对华|对媒|峰G|峰会|巴黎|布耶|当天|总统|批评|技创|报道|拟进|持科|据新|斯麦|新华|日在|明智|是单|普讨|智耶|月于|朗普|期间|本月|权他|极不|案进|正酝|此举|此事|步限|法国|法极|法案|法超|滕2|滕当|片制|特朗|的二|相批|相罗|示美|社报|科技|管辖|统特|统马|罗布|美国|者峰|耶滕|自身|芯片|荷兰|行的|表示|计划|讨论|论此|设备|评美|说美|超出|身管|辖权|边主|迈阿|这一|进一|造者|造设|道荷|酝酿|酿出|间与|阿密|阿斯|限制|集团|首相|马克|麦对|黎表|龙共"
   ]
  ],
  "futu": [
-  "futu:1006265966",
-  "futu:1006265718",
-  "futu:1006265655",
-  "futu:1006265463",
-  "futu:1006265360",
-  "futu:1006268831",
-  "futu:1006268819",
-  "futu:1006268809",
-  "futu:1006268649",
-  "futu:1006268626",
-  "futu:1006268591",
-  "futu:1006268483",
-  "futu:1006268502",
-  "futu:1006268086",
   "futu:1006268012",
   "futu:1006267898",
   "futu:1006267824",
@@ -11680,49 +11669,23 @@
   "futu:1006399117",
   "futu:1006399116",
   "futu:1006399113",
-  "futu:1006399066"
+  "futu:1006399066",
+  "futu:1006402153",
+  "futu:1006402067",
+  "futu:1006401987",
+  "futu:1006401897",
+  "futu:1006401827",
+  "futu:1006401413",
+  "futu:1006401373",
+  "futu:1006401261",
+  "futu:1006401234",
+  "futu:1006401206",
+  "futu:1006401198",
+  "futu:1006401154",
+  "futu:1006401023",
+  "futu:1006400959"
  ],
  "news_recent": [
-  [
-   1794921094.0876873,
-   "above continue fed gdp growth musalem optimistic trend"
-  ],
-  [
-   1794921096.6150382,
-   "critical deals energy made many minerals tech trump"
-  ],
-  [
-   1794921098.9120452,
-   "bessent greer jamieson marco praises rubio scott trump"
-  ],
-  [
-   1794921197.7337272,
-   "demand fed forward investment musalem pulling"
-  ],
-  [
-   1794921259.5025017,
-   "fed monetary musalem must now policy react right"
-  ],
-  [
-   1794921737.9103963,
-   "arrived attacks automated autonomous com cyberattacks declares era google https human insiderpaper involvement launch read used warns without"
-  ],
-  [
-   1794952156.462592,
-   "$arm $hsii $nvda according among approached arm board candidates ceo colette consider considering corporate despite disclosed executive external find firm following haas heidrick hired hires huang interim internal investigate jeff jensen journal kress lead led lipton national not nvidia reinstatement remains rene reportedly resignation return sanders search secrets security separately street struggles those wachtell wall whether willingness"
-  ],
-  [
-   1794952161.407967,
-   "$862 2027 2028 2029 between billion bond borrowing carries companies corporate costs credit debt defaults disruption double elevated especially facing forecasts high jpmorgan leveraged loan looming lower markets maturing maturities meanwhile modestly mounting october outlook particularly projected rating rise signals software stress surge technology vulnerable warns yield"
-  ],
-  [
-   1794952163.8895268,
-   "$aapl apple downdetector icloud pay problems show support user"
-  ],
-  [
-   1794952166.9698596,
-   "$ant $antt $antz anthropic begin careful daily debut double e5jstokosr end etf etfs exposure follow https involves ipo leverage leveraged long may nasdaq read risk short shortly significant stakes thursday tickers trading two watch week"
-  ],
   [
    1794952170.3878703,
    "apple confirms outages services some"
@@ -14882,6 +14845,46 @@
   [
    1796310516.8525074,
    "begins breaking ceo follow hearing insiderpaper news nvidia senate"
+  ],
+  [
+   1796311029.7221656,
+   "$nvda best built ceo global huang nvidia served tech when"
+  ],
+  [
+   1796311087.801553,
+   "$nvda ceo compliance essential export huang national nvidia protecting security"
+  ],
+  [
+   1796311089.7413638,
+   "ceo compliance huang invested nvidia trade"
+  ],
+  [
+   1796311144.6907635,
+   "$nvda alone can ceo firm huang nvidia smuggling stop"
+  ],
+  [
+   1796311146.6267912,
+   "ceo chips diverting firms huang not nvidia restricted sold"
+  ],
+  [
+   1796311208.167032,
+   "believe ceo china didn diverting huang megaspeed nvidia"
+  ],
+  [
+   1796311210.1825392,
+   "bank bifurcated china conference controls deutsche earths export market materials prove rare"
+  ],
+  [
+   1796311267.7310336,
+   "$nvda ceo cooperate huang megaspeed nvidia probes"
+  ],
+  [
+   1796311504.313833,
+   "any belief believe believed ceo china chips customer did divert diverting huang jensen megaspeed not now nvidia restricted senate sold testifies"
+  ],
+  [
+   1796311567.9137592,
+   "$nvda being believe ceo chips computers huang nvidia our smuggled"
   ]
  ],
  "opt_daily_embed": {
