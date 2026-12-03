@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207249",
   "wscn:3207248",
   "wscn:3207247",
   "wscn:3207244",
@@ -1709,7 +1708,8 @@
   "wscn:3210264",
   "wscn:3210263",
   "wscn:3210262",
-  "wscn:3210261"
+  "wscn:3210261",
+  "wscn:3210270"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3425,7 +3425,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796329230.5117211,
+ "earnings_last_check": 1796330095.8219655,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3812,7 +3812,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796328414.8095052,
+ "gas_last_check": 1796329615.5157595,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -5932,7 +5932,8 @@
   "tg:disclosetv/22313",
   "tg:disclosetv/22312",
   "tg:disclosetv/22314",
-  "tg:disclosetv/22315"
+  "tg:disclosetv/22315",
+  "tg:disclosetv/22316"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45498",
@@ -6895,9 +6896,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150423",
-  "tg:FinancialJuice/150422",
-  "tg:FinancialJuice/150425",
   "tg:FinancialJuice/150424",
   "tg:FinancialJuice/150429",
   "tg:FinancialJuice/150428",
@@ -7694,14 +7692,13 @@
   "tg:FinancialJuice/151213",
   "tg:FinancialJuice/151212",
   "tg:FinancialJuice/151211",
-  "tg:FinancialJuice/151210"
+  "tg:FinancialJuice/151210",
+  "tg:FinancialJuice/151224",
+  "tg:FinancialJuice/151223",
+  "tg:FinancialJuice/151222"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796143202.8365054,
-   "22|2亿|F表|NR|RF|业组|人在|亿人|今年|关的|周期|国感|在美|年约|恩节|感恩|有2|期间|物周|的网|相关|示今|约有|组织|织N|络购|网络|网购|美国|节相|行业|表示|购物|间网"
-  ],
   [
    1796143297.5154798,
    "一职|不急|书一|于填|们不|国总|填补|宫新|急于|总统|我们|新闻|普我|朗普|特朗|白宫|秘书|统特|美国|补白|闻秘"
@@ -10897,13 +10894,13 @@
   [
    1796329343.566501,
    "不属|与部|于出|于美|代表|公室|关于|出口|分关|制不|制方|前达|办公|包含|协议|参与|口的|口管|各方|合作|含执|围已|国贸|在出|室的|尔出|展合|属于|已包|已参|开展|当前|成的|执行|方在|方面|易代|易协|权范|条款|格里|款美|求各|的职|的讨|的贸|管制|美国|职权|范围|行条|表办|表格|要求|讨论|议已|议要|论当|贸易|达成|部分|里尔|面开"
+  ],
+  [
+   1796329913.852017,
+   "00|01|05|06|07|09|0个|0年|10|11|12|13|14|15|17|19|1个|1区|1日|20|21|27|28|29|2月|30|31|33|3整|3日|3跌|41|44|45|47|48|4大|50|51|53|54|57|58|69|6个|71|74|76|78|79|7个|7刷|80|81|82|84|85|87|8区|93|94|97|9个|9刷|IP|M形|PS|S收|TI|一天|业报|两年|个基|于2|于4|交投|京时|今整|价格|低3|低两|体交|体持|保值|债T|债价|债收|值国|内迄|农前|农就|冲高|出M|利差|刷新|前一|前夜|势北|北京|区间|呈现|告披|周四|四1|回落|国1|国债|国非|在美|在非|基点|夜冲|大致|天大|就业|尾盘|差涨|平报|年期|形走|投于|报2|报4|报5|报告|披露|持平|持续|收益|整体|新日|日低|日内|日纽|时间|月3|期T|期国|期美|期通|格在|涨1|涨2|涨3|涨4|点报|点整|点至|率利|率在|率涨|现出|益率|盘美|约尾|纽约|续走|美债|美国|胀保|至2|至3|至5|致呈|致持|落周|走势|走高|跌至|迄今|通胀|间2|间两|间北|露前|非农|高1|高回"
   ]
  ],
  "futu": [
-  "futu:1006282846",
-  "futu:1006283819",
-  "futu:1006283416",
-  "futu:1006283410",
   "futu:1006284482",
   "futu:1006284404",
   "futu:1006284349",
@@ -11699,21 +11696,13 @@
   "futu:1006419580",
   "futu:1006419549",
   "futu:1006419516",
-  "futu:1006419337"
+  "futu:1006419337",
+  "futu:1006420137",
+  "futu:1006420136",
+  "futu:1006420078",
+  "futu:1006420032"
  ],
  "news_recent": [
-  [
-   1795115516.5492206,
-   "conference deals discussing giving news others philippines thailand tomorrow trade trump"
-  ],
-  [
-   1795115518.673657,
-   "amd claims hunterbrook misrepresent practices"
-  ],
-  [
-   1795115520.8497221,
-   "$100 $95 $anuu anthropic below daily etf fall last launch leverage long nov preparing shares"
-  ],
   [
    1795115523.4768834,
    "but fed goolsbee higher inflation job market stable target way"
@@ -14901,6 +14890,18 @@
   [
    1796329404.178928,
    "controls cooperation deals export greer require trade ustr"
+  ],
+  [
+   1796329495.4048278,
+   "ahead greer leverage maintains meeting tariff ustr"
+  ],
+  [
+   1796329555.386699,
+   "consumer disputes greer premise prices raising tariffs ustr"
+  ],
+  [
+   1796329916.8263512,
+   "2048 anthropic banking both breakthroughs but companies crack did disclose encryption enough global government here https internet much not openai read recent response rsa securing serious standard they worked www z331qozqg6"
   ]
  ],
  "opt_daily_embed": {
