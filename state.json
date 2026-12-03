@@ -3134,7 +3134,8 @@
   "tg:WatcherGuru/16467",
   "tg:WatcherGuru/16468",
   "tg:WatcherGuru/16469",
-  "tg:WatcherGuru/16470"
+  "tg:WatcherGuru/16470",
+  "tg:WatcherGuru/16472"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3310,7 +3311,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796259704.2736888,
+ "congress_last_check": 1796261523.8807755,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3389,7 +3390,7 @@
   "market_close:2026-12-02",
   "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796261248.9078548,
+ "earnings_last_check": 1796262065.878634,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3770,7 +3771,7 @@
   "er:2026-12-02:FIVE",
   "er:2026-12-02:AEO"
  ],
- "gas_last_check": 1796260767.3379574,
+ "gas_last_check": 1796261999.0611112,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6842,10 +6843,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149892",
-  "tg:FinancialJuice/149912",
-  "tg:FinancialJuice/149911",
-  "tg:FinancialJuice/149910",
   "tg:FinancialJuice/149909",
   "tg:FinancialJuice/149908",
   "tg:FinancialJuice/149907",
@@ -7641,18 +7638,14 @@
   "tg:FinancialJuice/150928",
   "tg:FinancialJuice/150937",
   "tg:FinancialJuice/150939",
-  "tg:FinancialJuice/150938"
+  "tg:FinancialJuice/150938",
+  "tg:FinancialJuice/150943",
+  "tg:FinancialJuice/150942",
+  "tg:FinancialJuice/150941",
+  "tg:FinancialJuice/150940"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796072650.208439,
-   "11|16|1月|6创|An|IP|O以|PO|c收|hr|ic|nt|op|pi|ro|th|以来|份稍|创1|国I|收涨|收盘|早美|最高|月份|来最|涨1|盘位|稍早|美国|高收"
-  ],
-  [
-   1796072710.391406,
-   "02|20|24|2创|4年|5月|92|In|MM|MT|SM|Su|Th|T收|ap|cS|cs|er|eu|he|ic|it|mi|mm|nc|pe|ra|sI|tT|ti|um|ut|以来|份以|创2|单日|大单|年5|收涨|日涨|最大|月份|来最|涨9|涨幅"
-  ],
   [
    1796072890.9797153,
    "00|01|06|08|0报|0指|0日|10|11|14|1月|1点|21|23|24|30|34|37|3点|44|45|47|48|49|4点|50|5报|65|71|72|73|79|82|87|92|97|9点|一收|上涨|克综|合指|周一|幅0|幅1|报2|报5|报7|指数|收盘|数1|斯指|斯达|日周|普5|月3|标普|涨3|涨4|涨幅|点标|点涨|点纳|琼斯|盘上|纳斯|综合|达克|道琼"
@@ -10844,17 +10837,17 @@
   [
    1796261065.3899794,
    "02|20|27|7年|于2|加坡|四季|图的|坡至|季度|将于|年第|度开|开通|新加|的直|直飞|空将|第四|美航|至西|航空|航线|西雅|达美|通新|雅图|飞航"
+  ],
+  [
+   1796261819.01942,
+   "Ax|io|os|s美|xi|不止|丑闻|个人|主席|事务|交事|人的|仁勋|众议|会主|伟达|伸至|其影|务委|勋个|及首|员会|响已|国众|外交|委员|官黄|已延|席执|席马|延伸|影响|执行|据A|政府|斯特|普政|朗普|止涉|波其|涉及|特朗|特表|的风|示英|美国|至特|英伟|行官|表示|议院|达丑|远不|闻远|院外|风波|首席|马斯|黄仁"
+  ],
+  [
+   1796262177.7509842,
+   "00|01|02|0指|1纳|50|上涨|克期|小幅|幅上|幅收|指数|收窄|数期|斯达|普5|期货|标普|涨0|窄至|纳斯|至0|货小|货跌|跌幅|达克"
   ]
  ],
  "futu": [
-  "futu:1006180188",
-  "futu:1006180152",
-  "futu:1006180107",
-  "futu:1006180131",
-  "futu:1006179976",
-  "futu:1006179420",
-  "futu:1006179375",
-  "futu:1006179227",
   "futu:1006179186",
   "futu:1006179126",
   "futu:1006179027",
@@ -11646,29 +11639,17 @@
   "futu:1006313808",
   "futu:1006313784",
   "futu:1006313284",
-  "futu:1006313256"
+  "futu:1006313256",
+  "futu:1006315714",
+  "futu:1006315577",
+  "futu:1006315547",
+  "futu:1006314979",
+  "futu:1006314897",
+  "futu:1006314810",
+  "futu:1006314623",
+  "futu:1006314363"
  ],
  "news_recent": [
-  [
-   1794863869.5283017,
-   "actor amazon bond breaking com follow https insiderpaper james mgm news pattinson read robert studios"
-  ],
-  [
-   1794863872.0335593,
-   "4ztj7gc access bit breaking china chips closes follow insiderpaper loophole news nvidia scandal"
-  ],
-  [
-   1794863874.3180947,
-   "accessing according accounts across america american bank banks breaking capital chase customers down downdetector fargo follow including major money one thousands transferring trouble wells"
-  ],
-  [
-   1794863876.8623784,
-   "$92 bbl brent crude down futures settle"
-  ],
-  [
-   1794863878.82882,
-   "$macro 100 1117 1253 1919 2515 500 dow imbalance mag mln moc nasdaq"
-  ],
   [
    1794863882.1414003,
    "$googl access cybersecurity early frontier give google japan nikkei"
@@ -14848,6 +14829,26 @@
   [
    1796257915.1092272,
    "estimate flash global japan november pmi services"
+  ],
+  [
+   1796261519.2972143,
+   "banking compliance export huang jensen national nvidia panel security senate tells thursday vital"
+  ],
+  [
+   1796261521.3223252,
+   "believe china chips customers divert diverting hasn huang nvidia restricted sold thought"
+  ],
+  [
+   1796261638.8810966,
+   "anthropic calls china development down openai rejects slow"
+  ],
+  [
+   1796261822.0154338,
+   "ceo closed door given huang jensen lawmakers nvidia release testimony transcript tuesday"
+  ],
+  [
+   1796261823.7812946,
+   "administration affair affairs axios bigger ceo chair committee foreign house huang involves mast nvidia scandal trump"
   ]
  ],
  "opt_daily_embed": {
