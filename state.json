@@ -3399,7 +3399,7 @@
   "market_close:2026-12-02",
   "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796280744.2561424,
+ "earnings_last_check": 1796281441.5667048,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6854,8 +6854,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150011",
-  "tg:FinancialJuice/150010",
   "tg:FinancialJuice/150009",
   "tg:FinancialJuice/150008",
   "tg:FinancialJuice/150007",
@@ -7653,7 +7651,9 @@
   "tg:FinancialJuice/150989",
   "tg:FinancialJuice/150988",
   "tg:FinancialJuice/150987",
-  "tg:FinancialJuice/150986"
+  "tg:FinancialJuice/150986",
+  "tg:FinancialJuice/150992",
+  "tg:FinancialJuice/150991"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10859,11 +10859,6 @@
   ]
  ],
  "futu": [
-  "futu:1006208197",
-  "futu:1006207962",
-  "futu:1006207569",
-  "futu:1006207192",
-  "futu:1006207135",
   "futu:1006207124",
   "futu:1006210165",
   "futu:1006210080",
@@ -11658,13 +11653,14 @@
   "futu:1006341255",
   "futu:1006340725",
   "futu:1006340698",
-  "futu:1006342184"
+  "futu:1006342184",
+  "futu:1006344171",
+  "futu:1006343913",
+  "futu:1006343506",
+  "futu:1006343450",
+  "futu:1006343227"
  ],
  "news_recent": [
-  [
-   1794888047.267113,
-   "2025 added commerce department june list megaspeed nvidia sell"
-  ],
   [
    1794888049.2023811,
    "china chip competitors converts data documents effect local model output restrictions reveal take training"
@@ -14860,6 +14856,10 @@
   [
    1796278011.929644,
    "cryptographic elon encryption everyone longer musk older protocols secure their upgrade urges warns"
+  ],
+  [
+   1796281308.936004,
+   "$macro actual cpi forecast previous turkish yoy"
   ]
  ],
  "opt_daily_embed": {
