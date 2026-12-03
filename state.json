@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206670",
-  "wscn:3206669",
-  "wscn:3206656",
-  "wscn:3206655",
   "wscn:3206653",
   "wscn:3206652",
   "wscn:3206649",
@@ -1709,7 +1705,11 @@
   "wscn:3210199",
   "wscn:3210209",
   "wscn:3210208",
-  "wscn:3210205"
+  "wscn:3210205",
+  "wscn:3210214",
+  "wscn:3210213",
+  "wscn:3210212",
+  "wscn:3210211"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3337,7 +3337,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796316441.865758,
+ "congress_last_check": 1796318273.131865,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3418,7 +3418,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796318068.9051907,
+ "earnings_last_check": 1796318750.0726144,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3805,7 +3805,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796317347.7585742,
+ "gas_last_check": 1796318572.6823783,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -5923,7 +5923,6 @@
   "tg:disclosetv/22314"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45491",
   "tg:insiderpaper/45492",
   "tg:insiderpaper/45494",
   "tg:insiderpaper/45495",
@@ -6722,7 +6721,8 @@
   "tg:insiderpaper/46350",
   "tg:insiderpaper/46351",
   "tg:insiderpaper/46352",
-  "tg:insiderpaper/46353"
+  "tg:insiderpaper/46353",
+  "tg:insiderpaper/46354"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6883,17 +6883,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150345",
-  "tg:FinancialJuice/150344",
-  "tg:FinancialJuice/150343",
-  "tg:FinancialJuice/150342",
-  "tg:FinancialJuice/150341",
-  "tg:FinancialJuice/150340",
-  "tg:FinancialJuice/150339",
-  "tg:FinancialJuice/150357",
-  "tg:FinancialJuice/150356",
-  "tg:FinancialJuice/150355",
-  "tg:FinancialJuice/150354",
   "tg:FinancialJuice/150353",
   "tg:FinancialJuice/150352",
   "tg:FinancialJuice/150359",
@@ -7682,34 +7671,21 @@
   "tg:FinancialJuice/151141",
   "tg:FinancialJuice/151140",
   "tg:FinancialJuice/151139",
-  "tg:FinancialJuice/151138"
+  "tg:FinancialJuice/151138",
+  "tg:FinancialJuice/151155",
+  "tg:FinancialJuice/151154",
+  "tg:FinancialJuice/151153",
+  "tg:FinancialJuice/151152",
+  "tg:FinancialJuice/151151",
+  "tg:FinancialJuice/151150",
+  "tg:FinancialJuice/151149",
+  "tg:FinancialJuice/151148",
+  "tg:FinancialJuice/151147",
+  "tg:FinancialJuice/151146",
+  "tg:FinancialJuice/151145"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796136776.2561042,
-   "05|0万|0创|0此|0的|10|20|27|29|2奈|30|40|5亿|62|68|70|79|82|8万|98|9奈|AN|Al|DA|Da|EF|FL|GR|G周|IP|LG|NG|O中|O估|O纪|PO|Pe|RE|Re|an|eP|ef|er|et|eu|e在|fi|go|ik|in|ko|le|li|mR|ne|ng|oD|ol|ot|ro|ry|te|tr|um|y股|一度|一步|万亿|万桶|上市|下的|业已|业界|中成|中最|丹格|为止|了其|了新|二在|亚丹|亚企|亚股|亚证|交易|人A|亿奈|亿美|今为|代码|价一|价飙|企业|估值|位按|位非|值的|值计|元股|公司|公开|关联|其创|创始|创非|利亚|制路|券交|前尼|前该|力达|功上|功筹|加工|募股|升3|占该|厂D|厂上|厂成|厂正|及6|取消|右在|司在|合2|后涨|员表|周二|回落|固了|国股|在尼|在该|在非|地位|大的|大规|奈拉|始人|富旗|尼日|工能|左右|巩固|已占|市值|市总|市挂|市进|市首|幅有|幅限|度飙|座日|开募|式挂|录丹|总市|成功|所取|所收|拉左|拉约|拉随|挂牌|按I|收窄|新股|旗下|日1|日利|日加|日股|易前|易员|易所|显示|最大|最高|有所|格特|桶的|模I|模最|次公|止规|正式|此前|步巩|油厂|油炼|洲最|洲迄|洲首|测算|消了|涨幅|涨跌|炼油|然地|牌交|牌首|特炼|特石|界的|的关|的涨|的炼|的约|的超|的首|盘中|石油|码D|示该|示这|社测|票交|票代|窄回|筹资|算显|算这|约4|约合|纪录|美元|联企|股I|股上|股价|股市|股盘|股票|能力|至6|落至|表示|规模|触及|计算|证券|该公|该国|该炼|该股|资2|超然|跌幅|路透|达7|迄今|这位|这座|进一|透社|限制|随后|非洲|飙升|首富|首日|首次|高触"
-  ],
-  [
-   1796136863.3353167,
-   "一币|人何|何一|全风|创始|合创|增安|始人|安全|安新|安联|币安|控措|措施|新增|管控|联合|险管|风险"
-  ],
-  [
-   1796136921.7229018,
-   "AI|E扩|E私|HP|I工|PE|与H|云A|人云|其A|决方|厂解|土耳|工厂|建土|惠与|扩建|方案|案H|私人|耳其|解决"
-  ],
-  [
-   1796136981.5006847,
-   "AO|C的|DA|EC|NV|O首|SE|VD|交易|会S|伟达|但无|信息|公司|券交|务官|司将|合美|员会|国证|多信|委员|官公|将配|席财|无法|易委|更多|查但|法透|的调|美国|英伟|证券|调查|财务|达N|透露|配合|露更|首席"
-  ],
-  [
-   1796137040.674414,
-   "0年|10|5且|AI|Bo|I能|Mi|Su|an|bM|ce|ch|ei|el|e节|e表|he|ic|il|la|le|ll|nc|ob|rv|ur|ve|一个|一波|三次|下一|且预|业债|两到|个相|中对|为投|为能|主管|乎堪|于一|于美|产管|人工|他在|以及|们目|们而|企业|会为|低他|供缓|依然|债券|债收|储加|储将|入明|全增|全球|全边|兼全|内广|冲当|几乎|出增|划为|到5|到三|到极|券发|券市|前处|前市|前的|力和|加息|加资|包括|博电|及人|及全|发行|受彭|可能|各国|和网|围内|固定|国债|国及|国国|国家|国正|在1|在接|场几|场已|基础|堪称|境中|境防|增加|增长|处于|大通|好到|好的|安全|完美|官兼|定收|家A|对我|将进|工智|已是|已现|市场|席投|年期|年经|广泛|当前|当良|彭博|很低|御以|息前|息的|情摩|我们|投资|括国|接受|提供|摩根|支出|收益|施包|时表|明年|是好|景下|智能|期美|本支|极致|根大|根资|次加|正计|泛的|波高|济衰|源安|潮可|然很|率达|环境|现好|球固|球范|理首|电视|的环|的美|的背|的行|的资|的风|益主|益率|目前|目采|相当|础设|示各|示在|示鉴|称完|管B|管理|级企|经济|络安|缓冲|网络|美M|美国|美联|者提|而言|联储|背景|能会|能力|能基|能源|致彭|致的|良好|节目|范围|行两|行情|行潮|表示|衰退|视S|言债|计划|设施|访时|评级|资产|资官|资本|资者|资金|边境|达到|进入|进行|退的|通美|采访|金我|鉴于|长进|防御|险依|预期|风险|首席|高评"
-  ],
-  [
-   1796137042.082589,
-   "Kr|Ne|cl|d客|eo|es|lo|oc|ou|re|ss|s资|ud|上升|云客|伟达|估其|估长|使N|公司|其资|划公|力及|力资|务官|升正|及算|司正|地筛|官K|实力|审慎|客户|席财|张计|慎地|成本|户评|户重|扩张|新云|新评|更审|期扩|本上|本实|本成|正更|正迫|筛选|算力|能力|英伟|计划|评估|财务|资本|资金|达首|迫使|选新|重新|金能|长期|首席"
-  ],
   [
    1796137044.6278467,
    "13|2亿|3签|72|8涨|9C|BI|Co|EB|EN|HU|IR|IU|NE|N涨|RE|SI|T8|US|UT|We|av|eW|ea|e涨|or|re|ve|云计|亿美|元租|务商|协议|商续|新云|服务|涨H|涨超|租赁|签署|算服|续涨|署7|美元|美股|股新|计算|议N|赁协|超1|超5|超9"
@@ -10885,18 +10861,33 @@
   [
    1796318065.4797635,
    "AI|GO|Ge|I模|Me|OG|OO|O推|a2|dG|ed|em|ma|mm|出开|医疗|型M|开放|推出|放医|模型|歌G|疗A|谷歌"
+  ],
+  [
+   1796318208.6894317,
+   "主动|事会|仁勋|会透|伟达|动向|勋我|向英|并没|情生|感情|我并|我的|有主|没有|生活|的感|英伟|董事|达董|透露|露我|黄仁"
+  ],
+  [
+   1796318210.5430627,
+   "AO|DA|NV|O董|VD|事会|仁勋|以获|会成|伟达|传唤|信息|关黄|勋辞|参议|取有|员以|员里|唤英|国参|基茨|建议|成员|有关|的信|美国|职的|英伟|茨建|获取|董事|议传|议员|辞职|达N|里基|黄仁"
+  ],
+  [
+   1796318328.1872253,
+   "00|0个|0人|13|17|1名|1月|30|41|44|4该|70|IT|T和|一数|三分|个岗|中包|之二|了约|二今|于此|于荷|人数|人约|今年|位于|低于|全球|公司|兰技|兰的|其I|其位|减少|分之|划中|划减|划在|划阿|前宣|包括|占员|司表|名员|员1|员人|员工|员计|和技|在其|字比|宣布|将有|少了|岗位|工总|工离|布的|布计|年1|总数|技术|括荷|控股|数低|数字|数的|斯麦|曾宣|月阿|有4|术部|此前|比此|球裁|的4|的技|的裁|的计|示预|离职|约1|约三|约占|职这|股公|荷兰|表示|裁员|计其|计划|该计|这一|部门|门全|门将|门约|门裁|阿斯|预计|麦控|麦曾|麦荷"
+  ],
+  [
+   1796318329.6810021,
+   "02|20|27|7年|AI|I投|一季|储和|元延|动能|助强|势美|和持|季度|将帮|帮助|年一|延续|强势|投资|持续|旗预|派美|的A|续的|续至|美元|美联|联储|能将|至2|花旗|计鹰|资动|预计|鹰派"
+  ],
+  [
+   1796318448.6677852,
+   "于英|伟达|克否|关于|务部|卢特|否认|商务|国商|尼克|干预|报道|查干|特尼|的报|美国|英伟|认关|调查|达调|部长|长卢|预的"
+  ],
+  [
+   1796318629.2602403,
+   "02|17|20|23|3年|7创|8月|AI|AN|Al|An|A及|CR|Cr|DO|FT|Fo|I可|I和|NS|NT|NW|Ne|Op|O和|O盘|O等|PA|Pa|RW|SA|St|TN|TO|WD|WO|al|c均|dS|eC|en|et|hr|ic|ik|in|ke|ks|lo|lt|nA|ne|nt|oA|oN|op|or|ow|pe|pi|ri|rk|ro|rt|sP|tF|th|ti|to|tr|tw|wd|wo|一倡|一度|三敦|上涨|与此|业加|业研|业迎|中一|中涨|为此|举可|也令|也同|人工|令银|以应|以来|企业|体系|促国|保险|倡议|全体|全公|全及|全威|全局|全系|全行|公司|关股|击的|分析|创2|削弱|加密|加快|动网|升级|及保|及多|及量|发展|可能|司也|司呼|吁企|同时|同步|周三|周期|呼吁|和A|和C|和量|商加|国国|国家|场对|均支|型加|型科|多家|够抵|大型|大涨|大盘|威胁|子计|字安|安全|家大|家安|密技|对A|对人|局N|局周|展带|工智|市场|师认|带来|幅F|年8|年的|应对|度大|弱现|御量|微软|忧也|快升|快采|承压|技公|技术|抵御|担忧|持续|持这|推动|支持|攻击|敦促|数字|数年|新型|时市|智能|最大|月以|有数|期与|术以|术升|术苹|来持|来最|来的|析师|果微|此举|此同|步走|涨1|涨P|涨幅|现有|用能|的安|的技|的担|的新|盘中|相关|研究|票上|科技|究分|等网|算发|算攻|算相|系的|系统|级加|级周|络安|统运|续数|网络|美国|股承|股票|胁推|能削|能和|能够|能推|苹果|营商|行业|行及|计算|认为|议行|走高|软O|迎来|运营|这一|采用|量子|银行|险股|高美"
   ]
  ],
  "futu": [
-  "futu:1006276045",
-  "futu:1006275974",
-  "futu:1006275550",
-  "futu:1006275099",
-  "futu:1006275091",
-  "futu:1006275057",
-  "futu:1006275035",
-  "futu:1006274958",
-  "futu:1006274954",
   "futu:1006274573",
   "futu:1006274408",
   "futu:1006274362",
@@ -11687,25 +11678,18 @@
   "futu:1006409817",
   "futu:1006409801",
   "futu:1006409776",
-  "futu:1006409676"
+  "futu:1006409676",
+  "futu:1006411667",
+  "futu:1006411620",
+  "futu:1006411574",
+  "futu:1006411325",
+  "futu:1006411272",
+  "futu:1006411240",
+  "futu:1006411137",
+  "futu:1006411064",
+  "futu:1006410844"
  ],
  "news_recent": [
-  [
-   1795004327.8996792,
-   "administration chinese companies disclose models mulled requiring sources their trump use websites"
-  ],
-  [
-   1795004330.8027923,
-   "$abnb $baba $dash administration adoption affect airbnb alibaba announced chinese companies considering customer deepseek department disclose disclosure discourage discussed expands exploring formal growing house imposing kimi models move officials outright proposal publicly qwen rather reflects reliance requirements requiring restrictions reuters rule rules scrutiny service such technology their transparency treasury trump use uses washington weighs which white"
-  ],
-  [
-   1795004332.7225535,
-   "$10 $11 $251m $26 $27 $527m $5b $6b $8b $944 $tgt 07b 21b 55b adj authorization beat benefit benefits big buybacks capex capital comparable digital dividends eps est fy26 fy27 gross growth guidance includes income margin net operating paid raised refund remaining results return revenue sales share store tariff"
-  ],
-  [
-   1795004334.6115997,
-   "100 500 dow futures mini nasdaq"
-  ],
   [
    1795004336.799792,
    "199 according activity affordability applications association average bankers basis borrower climbed declined demand dropped elevated ended falls fell further housing increasing index loan market mortgage november overall persistently points pressures purchase rate rates refinancing reflecting slipped slow surge threatening total weakening week while year"
@@ -14889,6 +14873,22 @@
   [
    1796318006.9581084,
    "$arm arm capital hunterbrook short"
+  ],
+  [
+   1796318152.318276,
+   "$googl google health launches medgemma model open"
+  ],
+  [
+   1796318270.6368978,
+   "$nvda board members nvidia propose ricketts sen subpoena"
+  ],
+  [
+   1796318390.1818056,
+   "$nvda cbs denies interference lutnick nvidia probes"
+  ],
+  [
+   1796318569.6813366,
+   "$nvda devices huang nvidia"
   ]
  ],
  "opt_daily_embed": {
