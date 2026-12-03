@@ -3142,7 +3142,8 @@
   "tg:WatcherGuru/16476",
   "tg:WatcherGuru/16478",
   "tg:WatcherGuru/16477",
-  "tg:WatcherGuru/16479"
+  "tg:WatcherGuru/16479",
+  "tg:WatcherGuru/16481"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3318,7 +3319,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796276156.8780744,
+ "congress_last_check": 1796278015.6566887,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3397,7 +3398,7 @@
   "market_close:2026-12-02",
   "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796277563.9800413,
+ "earnings_last_check": 1796278253.857063,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3779,7 +3780,7 @@
   "er:2026-12-02:AEO",
   "er:2026-12-02:BNS"
  ],
- "gas_last_check": 1796276697.5602005,
+ "gas_last_check": 1796277953.0807602,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6852,11 +6853,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149948",
-  "tg:FinancialJuice/149947",
-  "tg:FinancialJuice/149946",
-  "tg:FinancialJuice/149945",
-  "tg:FinancialJuice/150012",
   "tg:FinancialJuice/150011",
   "tg:FinancialJuice/150010",
   "tg:FinancialJuice/150009",
@@ -7651,7 +7647,12 @@
   "tg:FinancialJuice/150983",
   "tg:FinancialJuice/150982",
   "tg:FinancialJuice/150981",
-  "tg:FinancialJuice/150985"
+  "tg:FinancialJuice/150985",
+  "tg:FinancialJuice/150990",
+  "tg:FinancialJuice/150989",
+  "tg:FinancialJuice/150988",
+  "tg:FinancialJuice/150987",
+  "tg:FinancialJuice/150986"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10857,9 +10858,6 @@
   ]
  ],
  "futu": [
-  "futu:1006204426",
-  "futu:1006204367",
-  "futu:1006204306",
   "futu:1006204223",
   "futu:1006204016",
   "futu:1006203939",
@@ -11656,13 +11654,12 @@
   "futu:1006338379",
   "futu:1006338346",
   "futu:1006338088",
-  "futu:1006337996"
+  "futu:1006337996",
+  "futu:1006339771",
+  "futu:1006338634",
+  "futu:1006338534"
  ],
  "news_recent": [
-  [
-   1794888045.1110756,
-   "2025 commerce department direct indirect investigators may megaspeed nvidia records sales sought"
-  ],
   [
    1794888047.267113,
    "2025 added commerce department june list megaspeed nvidia sell"
@@ -14858,6 +14855,10 @@
   [
    1796275977.5994883,
    "2048 anything asked assume ceo cloudflare cracked cryptography curve elliptic encryption internet rsa secure there things used uses when which worse"
+  ],
+  [
+   1796278011.929644,
+   "cryptographic elon encryption everyone longer musk older protocols secure their upgrade urges warns"
   ]
  ],
  "opt_daily_embed": {
