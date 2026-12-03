@@ -3139,7 +3139,9 @@
   "tg:WatcherGuru/16473",
   "tg:WatcherGuru/16474",
   "tg:WatcherGuru/16475",
-  "tg:WatcherGuru/16476"
+  "tg:WatcherGuru/16476",
+  "tg:WatcherGuru/16478",
+  "tg:WatcherGuru/16477"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3315,7 +3317,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796274314.6404672,
+ "congress_last_check": 1796276156.8780744,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3394,7 +3396,7 @@
   "market_close:2026-12-02",
   "movers_post:2026-12-02"
  ],
- "earnings_last_check": 1796275762.67166,
+ "earnings_last_check": 1796276697.1956017,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3776,7 +3778,7 @@
   "er:2026-12-02:AEO",
   "er:2026-12-02:BNS"
  ],
- "gas_last_check": 1796275462.3060691,
+ "gas_last_check": 1796276697.5602005,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3871,7 +3873,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiuAFBVV95cUxNUVJvQjQ5bmE4VVFVYmE3Mk85Yzl6bW5VTV9RLXZWemljN254YzlWeUV4TVE0ekZKZC1pT2R0UV9PTkxQSk9EcVgxRkxxVTFnTEkzNWFFeHhkOU1vV3YxdC1zNkhNSlBrUUZXbzRaZzBkRzRIRGduXy1JeFBwT3BNRnJSOWZtVlBlQzkxQVRyT3lPdExwOWVmZjVJenhZNWJmY2FwYndfYVNhUjlNRUh6T3dKd1lZalAx",
   "gas:CBMipANBVV95cUxPb2lJMGxCY2tDYUJhQ1R2a1ZrUkpJWWhGN2VRMERIRGVfc3FkRjZRRDhKUHJYVG5EY0puMTNSdTZyMHg1bjQ0SG9YeXVkOVliS1VJbjJQUnRhMEg2cHlLNVdmeUlqc184eDZYdENudU9pZUExRFJOVUNkRTVZSTNmdVM2OXdfYjFKby1EQVlwWHB4OUpWNGhKWjNmSG9OZ3F4TmFSSklOcnF6QWVnSGJaX255U054Ml8zMHJucF9rZ0d6NXBDLVIzVnhNbXRsOHJCZmdzZWpXWUtpRU4tOFZKSkFJTWowTGNscVlYcXpBei1WNnlzZEFoY3RwUDVyT2JhdFVFWDIzVkVpWERoemt5LVpPNThaQmgyTTE1ai0wMGxndFJFaC1STzZVcFRpaXhkMTVoazIwU1BKWG40aWFSNldWN2VyM1JjSGhQdFMwc3FYeEhma0pYX1lObXRteU5waDU1WlJjbGlFWXcybkZ2d3B6NlIyU1V0cTNqUDByOGJLdUdZMXRsYXlnbzhOalg5MWhZenRaQllWNVEzRDZ0WlE4c20",
   "gas:CBMi9AFBVV95cUxPOFVHMUotZzFEQlQyWnlFS09Bd19QUGdhU1NkNjBtd1RMRk1kS1AwZEJXOGJxNHdkZ1ZFcmxuazVaMWRWUW9SX0kwRnB6WW82d21MZVBuTUZvTmdwR0dFRHEwN1JISmd5dXY2a0FEY2hQamFnVVlJMHF3ZE1lNmotenJzV3R6em1GNVJMdFVMc0djQk9PRmczQk1CWHZUa2ZrczN0TWkzWEtqSnZ1TlBFdkR2dUJGbDdhb250NUhrejBVTmtTUVBSdnRUTzdZVzV4TlM2eXRPejVRTlpoa1hVTWhDTGdWaUdjWUVubDhhUk9MeWow0gH0AUFVX3lxTE84VUcxSi1nMURCVDJaeUVLT0F3X1BQZ2FTU2Q2MG13VExGTWRLUDBkQlc4YnE0d2RnVkVybG5rNVoxZFZRb1JfSTBGcHpZbzZ3bUxlUG5NRm9OZ3BHR0VEcTA3UkhKZ3l1djZrQURjaFBqYWdVWUkwcXdkTWU2ai16cnNXdHp6bUY1Ukx0VUxzR2NCT09GZzNCTUJYdlRrZmtzM3RNaTNYS2pKdnVOUEV2RHZ1QkZsN2FvbnQ1SGt6MFVOa1NRUFJ2dFRPN1lXNXhOUzZ5dE96NVFOWmhrWFVNaENMZ1ZpR2NZRW5sOGFST0x5ajA",
   "gas:CBMiwwFBVV95cUxQWnFfT3RLS2RFakROWEEtdG9JVG1GMWVzbFQySmdtTGIyd09DMF80RFZKSXR0b3dKVFFUa0JRNURlOFVLaTZJcXdnVWlQYjAxUVQtaUxrekcxV3hCM1kyRVM0Vjd3RE1YUlVrRVEycG8zVzdoOC1MVjdMLXhlNFJiUTVQalBPN0NjTi1CX2xjRnRCelYxYlVKNU9DNDJXd01fLXdfOEhxOVA1YkxkdDZaZVhjV1cxRGRsOTEySGdjNlBwSDQ",
@@ -4670,7 +4671,8 @@
   "gas:CBMiigFBVV95cUxNdUY0aWdRNWtJQ1RPZmNiZU82OGdUbmw4NlNwMUgyQWRGVFNVUjhmS0Z0emFMYVFwdGgwMEhpVDNSYVVrRS1jdml1c0lleU5NejlzcXJwVlR5dUEyUlVmOE5jb0poZ0dwaVhDRnBsOWE3S1Z4U2hSazNYUjFyMGJzMldhei1aTXhkVHc",
   "gas:CBMiY0FVX3lxTE9qbmJucDJpYlZ3T05BNjJCenYxMnVEVzlmUEhtQ2ZuQ2k0OWNSbG9ra3E2eXZqblBnMEp3Ul9fSU1rc29reTRNQ2ppYUVhbkN4cjdMU05EeWQ4akdBOG9WT0Nkcw",
   "gas:CBMilAFBVV95cUxOT3lqTERRZGJydG5hMTFlR09wMVZOeW9SQ1ZEbnFHUURQbW9obk1ETE10YU5SQXFVVS1LbFE4S3FGRTl5RGxCcVo1QUk2Zm9XNkFSS0pDN2E3TGQwdDJPWnBHdUtHdVJfWmVjcnNqelhBcEg1VllDV2xiOWhQWG9vXzdWblV4M29DWHhrTWtneDhtbks3",
-  "gas:CBMipgFBVV95cUxNTlYta0czT0F5ZmFnclFqbTBXbF9JVFZnRE9PTExsZkJMeWRKU1lBSzVkak5hWExBNlR1RXUyc3hKTUlnbmpnTDZBbUxXQVpBTFVyRGFaLWtvNkVPc2laTlBRaEUzUU5uV2s4bmlYS0dZa3YzbTRFYWVwdHdKNkMtczFQUGdjNURFdENGckRSZGY0S1piODBFbmtndktEV0kwcGlLZlZR"
+  "gas:CBMipgFBVV95cUxNTlYta0czT0F5ZmFnclFqbTBXbF9JVFZnRE9PTExsZkJMeWRKU1lBSzVkak5hWExBNlR1RXUyc3hKTUlnbmpnTDZBbUxXQVpBTFVyRGFaLWtvNkVPc2laTlBRaEUzUU5uV2s4bmlYS0dZa3YzbTRFYWVwdHdKNkMtczFQUGdjNURFdENGckRSZGY0S1piODBFbmtndktEV0kwcGlLZlZR",
+  "gas:CBMi7gFBVV95cUxOdkFuQm1pcWhOczhIOGduQjQ1Tk5SNjhVYU9Dcm9ET2dHN2VxVnRBYkxDSERpNmNmazZoeF83TlNrMWVXTkVVNTM1RXpDMlVlMEF6YkZnYkJUMmlZdnJMNkZuUTdnTVN4Ny03YjBEVTR1WmpLeG51OXVDYjFRX2NCakhmWGxWR2lKRFBfYjl1aDkzUGdiYy1fTXRwZjFLa0JYUHpBQnRwSUd1bjJzVUU1cGZISE0zSHYtSzJxc0pxOV9kUFdobHAzUUtmNGFfaTRXeDc5RFE4Y2RHb29WTWF5ZkprOEJNQnRIRUVJejJB"
  ],
  "shows_last_day": "2026-12-02",
  "shows_init": "2026-10-22",
@@ -6849,10 +6851,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/149953",
-  "tg:FinancialJuice/149952",
-  "tg:FinancialJuice/149951",
-  "tg:FinancialJuice/149950",
   "tg:FinancialJuice/149949",
   "tg:FinancialJuice/149948",
   "tg:FinancialJuice/149947",
@@ -7648,7 +7646,11 @@
   "tg:FinancialJuice/150972",
   "tg:FinancialJuice/150978",
   "tg:FinancialJuice/150980",
-  "tg:FinancialJuice/150979"
+  "tg:FinancialJuice/150979",
+  "tg:FinancialJuice/150984",
+  "tg:FinancialJuice/150983",
+  "tg:FinancialJuice/150982",
+  "tg:FinancialJuice/150981"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10854,11 +10856,6 @@
   ]
  ],
  "futu": [
-  "futu:1006200590",
-  "futu:1006200136",
-  "futu:1006200097",
-  "futu:1006201723",
-  "futu:1006201666",
   "futu:1006200900",
   "futu:1006200801",
   "futu:1006201077",
@@ -11653,13 +11650,14 @@
   "futu:1006336278",
   "futu:1006336238",
   "futu:1006336239",
-  "futu:1006336123"
+  "futu:1006336123",
+  "futu:1006337102",
+  "futu:1006337068",
+  "futu:1006337027",
+  "futu:1006336994",
+  "futu:1006336817"
  ],
  "news_recent": [
-  [
-   1794888042.657695,
-   "affected bank banking banks bug caused chase cyberattack day disruptions end evidence expects follow internal issue jpmorgan may other resolve software systems there"
-  ],
   [
    1794888045.1110756,
    "2025 commerce department direct indirect investigators may megaspeed nvidia records sales sought"
@@ -14855,6 +14853,10 @@
   [
    1796274247.8900979,
    "approaches arm ceo compensation dollars hundreds millions nvidia package secures worth"
+  ],
+  [
+   1796275977.5994883,
+   "2048 anything asked assume ceo cloudflare cracked cryptography curve elliptic encryption internet rsa secure there things used uses when which worse"
   ]
  ],
  "opt_daily_embed": {
