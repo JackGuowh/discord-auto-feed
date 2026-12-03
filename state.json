@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206000",
-  "wscn:3205998",
-  "wscn:3205987",
   "wscn:3205981",
   "wscn:3205979",
   "wscn:3205978",
@@ -1709,7 +1706,10 @@
   "wscn:3210092",
   "wscn:3210090",
   "wscn:3210089",
-  "wscn:3210044"
+  "wscn:3210044",
+  "wscn:3210098",
+  "wscn:3210097",
+  "wscn:3210095"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3327,7 +3327,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796303650.4386706,
+ "congress_last_check": 1796305457.5488784,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3407,7 +3407,7 @@
   "movers_post:2026-12-02",
   "market_fg:2026-12-03"
  ],
- "earnings_last_check": 1796305009.0237482,
+ "earnings_last_check": 1796305877.6039736,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3794,7 +3794,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796303890.4513447,
+ "gas_last_check": 1796305096.9946387,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3889,7 +3889,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMizgFBVV95cUxQOTlLVFN4NW1uVVNKM2RHRERJdUxPaTJQdEJqVkI0SGRuR3ZGZkRaQTBIeHdGWVJqY3BQUHlGLWZaWDdGSTZiTGZ6RFBxdjlPWWppX0Zvdjg4VVFPM1ltVUtXY2JDUHNnYlhYVXdxMTYwYWZZMnd4SC1nQkVjRFNLcFVNTVF2X1pHY29VdDBsZ3BocGl3M3NwcV81LUkwWWFMTDN5aFR1NFYyeHpWbHNWbm5qaUJ3eGFFc0dRODNqR1Q1aGJxOWluRnNieVNJdw",
   "gas:CBMiggFBVV95cUxPUm5FTjhkbUFZMjRvZ1N5OUpGREo0bWplZHNNSndUM21CVk1QamxBYi05R0R5cjd3cGxEUGQzY3ktU2VrOG9udmwtc2NqWjBkSVVmT1dKb3dJdENYUkFiS0NjNGdUc1JpTmNvRFBaV0Q0VFFWampybXpmaVdwMmhMMGV3",
   "gas:CBMi1AFBVV95cUxOWGhLNEJ5VGNoYURpTWxFM2M0NmUxR2tjU2F6VjZyZ0ZGMl9FTEVreTYzY0RSZHNwemQ1eHNhbExVd2xMT3VBOUpINy11RDlUZ0JMRnRzVHhycXpyY0tmMEZtZ1BITmJsYjdQTXZEYmw2MHFMUWhoZXc4NVUyRGxVLV9WOUNwdjdxLTY1U0JoMUNwOVNsTWo3N0UzenVVa1p4UmkzQ1ZVd21ibnc0RzNTaFlYbFBST1JaaHZmTGxobkRtNFlhWFVpenRiZmNPVHd0ZkxubQ",
   "gas:CBMiywFBVV95cUxOTmZyb3NSM1p0Uk84ek92c1lGY2xMdDhqS1U0R253YnFQbVR0eWxrRUJ2WWhtLXN3Wk9xcm5XVHVsSjBWakV1dEI3bUxJU2V5ZlI0dHY3c0NQTWFHcGxkQU52Vk4xRHBVUEt1czktX1hRSE8wVUt4Sm5lajBPTExQazN0SGRxeHBINDVVNVpyMFdaMkZBYU1hdF9DNDdNbjY3dlZhYXBGUWZYQ1djSTlhYlRVbjJjdFVldGRWSVcwRVFtaE1uNllkRzR0Yw",
@@ -4688,7 +4687,8 @@
   "gas:CBMiwwFBVV95cUxPQXVwUUY3OTlXNG9hMFFYZzhGYjJxYXRIaGpoUXFPanU5aHpodlgwaloxRklIQlVpM2ZiWHdZQ2VvYkItWS14WjVZaDhvLXRQamowREZqellUNXBkZXkzNl9PUTBFcWFieF9md0oxY3Y0RWlqVlg2cFpVb1VOeVRCVDRQcHJKZG9la25hM3Q1T0xPclZ4c1dMQkN2SV9acTZaODdBdmlHc0hON1Q0U1Q0emhuN3VpVXFRajBKV1pRaXh6YkU",
   "gas:CBMivgFBVV95cUxOd1VDQW5Uclh0MEREQlE3M0FXVEZzd0hSYW5nbUg0MHdfX29EdFpxeWNZZkgwSHBvV1NYNzkzRjFGX0ctbFpwaXhMNm9qaWU5bnlhNTNQRzE1ZEczS3RCMmZ5MjBWNVBLTDBJS0IxWUhWY05XLXY2eGpiRU5Mc3FHTmw3ejZ0bkR6cXdsWUliN2tJR0lzbjF4TFBFMG1uVmRrR2hEdTF3Q09rMm9RZHUtX0d5LTAtdjBKdmNRWkRn",
   "gas:CBMilAFBVV95cUxObVhsUVJkclE4RkQza0M2X2M0UUx2S2JBN3hIQUVBQXd1ZEwwVEpWcEo2bUppOXRCOFpJWVF3bG5MbHUwT2EzSXNVNGg2ckNlVXl0dU9yTFljeFBwOUd4RXktaUdDZ2NrYWZOanI0ZTkzOFhRLVNtY3NucDZNTlp5UGRYR2FRb04yQVJTemZrZldMdEps",
-  "gas:CBMioAFBVV95cUxOM1FtdzNROWVnWWhsblRhMzZEWlo5OFpDZzJVVUVwSWR6NFc1MU8yVFJ1QVRBY1p4c3MyMUd2UnpUTVpqYXlJcTdJVFZGT3JLbUJFd2tWREpvU0FVelI5VWJxVy04akJBdWVHNXUySXF1NTFUazNiZmU5QzhBNnJFd240dGxhQUl5bG9iTlp2UUVIUlNZdHNvNVFiTE82OTM1"
+  "gas:CBMioAFBVV95cUxOM1FtdzNROWVnWWhsblRhMzZEWlo5OFpDZzJVVUVwSWR6NFc1MU8yVFJ1QVRBY1p4c3MyMUd2UnpUTVpqYXlJcTdJVFZGT3JLbUJFd2tWREpvU0FVelI5VWJxVy04akJBdWVHNXUySXF1NTFUazNiZmU5QzhBNnJFd240dGxhQUl5bG9iTlp2UUVIUlNZdHNvNVFiTE82OTM1",
+  "gas:CBMiqAFBVV95cUxNbENNZkt0YzhKa2RUdDNCOHZCRVpLbkIwT2pkcUtaYmlSVE5JYm9BSi1Wb1QxVTRzZWxSNGVpWms3UnhBS2hzeEQteDJRUkpkaXkzRVc5OGZndVh0ZURnSWZFX3ltZ0NfT1dWR05MSnFYdEhRRlMxN1JaM0hqaG1jWnp5ZWdPc3l2dUExRVRFWGdsdDhVZFBrSkthNWVDZUpTMFdkUDRGUks"
  ],
  "shows_last_day": "2026-12-02",
  "shows_init": "2026-10-22",
@@ -5908,7 +5908,6 @@
   "tg:disclosetv/22310"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45476",
   "tg:insiderpaper/45478",
   "tg:insiderpaper/45477",
   "tg:insiderpaper/45479",
@@ -6707,7 +6706,8 @@
   "tg:insiderpaper/46335",
   "tg:insiderpaper/46336",
   "tg:insiderpaper/46337",
-  "tg:insiderpaper/46338"
+  "tg:insiderpaper/46338",
+  "tg:insiderpaper/46339"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6868,10 +6868,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150042",
-  "tg:FinancialJuice/150041",
-  "tg:FinancialJuice/150040",
-  "tg:FinancialJuice/150039",
   "tg:FinancialJuice/150038",
   "tg:FinancialJuice/150037",
   "tg:FinancialJuice/150036",
@@ -7667,22 +7663,14 @@
   "tg:FinancialJuice/151018",
   "tg:FinancialJuice/151017",
   "tg:FinancialJuice/151016",
-  "tg:FinancialJuice/151015"
+  "tg:FinancialJuice/151015",
+  "tg:FinancialJuice/151024",
+  "tg:FinancialJuice/151023",
+  "tg:FinancialJuice/151022",
+  "tg:FinancialJuice/151021"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796120040.8122783,
-   "00|0N|2机|30|3系|72|AI|B3|CS|Ce|Dy|En|GB|I智|L7|NV|Pr|S3|Sc|To|VL|Wa|af|al|am|as|br|ca|eE|eb|en|er|es|fe|gi|in|ke|le|mo|mp|na|ne|ng|n生|ok|om|o软|pt|rS|ra|re|ro|sC|s加|s合|s宣|s晶|t处|yn|不同|与C|与人|两个|个阶|为不|人工|件协|件及|任务|伟达|体推|作初|作加|作通|供差|公司|初期|加速|务双|化服|协调|及机|双方|双阶|司C|合作|合工|合英|同计|围绕|圆级|处理|实现|宣布|将围|将采|展联|工智|工程|差异|布合|并为|并搭|开展|异化|引擎|成由|技术|推理|提供|提示|搭配|擎W|整合|方将|方案|晶圆|智能|服务|期部|术与|机架|构英|架处|架构|架级|案将|段并|段的|段计|片公|现高|理并|理提|理软|理采|理阶|生成|用双|用英|由英|的计|示词|程合|算任|算技|算架|算负|系统|级引|级系|绕推|统实|统开|署方|联合|能体|能芯|芯片|英伟|计算|词P|调两|负载|软件|载提|达D|达G|达与|达加|过整|通过|速A|速T|速计|部署|配C|采用|阶段|高速"
-  ],
-  [
-   1796120160.2430704,
-   "02|18|20|21|26|33|34|39|3营|46|4亿|54|6亿|6年|8亿|95|IO|N2|NI|ON|Q3|上年|亿元|元上|元市|同期|场预|市场|年Q|年同|收3|期2|期3|来汽|汽车|营收|蔚来|车N|预期"
-  ],
-  [
-   1796120220.678556,
-   "AO|DA|NV|O首|Se|VD|af|em|fo|ma|or|r报|一个|一想|一步|不过|与英|个想|为英|也在|了一|仁勋|介入|会做|会听|伟达|位白|体S|做准|入特|关英|准备|出了|出席|到认|勋本|即由|受到|可能|听证|员和|周出|和顾|国会|国政|国白|国财|在考|备特|多位|媒体|官员|官黄|宫正|宫高|对待|尚未|就这|席国|席执|应当|府收|当受|待不|态应|想法|执行|报道|据美|提出|收购|政府|普可|普尚|普有|普还|有关|朗普|未就|本周|权多|正为|步介|沟通|法与|法即|特朗|由美|白宫|的股|的表|真对|级官|经媒|美国|考虑|股权|能也|英伟|虑进|行官|行沟|表态|认真|证会|财经|购英|达N|达的|达进|过特|还提|这一|进一|进行|透露|道美|问透|露特|顾问|首席|高级|黄仁"
-  ],
   [
    1796120280.333042,
    "2系|72|AI|AO|CX|DA|I卫|I数|I计|L7|NV|O合|O宣|PC|Ru|SP|Sp|St|VD|VL|Ve|XO|XS|X首|aR|ac|ar|bi|ce|dA|eX|er|in|mi|nN|nd|pa|ra|rm|ta|ub|与S|中心|中的|于S|于英|代S|以支|任务|伟达|伸至|作将|使用|加速|卫星|发太|台将|台用|合作|在地|地面|基于|境以|太空|宣布|将基|将英|布与|平台|延伸|开发|心使|持太|据中|支持|数据|星该|构延|架构|环境|用于|用的|的A|的加|空中|空计|算任|算平|算架|算环|系统|统开|至轨|英伟|计算|该平|轨道|达N|达V|达在|速计|道计|面A|首代"
@@ -10870,21 +10858,21 @@
   [
    1796305005.422421,
    "00|07|09|0指|50|78|8标|三大|上涨|公布|初请|后美|大股|布后|幅收|指数|指期|据公|收窄|数据|数期|普5|期货|标普|涨纳|短线|窄至|纳指|线上|美股|股三|股指|至0|请数|货短|货跌|跌幅"
+  ],
+  [
+   1796305576.053685,
+   "丽莎|仁勋|伊丽|会聚|伦黄|全和|勋听|参议|听证|员伊|和腐|国参|国家|安全|家安|沃伦|焦国|白沃|美国|聚焦|腐败|莎白|议员|证会|败问|问题|黄仁"
+  ],
+  [
+   1796305753.0657024,
+   "DR|FG|FR|GF|RS|R突|S在|S针|ai|da|er|iD|rd|一差|一项|上显|且具|中优|中其|中危|临床|为e|义该|于化|于标|优于|供详|公司|其试|具有|内化|准化|化方|化疗|危膀|即F|发或|受新|受膀|变即|变的|司未|司的|司表|名为|向治|因突|在一|在晚|在癌|在统|型膀|基因|复发|存期|学上|定基|定类|对特|对的|差异|带特|床意|床试|异在|强生|性靶|恶化|患者|意义|或恶|接受|提供|携带|效果|数据|新疗|方面|是肿|显著|晚期|更长|有临|期临|期比|未复|未提|果优|标准|比接|治疗|法e|法名|法的|特定|生公|生存|疗强|疗法|疗的|疗该|症未|瘤携|癌患|癌疗|癌症|的中|的患|的效|的是|的晚|的生|的膀|示在|示接|突变|类型|细数|统计|者在|者强|者更|者的|肿瘤|胱内|胱癌|膀胱|著且|表示|计学|试验|该公|该疗|详细|这一|针对|长这|面的|靶向|项针|验中|验性"
+  ],
+  [
+   1796305874.4588723,
+   "La|Qa|Qu|XL|X通|ab|ac|an|at|bs|b加|co|mX|mb|nt|om|s宣|ta|tu|ua|um|专利|了加|交Q|全性|其向|利申|加密|向美|国提|子物|学证|安全|宣布|密安|密技|局限|布其|性的|技术|提交|明了|术专|物理|理学|申请|的局|美国|证明|请Q|过量|通过|量子|限性"
   ]
  ],
  "futu": [
-  "futu:1006257561",
-  "futu:1006257557",
-  "futu:1006257454",
-  "futu:1006257397",
-  "futu:1006257395",
-  "futu:1006257399",
-  "futu:1006257029",
-  "futu:1006256746",
-  "futu:1006256730",
-  "futu:1006256657",
-  "futu:1006259580",
-  "futu:1006258839",
   "futu:1006258795",
   "futu:1006258699",
   "futu:1006258627",
@@ -11672,17 +11660,21 @@
   "futu:1006389097",
   "futu:1006389087",
   "futu:1006389056",
-  "futu:1006388989"
+  "futu:1006388989",
+  "futu:1006391544",
+  "futu:1006391474",
+  "futu:1006391324",
+  "futu:1006391286",
+  "futu:1006391126",
+  "futu:1006391127",
+  "futu:1006391047",
+  "futu:1006391024",
+  "futu:1006390979",
+  "futu:1006390443",
+  "futu:1006390396",
+  "futu:1006390397"
  ],
  "news_recent": [
-  [
-   1794921044.6269064,
-   "$70 $78 anthropic changes ipo pricing share"
-  ],
-  [
-   1794921047.5797439,
-   "america announce anticipate bank capex capital concerns cut expect expectations expenditure fears fund growing highlights hyperscaler increase infrastructure investor investors major manager months not november october potential pressure reduction sharp shift shows six slowdown spending stocks such surge survey sustainability technology within"
-  ],
   [
    1794921049.966545,
    "deal thailand trade trump wonderful"
@@ -14874,6 +14866,14 @@
   [
    1796304829.5572522,
    "1969 claims fall initial jobless lowest since"
+  ],
+  [
+   1796305455.3002415,
+   "$nvda access advanced china chips doesn ensure need rounds senator"
+  ],
+  [
+   1796305756.5943131,
+   "any china chips loopholes seek senator tighten warren"
   ]
  ],
  "opt_daily_embed": {
