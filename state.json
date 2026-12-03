@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3206645",
-  "wscn:3206643",
-  "wscn:3206641",
   "wscn:3207160",
   "wscn:3207154",
   "wscn:3207151",
@@ -1709,7 +1706,10 @@
   "wscn:3210216",
   "wscn:3210221",
   "wscn:3210218",
-  "wscn:3210217"
+  "wscn:3210217",
+  "wscn:3210225",
+  "wscn:3210224",
+  "wscn:3210223"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3161,7 +3161,8 @@
   "tg:WatcherGuru/16503",
   "tg:WatcherGuru/16504",
   "tg:WatcherGuru/16505",
-  "tg:WatcherGuru/16506"
+  "tg:WatcherGuru/16506",
+  "tg:WatcherGuru/16508"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3418,7 +3419,7 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03"
  ],
- "earnings_last_check": 1796320427.9465823,
+ "earnings_last_check": 1796321231.5692227,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3805,7 +3806,7 @@
   "er:2026-12-03:TD",
   "er:2026-12-03:DG"
  ],
- "gas_last_check": 1796319827.8486505,
+ "gas_last_check": 1796321050.4065397,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -5924,7 +5925,6 @@
   "tg:disclosetv/22315"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45494",
   "tg:insiderpaper/45495",
   "tg:insiderpaper/45496",
   "tg:insiderpaper/45499",
@@ -6723,7 +6723,8 @@
   "tg:insiderpaper/46352",
   "tg:insiderpaper/46353",
   "tg:insiderpaper/46354",
-  "tg:insiderpaper/46355"
+  "tg:insiderpaper/46355",
+  "tg:insiderpaper/46356"
  ],
  "opt_daily": "2026-12-02",
  "opt_flow_last": 1793045302.4056692,
@@ -6884,15 +6885,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150367",
-  "tg:FinancialJuice/150377",
-  "tg:FinancialJuice/150376",
-  "tg:FinancialJuice/150375",
-  "tg:FinancialJuice/150374",
-  "tg:FinancialJuice/150381",
-  "tg:FinancialJuice/150380",
-  "tg:FinancialJuice/150379",
-  "tg:FinancialJuice/150378",
   "tg:FinancialJuice/150389",
   "tg:FinancialJuice/150388",
   "tg:FinancialJuice/150387",
@@ -7683,34 +7675,19 @@
   "tg:FinancialJuice/151169",
   "tg:FinancialJuice/151168",
   "tg:FinancialJuice/151167",
-  "tg:FinancialJuice/151166"
+  "tg:FinancialJuice/151166",
+  "tg:FinancialJuice/151181",
+  "tg:FinancialJuice/151180",
+  "tg:FinancialJuice/151179",
+  "tg:FinancialJuice/151178",
+  "tg:FinancialJuice/151177",
+  "tg:FinancialJuice/151176",
+  "tg:FinancialJuice/151175",
+  "tg:FinancialJuice/151174",
+  "tg:FinancialJuice/151173"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796137401.5996351,
-   "AO|ET|ME|Me|O在|Pl|TA|Th|aP|ad|at|ds|ea|et|fo|hr|la|ms|or|re|rm|sM|s上|ta|tf|上推|出新|功能|区功|在T|推出|新的|的社|社区"
-  ],
-  [
-   1796137462.0442896,
-   "GO|OG|OO|O在|Po|co|ic|it|li|ol|o美|ti|主党|人工|人敦|促调|党人|国民|在学|学校|工智|据P|政策|敦促|智能|查谷|校的|歌G|民主|的人|美国|能政|调查|谷歌"
-  ],
-  [
-   1796137521.6550224,
-   "02|0月|10|20|24|4万|4年|5月|74|77|万个|上升|下自|两年|个创|中所|了彭|二公|以来|位空|入第|公布|创下|创两|力需|动力|劳动|劳工|升创|升至|博社|周二|四季|国职|增强|增至|多来|季度|学家|家的|局周|工统|布的|平1|平表|年5|年多|度劳|强根|录该|彭博|所增|所有|据劳|据职|据超|数据|数量|明进|最高|月以|月美|有所|有经|来最|来的|查中|根据|水平|求有|济学|的数|的最|的预|社调|空缺|第四|纪录|经济|统计|缺升|缺数|美国|职位|自2|至7|至两|表明|计局|该数|调查|超过|过了|进入|量上|量增|需求|预期|高水|高纪"
-  ],
-  [
-   1796137581.959739,
-   "AI|AO|DA|I模|NV|O首|VD|业至|企业|伟达|关重|其对|务官|型的|官重|对企|对开|席财|开放|承诺|放A|模型|申对|的承|称其|至关|英伟|诺称|财务|达N|重申|重要|首席"
-  ],
-  [
-   1796137685.9169064,
-   "02|0创|0年|10|11|13|16|1月|25|2彭|3日|50|60|以来|价格|债价|债收|元兑|元指|元涨|兑日|创1|刷新|前涨|博美|国债|国国|大1|幅0|幅扩|年期|当前|彭博|扩大|指数|收益|数刷|新日|新高|日以|日元|日高|月1|期美|来新|格跌|涨幅|涨穿|涨至|率涨|益率|穿1|美债|美元|美国|至5|跌幅|高当|高美"
-  ],
-  [
-   1796137687.773059,
-   "04|0点|10|20|46|68|DX|XY|Y短|元指|公布|内高|升至|后美|国经|大至|布后|幅扩|扩大|指数|据公|数D|数据|日内|济数|涨幅|点1|点升|短线|线涨|经济|美元|美国|至日|至逾|逾2|高点"
-  ],
   [
    1796137746.2341282,
    "05|0月|10|2亿|39|52|93|9至|中心|亿美|价值|值季|同比|后同|国政|增长|季调|府数|建设|心建|据中|据显|政府|数据|显示|月数|比增|的价|目的|示1|美元|美国|至1|设项|调后|长9|项目"
@@ -10886,16 +10863,33 @@
   [
    1796320483.1176267,
    "00|0美|10|12|15|18|20|24|28|35|39|3美|42|45|49|4美|55|56|57|58|5美|66|6美|79|83|85|88|8美|95|98|9美|E期|LM|ME|元吨|元报|吨L|平报|报1|报2|报3|报4|收平|收涨|收跌|期钴|期铅|期铜|期铝|期锌|期锡|期镍|涨2|涨3|涨6|涨8|美元|跌1|跌8|钴收|铅收|铜收|铝收|锌收|锡收|镍收"
+  ],
+  [
+   1796320514.2991989,
+   "10|CO|CS|OO|O涨|SC|中高|大至|幅扩|思科|扩大|涨幅|涨至|点涨|盘中|科C|至1|至盘|高点"
+  ],
+  [
+   1796320812.1798067,
+   "AO|CE|DA|EO|NV|OC|O黄|VD|主党|仁勋|今天|伟达|党领|勋来|参议|只是|国参|天对|对英|开始|是开|来说|民主|美国|舒默|英伟|袖舒|议院|说只|达N|院民|领袖|黄仁|默今"
+  ],
+  [
+   1796320869.092801,
+   "0亿|78|80|AI|Co|I编|gn|io|it|ni|n在|og|on|ti|一轮|亿美|估值|元估|公司|创公|初创|司C|在新|得7|新一|程初|编程|美元|获得|融资|资获|轮融"
+  ],
+  [
+   1796320928.5269399,
+   "Ma|Wa|ar|er|kW|ne|rk|rn|r在|一次|上问|不知|与总|中总|也不|也没|了你|了自|了英|亚州|些交|些黄|交谈|仁勋|从未|从来|他不|他从|他们|他恢|他政|他高|以我|们可|会上|伟达|你与|你他|你或|你所|你的|信你|先生|入了|公司|公开|关注|其他|冲突|利益|务而|勋告|勋回|勋在|勋称|参议|可能|司我|吉尼|听证|告诉|员M|员他|员先|员投|和其|哪詹|回答|因他|国参|在你|在公|复职|复首|天哪|官员|官曾|官职|官黄|尼亚|州参|己的|席执|常相|府高|开听|引关|弗吉|得经|总统|恢复|我投|我相|我非|或其|或者|所以|所有|执行|投入|投资|持你|提过|支持|政府|普和|普或|曾投|有提|有议|有这|朗普|未表|来没|森我|次也|没有|注黄|济利|特朗|的公|的所|的资|益冲|益弗|相信|知特|知道|示过|称不|突问|答一|级官|经济|统从|统特|统的|美国|者我|而获|职利|职务|能因|自己|英伟|获得|行官|表示|詹森|议员|证会|诉美|谈中|资了|资英|资金|达也|达英|达首|过天|过这|这些|道他|道总|金支|问题|问黄|非常|题引|首席|高官|高级|黄仁"
+  ],
+  [
+   1796321289.0481484,
+   "C都|DO|EC|J证|OJ|SE|与美|交易|仁勋|们与|会S|券交|勋我|司法|员会|国司|委员|我们|易委|有沟|沟通|法部|美国|证券|部D|都有|黄仁"
+  ],
+  [
+   1796321291.6334689,
+   "AP|GO|Ge|I中|OG|OO|O在|PI|em|iA|in|mi|ni|中引|中途|令功|入对|功能|在G|对话|引入|指令|歌G|话中|谷歌|途指"
   ]
  ],
  "futu": [
-  "futu:1006277148",
-  "futu:1006277028",
-  "futu:1006277006",
-  "futu:1006277000",
-  "futu:1006277001",
-  "futu:1006276986",
-  "futu:1006277973",
   "futu:1006277971",
   "futu:1006277900",
   "futu:1006277888",
@@ -11688,49 +11682,16 @@
   "futu:1006412625",
   "futu:1006412556",
   "futu:1006412542",
-  "futu:1006412533"
+  "futu:1006412533",
+  "futu:1006413563",
+  "futu:1006413528",
+  "futu:1006413503",
+  "futu:1006413253",
+  "futu:1006413143",
+  "futu:1006413068",
+  "futu:1006413024"
  ],
  "news_recent": [
-  [
-   1795035102.3769133,
-   "additional american backs barr basis bringing business citing comments consumer december described develops economy expect expected fed federal funds further governor hawkish high hike hikes his households increases increasingly inflation interest investment low markets michael need outlook point policy pressure putting range rate reinforce remains reserve resilient return robust signaled significant spending stressed strong support target too unemployment warned widely"
-  ],
-  [
-   1795035104.3411312,
-   "$nvda approached arm board ceo nvidia rene search"
-  ],
-  [
-   1795035106.87164,
-   "according additional all also appropriate basis couple data december deteriorated discussed economic favored fed federal financial fomc further hike hikes holding immediate increase inflation investment judged larger likely may meeting minutes monetary move nearly october officials outlook persistent point points policy policymakers productivity rate rates require reserve restrictive risks signal some stability steady supported surrounding table underscoring warned warranted while"
-  ],
-  [
-   1795035109.281853,
-   "aggressive basis chance couple december exceeding favor fed floats further hike inflation keeping larger markets minutes move october officials open persists point points prediction price show some table tightening yet"
-  ],
-  [
-   1795035111.5508478,
-   "$80 $85 anthropic around considering each initial offering pbc pricing public range shares"
-  ],
-  [
-   1795035114.9645877,
-   "$nvda bezos ceo chance hiring jeff nvidia outside small success vanishingly warns"
-  ],
-  [
-   1795035117.456575,
-   "$nvda back board bring ceo huang jensen members nvidia pushing some"
-  ],
-  [
-   1795035119.9811351,
-   "$45 $800 000 0000 745 combined crashing erased falls gold market silver today under value"
-  ],
-  [
-   1795035122.4195325,
-   "$nvda ackman acting against best bill billionaire board ceo com https huang interests jensen nvidia refusing reinstate shareholders watcherguru"
-  ],
-  [
-   1795035124.7537882,
-   "drive expect federal higher hikes inflation interest officials rate reserve warn"
-  ],
   [
    1795035127.5038614,
    "$nvda 000 200 ceo huang jensen nvidia petition reaches reinstate signatures"
@@ -14890,6 +14851,46 @@
   [
    1796320425.1354501,
    "$nvda comply huang nvidia policy set wants"
+  ],
+  [
+   1796320632.9756224,
+   "$nvda being chips confidence diverted great huang not nvidia"
+  ],
+  [
+   1796320635.0300143,
+   "$nvda customers divert don huang nvidia sell who"
+  ],
+  [
+   1796320750.0743577,
+   "$nvda democratic huang jensen leader schumer senate start today"
+  ],
+  [
+   1796320814.9933586,
+   "biggest choosing elon first legacy lie media musk narrative place primary propaganda slams talk tells tool what"
+  ],
+  [
+   1796320931.485166,
+   "$nvda alice asked employment huang nvidia our relationship"
+  ],
+  [
+   1796320933.6575398,
+   "alice else huang last megaspeed nvidia resigned saw she thinking time what"
+  ],
+  [
+   1796320989.8007054,
+   "alice ceo china enhancement huang needed nvidia position thought"
+  ],
+  [
+   1796321111.758652,
+   "being chip doj fbi homeland huang not nvidia questioned recall security smuggling"
+  ],
+  [
+   1796321173.4916527,
+   "$nvda communications doj huang nvidia sec"
+  ],
+  [
+   1796321294.1615515,
+   "$nvda doing huang nvidia part probes smuggling supporting"
   ]
  ],
  "opt_daily_embed": {
