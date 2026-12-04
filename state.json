@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207463",
-  "wscn:3207911",
   "wscn:3207905",
   "wscn:3207883",
   "wscn:3207833",
@@ -1709,7 +1707,9 @@
   "wscn:3210385",
   "wscn:3210398",
   "wscn:3210400",
-  "wscn:3210406"
+  "wscn:3210406",
+  "wscn:3210426",
+  "wscn:3210425"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3355,7 +3355,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796356877.4807808,
+ "congress_last_check": 1796358715.2743423,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3438,7 +3438,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796358035.3730855,
+ "earnings_last_check": 1796358895.4865744,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6920,38 +6920,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150464",
-  "tg:FinancialJuice/150463",
-  "tg:FinancialJuice/150462",
-  "tg:FinancialJuice/150461",
-  "tg:FinancialJuice/150460",
-  "tg:FinancialJuice/150459",
-  "tg:FinancialJuice/150458",
-  "tg:FinancialJuice/150457",
-  "tg:FinancialJuice/150456",
-  "tg:FinancialJuice/150455",
-  "tg:FinancialJuice/150454",
-  "tg:FinancialJuice/150480",
-  "tg:FinancialJuice/150479",
-  "tg:FinancialJuice/150478",
-  "tg:FinancialJuice/150477",
-  "tg:FinancialJuice/150476",
-  "tg:FinancialJuice/150475",
-  "tg:FinancialJuice/150474",
-  "tg:FinancialJuice/150473",
-  "tg:FinancialJuice/150472",
-  "tg:FinancialJuice/150471",
-  "tg:FinancialJuice/150470",
-  "tg:FinancialJuice/150469",
-  "tg:FinancialJuice/150468",
-  "tg:FinancialJuice/150467",
-  "tg:FinancialJuice/150466",
-  "tg:FinancialJuice/150482",
-  "tg:FinancialJuice/150481",
-  "tg:FinancialJuice/150486",
-  "tg:FinancialJuice/150485",
-  "tg:FinancialJuice/150484",
-  "tg:FinancialJuice/150483",
   "tg:FinancialJuice/150490",
   "tg:FinancialJuice/150489",
   "tg:FinancialJuice/150488",
@@ -7719,14 +7687,42 @@
   "tg:FinancialJuice/151251",
   "tg:FinancialJuice/151252",
   "tg:FinancialJuice/151253",
-  "tg:FinancialJuice/151254"
+  "tg:FinancialJuice/151254",
+  "tg:FinancialJuice/151266",
+  "tg:FinancialJuice/151265",
+  "tg:FinancialJuice/151264",
+  "tg:FinancialJuice/151263",
+  "tg:FinancialJuice/151262",
+  "tg:FinancialJuice/151261",
+  "tg:FinancialJuice/151260",
+  "tg:FinancialJuice/151259",
+  "tg:FinancialJuice/151258",
+  "tg:FinancialJuice/151257",
+  "tg:FinancialJuice/151256",
+  "tg:FinancialJuice/151255",
+  "tg:FinancialJuice/151286",
+  "tg:FinancialJuice/151285",
+  "tg:FinancialJuice/151284",
+  "tg:FinancialJuice/151283",
+  "tg:FinancialJuice/151282",
+  "tg:FinancialJuice/151281",
+  "tg:FinancialJuice/151280",
+  "tg:FinancialJuice/151279",
+  "tg:FinancialJuice/151278",
+  "tg:FinancialJuice/151277",
+  "tg:FinancialJuice/151276",
+  "tg:FinancialJuice/151275",
+  "tg:FinancialJuice/151274",
+  "tg:FinancialJuice/151273",
+  "tg:FinancialJuice/151272",
+  "tg:FinancialJuice/151271",
+  "tg:FinancialJuice/151270",
+  "tg:FinancialJuice/151269",
+  "tg:FinancialJuice/151268",
+  "tg:FinancialJuice/151267"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796150607.8551245,
-   "12|2人|CD|C承|DC|中心|人因|今年|因麻|国已|国疾|已经|年美|心C|承认|控中|有1|死亡|疹而|疾控|经有|美国|而死|认今|麻疹"
-  ],
   [
    1796150989.4436345,
    "AO|DA|NV|O明|VD|于黄|仁勋|任何|伟达|何有|全面|关于|关芯|务卿|勋英|卿鲁|合任|国务|国国|奥关|将全|明确|有关|比奥|片的|的调|确表|示将|美国|芯片|英伟|表示|调查|达N|配合|面配|鲁比|黄仁"
@@ -10922,20 +10918,13 @@
   [
    1796357672.5712647,
    "0使|0成|10|15|22|25|50|5指|5这|AI|An|I投|I能|I营|I这|Op|Sm|Ts|Ya|ad|am|ar|a表|c抗|da|eS|en|hr|ic|ma|mu|nA|nt|om|op|pe|pi|ro|rt|su|th|to|t证|uY|ut|一度|一报|一相|三菱|上涨|下跌|与竞|业前|东京|中一|中表|为利|为日|之一|之中|乏力|乐观|也在|了市|了投|了结|争对|于软|京市|人工|今累|他还|价在|价由|价近|使其|全面|关报|其本|内部|出鉴|击了|分析|利了|利空|到内|到软|券分|前景|前盘|前选|剧了|力未|加剧|反弹|可能|后软|否与|团已|团股|在东|在情|在有|场一|场视|场近|增长|大至|季度|家O|对O|对人|对手|工智|差的|已全|市场|师T|幅扩|并加|度上|度下|度迄|弹投|忧三|情理|情绪|成为|所反|手A|打击|扩大|投资|抗衡|报道|押注|担忧|择获|指出|指数|收增|数中|方的|日经|日联|景重|智能|最差|有所|有报|期对|期有|未能|本季|析师|标后|此前|注O|涨1|涨转|燃的|现最|理之|由涨|的乐|的担|的股|盘中|目前|目标|相关|示考|票之|称O|空他|竞争|累计|约5|经2|结也|绪并|考虑|者对|者目|联e|股价|股票|能否|能行|能被|能达|至约|获利|菱日|营收|虑到|行业|衡的|表现|表示|被市|观情|视为|计跌|证券|资方|资者|跌1|跌幅|跌此|转跌|软银|达到|迄今|近期|还指|这一|这家|选择|道可|道打|道称|部目|重燃|鉴于|银股|银集|长乏|集团|面押"
+  ],
+  [
+   1796358653.7430112,
+   "00|0印|0月|0欧|0美|10|11|12|13|16|18|1月|20|21|22|23|2月|30|62|80|AI|I的|La|Mo|Na|Vu|ag|an|ci|c在|el|e参|e讲|ge|ic|in|jc|li|l欧|ne|n参|ou|uj|ul|一场|上发|下均|与一|业人|业报|业率|为北|了解|于A|于经|于金|京时|人口|以下|以往|信小|信心|值周|元区|全球|关于|关注|兼德|兼法|内请|农就|初值|利率|前景|副行|加拿|动上|动性|北京|区1|印度|危机|历了|参与|发表|口失|告就|周日|售2|售销|回购|国1|国央|国巴|在法|场关|场白|均为|均每|大1|大学|央行|失业|委兼|学家|学消|家L|密歇|小时|小程|就业|工资|巴黎|币政|带来|席经|平均|序搜|度央|开场|往危|微信|德国|心指|性全|报告|拿大|指数|提醒|搜索|政策|教训|数初|日0|日内|时工|时间|景以|景货|更多|月密|月就|月零|月非|机带|机的|来教|根大|欧元|欧洲|歇根|每小|法国|波动|注以|洲央|活动|济前|济学|消费|炉边|点关|率1|率2|率平|球危|白讲|的活|的炉|的讨|程序|策前|管委|索见|经济|美国|者信|聊2|融波|行副|行回|行管|行行|行长|行首|表开|见闻|解更|讨论|训的|讲话|论微|话1|话2|请重|货币|购利|费者|资加|边闲|醒日|重点|金融|销售|长M|长N|长V|闲聊|间1|闻历|零售|非农|首席|黎一"
   ]
  ],
  "futu": [
-  "futu:1006318788",
-  "futu:1006318548",
-  "futu:1006318537",
-  "futu:1006318516",
-  "futu:1006318515",
-  "futu:1006320560",
-  "futu:1006320426",
-  "futu:1006320390",
-  "futu:1006320271",
-  "futu:1006320252",
-  "futu:1006320242",
   "futu:1006319838",
   "futu:1006319682",
   "futu:1006319503",
@@ -11724,13 +11713,20 @@
   "futu:1006463499",
   "futu:1006463326",
   "futu:1006463327",
-  "futu:1006463316"
+  "futu:1006463316",
+  "futu:1006465048",
+  "futu:1006465049",
+  "futu:1006465033",
+  "futu:1006464991",
+  "futu:1006464957",
+  "futu:1006464911",
+  "futu:1006464838",
+  "futu:1006464558",
+  "futu:1006464487",
+  "futu:1006464461",
+  "futu:1006464317"
  ],
  "news_recent": [
-  [
-   1795115574.5324926,
-   "beyond driven evidence fed goolsbee looking move productivity sector starting still tech"
-  ],
   [
    1795115576.462984,
    "can fed flash goolsbee increase outside pan productivity prove sector shows tech unless"
@@ -14926,6 +14922,10 @@
   [
    1796357041.6260765,
    "anthropic billion bond centre data develop facility kentucky partner plans sale terawulf"
+  ],
+  [
+   1796358957.2044277,
+   "changed domestic dynamic growth inflation ipc last policy since somewhat"
   ]
  ],
  "opt_daily_embed": {
