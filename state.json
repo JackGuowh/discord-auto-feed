@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208591",
-  "wscn:3208589",
-  "wscn:3208586",
-  "wscn:3208585",
   "wscn:3208578",
   "wscn:3208584",
   "wscn:3208611",
@@ -1709,7 +1705,11 @@
   "wscn:3210860",
   "wscn:3210859",
   "wscn:3210858",
-  "wscn:3210857"
+  "wscn:3210857",
+  "wscn:3210865",
+  "wscn:3210864",
+  "wscn:3210863",
+  "wscn:3210862"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3198,7 +3198,8 @@
   "tg:WatcherGuru/16557",
   "tg:WatcherGuru/16555",
   "tg:WatcherGuru/16558",
-  "tg:WatcherGuru/16560"
+  "tg:WatcherGuru/16560",
+  "tg:WatcherGuru/16561"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3459,7 +3460,7 @@
   "market_fg:2026-12-04",
   "movers_pre:2026-12-04"
  ],
- "earnings_last_check": 1796414042.9105508,
+ "earnings_last_check": 1796414726.640522,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3854,7 +3855,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796413385.8731866,
+ "gas_last_check": 1796414610.3190224,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6959,9 +6960,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150715",
-  "tg:FinancialJuice/150714",
-  "tg:FinancialJuice/150723",
   "tg:FinancialJuice/150722",
   "tg:FinancialJuice/150721",
   "tg:FinancialJuice/150720",
@@ -7758,26 +7756,13 @@
   "tg:FinancialJuice/151506",
   "tg:FinancialJuice/151505",
   "tg:FinancialJuice/151504",
-  "tg:FinancialJuice/151513"
+  "tg:FinancialJuice/151513",
+  "tg:FinancialJuice/151516",
+  "tg:FinancialJuice/151515",
+  "tg:FinancialJuice/151514"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796215004.7107236,
-   "0美|17|19|70|90|LO|MR|Me|O目|RV|Re|VL|ar|ch|ea|el|es|h将|iu|li|rc|sR|se|us|上调|从1|价从|元上|威尔|将迈|尔科|技M|标价|目标|科技|美元|至1|调至|迈威"
-  ],
-  [
-   1796215818.9914246,
-   "0万|70|SU|UV|V的|一氧|一项|万辆|与一|两起|事件|亡事|交通|件的|全管|公司|公路|到两|化碳|及7|召回|可能|司已|告可|告称|回有|因一|国国|国家|安全|实施|家公|局福|已收|报告|收到|施的|有关|死亡|氧化|汽车|涉及|特汽|理局|的召|的因|的报|碳风|福特|称公|管理|美国|而实|能与|起死|路交|车报|辆S|通安|险而|项涉|风险"
-  ],
-  [
-   1796216624.5047235,
-   "Gr|Gu|a为|oq|pt|q任|ro|ta|up|为首|任命|伟达|前谷|命前|席执|执行|持的|支持|歌高|的G|管G|英伟|行官|谷歌|达支|首席|高管"
-  ],
-  [
-   1796216744.4066403,
-   "11|15|1月|21|5将|AD|DP|P就|业人|京时|人数|公布|北京|国1|将公|小非|就业|布美|提醒|数小|时间|月A|美国|醒北|间2|非农"
-  ],
   [
    1796216924.367012,
    "NV|N启|ON|VO|人工|先进|全球|化器|及全|启用|和诺|器计|孵化|实验|室及|工智|德N|智能|球孵|用先|能实|计划|诺和|诺德|进人|验室"
@@ -10961,11 +10946,25 @@
   [
    1796412749.769197,
    "An|c首|hr|ic|nt|op|pi|ro|th|为进|么努|人工|仅将|他方|们仅|会转|作为|其他|到其|制需|力可|努力|发展|可能|合运|向并|多种|失作|奏管|如果|学官|官人|将预|展的|展节|工智|带来|席科|并可|我们|损失|措施|方向|施如|智能|机制|来风|果我|理机|瓶颈|用多|的瓶|种措|科学|移到|管理|练损|结果|综合|能会|能发|能带|节奏|要综|训练|转移|运用|进展|那么|险结|需要|预训|颈那|风险|首席"
+  ],
+  [
+   1796414243.7492743,
+   "Ra|ad|ar|dw|e重|re|wa|做好|准备|后量|好后|子密|学准|密码|已做|申已|码学|重申|量子"
+  ],
+  [
+   1796414303.7832003,
+   "业务|交易|低迷|出食|划退|务彭|吉计|因市|场长|市场|彭博|易业|期低|糖交|计划|迷邦|退出|邦吉|长期|食糖"
+  ],
+  [
+   1796414485.505406,
+   "00|0万|30|FO|OF|O进|万美|与机|人市|人训|元的|具身|军具|协议|器人|场签|市场|据协|数据|智能|最高|机器|的机|签订|练数|美元|能与|订最|训练|身智|进军|高3"
+  ],
+  [
+   1796414545.4203691,
+   "00|0亿|10|MN|N首|SM|TS|亿美|台积|在美|大在|官扩|席执|执行|扩大|投资|电T|积电|美元|美投|行官|资1|首席"
   ]
  ],
  "futu": [
-  "futu:1006419549",
-  "futu:1006419516",
   "futu:1006419337",
   "futu:1006420137",
   "futu:1006420136",
@@ -11763,17 +11762,11 @@
   "futu:1006548677",
   "futu:1006548667",
   "futu:1006549322",
-  "futu:1006549297"
+  "futu:1006549297",
+  "futu:1006549925",
+  "futu:1006549680"
  ],
  "news_recent": [
-  [
-   1795218839.1939857,
-   "$ttwo 100 auto benchmark biggest billion blockbuster breaking commercial day entertainment establishes extraordinary first franchise generated grand gta history industry interactive launch metacritic million one pre record records release releases retail sales score setting shatters sold strength take theft two underscoring units"
-  ],
-  [
-   1795218841.4599907,
-   "$ttwo 100 2027 30m 33m already before betting billion breaks bullish day entertainment further gta historic launch markets metacritic milestones million one pre prediction records release rewriting sales score sold take traders turning two units"
-  ],
   [
    1795218843.8711183,
    "december fed fully hike longer price rate traders"
@@ -14965,6 +14958,14 @@
   [
    1796413743.0088317,
    "$91 bbl brent crude down futures settle"
+  ],
+  [
+   1796414605.606576,
+   "$ant anthropic chinese hackers openai state systems vulnerable"
+  ],
+  [
+   1796414607.762433,
+   "$365b investment now trump tsmc"
   ]
  ],
  "opt_daily_embed": {
