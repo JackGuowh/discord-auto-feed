@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42843",
-  "truth:https://www.trumpstruth.org/statuses/42844",
   "truth:https://www.trumpstruth.org/statuses/42845",
   "truth:https://www.trumpstruth.org/statuses/42839",
   "truth:https://www.trumpstruth.org/statuses/42840",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/43810",
   "truth:https://www.trumpstruth.org/statuses/43819",
   "truth:https://www.trumpstruth.org/statuses/43818",
-  "truth:https://www.trumpstruth.org/statuses/43820"
+  "truth:https://www.trumpstruth.org/statuses/43820",
+  "truth:https://www.trumpstruth.org/statuses/43821",
+  "truth:https://www.trumpstruth.org/statuses/43822"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208597",
-  "wscn:3208594",
-  "wscn:3208593",
-  "wscn:3208592",
   "wscn:3208591",
   "wscn:3208589",
   "wscn:3208586",
@@ -1709,7 +1705,11 @@
   "wscn:3210853",
   "wscn:3210856",
   "wscn:3210855",
-  "wscn:3210854"
+  "wscn:3210854",
+  "wscn:3210860",
+  "wscn:3210859",
+  "wscn:3210858",
+  "wscn:3210857"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3459,7 +3459,7 @@
   "market_fg:2026-12-04",
   "movers_pre:2026-12-04"
  ],
- "earnings_last_check": 1796412369.594797,
+ "earnings_last_check": 1796413169.6968527,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6958,15 +6958,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150703",
-  "tg:FinancialJuice/150705",
-  "tg:FinancialJuice/150706",
-  "tg:FinancialJuice/150707",
-  "tg:FinancialJuice/150709",
-  "tg:FinancialJuice/150708",
-  "tg:FinancialJuice/150710",
-  "tg:FinancialJuice/150712",
-  "tg:FinancialJuice/150711",
   "tg:FinancialJuice/150713",
   "tg:FinancialJuice/150715",
   "tg:FinancialJuice/150714",
@@ -7757,22 +7748,19 @@
   "tg:FinancialJuice/151494",
   "tg:FinancialJuice/151502",
   "tg:FinancialJuice/151501",
-  "tg:FinancialJuice/151503"
+  "tg:FinancialJuice/151503",
+  "tg:FinancialJuice/151512",
+  "tg:FinancialJuice/151511",
+  "tg:FinancialJuice/151510",
+  "tg:FinancialJuice/151509",
+  "tg:FinancialJuice/151508",
+  "tg:FinancialJuice/151507",
+  "tg:FinancialJuice/151506",
+  "tg:FinancialJuice/151505",
+  "tg:FinancialJuice/151504"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796214706.6590211,
-   "1张|2成|66|6现|72|LU|Lu|L期|MR|RV|S盘|US|VL|en|me|m引|nt|tu|um|下跌|与整|为7|交量|交额|价格|击查|到1|前下|动较|参考|发的|受拟|可参|合风|响迈|大请|威尔|尔科|幅为|引发|张详|影响|忧影|情可|意风|成交|技M|担忧|拟收|排行|收购|整合|最高|期权|权价|权排|权涨|权稀|权链|权页|查看|格波|波动|注意|涨跌|点击|现最|的期|的看|的股|盘前|看M|看跌|科技|稀释|考期|股权|行期|详情|请注|购L|跌6|跌幅|跌期|较大|达到|迈威|释与|量达|险担|险点|面的|页面|额的|风险|高成"
-  ],
-  [
-   1796214764.775765,
-   "02|2亿|3G|4G|50|5亿|AA|AP|Ce|C持|G和|G移|LC|LL|LO|Op|O在|PL|Pa|Ph|Te|ad|ar|ch|d所|ec|el|e和|gy|hn|ho|iP|is|la|ll|lo|lu|ne|no|og|ol|on|pt|rT|sC|s这|ti|ul|yL|一个|一份|一名|一项|三公|上诉|下令|下级|不合|专利|业而|个重|中表|为它|为所|义尤|了一|了这|些专|亿美|付公|付约|令由|们始|们无|价格|份声|企业|伦敦|估在|估符|估这|体提|使用|侵犯|信技|元的|公司|公布|公平|其是|具有|决对|决摘|决法|决涉|出的|则的|创新|判决|利并|利此|利许|前伦|前对|力满|功推|动通|原则|及O|及i|另一|可要|可费|司支|合公|合理|名法|周三|和4|和i|和非|因为|国公|国创|国最|在一|在缺|在英|声明|大方|始终|存在|它们|官已|官重|定苹|实体|家美|对英|对规|对许|对该|小的|尤其|已下|布的|平合|平的|并要|得诉|意为|意义|愿意|成功|我们|所使|所用|技术|持有|据周|推翻|提出|摘要|支付|敦上|新具|新评|方面|无力|明中|是对|最高|有的|有重|术专|术支|术金|果A|果侵|果在|果称|根据|格苹|模较|此前|歧视|求由|求这|法官|法院|涉及|满足|犯了|率苹|理和|理许|用的|用通|用金|由下|由另|的3|的不|的专|的价|的企|的技|的裁|的许|的评|示我|称这|移动|符合|类实|约5|级法|终愿|缺陷|美元|美国|翻了|而言|英国|苹果|行重|表示|裁决|裁定|要伦|要意|要求|规模|视原|言因|许可|讼成|评估|诉法|诉讼|该费|费判|费根|费率|费用|费的|赢得|足O|较小|达5|这些|这家|这类|这项|进行|通信|重大|重新|重要|金额|院对|院此|院裁|院要|院赢|陷法|非歧|面存|项最|项涉|项裁|额达|额进|高法"
-  ],
-  [
-   1796214946.096212,
-   "一份|上升|不过|东方|中表|主管|乎有|于较|于通|仍处|仍然|他表|价格|份投|似乎|保持|信美|债券|储似|储有|出市|券收|力多|力应|动债|动性|劲而|势的|升原|压力|原因|取落|各国|后于|后收|告中|回落|因是|固定|国央|国通|在一|在上|场他|场已|场波|场相|处于|多尔|央行|定收|定表|对价|对各|尔赛|已经|币政|市场|应对|强劲|形势|性仍|意采|所回|所固|投资|报告|持稳|指出|推动|收益|政策|整对|新调|方汇|明市|是经|有意|有所|有能|期仍|期推|格压|正在|此后|水平|汇理|波动|济表|然保|率有|率走|现强|理投|的政|的预|益主|益率|相信|研究|示不|示美|稳定|究所|立场|策的|策立|管阿|经济|经重|美国|美联|而美|联储|胀形|胀正|胀预|能力|莫里|落后|落市|行货|表明|表现|表示|调整|货币|资报|资研|赛在|赛指|走高|较高|过此|过通|通胀|采取|里多|重新|阿莫|预期|高不|高水"
-  ],
   [
    1796215004.7107236,
    "0美|17|19|70|90|LO|MR|Me|O目|RV|Re|VL|ar|ch|ea|el|es|h将|iu|li|rc|sR|se|us|上调|从1|价从|元上|威尔|将迈|尔科|技M|标价|目标|科技|美元|至1|调至|迈威"
@@ -10960,17 +10948,21 @@
   [
    1796412365.5779047,
    "An|c必|hr|ic|nt|op|pi|ro|th|下进|乏监|免在|况下|在缺|式自|归式|必须|情况|我改|改进|的情|监督|督的|缺乏|自我|行递|进行|递归|避免|须避"
+  ],
+  [
+   1796412629.322161,
+   "ST|S转|TS|一艘|上封|不要|与相|东一|东不|东发|以东|伊朗|公司|关运|兹海|出口|出该|划通|前一|前将|区石|区革|卫队|原油|原计|参与|发生|口并|司和|告航|命卫|和船|国解|在美|在霍|地区|嫌违|对船|封锁|将原|将继|小时|尔木|峡以|并警|式将|数小|方式|时前|朗革|木兹|止该|油出|油的|油轮|油运|活动|海上|海峡|涉嫌|炸伊|炸该|爆炸|生爆|申在|的油|相关|石油|称数|继续|续阻|美国|航运|船S|船东|船对|艘涉|艘违|要参|规油|规运|解除|警告|计划|该地|该油|转运|轮原|轮发|轮在|输原|输活|过船|运公|运出|运方|运输|违规|通过|重申|锁前|队称|队重|队霍|阻止|除海|霍尔|革命"
+  ],
+  [
+   1796412687.5654383,
+   "0美|15|1月|24|31|34|35|40|44|46|4美|58|5美|64|6美|83|84|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
+  ],
+  [
+   1796412749.769197,
+   "An|c首|hr|ic|nt|op|pi|ro|th|为进|么努|人工|仅将|他方|们仅|会转|作为|其他|到其|制需|力可|努力|发展|可能|合运|向并|多种|失作|奏管|如果|学官|官人|将预|展的|展节|工智|带来|席科|并可|我们|损失|措施|方向|施如|智能|机制|来风|果我|理机|瓶颈|用多|的瓶|种措|科学|移到|管理|练损|结果|综合|能会|能发|能带|节奏|要综|训练|转移|运用|进展|那么|险结|需要|预训|颈那|风险|首席"
   ]
  ],
  "futu": [
-  "futu:1006419035",
-  "futu:1006418796",
-  "futu:1006418717",
-  "futu:1006418708",
-  "futu:1006420027",
-  "futu:1006420017",
-  "futu:1006420002",
-  "futu:1006419696",
   "futu:1006419526",
   "futu:1006419580",
   "futu:1006419549",
@@ -11762,33 +11754,17 @@
   "futu:1006547999",
   "futu:1006547931",
   "futu:1006548660",
-  "futu:1006548336"
+  "futu:1006548336",
+  "futu:1006548981",
+  "futu:1006548976",
+  "futu:1006548949",
+  "futu:1006548910",
+  "futu:1006548841",
+  "futu:1006548689",
+  "futu:1006548677",
+  "futu:1006548667"
  ],
  "news_recent": [
-  [
-   1795218823.1278384,
-   "alice associates center china defense extensive family her huang industry nvidia nyt scandal through ties woman"
-  ],
-  [
-   1795218825.561952,
-   "$nvda 000 according aircraft alice approximately associated billion business but chinese chip chips companies company contractors defense establishes evidence extensive family figure firm funding government h200 huang infrastructure intelligence investigation involved licenses linked links maintained military missile network never nvidia nyt powered projects radar reportedly scandal ship shipped sought spy strider supplied suppliers supported suspected systems technologies them through ties times traced ultimately york"
-  ],
-  [
-   1795218827.5696392,
-   "2027 acceptable action axios berlin breakthrough but ceasefire considers deal decision delay despite diplomatic discuss efforts envoys escalation friday further hold indicated intensified iran jared kushner met military negotiations not nuclear officials one president prevent qatar qatari renewed reported restarting restore resume revive seeking senior significant steve talks thursday trump until wants witkoff"
-  ],
-  [
-   1795218829.6813738,
-   "$nvda accounting commission exchange exploring issues nvidia potential probe say securities sources"
-  ],
-  [
-   1795218832.1127105,
-   "$12 $nvda accounting acquisition adds allegations antitrust billion broader china chip citing commented commission company concerns confidential department established examining exchange exports face familiar following hugging investigating investigation issues justice latest leadership legal mounting not nvidia ongoing part people potential practices pressure probe publicly remain reuters reviewing scandal scrutiny sec securities separately specific two unclear wrongdoing"
-  ],
-  [
-   1795218834.0571277,
-   "down extend fall nasdaq stocks"
-  ],
   [
    1795218836.4467318,
    "$133 $nvda add afternoon below down last late losses nvidia pickup shares volume"
@@ -14964,6 +14940,30 @@
   [
    1796411436.2823915,
    "before ipo north openai revenue staff star target tells"
+  ],
+  [
+   1796412635.5778372,
+   "$ant anthropic frontier ideas openai pacing shared"
+  ],
+  [
+   1796412637.5682375,
+   "agree anthropic capabilities change dangerous improvement jared kaplan lead openai pachocki progress recursive self step"
+  ],
+  [
+   1796412639.520457,
+   "accelerate anthropic areas can gate jared kaplan loss measures misalignment other poor research risks such"
+  ],
+  [
+   1796412690.8934436,
+   "$83 barrel crude down futures nymex settle wti"
+  ],
+  [
+   1796412692.8250754,
+   "4644 futures gallon gasoline jan nymex settle"
+  ],
+  [
+   1796412752.8759527,
+   "5840 futures gas jan mmbtu nat nymex settle"
   ]
  ],
  "opt_daily_embed": {
