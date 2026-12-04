@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208708",
-  "wscn:3208707",
   "wscn:3208722",
   "wscn:3208720",
   "wscn:3208717",
@@ -1709,7 +1707,9 @@
   "wscn:3210887",
   "wscn:3210886",
   "wscn:3210885",
-  "wscn:3210884"
+  "wscn:3210884",
+  "wscn:3210892",
+  "wscn:3210889"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3377,7 +3377,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796417351.8785472,
+ "congress_last_check": 1796419198.4509141,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3460,9 +3460,10 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03",
   "market_fg:2026-12-04",
-  "movers_pre:2026-12-04"
+  "movers_pre:2026-12-04",
+  "market_close:2026-12-04"
  ],
- "earnings_last_check": 1796418759.0415516,
+ "earnings_last_check": 1796419621.2546186,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3857,7 +3858,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796418341.887138,
+ "gas_last_check": 1796419558.3343058,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3962,7 +3963,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMimwFBVV95cUxNS2R4YnV0ZXRIUmlJel9OUWRsOGxFWFBwU1VFM2FiYl82YlVkUmRhZXd1RHQ1c1kycENZNXRlVGJmSEpWYXUwOG80bHNHYkxLVFh3dFdGektFeWNua0tMR3JtcG5Hd3I0T2tjN09OdEZ5LWpPbjlaTDlrcW5udGM5b21DVVlUbWVKZE1PRGhldjRwTGVLb0Flend1UdIBoAFBVV95cUxOeFo3dXJsenpzTXJ3TDFjcFRVQjRfa3E3S3ZMNi1jcTlaYjhWMV9ST2dSaWNsclhSRDRvN0lyYVlTbkhUSEdpRWdZYUJzUTk1WFdyUWc3azdGZF9COXhqYWhveENQb0R1ZHNudDRuR3BBUnNTUm9qZGNSUVR4T1pvNTdJM0tBcWpQYXdtYVEtZm1XcWFmRFIweGttYzBYN0Na",
   "gas:CBMi3AJBVV95cUxONE1XdXRHVlNXa0xrYklQUlVaWlVFVlAwVXZUSzhPckhpSml5NlhwcmpHNTdZYUFjRlpQTE5HdHdZdG9iWjRmR3oxXzF5RFRDbEFIdzd2SXpZU1JQcHJSYUthQ2R5UGxfS09ldGpsV2MxMy1NdTBHdW4zcGhpU2EteDBkaFBZVFE1eklEUlU0ckw2NkxPMXY4eEZvRFlUWXgwNmY4eTN0UjRyZURLaDk3M19MdXoxN0pqRHNKTDNxOUE3dHZQcDQ2WE04MlpVaVlqMW93dHNTRHo1d19NMDZhQmNQR18zdHlHbjcyQWtRQnhpVHk3a09ldGc0b0xUWDN0SV9kYTR6aWJnbnlXUE9nZW5Ba01sZ1ZLbFNaS0tHVzRibDdZeHlPTTJNcFpGSUlBUVpTZDhGZ1BwUHF1VFRKcVl6Mnp4NWJib2xXbkRqY28zVmRoZGROQVp3ajfSAeICQVVfeXFMT1JpSElaQ0dpWmdfcDByc1BQenI0Mi1XNnF1dHZzWUhmY2ZoODBFRzNHSWY3VDgzYlNGTDhMZnQ5ZElQZ2FtXzRlMHM2U2h5ay1hZU5OWGRZMGhwc3YzNDAyMDQyZ2d3M2d4Xzd3cHV5OGdqV29KUTVGNXdmRTZPLXFRQTFaWFRObUZHLXgtemJ4NkplLUw0Y1RZQ3luUFJzT19LbDMzRWZ1MmFGZXRqUFRjRGM3WERjcE9TYTJzYTAxbU9XXzFmdlRCdmJ6Q2xMOGg2RWtNejc0Mjc3TzNXS21ReExpSFdpT0tFNVJMUEYtNFJtNmMwaUliUHd5V3kyVjEwZU9BYjYtazBaa21nN1FLWTVmYUFZRC1scjZFbnNLR2xhVFhMRnNvY0t0R1FIclBOeG5IbW9teDdrTnVlTm82UXpmMk9obWhFWGFTTzVxc1o4d3ZCUjdMVlNCeHJKMmpB",
   "gas:CBMivAFBVV95cUxOVXltYnA5UWJ4Ukl3c0xIZU1ZTEJpd1RNc1l5bkZyQW5CcTJjMkhhRUtLNWZoblJ4Tzl0T2oxVW9lMVdYVHZlQ3JLTFNZMmxKTzBJSVBoQWtYWlR6M01kb2JiUFR2eHlvM0dQNXhOVHlURldpYWttUnJTQVNZdTlsZzRpN25uQWtGdTFnTUJFWmk5MHF3NVNBaGZvMm9YeTB0Z3lrbVZ5X2RXNFVVQUFDa0hwZjJjUEJwMlB6Yg",
   "gas:CBMi3wJBVV95cUxQZ05lSHFVUlhIMUl6RU5BcU5xSHIxUW00Q1REZ1BMUHlWWUtfTi0xN0ZBa1p1c2l0VmQ3dVkxcVRwSEladmVXSnk1c3BIYXlNeTBuUHJkQ0h2czdvSG04TFZydll2VFg2THpjUElOX0hWR1pvN3pDTkg5RGJUUm95OUVUZl9mcEZEV2loNmdmbjgwbFh2WURMLUZBaks4SDczSm44NmUxN0JEaXppYWJqUy1faDJtU0dtTmFMS2pDNktMZWt1WWxYWG9mSXozMTExU01TVFlNR3dQWWV5OFNyVHRRUXFmdXhvYmFpb3ByR1ZzMjF6N19rY3BtemgxSzZxcnNNSWExS3FCNkFlV3hUMk12ZnhVSjJNd0pXTVFuc2M5ZEhFQnB2bW92aEl4TW9jaUpvN0pJMzdPeDBfSFo0M3ZVNmRCVG9Ea21kRnljUnBkZmVlazZ6emE4NTNyZ2c",
@@ -4761,7 +4761,8 @@
   "gas:CBMivgFBVV95cUxPbDVmTEplLXFUaDJNMk1aVGhpN3ZiTUZEUWFkY0tqN0J2X0ZZSXlySDlOMnpOdGNyTDItSTNXQTU3Z0Z1Ykh2QUtTSzdNdUxwM3BXSWQ5VHdQQkZVRzEwZzVhSnl0RndSQTkyWWI2MmlMOEdQNThQTVZXWWo1WjJnUEkzYlNLdmdRVktUTVJDd3N2RzFOZ3JqR1YxNmxyUlNhMkhmVWhDZ1I5aXQwWk9iZk5oVktTYnA2Snc0TktR",
   "gas:CBMiVEFVX3lxTE1nblZNREpLNVY1V3pOQ0NCeERwV1RocjRuSE1hemJJT1RLS1ptRDBHVjBNYk5Ga0ZaVm9fTmsxQjVRekFXdmxib2g5elRwSldXYkI2Zw",
   "gas:CBMiwAFBVV95cUxOaHRvY0JGMWtNWU5NWklvNEdkZGFVakdjdEV2dWpFYy1Wcl8ycjY4OWJvenlnMzNfTzc4MkNsX1hzbnZyMHBzN1FjaS16Q2tfSVRWNmRURURZTXJxcnRMeTdYSU82RzhyUTFSM09zQ2VXSnRweWRZZ3FDYUduMElmOGh0OGZBNVFLc0RpYllDVFJfLTFxZ2UxZzNzNGJaVkxwYjI3eWY0c2NZQkNBOWRQVVFnZmdLUU14T2V5QnNKU0M",
-  "gas:CBMibEFVX3lxTE5vcGx1MzVIaVFHN1p2b0xvNFQ4TzdWb2t6MDA0VzVIUjlqTDNUc1VrdjdLTi1fOHlzMzVzWjN3ZnBuSVI4bDlkcnhwX3NlbHA1V2NvdUszN0htb3liZWxKcEE5ZFF3enhTTnZkcQ"
+  "gas:CBMibEFVX3lxTE5vcGx1MzVIaVFHN1p2b0xvNFQ4TzdWb2t6MDA0VzVIUjlqTDNUc1VrdjdLTi1fOHlzMzVzWjN3ZnBuSVI4bDlkcnhwX3NlbHA1V2NvdUszN0htb3liZWxKcEE5ZFF3enhTTnZkcQ",
+  "gas:CBMi0AFBVV95cUxPMDliSFBNcmNYbjQtcGtocVJ0NXZaeld1YWdjN1oxWDVIaUpZdG1saERzVHRmc2FWeGlOdjB4UVNydWRwcTM1c2xBbDR1ODMtWkZPWWJFYlNQYnotcE1uVUZPVXBMS1hvaS1ucHpKRXNzZkp3X3hzRmN6ZjVVU2htaE1wOGFwMTNQWDZYQUZrTmZuLUNnTHJza2cxTHl3eGNPNVJyNDR6N19RTDJ1Z0VBRVRCLXRRSFA2MjdqYjRpNzYtQ2xJN09WSnZCRV9HWVFB"
  ],
  "shows_last_day": "2026-12-04",
  "shows_init": "2026-10-22",
@@ -6964,8 +6965,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150740",
-  "tg:FinancialJuice/150739",
   "tg:FinancialJuice/150738",
   "tg:FinancialJuice/150737",
   "tg:FinancialJuice/150736",
@@ -7763,22 +7762,12 @@
   "tg:FinancialJuice/151533",
   "tg:FinancialJuice/151532",
   "tg:FinancialJuice/151535",
-  "tg:FinancialJuice/151534"
+  "tg:FinancialJuice/151534",
+  "tg:FinancialJuice/151537",
+  "tg:FinancialJuice/151536"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796221766.2746263,
-   "伟达|前跌|幅扩|扩大|盘前|英伟|跌幅|达盘"
-  ],
-  [
-   1796221768.4895434,
-   "02|20|27|7年|一届|举行|事务|于2|于英|交事|众议|会将|会资|伟达|克斯|关于|务委|听证|员众|员会|员米|国众|国会|外交|多关|委员|将于|届国|年举|成员|斯新|新一|更多|深成|的听|米克|美国|英伟|行更|议员|议院|证会|资深|达的|院外"
-  ],
-  [
-   1796221855.7942204,
-   "00|01|03|04|0跌|11|12|18|1纳|21|27|2美|37|3纳|48|4爱|50|51|6英|76|78|8小|8明|8标|中国|伟达|克中|公司|司跌|团跌|国超|国金|奇艺|小鹏|尔跌|开盘|微公|技股|指开|指数|指跌|数跌|斯达|明星|星科|普5|标普|涨0|涨3|爱奇|特尔|盘涨|科技|纳指|纳斯|美国|股英|艺涨|英伟|英特|超微|跌0|跌2|跌5|达克|达跌|道指|金龙|集团|鹏集|龙指"
-  ],
   [
    1796221857.3382032,
    "00|01|02|04|07|0指|12|1纳|28|2亚|2标|4指|4迈|50|58|7英|8Q|8美|AM|AN|AO|An|DA|LO|MR|MU|MZ|NO|NT|NV|O下|O涨|O跌|Q4|RV|TO|UO|VD|VL|ZN|cA|hr|ic|nt|op|pi|ro|th|一A|下跌|不一|于分|亚马|伟达|低于|光科|分析|威尔|尔科|师最|开盘|引低|技M|技股|指引|指数|指涨|指跌|数跌|明星|星科|普5|最高|期明|析师|标普|涨0|涨1|涨跌|盘道|科技|纳指|美光|美股|股开|股涨|英伟|跌0|跌2|跌5|跌不|达N|迈威|逊A|道指|预期|马逊|高预"
@@ -10966,12 +10955,21 @@
   [
    1796418818.1366777,
    "0亿|15|50|56|6三|Mo|de|ex|od|s交|us|xu|丁制|三星|业务|中心|交易|亿美|以拓|元M|制造|后大|大涨|展数|心业|悉接|成1|拓展|据中|据悉|接近|摩丁|数据|易以|星据|涨5|盘后|美元|达成|近达|造盘"
+  ],
+  [
+   1796418955.8089395,
+   "13|3亿|51|Ap|C文|EC|SE|Sp|X与|ac|ce|eX|ll|lo|ol|o关|pa|po|与A|交易|亿美|件S|会S|关联|券交|员会|国证|备交|委员|将采|据美|文件|方将|易委|易金|最高|美元|美国|联方|设备|证券|购设|达5|采购|金额|额最|高达"
+  ],
+  [
+   1796419076.3456328,
+   "0亿|0消|15|50|60|Ex|Mo|So|dE|io|lu|ns|od|ol|on|sS|s股|ti|us|ut|xu|三星|上据|亿美|以1|价在|元将|其收|升6|即将|后飙|在美|将以|将其|息面|据称|收购|星即|消息|盘后|称三|美元|美股|股价|股盘|面上|飙升"
+  ],
+  [
+   1796419255.7217817,
+   "0万|20|Be|Me|Or|Pe|a项|co|el|en|er|et|ey|in|lt|no|ns|oB|oc|os|ov|re|ri|ro|sa|si|tr|t大|ve|y的|一个|万桶|个备|了委|产商|产量|人士|克森|公司|关键|兴趣|内瑞|出口|前是|厚该|原油|发项|受瞩|口原|可出|司高|周实|品种|商路|国石|地考|型重|埃克|士透|备受|大型|大生|头埃|奥里|委内|孚对|孚考|实地|察了|对委|巨头|带O|开发|情人|报道|拉一|拉关|拉奥|拉旗|据知|旗舰|日产|日益|是委|最大|本周|桶的|梅雷|森美|油品|油巨|油带|油开|油项|浓厚|瑞拉|生产|的P|的兴|的最|的石|益浓|目前|目据|目日|目的|目目|着美|瞩目|知情|石油|种梅|科重|管本|美国|美孚|考察|舰可|该公|诺科|质原|趣日|路透|达2|透露|道埃|里诺|重油|重质|量达|键石|随着|雷M|露随|项目|高管"
   ]
  ],
  "futu": [
-  "futu:1006425856",
-  "futu:1006425790",
-  "futu:1006427219",
   "futu:1006427013",
   "futu:1006426534",
   "futu:1006426516",
@@ -11768,17 +11766,12 @@
   "futu:1006552708",
   "futu:1006552545",
   "futu:1006552526",
-  "futu:1006552486"
+  "futu:1006552486",
+  "futu:1006553276",
+  "futu:1006553226",
+  "futu:1006553166"
  ],
  "news_recent": [
-  [
-   1795218864.2486296,
-   "000 500 com crashes https under watcherguru"
-  ],
-  [
-   1795218869.4486692,
-   "breaking com days erased https market out past stock today trillion watcherguru wiped"
-  ],
   [
    1795218873.2995217,
    "$975 $nvda 000 2008 biggest cap ceo com crashes crisis decline financial https huang jensen market nvidia out resigned since watcherguru weekly wiped"
@@ -14970,6 +14963,14 @@
   [
    1796418461.6425917,
    "$nvda closed door fox huang interview news released transcript"
+  ],
+  [
+   1796419318.3911395,
+   "$43 $51 $spcx affiliate all apollo attributable bln bought cost equipment expected filing financed initial payment purchase rent sec spacex total totals"
+  ],
+  [
+   1796419677.7862678,
+   "$nvda familiar full house huang not person released transcript yet"
   ]
  ],
  "opt_daily_embed": {
