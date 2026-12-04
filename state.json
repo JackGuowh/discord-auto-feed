@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207764",
-  "wscn:3207755",
   "wscn:3207749",
   "wscn:3207748",
   "wscn:3207747",
@@ -1709,7 +1707,9 @@
   "wscn:3210438",
   "wscn:3210513",
   "wscn:3210557",
-  "wscn:3210565"
+  "wscn:3210565",
+  "wscn:3210589",
+  "wscn:3210580"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3356,7 +3356,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796373374.6818728,
+ "congress_last_check": 1796375180.118651,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3439,7 +3439,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796374365.688619,
+ "earnings_last_check": 1796375055.5784597,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3834,7 +3834,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796373947.3398595,
+ "gas_last_check": 1796375180.4620998,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3935,7 +3935,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiygFBVV95cUxPMkVKYmZhM0lYZmxiMmQwRjhSbEI5aWlJeXBKXzZUU3hWempYb2pPMjRHQ0tBVFI0ZC1IYTJNWkQwTHlLcy00VEdxY2VPVlowY2dPQWxsc2ctdDlLYUxOaHlpU1FoT19RdEtRMDNMOGo3TG5KUmk3ZThVeVZqSF9YMmNsSDNtQkJ4dmFoeFpjXzZBcUpfZjJ1Z0V6X1hhWXVaV1RfVnNjOWJOX0wwS1pQNnFqWFRlWXc1XzdXd0FyTWdLby1fVHZSMTJn",
   "gas:CBMiuwFBVV95cUxOTm9URDh5d28zNHNoSmhaaTJSRndJTzlPWmRMT01xVzdOU3ljVFRSd0hzaDRONkxaaFBpVzRzTjFTRFlhNktlaC1tX3gydEU2SUg1Z19WSUdodUdJRzFhOTE3SG96eG1xM0NFeHY2dUIzMWF2WThtNjlxeGVud3JpeHBkRlNmczNJSnh0T255cUVxQzFCRDRTQzVnaDZqLUFlTjFCNlhaMWR0QkZ0RkRCNmlybVoxaHEyTFlj",
   "gas:CBMie0FVX3lxTE13OWU4V2FjdXJNVU1odlBnejhidDNobXNqVXJXYUVrOVlCc2oyMTQ1ZThPLVF6bnpDLWEzU3NpUnhlUmsta2JjTEt6TVFTU1NSb1pWLVFCYVdmeVFGN1V0MlM2SElZMW5jcVpjSDF4b0hUbEZ2b3MzRUlkVQ",
   "gas:CBMirgJBVV95cUxQd0JVTl9OVXdpT3V5dmxNNWVkS05ielA2ZnBFMkI3bUZJSnVKRThrZzl1a25hYU55b21YZlJvTEtLNEwwWnd2RHdwWVhMc1psTHpGY1BMS05MVVpWVDZJY0ViT0lHUUZBbzRuQ1VkU3hGVVJmbzJHbkY0OFJVUi1KOC1PT3RWanVxRnM5SFZvOGZQYThhVXhfMldiUWtaSm04a2FIWlBmM3cyc05NY3hjXzdGLWxfQUdUQ1ZBRjRQUk5PQV9IT3lGNEM2U0xzZzV4aTNIVUtIVmg0cHlnQjNnd2NrblJrN3NHWHB0MUQwSmtic2lOUkt5b0pjOUF0SnpHeW5HQ3dlc2VWZkhkZTZCSTB0ME02QkozYmM5NEhyTld5OG1hbVdlYm83SlhTZw",
@@ -4734,7 +4733,8 @@
   "gas:CBMi4gFBVV95cUxOTzhwRHF0QXJRbXdJUlJWZVVsSl9CYkJIQ2MtU181a3ptQUlQcGc1YnlEamtWb3ZNZUJIN28zOENGcTlhRzFRTDR2UV9ZVU9ieDdxV0xleVVvM2FJbUVBZ2JJVXlTZFRFUTFlY0R2eTUxWTE2RlRwYlBKUVdhWEd1TElma2cwTmFUd015ZGNnS3F5UE4tQXhTSDdyd20tRUQ3UzVPalhDNEZfS2JtVG9FQldxOUp5V29sSHNZVnJnekxRckh3R2tNcEc3YU1sQm9kVTlFT3pOSEN3ZkhhMmVpSHd3",
   "gas:CBMi3gFBVV95cUxPci1UaEpVSkNvWkgyWWlPX1hZVkhfS19xd1dQaFFvS2lYVEU4TGp2aDlIOWViNVhySFVBeFhPZ3JGc3RzZU1NbWRsQWtjcFBRaXNDelVkQnVYVDJHZUVkUVpUWV91TG1hQ2hWZUl4U1I3X3Y1VUtlcDdKZVB4VkVZUUN4enVrd2NkR09ZZWRUSkl2MUtId1VLdElReFlfZ1ZYbjQtcEQtOENUdFB6RXhOaFpwckJTeU4xVGdyeHI1aDJKaF9KbHVIQ1hUSkJMemREcnJ3X1M2UldrMmlmdnc",
   "gas:CBMi4wFBVV95cUxOdHh5VUVORGV2WHdtdHhBSkNZMWFxRE9EdG1FTnNPX1AzNE9BcFZ1U1ZubG9LcDhPak52S3JIUmRpNnRwWTJLSEgtNThmMmFQcmo4LW9icmdPb3lwUk11S3QxN25HYjZZNzMxRUx0SEd3c1V5UjFqdXJyOFJYMTFrRi04RDR3cS1JdzIxLVJYV0RjTU9fOW91QTJKWE51MzN4MzJMNmozMTBUaGtLYTd6QWhQdDJoc0NVNFdkaks4eWlKcXZyZ2lIc2dVVGJfMWZYX2Q5c1ByVGRDYkx3bGhSLURxOA",
-  "gas:CBMijAFBVV95cUxOZExXUS1QV25JTnZHZDFlQmlQeGwtaDJSSXpFWVpFVm10UC1ISEl3ODNSUDgxUUZwSmZfX284WWptbzRPUmV1RHdTdWRMX3JPMlp5MDRFaVF1WlluU0RQUjZ4VkV0WjNRUkFZR29xaGhGZFVvUVF6T0Q3ZVVOX3Z5RENqSHdSN05fXzBUdg"
+  "gas:CBMijAFBVV95cUxOZExXUS1QV25JTnZHZDFlQmlQeGwtaDJSSXpFWVpFVm10UC1ISEl3ODNSUDgxUUZwSmZfX284WWptbzRPUmV1RHdTdWRMX3JPMlp5MDRFaVF1WlluU0RQUjZ4VkV0WjNRUkFZR29xaGhGZFVvUVF6T0Q3ZVVOX3Z5RENqSHdSN05fXzBUdg",
+  "gas:CBMiuwFBVV95cUxQcWlrc19UbDNCaTdlSkZWVVJieVB5alk3ajhQajlFdGNETEI0OUx5MUplUXJ1RXBKaUdmeEZNZEhRa3E3eWU5bWgzR3pDMFc0cENCaWRYYm14X2VrX0Jtam5ua01lV002YzJqeGNsTkRYeUNRYmNsdmV4MDQzU0Fnd3Z2WU05T1FDT3luQUotdVFLTkh2MmtTMmVkVlU1eEE2WjJmbVZpd1VsYmFpYjRMY0loSkxMajBobHdB"
  ],
  "shows_last_day": "2026-12-03",
  "shows_init": "2026-10-22",
@@ -6922,7 +6922,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150568",
   "tg:FinancialJuice/150571",
   "tg:FinancialJuice/150574",
   "tg:FinancialJuice/150573",
@@ -7721,22 +7720,11 @@
   "tg:FinancialJuice/151366",
   "tg:FinancialJuice/151368",
   "tg:FinancialJuice/151367",
-  "tg:FinancialJuice/151369"
+  "tg:FinancialJuice/151369",
+  "tg:FinancialJuice/151370"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796157321.3859773,
-   "00|05|06|0个|0发|0年|0日|0逼|10|11|12|13|15|1个|1亚|1日|21|23|25|26|27|28|29|2月|30|32|34|35|3个|41|45|47|48|50|51|52|53|54|5两|5个|64|65|68|69|6个|70|71|73|74|77|81|83|86|87|88|8两|92|95|AI|IP|IS|I概|M制|PS|SM|S收|TI|上扬|业指|两年|个基|之后|之际|二1|亚太|交易|京时|以来|位空|保值|债T|债收|值国|储青|关注|初以|利差|制造|力市|加速|动力|劳动|北京|发布|后加|周二|国1|国I|国债|国经|场指|均线|基点|太盘|尾盘|差涨|市场|布美|年期|念股|扬近|技术|投资|报2|报4|报5|披露|持续|指数|指标|据披|收益|数据|数美|日均|日纽|时间|易周|暂报|月1|期T|期国|期测|期美|期通|术指|来持|标暂|标职|概念|注A|测试|济数|涨1|涨2|涨5|涨7|涨8|点1|点报|点美|点至|率利|率涨|的劳|益率|盘初|盘美|睐的|空缺|约尾|纽约|线暂|线该|经济|续走|缺之|美债|美国|美联|者关|职位|联储|股交|胀保|至2|至3|试1|该技|资者|走高|近5|近期|通胀|速上|造业|逼近|间2|际投|露之|青睐|高北"
-  ],
-  [
-   1796157739.7591133,
-   "AM|MZ|NO|O就|ZN|不当|与亚|亚马|加州|危险|和解|国加|处理|处置|嫌不|宣布|察长|就涉|州已|州总|已宣|布与|废物|当处|总检|成和|检察|涉嫌|物处|理危|示该|置问|美国|表示|该州|达成|逊A|长表|问题|险废|题达|马逊"
-  ],
-  [
-   1796157799.9399557,
-   "06|0万|20|60|AM|MZ|NO|O将|ZN|万美|事罚|亚马|付近|元民|关费|划并|加州|及相|员工|国加|培训|察长|将支|州总|工培|并改|废弃|建立|弃物|总检|支付|改进|检察|款及|民事|物管|理计|用建|相关|示亚|立废|管理|罚款|美元|美国|表示|计划|费用|近2|进员|逊A|长表|马逊"
-  ],
   [
    1796157884.3701637,
    "00|04|0月|10|11|16|19|1月|20|21|38|4年|58|63|8个|8创|8年|8月|98|99|9月|El|Ni|io|lN|o推|三高|上月|与亚|两个|严重|个月|个火|中探|中这|也是|了二|了季|了显|了气|二十|于强|亚马|今1|今年|以来|份的|传统|全年|其亚|列中|创历|到2|到来|到顶|区经|十多|占全|占比|卫星|厄尔|历了|历史|史数|后随|和1|和9|在8|在其|地区|增现|增由|多年|始有|季形|季的|季节|季通|官方|尔尼|尼诺|峰随|巴西|常在|年以|年开|年总|年末|年来|年迄|并推|序列|开始|强烈|录也|录以|录这|形成|性降|总数|情热|成了|成巴|据序|探测|推迟|推高|数据|数的|方卫|星监|是自|显著|最严|最高|月份|月和|月在|月的|月达|月野|有测|末激|末野|来1|来最|来的|来而|气温|测到|测系|测量|消退|温巴|激增|火巴|火情|火激|火灾|灾季|点占|点这|烈的|热点|然而|物群|现象|生物|由于|的1|的到|的厄|的最|的火|的第|的近|监测|着雨|离传|种年|第三|系中|系统|纪录|经历|统上|统的|群系|而今|而消|背离|自1|自2|节性|著背|西亚|西官|记录|诺现|象E|象与|象造|达到|迄今|近5|这两|这是|这种|迟了|退然|逊传|逊地|逊年|逊生|通常|造成|重的|野火|量记|降雨|随后|随着|雨季|雨并|顶峰|马逊|高了|高占|高纪"
@@ -10924,20 +10912,21 @@
   [
    1796374005.7126591,
    "11|19|1月|55|5后|99|9年|一份|一次|一走|一轮|上曾|上涨|下新|下跌|不会|中写|中受|中处|中段|为从|为在|主题|了人|于更|云服|互联|交易|人工|仍然|从中|从长|他愿|他指|他通|份报|伍德|会对|似先|但这|位置|体公|体指|体股|作出|例杰|供应|先例|克里|入周|全球|公司|具吸|写道|出现|出计|出预|创下|判断|利的|券交|力他|力供|务商|势作|势支|半导|历史|历大|反弹|受益|只是|史上|司更|司而|后全|后反|向终|吸引|告中|周期|售后|商在|商认|回调|团认|国大|在1|在一|在互|在人|在年|地从|场将|场短|型超|城证|域半|处于|够更|大型|大幅|大规|好半|好地|富瑞|对市|导体|将迎|尽管|局人|工智|市场|市有|布局|师克|常不|幅抛|年1|年底|年末|并创|应商|底迎|度布|引力|弗伍|弹半|弹并|德仍|德在|德表|意押|愿意|所半|托弗|投资|抛售|报告|押注|持了|指出|指数|支持|放缓|数在|断伍|斯托|新高|时放|时期|明人|易所|是暂|智能|暂时|更具|更好|更有|更看|曾出|月经|月费|有利|有望|服务|望在|期下|期中|期只|期的|期角|期走|末市|来一|来上|杰富|模云|次他|段放|沫时|泡沫|注年|测但|涨伍|潮中|热潮|然更|现过|球股|瑞策|瑞金|略师|的位|的判|的回|看好|短期|示尽|票的|策略|算能|管他|类似|终结|经历|结历|缓期|缓而|网泡|置能|美国|而非|联网|股市|股票|能主|能力|能够|能投|能领|融集|表明|表示|规模|角度|计算|认为|证券|调表|费城|资周|资热|资进|走势|走向|超大|跌5|轮反|过类|迎来|这一|进入|通常|道1|里斯|金融|长期|集团|非美|非走|预测|领域|题投|高这"
+  ],
+  [
+   1796374818.6384094,
+   "02|20|27|7A|7年|AI|Ag|Co|IC|Ma|S模|S阿|aS|aa|di|en|ge|g的|g规|in|ng|nt|od|t收|t智|一年|上M|业大|业部|事业|云事|云刘|云智|产本|代最|件生|企业|伟光|体的|先被|光在|光谈|入企|入很|入新|入有|公共|共云|写的|出新|刘伟|判断|副总|务的|化A|即服|受采|可能|团资|在接|型即|大规|将进|年将|年的|底重|彻底|很有|总裁|接受|收入|断2|新一|新浪|时代|时给|是软|智能|最先|有可|有望|服务|望追|未来|本身|来A|模A|模化|模型|正是|浪财|深副|生产|的判|的收|的时|的正|给出|能体|能追|能集|被彻|裁公|裁刘|规模|访时|谈2|财经|资深|身未|软件|进入|追上|部总|采访|里云|重写|阿里|集团"
+  ],
+  [
+   1796374874.842686,
+   "AO|DA|NV|O美|VD|下跌|伟达|前下|盘前|美股|股盘|英伟|跌4|达N"
+  ],
+  [
+   1796375176.838324,
+   "不明|不法|不要|个人|中国|为由|主发|主提|义以|事项|二维|交个|京奔|人信|他操|以车|作梅|供个|促性|保或|保持|信息|信梅|假信|催促|公司|关信|关权|关注|其他|冒用|击不|分子|别相|到有|到的|办理|北京|卡信|发文|发送|召回|司关|司和|司等|名义|向车|和北|响质|商进|回信|回短|回等|国投|在未|在此|在疑|大客|奔驰|如对|子冒|存在|官方|客户|对收|对限|导车|并通|广大|建议|影响|德斯|性信|息保|息存|息并|息或|息谨|息车|息银|惕如|惕注|意甄|慎点|或扫|或授|或相|或进|或页|或验|户提|扫描|投资|持警|授权|接或|接诱|描来|提交|提供|提醒|提高|操作|收到|文称|斯奔|方渠|日公|时办|明的|明链|有不|有限|期影|未经|权益|权经|来源|核实|梅赛|此提|汽车|法分|注到|注意|渠道|源不|点击|理逾|甄别|用梅|由向|疑问|的二|的召|的网|益等|相关|短信|码不|码对|确认|称近|站或|等事|等催|等名|经确|经销|维码|网站|虚假|行其|行卡|行核|要在|警惕|认的|议通|证码|诱导|谣召|谨慎|质保|资有|赛德|车主|车有|车辆|辆信|辆召|辟谣|过不|过梅|近日|进行|送虚|通过|逾期|道或|醒广|银行|链接|销商|问建|限公|限时|面提|页面|项为|驰中|驰发|驰在|驰官|驰汽|驰辟|验证|高警"
   ]
  ],
  "futu": [
-  "futu:1006365745",
-  "futu:1006365744",
-  "futu:1006365651",
-  "futu:1006365535",
-  "futu:1006365287",
-  "futu:1006365248",
-  "futu:1006367922",
-  "futu:1006367264",
-  "futu:1006366781",
-  "futu:1006366653",
-  "futu:1006366644",
   "futu:1006366632",
   "futu:1006366605",
   "futu:1006366586",
@@ -11726,7 +11715,18 @@
   "futu:1006495347",
   "futu:1006494893",
   "futu:1006494895",
-  "futu:1006494742"
+  "futu:1006494742",
+  "futu:1006499540",
+  "futu:1006499492",
+  "futu:1006499485",
+  "futu:1006499436",
+  "futu:1006498735",
+  "futu:1006498734",
+  "futu:1006498485",
+  "futu:1006498294",
+  "futu:1006498190",
+  "futu:1006498144",
+  "futu:1006497927"
  ],
  "news_recent": [
   [
