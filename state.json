@@ -86,14 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42824",
-  "truth:https://www.trumpstruth.org/statuses/42825",
-  "truth:https://www.trumpstruth.org/statuses/42826",
-  "truth:https://www.trumpstruth.org/statuses/42831",
-  "truth:https://www.trumpstruth.org/statuses/42827",
-  "truth:https://www.trumpstruth.org/statuses/42828",
-  "truth:https://www.trumpstruth.org/statuses/42829",
-  "truth:https://www.trumpstruth.org/statuses/42830",
   "truth:https://www.trumpstruth.org/statuses/42832",
   "truth:https://www.trumpstruth.org/statuses/42833",
   "truth:https://www.trumpstruth.org/statuses/42842",
@@ -885,7 +877,15 @@
   "truth:https://www.trumpstruth.org/statuses/43806",
   "truth:https://www.trumpstruth.org/statuses/43807",
   "truth:https://www.trumpstruth.org/statuses/43808",
-  "truth:https://www.trumpstruth.org/statuses/43809"
+  "truth:https://www.trumpstruth.org/statuses/43809",
+  "truth:https://www.trumpstruth.org/statuses/43813",
+  "truth:https://www.trumpstruth.org/statuses/43814",
+  "truth:https://www.trumpstruth.org/statuses/43815",
+  "truth:https://www.trumpstruth.org/statuses/43816",
+  "truth:https://www.trumpstruth.org/statuses/43817",
+  "truth:https://www.trumpstruth.org/statuses/43812",
+  "truth:https://www.trumpstruth.org/statuses/43811",
+  "truth:https://www.trumpstruth.org/statuses/43810"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3440,7 +3440,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796383112.5820224,
+ "earnings_last_check": 1796384096.5806513,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3835,7 +3835,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796382480.1702492,
+ "gas_last_check": 1796383731.722788,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3936,7 +3936,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMirgJBVV95cUxQd0JVTl9OVXdpT3V5dmxNNWVkS05ielA2ZnBFMkI3bUZJSnVKRThrZzl1a25hYU55b21YZlJvTEtLNEwwWnd2RHdwWVhMc1psTHpGY1BMS05MVVpWVDZJY0ViT0lHUUZBbzRuQ1VkU3hGVVJmbzJHbkY0OFJVUi1KOC1PT3RWanVxRnM5SFZvOGZQYThhVXhfMldiUWtaSm04a2FIWlBmM3cyc05NY3hjXzdGLWxfQUdUQ1ZBRjRQUk5PQV9IT3lGNEM2U0xzZzV4aTNIVUtIVmg0cHlnQjNnd2NrblJrN3NHWHB0MUQwSmtic2lOUkt5b0pjOUF0SnpHeW5HQ3dlc2VWZkhkZTZCSTB0ME02QkozYmM5NEhyTld5OG1hbVdlYm83SlhTZw",
   "gas:CBMi-wFBVV95cUxPTGRMQXRha0w0U3RGdDF4eEt4SFVwYkN5Yl9rVXNxMkVCZEtsdERtNDUtWl9NWWVUVzFlMUMteUh4cTFTVEJMM29QR0JTSEZMSTlfNVpOU2I5NTV3Rmg5cnN4QnpMQUp5eW5ZaE4tNGI2Wlh1TEktQ1JoVFozZHNRTk9sOV8xQ1gtOTd1bzRZWEJSallsZE9iZ3MyckdIaW1NalFOc0hraEhhX19NY05OQnlrUU5EemEtd3MyZGJSSU5FSzMyOEpLSXVtMGYtTGFSeWhmMmFRb0NLbFFhdWtCNzJoUWZpOFdZZlhHQTYzb1psQ2J4WmY2OFhyTQ",
   "gas:CBMitgFBVV95cUxNOGQxZ1pLMnFTU0FVN25NTWJYVVpUWmFJR29wWkNIZUNRLVJpMmNXZVRQY2VVQjhQbGRWMnZtWG9UUjFIY05pdVF3czF4N2pLYV90aWowQzhpT1cyXzQ0b3BxZ19MZE53T0huQkZ5dFlNc2Z2cUllUmNoMlRHSHJPV1VmTGRTcjFtaGlDV1VBemJ3bVUxRTlwT3B4UG4wbmk3VFFmUmZLakhNQXhqR1h3OTlRM3Y2QQ",
   "gas:CBMiugFBVV95cUxNQ01kLTZMenduWU12b3B5RXZrZWttU2VVXzVzZURWdVlrZUdja24tMDAteHNXLTlsaldULWFwNVBHRTNSeEE2ZHp3aDc3V0cyN3JYdlBELU1wLWo3YkVaYllWY0o0UGNvNmVwalI3NWRsdmM4S1EzWFdOM0NvMjJWbjUwY3BzV3pJOHBSV3h0UllXQ0taZDRvdklRdWpOTWpBeWlLYkxNaV9NMHp4aFlyM044OTRlLXRYZnc",
@@ -4735,7 +4734,8 @@
   "gas:CBMijAFBVV95cUxOZExXUS1QV25JTnZHZDFlQmlQeGwtaDJSSXpFWVpFVm10UC1ISEl3ODNSUDgxUUZwSmZfX284WWptbzRPUmV1RHdTdWRMX3JPMlp5MDRFaVF1WlluU0RQUjZ4VkV0WjNRUkFZR29xaGhGZFVvUVF6T0Q3ZVVOX3Z5RENqSHdSN05fXzBUdg",
   "gas:CBMiuwFBVV95cUxQcWlrc19UbDNCaTdlSkZWVVJieVB5alk3ajhQajlFdGNETEI0OUx5MUplUXJ1RXBKaUdmeEZNZEhRa3E3eWU5bWgzR3pDMFc0cENCaWRYYm14X2VrX0Jtam5ua01lV002YzJqeGNsTkRYeUNRYmNsdmV4MDQzU0Fnd3Z2WU05T1FDT3luQUotdVFLTkh2MmtTMmVkVlU1eEE2WjJmbVZpd1VsYmFpYjRMY0loSkxMajBobHdB",
   "gas:CBMiowFBVV95cUxPZjI0dnpDd1VEWmY4VmZIX2gxaXdmWnpCdDBjeGJIbncyQ0UzSW56MHpMTzllNjgzejduNjdFMGVWZTdSVWNDX2JQTFFhNXRLX1NValNENkROVTBrUFZ3YXNkTXJuOFA1cGRBaWcwWnZVZElFR1k3ZU81c2xUREt0Mmswc1dmVmNubkoxbXN2eG5RTkZtanUxd2RDUFhjVkpJVUxB",
-  "gas:CBMiVkFVX3lxTE9Zek84VU9QNjhvVHJSYU9UTVRMQmdEdmxoMDZVUmlhejdxYWVKWVZBZ05mMXhaaUhqRTdxYnpwMFBtSHkyNmlsZmIzdzVUby1jd0oxTkN3"
+  "gas:CBMiVkFVX3lxTE9Zek84VU9QNjhvVHJSYU9UTVRMQmdEdmxoMDZVUmlhejdxYWVKWVZBZ05mMXhaaUhqRTdxYnpwMFBtSHkyNmlsZmIzdzVUby1jd0oxTkN3",
+  "gas:CBMiowFBVV95cUxQWkZUTjlCS3BUeXBUNkhzdndDQTNHaFA3M0VUM3MxMlNhWGFXWGpuckFhaENRdTJKSjlqU09BanZLak50LXFuTnFsNUs3VUVtLTZQMjkwYUFwQUpXVFRnVFpnYVJsOVlXZ2xCeW5kM1h6dW9RZEJhZ055Q1E2MG1FYjh1ZS1sLWU4MmwzMXAxdmVFazZZS01TRDFCSUVxbkhESkFr"
  ],
  "shows_last_day": "2026-12-03",
  "shows_init": "2026-10-22",
@@ -5965,7 +5965,6 @@
   "tg:disclosetv/22319"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45509",
   "tg:insiderpaper/45510",
   "tg:insiderpaper/45511",
   "tg:insiderpaper/45512",
@@ -6764,7 +6763,8 @@
   "tg:insiderpaper/46367",
   "tg:insiderpaper/46368",
   "tg:insiderpaper/46369",
-  "tg:insiderpaper/46370"
+  "tg:insiderpaper/46370",
+  "tg:insiderpaper/46371"
  ],
  "opt_daily": "2026-12-03",
  "opt_flow_last": 1793045302.4056692,
@@ -6925,8 +6925,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150583",
-  "tg:FinancialJuice/150582",
   "tg:FinancialJuice/150586",
   "tg:FinancialJuice/150588",
   "tg:FinancialJuice/150587",
@@ -7724,34 +7722,12 @@
   "tg:FinancialJuice/151376",
   "tg:FinancialJuice/151375",
   "tg:FinancialJuice/151374",
-  "tg:FinancialJuice/151373"
+  "tg:FinancialJuice/151373",
+  "tg:FinancialJuice/151385",
+  "tg:FinancialJuice/151384"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796159050.2725272,
-   "00|02|08|0指|13|1标|22|2其|2道|31|4存|50|82|9康|AM|Co|D涨|MD|en|er|he|nt|oh|re|t涨|三大|三连|中道|体指|体收|信股|储芯|光通|六连|其中|半导|城半|大指|大涨|存储|宁A|导体|康宁|指数|指日|指标|指涨|收涨|数三|数涨|数集|日线|普5|标普|涨0|涨1|涨C|涨纳|涨费|涨超|涨逾|片光|纳指|线六|美股|股三|股大|芯片|费城|超4|超9|连涨|通信|逾8|道指|集体"
-  ],
-  [
-   1796159109.8472245,
-   "Fe|No|dN|ed|ow|w服|中介|了相|事会|介机|付基|会最|作社|信用|储理|储的|允许|关规|则允|利用|务进|即时|合作|和信|国银|基础|定了|支付|敲定|施F|时支|最终|服务|机构|构利|理事|用合|用美|的即|相关|础设|社通|终敲|美国|美联|联储|行和|行资|规则|许美|设施|资金|转账|过中|进行|通过|金转|银行"
-  ],
-  [
-   1796159228.482164,
-   "02|09|2亿|30|40|53|54|9亿|Cr|Te|ch|do|ec|ed|gy|hn|lo|no|oT|og|ol|re|y第|二财|亿美|元分|分析|季营|师预|收5|期5|析师|第二|美元|营收|财季|预期"
-  ],
-  [
-   1796159348.7477787,
-   "00|02|04|05|08|09|0指|11|12|13|19|1报|1日|20|21|22|24|2报|2月|2点|31|32|35|3点|40|46|48|4点|50|59|5点|66|6点|74|80|82|84|92|93|99|9点|上涨|二收|克综|合指|周二|幅0|幅1|报2|报5|报7|指数|收盘|数1|斯指|斯达|日周|普5|月1|标普|涨1|涨3|涨5|涨幅|点标|点涨|点纳|琼斯|盘上|纳斯|综合|达克|道琼"
-  ],
-  [
-   1796159408.5183227,
-   "AA|AI|AP|AX|IO|I聊|LO|OS|O正|PL|S苹|XI|产品|人销|其产|售其|器人|天机|据A|探索|机器|果A|正探|索通|聊天|苹果|过A|通过|销售"
-  ],
-  [
-   1796159467.6000135,
-   "03|11|13|15|16|1年|1美|20|31|35|37|38|39|56|5亿|5分|5美|6亿|6美|75|7美|81|9亿|EP|PS|S为|S目|三季|为1|亿美|元5|元分|元到|元符|元预|净营|分析|到2|合分|合的|后E|后每|四季|大约|威尔|季度|尔科|师预|年这|度净|度调|技三|收3|收大|收益|整合|整后|时期|期1|期3|期三|期经|期预|析师|标超|段时|每股|的调|益E|目标|科技|符合|约3|经整|美元|股收|营收|计四|调整|超过|过3|迈威|这段|预期|预计"
-  ],
   [
    1796159495.4293635,
    "02|07|15|20|27|31|3营|4亿|55|57|5亿|74|7亿|7财|LO|MR|O2|Q3|RV|VL|上年|亿美|元上|元市|同期|场预|威尔|尔科|市场|年Q|年同|技M|收3|期2|期3|科技|美元|营收|财年|迈威|预期"
@@ -10927,21 +10903,33 @@
   [
    1796383164.5827246,
    "一份|一次|一空|一致|丁在|丁还|与协|与者|中表|为稳|主席|举可|了显|产管|人际|什或|什能|什试|他市|份报|会议|会试|但此|位固|供前|促进|信息|储主|储近|克道|免提|公司|共识|关系|其他|几次|到美|前更|前瞻|功同|加拿|势必|协调|参与|反应|发了|取得|可能|司的|同时|否在|告中|和的|固定|固的|图填|图避|在一|在促|场参|场反|场能|填补|大皇|官表|定收|家银|察道|对温|市场|希望|席投|席沃|应而|建立|引但|引发|待观|得成|必会|息真|成信|成功|或许|投资|报告|拿大|指引|提供|提到|收益|方面|时建|显著|更为|更希|有待|有相|望市|期的|次会|次沃|此举|比目|沃什|温和|湾资|理公|白这|的人|的几|的反|的市|的马|皇家|益首|目前|相对|真空|瞻指|示沃|示美|稳固|空白|空而|立起|管理|系还|美联|者势|而其|而这|联储|能否|能有|能造|致方|著的|蓝湾|行蓝|补这|表示|观察|议都|许更|识与|试图|调一|资产|资官|起比|近期|还提|还有|这一|这位|进共|造成|道丁|避免|都引|银行|际关|面取|首席|马克"
+  ],
+  [
+   1796383605.6086774,
+   "12|15|2月|5日|AO|LA|O的|SL|TS|上支|交通|会议|准特|动驾|国交|国将|在1|将在|批准|技术|拉T|持批|支持|斯拉|日的|月1|欧盟|法国|特斯|的欧|的自|盟会|自动|议上|通部|部长|长法|驶技|驾驶"
+  ],
+  [
+   1796383725.79444,
+   "AO|LA|O的|SL|TS|上使|交通|使用|准在|动驾|国交|国道|在法|如果|将获|技术|投票|拉T|斯拉|术将|果欧|欧盟|法国|特斯|的自|盟投|票通|自动|获准|路上|过特|通过|通部|道路|部长|长如|驶技|驾驶"
+  ],
+  [
+   1796383785.9102414,
+   "丰控|人员|击防|加强|员加|国天|天空|强网|技术|据英|控股|攻击|新闻|术人|求技|汇丰|空新|络攻|网络|股要|英国|要求|闻汇|防御"
+  ],
+  [
+   1796383787.3909228,
+   "丰控|信息|划发|升网|发送|国天|备忘|天空|官就|就提|席信|忘录|性计|息官|据英|控股|提升|新闻|汇丰|空新|络韧|网络|股首|英国|计划|送备|闻汇|韧性|首席"
+  ],
+  [
+   1796383965.1037974,
+   "01|02|0年|18|20|22|2年|8年|一份|三周|下滑|不够|且经|中写|为的|为股|么乐|乐观|买入|了经|事在|人工|仍低|仍保|仓位|他表|他认|以及|份报|估了|但股|但还|位变|位看|低估|低点|保持|信贷|债券|停止|储停|克尔|免陷|入仍|入时|入的|入衰|关信|其同|内特|写道|出但|出哈|出现|划继|到市|到悲|到美|券基|券市|前市|前股|剧下|加息|加悲|加看|即闭|历大|去三|及其|及通|取规|变得|可能|同事|向买|向更|告中|周债|和2|和债|哈特|国银|在一|场仓|场低|场都|场需|基金|够警|大规|定尚|对经|尔哈|尚未|工智|市场|市投|师迈|平他|年2|年和|年的|并计|得更|急剧|息人|悲观|惕哈|所认|投资|报告|持稳|持续|撤离|时机|智能|更加|曾经|有达|有那|未出|机即|来没|模撤|模资|止加|水平|没有|派投|流入|流出|济可|济硬|济避|涨的|温且|滑的|点出|特内|特及|特表|现前|现急|现投|略师|略直|的市|的水|的立|的策|的迹|的逆|的风|目前|直到|相关|看到|看涨|看起|眼睛|着眼|着陆|睛买|硬着|示目|示股|示若|票和|票资|离的|稳定|立场|策略|约风|经历|经济|继续|续遭|续采|缓解|美国|美联|者仍|者大|者对|者所|联储|股市|股票|胀降|能出|能相|若要|行策|表示|衰退|要看|要转|观他|观但|观派|规模|规避|解以|警惕|计划|认为|象2|贷违|资者|资金|起来|转向|达到|过去|迈克|还不|还没|违约|迹象|逆向|通胀|遇资|道过|遭遇|避免|避风|那么|都曾|采取|金持|金流|银行|闭着|陆的|降温|险并|险的|险缓|险还|陷入|需要|风险"
+  ],
+  [
+   1796384086.060863,
+   "00|0至|16|1期|51|60|65|DV|FD|S股|VS|东部|中可|交易|今日|克正|可能|国东|在的|在调|存在|执行|斯达|日美|时间|易正|期间|查F|查今|正在|的交|的错|票中|纳斯|美国|股票|能存|至1|行的|误交|调查|达克|部时|错误|间1|间执"
   ]
  ],
  "futu": [
-  "futu:1006379356",
-  "futu:1006379206",
-  "futu:1006379205",
-  "futu:1006379171",
-  "futu:1006378819",
-  "futu:1006378774",
-  "futu:1006378689",
-  "futu:1006378603",
-  "futu:1006378604",
-  "futu:1006378574",
-  "futu:1006381372",
-  "futu:1006381368",
   "futu:1006381356",
   "futu:1006381328",
   "futu:1006381329",
@@ -11729,13 +11717,21 @@
   "futu:1006514155",
   "futu:1006514046",
   "futu:1006514004",
-  "futu:1006513545"
+  "futu:1006513545",
+  "futu:1006515889",
+  "futu:1006515803",
+  "futu:1006515580",
+  "futu:1006515128",
+  "futu:1006515117",
+  "futu:1006515074",
+  "futu:1006515069",
+  "futu:1006515013",
+  "futu:1006514857",
+  "futu:1006514849",
+  "futu:1006514752",
+  "futu:1006514697"
  ],
  "news_recent": [
-  [
-   1795137596.881953,
-   "$aapl agent anthropic apple browse can code control developing devices openai rival web write"
-  ],
   [
    1795137598.8994572,
    "$nvda california investigation investors launches misleading nvidia potentially"
@@ -14931,6 +14927,10 @@
   [
    1796380313.8422923,
    "account bank cryptocurrency cryptography elon following found immediate musk risk there vulnerability your"
+  ],
+  [
+   1796383666.3070922,
+   "$tsla 15th approval december driving france french meeting minister self support technology tesla transport"
   ]
  ],
  "opt_daily_embed": {
