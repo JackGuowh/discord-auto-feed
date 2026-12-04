@@ -3176,7 +3176,8 @@
   "tg:WatcherGuru/16525",
   "tg:WatcherGuru/16526",
   "tg:WatcherGuru/16527",
-  "tg:WatcherGuru/16528"
+  "tg:WatcherGuru/16528",
+  "tg:WatcherGuru/16529"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3435,7 +3436,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796346552.2442021,
+ "earnings_last_check": 1796347507.9248757,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3828,7 +3829,7 @@
   "er:2026-12-03:IOT",
   "er:2026-12-03:GWRE"
  ],
- "gas_last_check": 1796345583.1053495,
+ "gas_last_check": 1796346803.7692635,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6915,8 +6916,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150439",
-  "tg:FinancialJuice/150453",
   "tg:FinancialJuice/150452",
   "tg:FinancialJuice/150451",
   "tg:FinancialJuice/150450",
@@ -7714,7 +7713,9 @@
   "tg:FinancialJuice/151242",
   "tg:FinancialJuice/151243",
   "tg:FinancialJuice/151244",
-  "tg:FinancialJuice/151245"
+  "tg:FinancialJuice/151245",
+  "tg:FinancialJuice/151247",
+  "tg:FinancialJuice/151246"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10920,17 +10921,6 @@
   ]
  ],
  "futu": [
-  "futu:1006295687",
-  "futu:1006297035",
-  "futu:1006296940",
-  "futu:1006296576",
-  "futu:1006295738",
-  "futu:1006297989",
-  "futu:1006298515",
-  "futu:1006298503",
-  "futu:1006298424",
-  "futu:1006298408",
-  "futu:1006299580",
   "futu:1006299289",
   "futu:1006299076",
   "futu:1006300552",
@@ -11719,13 +11709,20 @@
   "futu:1006441594",
   "futu:1006441514",
   "futu:1006441374",
-  "futu:1006440043"
+  "futu:1006440043",
+  "futu:1006443761",
+  "futu:1006443741",
+  "futu:1006443494",
+  "futu:1006443440",
+  "futu:1006443441",
+  "futu:1006443368",
+  "futu:1006443169",
+  "futu:1006443059",
+  "futu:1006442883",
+  "futu:1006442830",
+  "futu:1006442757"
  ],
  "news_recent": [
-  [
-   1795115566.1790774,
-   "can fed goolsbee look persistent tariffs them through"
-  ],
   [
    1795115568.3396473,
    "business changes cycle fed goolsbee immigration job less mean monthly numbers policy put should signal weight"
@@ -14921,6 +14918,10 @@
   [
    1796346248.2342713,
    "100 2026 anthropic december effective enter index nasdaq pbc"
+  ],
+  [
+   1796347504.062685,
+   "$ant 100 21st anthropic december join nasdaq"
   ]
  ],
  "opt_daily_embed": {
