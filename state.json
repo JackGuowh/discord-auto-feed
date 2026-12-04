@@ -86,9 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42821",
-  "truth:https://www.trumpstruth.org/statuses/42822",
-  "truth:https://www.trumpstruth.org/statuses/42823",
   "truth:https://www.trumpstruth.org/statuses/42820",
   "truth:https://www.trumpstruth.org/statuses/42818",
   "truth:https://www.trumpstruth.org/statuses/42819",
@@ -885,7 +882,10 @@
   "truth:https://www.trumpstruth.org/statuses/43799",
   "truth:https://www.trumpstruth.org/statuses/43800",
   "truth:https://www.trumpstruth.org/statuses/43801",
-  "truth:https://www.trumpstruth.org/statuses/43802"
+  "truth:https://www.trumpstruth.org/statuses/43802",
+  "truth:https://www.trumpstruth.org/statuses/43803",
+  "truth:https://www.trumpstruth.org/statuses/43804",
+  "truth:https://www.trumpstruth.org/statuses/43805"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207503",
   "wscn:3207500",
   "wscn:3207482",
   "wscn:3207475",
@@ -1709,7 +1708,8 @@
   "wscn:3210313",
   "wscn:3210320",
   "wscn:3210321",
-  "wscn:3210322"
+  "wscn:3210322",
+  "wscn:3210328"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3173,7 +3173,8 @@
   "tg:WatcherGuru/16518",
   "tg:WatcherGuru/16519",
   "tg:WatcherGuru/16523",
-  "tg:WatcherGuru/16525"
+  "tg:WatcherGuru/16525",
+  "tg:WatcherGuru/16526"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3432,7 +3433,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796342303.2529547,
+ "earnings_last_check": 1796343175.8800642,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3825,7 +3826,7 @@
   "er:2026-12-03:IOT",
   "er:2026-12-03:GWRE"
  ],
- "gas_last_check": 1796341882.3084521,
+ "gas_last_check": 1796343114.4014664,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3926,7 +3927,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi0gFBVV95cUxNYmVydDhRREp5TENjOERWM29Ha0lTWEQtLVMwalhBZmJGakRTY2RoakhPQnBSSGR0cEFHMHNzUjc4RjBUTXdqNTkzTWk0X0NpVjk4RmNiRWdleHplbXkxdERUbFVrX3ViNWlNRUxycDc2eDV1bmNtUVdHYnl0REFUZ3Y2U3l1UmpsY0Y1N2I2VnBZN3BXR2Zab2NxNzJQOVV0eU5NdWRlYm50NE92THJHX1htMGk1WVZzOW8ybEVBdXZQS3hjc0hDcEJMb0dUV05ZREE",
   "gas:CBMioAFBVV95cUxQTEZPTHZWM29sb0lqUUxJOXgzYmVJcEpLRkdGVzBtYkp6Njh3MmgycEJCQlFTZXNYdlNYY0l2SWNuZHlBYnlNNlJsOVlDMEpDTTBTcE1oTlhjcUhmcTZLRTlwZlIxdkZnUGxWc1JIckdHNnpqZ012aHc0cmlaTnMxT2VTNjZiN1lfOE40bmdoSng2ZVJnUUJBRk53NmlrUjR2",
   "gas:CBMif0FVX3lxTE5mZU9XRjRMR3lYaDcwSkZveDNNMmFJUmFZczdLNFNreUxUUG9uNUU5VmIxNFFoR1E2QmhscVBOTm51MFcyUThSc2lPbldQa0tlQjlFTlRWQWNaRnM4b0tHMnRYZXhrcERNdklVMHlIeFVtbUowTWt6VERnQUxxTzA",
   "gas:CBMimgFBVV95cUxNWkFDU2xaUTh0WGlCcndubWs0elhueXdGdzV3dEF0UFRWLWoxbFlLQnc1SVp0N3F4QUxQYTFOajNBOGJTdVQ2R2dfMXQySGw4N3RBR2JxNjEyUHVJOGp2SHhVa1ZNTDhHa3BLMlRnZjdVQ0RYUW5idlZ5U21Gd1lqR0Q2VnBBRXNTTFlkSW5EQUhrd0ZpU2lLRkVn0gGaAUFVX3lxTE1aQUNTbFpROHRYaUJyd25tazR6WG55d0Z3NXd0QXRQVFYtajFsWUtCdzVJWnQ3cXhBTFBhMU5qM0E4YlN1VDZHZ18xdDJIbDg3dEFHYnE2MTJQdUk4anZIeFVrVk1MOEdrcEsyVGdmN1VDRFhRbmJ2VnlTbUZ3WWpHRDZWcEFFc1NMWWRJbkRBSGt3RmlTaUtGRWc",
@@ -4725,7 +4725,8 @@
   "gas:CBMiqAFBVV95cUxNbENNZkt0YzhKa2RUdDNCOHZCRVpLbkIwT2pkcUtaYmlSVE5JYm9BSi1Wb1QxVTRzZWxSNGVpWms3UnhBS2hzeEQteDJRUkpkaXkzRVc5OGZndVh0ZURnSWZFX3ltZ0NfT1dWR05MSnFYdEhRRlMxN1JaM0hqaG1jWnp5ZWdPc3l2dUExRVRFWGdsdDhVZFBrSkthNWVDZUpTMFdkUDRGUks",
   "gas:CBMipwFBVV95cUxOMjZjenZ1bzFfbHZHRzFvMTdjU2xNSVhvaHhnVzlSRXBiZUpoWXZmYVk4bHNrN2ZqemMxSWtDQkhFc3h5QXg2QnoxaTB3YXhLWHJ2alJxTXRCTFkwWGNqalg0VnR4WmFfNGhXdXEtNjhUOW50ZXBCdXM5SWpySTZIY3NfMHNoMW9hM0VOek84U1I1RDBTSHRsWE1paEdBOW1lREQ4R3N0MA",
   "gas:CBMiTkFVX3lxTFB3VjktaW12VW13Q3hxeVdDVHJrSUJPSzFnb2VhTDltc3ZBckFmd0VJQm1pT1lsT05UUVVuSmxpS3lCMDBLeFRUWHdaYzlwUQ",
-  "gas:CBMiVEFVX3lxTFBsZE8tY3ZVVUc5bnZBUHNEX1BRbHpsNmNaYkdoTHBVM25reEFBaEhEVFEwcWVSdkQ3Z2ZYVmNSSkNqd3ZHT0lYSzNFOHVTMFlZVUFwNg"
+  "gas:CBMiVEFVX3lxTFBsZE8tY3ZVVUc5bnZBUHNEX1BRbHpsNmNaYkdoTHBVM25reEFBaEhEVFEwcWVSdkQ3Z2ZYVmNSSkNqd3ZHT0lYSzNFOHVTMFlZVUFwNg",
+  "gas:CBMizAFBVV95cUxQWGNJODl5WjczVmVUQmJfMmk0YXQ5aklFanZkZDQwemV2V1N2Yy1Ja0VUR0NxOF9JMjItSHlFN3luT1o0UVBGZjFMVjVVbkVLWUNiVGU3UmUtdm9fMnYzQlZndnpGUHBpQ0tZWmMyRGh1eVE3SzRvOWJVTktQdXlmcFdaUlM5elZfVk05OHdVVk9aT3BET0Z1VkJaOGVEeExJZVZ2UXZIOG5hWGg2SXFEbDQ1LWdTR3BGWlRidVE3R1l3OS02WGV6T0gwUjTSAdIBQVVfeXFMTWFaTFdhNHg1dXN4WHR0X2ZCSnVSUFR1dlU5SVdlcGJvS1BiQ043NnhpcWZCaXJvNmE2NldsRnJ6SUVzdm5kRWlieTR4Z1N1MTNIcTRFY0JUSG1KM01LNDRUWnRiTHhtLTdDSm5BRGhxTnh2djBvQlJqTExfR3Z4azFsVVFLTE9QQlZ3bXlaS2ZWbnNWX2RMeGFLSW16VzUtUXpSSnd3cTVIYkpNRkU4bDhRTkgxX0hqMGd2OERlZWZuaHJFbzZPWWhKaHB3ZnFGZmtR"
  ],
  "shows_last_day": "2026-12-03",
  "shows_init": "2026-10-22",
@@ -6911,7 +6912,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150444",
   "tg:FinancialJuice/150443",
   "tg:FinancialJuice/150442",
   "tg:FinancialJuice/150441",
@@ -7710,14 +7710,11 @@
   "tg:FinancialJuice/151238",
   "tg:FinancialJuice/151237",
   "tg:FinancialJuice/151240",
-  "tg:FinancialJuice/151239"
+  "tg:FinancialJuice/151239",
+  "tg:FinancialJuice/151241"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796148125.9661338,
-   "0英|10|2英|4英|5厘|8英|Na|Se|We|al|at|ce|ea|er|e预|he|ic|io|lW|na|on|rS|rv|th|ti|vi|一个|一场|个月|临危|临高|亚哥|人员|使当|使曾|倾盆|创的|到1|到这|助推|劲的|区可|区甚|区社|区面|单日|危险|厄尔|厘米|发致|受厄|受火|可能|可达|员疏|命洪|和圣|哥的|国国|国家|国洛|圣地|地亚|地区|地进|场强|场风|境时|大雨|大风|太平|威胁|孤立|家气|寸5|寸的|寸而|将超|将达|小时|尔尼|尼诺|局N|局部|山区|带来|平洋|并使|度可|引发|强劲|强度|当地|总量|据美|推的|散并|日降|时2|时洛|暴威|暴正|暴过|曾遭|月的|杉矶|来倾|正给|每小|气象|水一|泥石|洋风|洛杉|洪水|流威|测到|火灾|灾重|特大|甚至|疏散|的太|的总|的泥|的社|的美|的降|盆大|石流|矶单|矶和|矶带|矶特|社区|立地|米洛|给美|美国|而山|胁引|胁据|能面|能高|至将|致命|英寸|行人|计将|诺助|象局|超过|达4|达8|达到|达每|过一|过境|这场|进行|迫使|遭受|部孤|重创|量可|量降|量预|降雨|险的|雨局|雨强|雨迫|雨量|面临|预测|预计|风暴|高达"
-  ],
   [
    1796148257.3114047,
    "02|20|27|7年|Cr|DP|ND|PS|SC|VN|Vi|aV|di|ed|is|it|re|sa|t将|于2|全面|北美|在北|将于|年在|推出|美全|面推"
@@ -10913,15 +10910,13 @@
   [
    1796341831.4824862,
    "AI|An|I企|I和|I承|I模|Me|Op|Se|Sp|X谷|ac|af|a英|ce|c进|eX|em|en|et|fo|hr|ic|ma|nA|nt|op|or|pa|pe|pi|ro|r报|ta|th|一名|一步|一项|三发|不会|不明|不过|与前|业在|业披|业达|业还|两项|个国|中包|中的|为其|为建|书的|了具|了多|了白|了这|些A|些内|人周|人工|仍有|代表|企业|会对|会议|伟达|体S|体时|体涵|作组|全内|全声|全审|全机|关企|关发|关键|其与|其中|具体|内容|内部|再次|利用|制将|制设|前沿|前聘|力度|加包|加密|包括|化了|协议|即新|即时|参加|发布|发现|同意|名政|员还|员透|周三|周四|和A|哪些|四同|四的|四达|国A|国家|国财|在本|型企|型安|域具|声明|外部|多个|威胁|媒体|安全|官员|定了|定正|审计|宫A|家安|容尚|容该|密安|密技|对现|将监|尚不|工作|工智|布的|并再|底前|府人|府官|度一|建立|式期|强化|强调|心目|性协|意为|成即|成的|承诺|技术|报道|披露|括S|括要|据美|控机|政府|新内|方代|时威|时间|明并|明确|普政|智能|月底|有一|有加|朗普|期限|本月|术构|机制|机构|束力|束性|构周|构成|构此|标设|核心|模型|次会|次强|歌M|正式|此次|步强|求相|沿A|测的|涵盖|特朗|现不|现有|用周|白宫|的两|的会|的关|的加|的承|的相|的签|的约|的非|监测|盖哪|目标|相关|确即|立模|签署|管控|约束|组负|组还|经媒|署方|美国|聘请|能工|英伟|表不|表参|要求|计机|讨论|议中|议的|议讨|议邀|论了|设定|该官|请了|请外|诺为|诺书|诺仍|调美|谷歌|负责|财经|责人|达O|达成|过周|还利|还承|还透|这些|这项|进一|透露|道特|邀请|部安|部管|键内|键领|间表|限其|露工|露的|露这|非约|项关|项协|项核|领域"
+  ],
+  [
+   1796342934.5647662,
+   "上半|中信|中期|主线|于美|交易|产倾|产配|仍可|仍在|仍处|以及|价到|优先|估值|但当|位和|低的|信证|修复|值已|倾斜|偏低|偏好|储加|储紧|先瞄|全球|准对|到位|券研|券美|前仍|前资|加息|半场|及全|可能|可适|向仍|向避|周期|和估|在上|场对|场配|场风|处于|复但|好有|好的|定价|对加|已经|市场|应优|度向|当前|息周|息定|息的|所修|才是|报称|斜中|方向|易以|是资|显著|有所|期主|期仍|期全|期的|本市|构可|球资|的上|的中|的交|的资|的重|瞄准|研报|称近|紧缩|线当|经显|缩周|置应|置方|置的|美联|联储|能才|著偏|证券|资产|资本|近期|适度|避险|配置|重构|险偏|险资|风险"
   ]
  ],
  "futu": [
-  "futu:1006291462",
-  "futu:1006292979",
-  "futu:1006292809",
-  "futu:1006292576",
-  "futu:1006292564",
-  "futu:1006292213",
   "futu:1006294310",
   "futu:1006293822",
   "futu:1006293729",
@@ -11715,7 +11710,13 @@
   "futu:1006433459",
   "futu:1006434769",
   "futu:1006434069",
-  "futu:1006434017"
+  "futu:1006434017",
+  "futu:1006436063",
+  "futu:1006435884",
+  "futu:1006435607",
+  "futu:1006435586",
+  "futu:1006435367",
+  "futu:1006435109"
  ],
  "news_recent": [
   [
