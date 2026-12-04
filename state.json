@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208691",
-  "wscn:3208706",
   "wscn:3208705",
   "wscn:3208704",
   "wscn:3208714",
@@ -1709,7 +1707,9 @@
   "wscn:3210871",
   "wscn:3210879",
   "wscn:3210878",
-  "wscn:3210877"
+  "wscn:3210877",
+  "wscn:3210883",
+  "wscn:3210881"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3200,7 +3200,8 @@
   "tg:WatcherGuru/16558",
   "tg:WatcherGuru/16560",
   "tg:WatcherGuru/16561",
-  "tg:WatcherGuru/16562"
+  "tg:WatcherGuru/16562",
+  "tg:WatcherGuru/16563"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3376,7 +3377,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796415529.5164988,
+ "congress_last_check": 1796417351.8785472,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3461,7 +3462,7 @@
   "market_fg:2026-12-04",
   "movers_pre:2026-12-04"
  ],
- "earnings_last_check": 1796417258.846865,
+ "earnings_last_check": 1796417893.8878365,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6002,7 +6003,6 @@
   "tg:disclosetv/22332"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45521",
   "tg:insiderpaper/45522",
   "tg:insiderpaper/45523",
   "tg:insiderpaper/45524",
@@ -6801,7 +6801,8 @@
   "tg:insiderpaper/46379",
   "tg:insiderpaper/46380",
   "tg:insiderpaper/46381",
-  "tg:insiderpaper/46382"
+  "tg:insiderpaper/46382",
+  "tg:insiderpaper/46383"
  ],
  "opt_daily": "2026-12-03",
  "opt_flow_last": 1793045302.4056692,
@@ -6962,8 +6963,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150733",
-  "tg:FinancialJuice/150732",
   "tg:FinancialJuice/150735",
   "tg:FinancialJuice/150734",
   "tg:FinancialJuice/150740",
@@ -7761,14 +7760,12 @@
   "tg:FinancialJuice/151530",
   "tg:FinancialJuice/151529",
   "tg:FinancialJuice/151528",
-  "tg:FinancialJuice/151527"
+  "tg:FinancialJuice/151527",
+  "tg:FinancialJuice/151533",
+  "tg:FinancialJuice/151532"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796220300.6207852,
-   "02|20|25|5年|CO|IN|In|NT|O就|TC|Te|Th|ab|af|at|b已|b项|eI|er|fa|fo|he|io|ma|nf|n马|on|or|ra|rm|ti|下T|与英|中启|临延|了磋|于2|产但|产特|人工|代工|但目|克旗|出现|划于|利用|前面|动芯|厂生|原计|启动|圆代|如果|尔I|尔晶|就利|工厂|工智|已与|年中|年年|延期|延误|拉人|据T|斯克|斯拉|旗下|晶圆|智能|期如|期限|果项|片生|片进|特尔|特斯|现延|生产|用英|目前|目原|目期|磋商|能芯|芯片|英特|行了|计划|误T|进行|限出|面临|项目|马斯"
-  ],
   [
    1796220360.924895,
    "AM|AW|An|MZ|NO|O亚|S与|WS|ZN|c扩|hr|ic|nt|op|pi|ro|th|与A|云服|亚马|人工|作帮|务A|助更|合作|多机|大人|大合|工智|帮助|应用|扩大|智能|更多|服务|机构|构扩|能应|逊A|逊云|马逊"
@@ -10964,6 +10961,10 @@
   [
    1796417076.1433215,
    "AI|I发|不应|与卢|业正|为美|主任|之百|人工|从未|任哈|企业|会主|会加|但不|储会|克特|克的|关系|分之|加息|务部|劲被|势头|卢特|及人|发展|员会|哈塞|商务|固人|国商|国家|国总|在赚|场企|塞特|多钱|头强|如此|委员|宫国|家经|将百|尼克|展势|工智|市场|应该|强劲|很多|总统|息但|息美|持美|支持|普与|普将|智能|朗普|未如|正在|此牢|济委|牢固|特尼|特朗|特认|白宫|百分|百支|的关|系从|经济|统特|美国|美联|联储|能A|能市|被问|认为|该加|赚很|部长|长卢|问及"
+  ],
+  [
+   1796418069.489366,
+   "04|06|07|09|10|14|16|1华|1日|1陆|24|29|2拼|41|47|4K|4理|4网|59|5百|65|6百|6腾|7晶|7蔚|89|8万|9E|9大|9本|9热|B跌|CQ|EB|ET|F中|KW|QQ|Q跌|TF|WE|万国|东方|中C|中国|中概|住涨|体跌|光半|克金|全新|初步|半导|华住|周累|国指|国数|国涨|多多|多跌|大全|太阳|导体|小米|小鹏|少跌|巴巴|巴新|度跌|想小|想阿|拼多|指数|据跌|控涨|控股|收跌|数初|数据|斯太|斯达|新东|新能|方联|日月|易涨|晶科|月光|本周|来跌|概股|步收|涨0|涨4|涨5|源跌|热门|特斯|理想|百度|百胜|科控|米跌|累跌|纳斯|网易|联想|股跌|股里|胜中|能初|能源|腾讯|至少|蔚来|讯小|跌0|跌1|跌2|跌4|跌6|跌8|达克|里巴|里阿|金龙|门中|阳能|阿特|阿里|陆控|鹏至|龙中"
   ]
  ],
  "futu": [
@@ -11769,18 +11770,6 @@
   "futu:1006551096"
  ],
  "news_recent": [
-  [
-   1795218852.6611726,
-   "500 declined dow fell nasdaq unofficially week"
-  ],
-  [
-   1795218855.585037,
-   "$nvda calls ceo com https huang jensen nvidia president reinstate trump watcherguru"
-  ],
-  [
-   1795218858.694863,
-   "500 bear com crashing enters highs https market officially recent sector tech territory watcherguru"
-  ],
   [
    1795218862.123764,
    "$nvda accounting com examining https investigation issues nvidia potential sec watcherguru"
@@ -14968,6 +14957,18 @@
   [
    1796417018.890393,
    "adviser asked companies hassett lot making market money"
+  ],
+  [
+   1796417531.3288581,
+   "$macro 100 2572 2950 500 779 790 dow imbalance mag mln moc nasdaq"
+  ],
+  [
+   1796417591.2943513,
+   "advanced behind breaking china cia citing computer fbi friday government hackers hacking including intrusions likely networks officials recent reported sensitive several systems tied times tool using york"
+  ],
+  [
+   1796417891.437259,
+   "$xom china cnpc executives exxon heavy inspected key mobil oil project sources stake venezuela which"
   ]
  ],
  "opt_daily_embed": {
