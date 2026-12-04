@@ -3374,7 +3374,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796411830.4234326,
+ "congress_last_check": 1796413682.9586465,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3459,7 +3459,7 @@
   "market_fg:2026-12-04",
   "movers_pre:2026-12-04"
  ],
- "earnings_last_check": 1796413169.6968527,
+ "earnings_last_check": 1796414042.9105508,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3854,7 +3854,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796412127.916865,
+ "gas_last_check": 1796413385.8731866,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -5995,7 +5995,8 @@
   "tg:disclosetv/22327",
   "tg:disclosetv/22328",
   "tg:disclosetv/22330",
-  "tg:disclosetv/22329"
+  "tg:disclosetv/22329",
+  "tg:disclosetv/22331"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45521",
@@ -6958,7 +6959,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150713",
   "tg:FinancialJuice/150715",
   "tg:FinancialJuice/150714",
   "tg:FinancialJuice/150723",
@@ -7757,7 +7757,8 @@
   "tg:FinancialJuice/151507",
   "tg:FinancialJuice/151506",
   "tg:FinancialJuice/151505",
-  "tg:FinancialJuice/151504"
+  "tg:FinancialJuice/151504",
+  "tg:FinancialJuice/151513"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10963,8 +10964,6 @@
   ]
  ],
  "futu": [
-  "futu:1006419526",
-  "futu:1006419580",
   "futu:1006419549",
   "futu:1006419516",
   "futu:1006419337",
@@ -11762,13 +11761,11 @@
   "futu:1006548841",
   "futu:1006548689",
   "futu:1006548677",
-  "futu:1006548667"
+  "futu:1006548667",
+  "futu:1006549322",
+  "futu:1006549297"
  ],
  "news_recent": [
-  [
-   1795218836.4467318,
-   "$133 $nvda add afternoon below down last late losses nvidia pickup shares volume"
-  ],
   [
    1795218839.1939857,
    "$ttwo 100 auto benchmark biggest billion blockbuster breaking commercial day entertainment establishes extraordinary first franchise generated grand gta history industry interactive launch metacritic million one pre record records release releases retail sales score setting shatters sold strength take theft two underscoring units"
@@ -14964,6 +14961,10 @@
   [
    1796412752.8759527,
    "5840 futures gas jan mmbtu nat nymex settle"
+  ],
+  [
+   1796413743.0088317,
+   "$91 bbl brent crude down futures settle"
   ]
  ],
  "opt_daily_embed": {
