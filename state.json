@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208722",
-  "wscn:3208720",
-  "wscn:3208717",
   "wscn:3208726",
   "wscn:3208724",
   "wscn:3208734",
@@ -1709,7 +1706,10 @@
   "wscn:3210885",
   "wscn:3210884",
   "wscn:3210892",
-  "wscn:3210889"
+  "wscn:3210889",
+  "wscn:3210895",
+  "wscn:3210894",
+  "wscn:3210893"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3201,7 +3201,8 @@
   "tg:WatcherGuru/16560",
   "tg:WatcherGuru/16561",
   "tg:WatcherGuru/16562",
-  "tg:WatcherGuru/16563"
+  "tg:WatcherGuru/16563",
+  "tg:WatcherGuru/16564"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3463,7 +3464,7 @@
   "movers_pre:2026-12-04",
   "market_close:2026-12-04"
  ],
- "earnings_last_check": 1796419621.2546186,
+ "earnings_last_check": 1796420428.2451355,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6965,11 +6966,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150738",
-  "tg:FinancialJuice/150737",
-  "tg:FinancialJuice/150736",
-  "tg:FinancialJuice/150741",
-  "tg:FinancialJuice/150744",
   "tg:FinancialJuice/150743",
   "tg:FinancialJuice/150742",
   "tg:FinancialJuice/150748",
@@ -7764,26 +7760,15 @@
   "tg:FinancialJuice/151535",
   "tg:FinancialJuice/151534",
   "tg:FinancialJuice/151537",
-  "tg:FinancialJuice/151536"
+  "tg:FinancialJuice/151536",
+  "tg:FinancialJuice/151542",
+  "tg:FinancialJuice/151541",
+  "tg:FinancialJuice/151540",
+  "tg:FinancialJuice/151539",
+  "tg:FinancialJuice/151538"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796221857.3382032,
-   "00|01|02|04|07|0指|12|1纳|28|2亚|2标|4指|4迈|50|58|7英|8Q|8美|AM|AN|AO|An|DA|LO|MR|MU|MZ|NO|NT|NV|O下|O涨|O跌|Q4|RV|TO|UO|VD|VL|ZN|cA|hr|ic|nt|op|pi|ro|th|一A|下跌|不一|于分|亚马|伟达|低于|光科|分析|威尔|尔科|师最|开盘|引低|技M|技股|指引|指数|指涨|指跌|数跌|明星|星科|普5|最高|期明|析师|标普|涨0|涨1|涨跌|盘道|科技|纳指|美光|美股|股开|股涨|英伟|跌0|跌2|跌5|跌不|达N|迈威|逊A|道指|预期|马逊|高预"
-  ],
-  [
-   1796221913.089015,
-   "00|01|03|04|06|09|0指|11|13|14|16|18|20|24|2点|35|39|3报|46|47|48|50|52|57|67|68|6点|73|76|7点|81|85|8报|8点|90|95|9点|业平|低开|克综|合指|均指|工业|幅0|平均|开1|报2|报5|报7|指数|数低|数高|斯工|斯达|普5|标普|涨幅|点涨|点纳|点跌|点道|琼斯|纳斯|综合|跌幅|达克|道琼|高开"
-  ],
-  [
-   1796221914.5254335,
-   "00|05|0指|10|16|1闪|21|52|5半|6美|AM|An|Co|D英|MD|Ne|We|av|bi|cC|eN|eW|ea|eb|hr|ic|iu|nt|op|or|pi|re|ro|s希|th|us|ve|伟达|体指|克1|初英|半导|多跌|导体|尔等|希捷|开盘|技西|指数|据A|捷科|数据|数跌|斯达|特尔|盘初|盘纳|科技|等至|纳斯|美股|股开|股盘|至多|英伟|英特|西部|跌0|跌1|跌2|跌5|达克|达跌|迪A|部数|闪迪"
-  ],
-  [
-   1796221917.7532258,
-   "23|3为|9月|BO|GT|Gi|LB|O开|TL|ab|bG|it|la|tl|为去|以来|去年|大涨|年9|开盘|最大|月以|来最|涨2|涨幅|盘大"
-  ],
   [
    1796221919.1837542,
    "00|0指|4此|50|64|Co|Ro|an|ck|es|et|ie|ke|mp|ni|oc|om|pa|s开|tC|上涨|入标|公司|前该|司获|开盘|指数|普5|标普|此前|涨6|盘上|纳入|获纳|该公"
@@ -10967,15 +10952,25 @@
   [
    1796419255.7217817,
    "0万|20|Be|Me|Or|Pe|a项|co|el|en|er|et|ey|in|lt|no|ns|oB|oc|os|ov|re|ri|ro|sa|si|tr|t大|ve|y的|一个|万桶|个备|了委|产商|产量|人士|克森|公司|关键|兴趣|内瑞|出口|前是|厚该|原油|发项|受瞩|口原|可出|司高|周实|品种|商路|国石|地考|型重|埃克|士透|备受|大型|大生|头埃|奥里|委内|孚对|孚考|实地|察了|对委|巨头|带O|开发|情人|报道|拉一|拉关|拉奥|拉旗|据知|旗舰|日产|日益|是委|最大|本周|桶的|梅雷|森美|油品|油巨|油带|油开|油项|浓厚|瑞拉|生产|的P|的兴|的最|的石|益浓|目前|目据|目日|目的|目目|着美|瞩目|知情|石油|种梅|科重|管本|美国|美孚|考察|舰可|该公|诺科|质原|趣日|路透|达2|透露|道埃|里诺|重油|重质|量达|键石|随着|雷M|露随|项目|高管"
+  ],
+  [
+   1796419886.0403016,
+   "CE|EO|O黄|人士|仁勋|众议|伟达|公布|勋在|受问|国众|在美|士透|字记|完整|尚未|布彭|录尚|彭博|情人|据知|接受|整文|文字|未公|的完|知情|美国|英伟|议院|记录|询的|达C|透露|问询|院接|露英|黄仁"
+  ],
+  [
+   1796419887.4985461,
+   "三大|专注|举行|于推|会同|克退|决定|划请|到纳|同时|听证|大战|定计|市决|战略|拉第|推进|支柱|收到|斯达|时继|未来|来收|求举|法拉|注于|略支|第未|纳斯|继续|续专|行听|计划|证会|请求|达克|进三|退市"
+  ],
+  [
+   1796419890.8336859,
+   "00|01|07|0跌|14|1美|23|37|41|44|47|50|77|78|7A|7成|7标|7纳|80|81|An|c涨|hr|ic|nt|op|pi|ro|th|个股|中英|交额|伟达|光科|公司|前个|司跌|国超|居前|微公|成交|技跌|指收|指跌|收跌|普5|标普|涨4|科技|纳指|美光|美国|股中|英伟|超微|跌0|跌1|跌2|跌4|跌7|跌8|达跌|道指|额居"
+  ],
+  [
+   1796419945.8561645,
+   "0万|58|80|AC|AR|CA|CC|PA|R工|万加|供最|元资|克省|加元|加拿|北克|卡P|厂提|向魁|大承|工厂|帕卡|承诺|拿大|提供|支持|最高|的帕|省的|诺向|资金|金支|高5|魁北"
   ]
  ],
  "futu": [
-  "futu:1006427013",
-  "futu:1006426534",
-  "futu:1006426516",
-  "futu:1006428230",
-  "futu:1006427703",
-  "futu:1006427642",
   "futu:1006428905",
   "futu:1006429761",
   "futu:1006429074",
@@ -11769,25 +11764,15 @@
   "futu:1006552486",
   "futu:1006553276",
   "futu:1006553226",
-  "futu:1006553166"
+  "futu:1006553166",
+  "futu:1006554545",
+  "futu:1006554503",
+  "futu:1006554213",
+  "futu:1006553907",
+  "futu:1006553860",
+  "futu:1006553397"
  ],
  "news_recent": [
-  [
-   1795218873.2995217,
-   "$975 $nvda 000 2008 biggest cap ceo com crashes crisis decline financial https huang jensen market nvidia out resigned since watcherguru weekly wiped"
-  ],
-  [
-   1795218876.2719805,
-   "2020 com covid https pandemic since stocks suffer tech watcherguru week worst"
-  ],
-  [
-   1795218879.6122093,
-   "com goldman https market not sachs selloff stock warns watcherguru"
-  ],
-  [
-   1795218882.2536607,
-   "brain chip elon gta musk neuralink person plays using"
-  ],
   [
    1795218885.5150218,
    "all bad companies events follow happen now outages president recent right separate they things thousands trump upgrade upgrading when"
@@ -14971,6 +14956,22 @@
   [
    1796419677.7862678,
    "$nvda familiar full house huang not person released transcript yet"
+  ],
+  [
+   1796419767.824499,
+   "concerns data market payrolls sentiment slide stocks technology weak weigh wrap"
+  ],
+  [
+   1796420128.2362592,
+   "$nvda blackwell china huang mast read representative sell wants you"
+  ],
+  [
+   1796420249.5175555,
+   "$nvda mast nvidia representative rooting should"
+  ],
+  [
+   1796420251.5321758,
+   "$nvda adds china chips doesn hope mast nvidia representative sell"
   ]
  ],
  "opt_daily_embed": {
