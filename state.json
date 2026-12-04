@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208738",
   "wscn:3208748",
   "wscn:3208747",
   "wscn:3208745",
@@ -1709,7 +1708,8 @@
   "wscn:3210898",
   "wscn:3210906",
   "wscn:3210905",
-  "wscn:3210904"
+  "wscn:3210904",
+  "wscn:3210909"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3465,7 +3465,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796422914.7718925,
+ "earnings_last_check": 1796423728.8464417,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3860,7 +3860,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796422050.4296265,
+ "gas_last_check": 1796423311.001128,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6809,7 +6809,7 @@
   "tg:insiderpaper/46383",
   "tg:insiderpaper/46384"
  ],
- "opt_daily": "2026-12-03",
+ "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
  "opt_flow": [
   "2026-10-23:META:2026-10-26:C:647.5",
@@ -6968,8 +6968,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150764",
-  "tg:FinancialJuice/150763",
   "tg:FinancialJuice/150762",
   "tg:FinancialJuice/150761",
   "tg:FinancialJuice/150760",
@@ -7767,14 +7765,12 @@
   "tg:FinancialJuice/151555",
   "tg:FinancialJuice/151554",
   "tg:FinancialJuice/151553",
-  "tg:FinancialJuice/151552"
+  "tg:FinancialJuice/151552",
+  "tg:FinancialJuice/151558",
+  "tg:FinancialJuice/151557"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796223204.3852584,
-   "02|03|0年|0款|15|20|26|27|30|5的|6年|7年|EV|GM|JO|M在|OY|Ow|Th|V是|YE|an|as|ho|ia|i在|ki|ma|ns|om|sO|si|sk|ws|一产|一布|一这|一预|与发|中巴|中表|中透|举旨|之一|了关|了南|争力|于2|于今|产品|今年|以及|以来|们对|佛兰|作用|信心|元化|入深|全新|公司|兰J|关键|其中|出3|划2|划涵|到了|前在|力之|力满|力的|动力|动化|动机|势彰|化是|化的|区增|区总|区销|升竞|升级|南美|及外|及我|发动|发布|发阶|司南|品攻|在南|在声|在提|地区|场对|场起|场需|型以|增长|声明|外观|多元|对该|对通|将于|局得|已进|巴西|市场|布局|布该|年2|年以|年前|年正|度研|式发|彰显|得益|心驱|性以|总裁|我们|技术|掀背|推出|提升|攻势|新计|新车|日益|旨在|明中|是已|是核|显了|术的|机技|来该|核心|款新|正式|此举|段的|求而|汽车|涵盖|深度|满足|潜力|用汽|用纯|电动|电跨|界掀|的信|的升|的增|的市|的重|的项|益于|益多|盖全|目之|研发|示这|竞争|约1|级此|纯电|美区|美市|美推|而电|背车|表示|裁T|西市|要性|观设|计与|计划|计将|设计|该公|该地|起到|足日|跨界|车G|车型|车的|车计|车通|车雪|这一|这项|进入|透露|通用|重要|量约|销量|键作|长其|长潜|阶段|雪佛|需求|露这|项新|项目|预计|驱动"
-  ],
   [
    1796223206.7323835,
    "N首|PS|SN|UP|中心|仍在|们网|关的|内数|出仍|包裹|合包|在增|增长|官我|席执|心相|我们|执行|据中|支出|数据|流支|物流|的物|相关|络内|网络|联合|行官|裹U|首席"
@@ -10970,6 +10966,10 @@
   [
    1796422853.2379403,
    "一人|一名|一样|一段|一群|三次|下的|下笑|不止|不耐|世界|业阿|中国|中连|为全|丽莎|了的|了这|了阿|仁勋|他们|们看|企业|伊丽|会留|会视|会议|传到|伦一|伦她|候她|像一|像赶|全球|到世|助手|势提|勋听|勋网|参议|友嘲|友在|友的|各地|名美|后留|听证|员伊|员围|嘲讽|围猎|国企|国会|国网|在一|在观|地成|地摆|声提|天听|她不|她在|她念|子一|将中|小声|巴巴|巴念|巴这|强势|当助|当天|很像|念成|念错|成为|成了|手像|手小|手赶|把助|提醒|提问|摆手|摆摆|文盲|料的|时候|是一|是参|来很|柄当|样把|次将|止沃|正是|段强|段视|沃伦|烦地|猎黄|球网|界各|留下|白沃|的时|的正|的笑|的评|的远|盲当|看起|看黄|笑料|笑柄|续三|网友|美国|群文|耐烦|莎白|蚊子|观看|视频|议员|论说|讽他|证会|评论|说的|走了|赶蚊|赶走|起来|迅速|这是|这段|远不|连续|速传|醒她|里巴|里阿|错了|问中|阿巴|阿里|频后|频迅|黄仁"
+  ],
+  [
+   1796423666.0411723,
+   "Wr|gh|ht|ig|ri|t商|一位|位勤|克是|务部|勉的|勤勉|卢特|商务|国人|国能|尼克|是一|源部|特尼|的美|美国|能源|部长|长W|长卢"
   ]
  ],
  "futu": [
@@ -11775,10 +11775,6 @@
   "futu:1006556521"
  ],
  "news_recent": [
-  [
-   1795334536.484369,
-   "$300 8qivas3ufv aerospace backed billion budget capital contractor defense disclose donald financial firehawk firm here holds https interests navy oversee pick read roughly spouse trump venture www"
-  ],
   [
    1795364368.2914414,
    "100 allowing also borrow china chinext cut declines eases easing equities exchanges fall fees follows heavy investors june major margin market markets minimum move november peaks requirements restrictions rules shanghai shenzhen stabilize star starting stock struggling support tech their three trading"
@@ -14974,12 +14970,16 @@
   [
    1796422796.9104226,
    "ceo closed december door huang jensen lawmakers nvidia publish testimony transcript"
+  ],
+  [
+   1796423068.6514306,
+   "addendum amazon aws enters filing life360 pricing private sec services web"
   ]
  ],
  "opt_daily_embed": {
   "color": 8141549,
-  "title": "📊 昨日期权情绪（12月03日收盘）",
-  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.55** → 中性\n全市场 0.81 · 指数期权 1.0\n\n**VIX 恐慌指数** 18.46（+0.4%）\n期限结构：9 天 17.99 → 30 天 18.46 → 3 个月 20.31\n正常（远期高于近期，市场平稳）",
+  "title": "📊 昨日期权情绪（12月04日收盘）",
+  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.47** → 偏贪婪（买看涨的多）\n全市场 0.8 · 指数期权 0.93\n\n**VIX 恐慌指数** 21.67（+17.4%）\n期限结构：9 天 22.55 → 30 天 21.67 → 3 个月 22.54\n正常（远期高于近期，市场平稳）",
   "footer": {
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
