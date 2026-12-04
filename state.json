@@ -3180,7 +3180,8 @@
   "tg:WatcherGuru/16529",
   "tg:WatcherGuru/16530",
   "tg:WatcherGuru/16532",
-  "tg:WatcherGuru/16534"
+  "tg:WatcherGuru/16534",
+  "tg:WatcherGuru/16535"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3356,7 +3357,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796378869.408933,
+ "congress_last_check": 1796380674.0304036,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3439,7 +3440,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796379860.8029332,
+ "earnings_last_check": 1796380734.1519375,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -10929,12 +10930,6 @@
   ]
  ],
  "futu": [
-  "futu:1006375406",
-  "futu:1006375289",
-  "futu:1006375240",
-  "futu:1006375188",
-  "futu:1006375030",
-  "futu:1006374927",
   "futu:1006374891",
   "futu:1006374854",
   "futu:1006374833",
@@ -11728,13 +11723,15 @@
   "futu:1006508462",
   "futu:1006508223",
   "futu:1006508110",
-  "futu:1006508059"
+  "futu:1006508059",
+  "futu:1006509966",
+  "futu:1006509915",
+  "futu:1006509716",
+  "futu:1006509550",
+  "futu:1006509521",
+  "futu:1006509363"
  ],
  "news_recent": [
-  [
-   1795137594.4318187,
-   "$40 $500 $ant anthropic bankman bankruptcy billion com following former fried ftx https investment ipo million now only proceedings sam sold watcherguru worth"
-  ],
   [
    1795137596.881953,
    "$aapl agent anthropic apple browse can code control developing devices openai rival web write"
@@ -14930,6 +14927,10 @@
   [
    1796379740.8151252,
    "accounts bank breaking breakthroughs concerns cryptocurrency despite elon encryption exposing follow growing immediate musk risk there vulnerabilities"
+  ],
+  [
+   1796380313.8422923,
+   "account bank cryptocurrency cryptography elon following found immediate musk risk there vulnerability your"
   ]
  ],
  "opt_daily_embed": {
