@@ -3435,7 +3435,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796344815.9368422,
+ "earnings_last_check": 1796345644.8829734,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3828,7 +3828,7 @@
   "er:2026-12-03:IOT",
   "er:2026-12-03:GWRE"
  ],
- "gas_last_check": 1796344337.316044,
+ "gas_last_check": 1796345583.1053495,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -5954,7 +5954,6 @@
   "tg:disclosetv/22316"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45504",
   "tg:insiderpaper/45503",
   "tg:insiderpaper/45505",
   "tg:insiderpaper/45507",
@@ -6753,7 +6752,8 @@
   "tg:insiderpaper/46360",
   "tg:insiderpaper/46362",
   "tg:insiderpaper/46363",
-  "tg:insiderpaper/46364"
+  "tg:insiderpaper/46364",
+  "tg:insiderpaper/46365"
  ],
  "opt_daily": "2026-12-03",
  "opt_flow_last": 1793045302.4056692,
@@ -6914,7 +6914,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150441",
   "tg:FinancialJuice/150440",
   "tg:FinancialJuice/150439",
   "tg:FinancialJuice/150453",
@@ -7713,7 +7712,8 @@
   "tg:FinancialJuice/151239",
   "tg:FinancialJuice/151241",
   "tg:FinancialJuice/151242",
-  "tg:FinancialJuice/151243"
+  "tg:FinancialJuice/151243",
+  "tg:FinancialJuice/151244"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10919,10 +10919,6 @@
   ]
  ],
  "futu": [
-  "futu:1006293729",
-  "futu:1006293508",
-  "futu:1006293496",
-  "futu:1006295351",
   "futu:1006295233",
   "futu:1006294862",
   "futu:1006294503",
@@ -11718,13 +11714,13 @@
   "futu:1006435367",
   "futu:1006435109",
   "futu:1006438201",
-  "futu:1006437897"
+  "futu:1006437897",
+  "futu:1006439642",
+  "futu:1006439352",
+  "futu:1006439097",
+  "futu:1006438893"
  ],
  "news_recent": [
-  [
-   1795115560.4095004,
-   "activity around bigger companies demand fed goolsbee hype investment present pulled through"
-  ],
   [
    1795115562.3516037,
    "economy fed goolsbee job now overheating prevent right surge"
@@ -14920,6 +14916,10 @@
   [
    1796344632.5724602,
    "$nvda ceo clearance government huang jensen nvidia recently revoked security"
+  ],
+  [
+   1796345282.7660973,
+   "2019 access america breaking ceo clearance cnn earlier granting held him his huang jensen level nuclear nvidia recently reportedly revoked secrets security top until year"
   ]
  ],
  "opt_daily_embed": {
