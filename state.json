@@ -910,15 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207633",
-  "wscn:3207629",
-  "wscn:3207605",
-  "wscn:3207600",
-  "wscn:3208107",
-  "wscn:3208147",
-  "wscn:3208145",
-  "wscn:3208144",
-  "wscn:3208143",
   "wscn:3208142",
   "wscn:3208140",
   "wscn:3208139",
@@ -1709,7 +1700,16 @@
   "wscn:3210666",
   "wscn:3210686",
   "wscn:3210682",
-  "wscn:3210691"
+  "wscn:3210691",
+  "wscn:3210708",
+  "wscn:3210707",
+  "wscn:3210706",
+  "wscn:3210705",
+  "wscn:3210704",
+  "wscn:3210703",
+  "wscn:3210702",
+  "wscn:3210701",
+  "wscn:3210694"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3181,7 +3181,8 @@
   "tg:WatcherGuru/16530",
   "tg:WatcherGuru/16532",
   "tg:WatcherGuru/16534",
-  "tg:WatcherGuru/16535"
+  "tg:WatcherGuru/16535",
+  "tg:WatcherGuru/16536"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3438,9 +3439,10 @@
   "market_fg:2026-12-03",
   "movers_pre:2026-12-03",
   "market_close:2026-12-03",
-  "movers_post:2026-12-03"
+  "movers_post:2026-12-03",
+  "market_fg:2026-12-04"
  ],
- "earnings_last_check": 1796390568.9098556,
+ "earnings_last_check": 1796391354.5820546,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3835,7 +3837,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796389970.6149063,
+ "gas_last_check": 1796391218.544609,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6925,22 +6927,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150597",
-  "tg:FinancialJuice/150596",
-  "tg:FinancialJuice/150595",
-  "tg:FinancialJuice/150600",
-  "tg:FinancialJuice/150599",
-  "tg:FinancialJuice/150598",
-  "tg:FinancialJuice/150602",
-  "tg:FinancialJuice/150601",
-  "tg:FinancialJuice/150605",
-  "tg:FinancialJuice/150604",
-  "tg:FinancialJuice/150603",
-  "tg:FinancialJuice/150606",
-  "tg:FinancialJuice/150607",
-  "tg:FinancialJuice/150614",
-  "tg:FinancialJuice/150613",
-  "tg:FinancialJuice/150612",
   "tg:FinancialJuice/150611",
   "tg:FinancialJuice/150610",
   "tg:FinancialJuice/150609",
@@ -7724,58 +7710,26 @@
   "tg:FinancialJuice/151390",
   "tg:FinancialJuice/151394",
   "tg:FinancialJuice/151393",
-  "tg:FinancialJuice/151392"
+  "tg:FinancialJuice/151392",
+  "tg:FinancialJuice/151410",
+  "tg:FinancialJuice/151409",
+  "tg:FinancialJuice/151408",
+  "tg:FinancialJuice/151407",
+  "tg:FinancialJuice/151406",
+  "tg:FinancialJuice/151405",
+  "tg:FinancialJuice/151404",
+  "tg:FinancialJuice/151403",
+  "tg:FinancialJuice/151402",
+  "tg:FinancialJuice/151401",
+  "tg:FinancialJuice/151400",
+  "tg:FinancialJuice/151399",
+  "tg:FinancialJuice/151398",
+  "tg:FinancialJuice/151397",
+  "tg:FinancialJuice/151396",
+  "tg:FinancialJuice/151395"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796163286.1593964,
-   "02|18|19|20|25|26|36|3营|5亿|67|6年|7亿|83|92|CO|MO|O2|OM|Q3|TC|上年|亿元|元上|同期|年Q|年同|携程|收1|期1|程网|网T|营收"
-  ],
-  [
-   1796163405.3476706,
-   "00|0指|50|Co|Ro|ck|et|ke|oc|os|s将|tC|入标|将被|指数|普5|标普|纳入|被纳"
-  ],
-  [
-   1796163788.3473606,
-   "C表|EC|SE|下实|丹利|于证|互换|交易|会S|体提|其违|利旗|券交|券的|反基|合约|告规|员会|国证|基于|士丹|委员|实体|对摩|已对|报告|指控|换合|控其|提起|摩根|旗下|易委|根士|的互|示已|约报|美国|表示|规定|讼指|证券|诉讼|起诉|违反"
-  ],
-  [
-   1796164352.025545,
-   "00|01|03|05|07|08|0字|0对|0月|0欧|0澳|0瑞|0美|0韩|10|11|13|14|15|16|18|1月|20|21|23|30|33|35|3a|40|43|53|5的|5美|5英|60|64|70|80|83|AD|A发|C3|CO|CP|C成|DP|EI|GD|I0|I1|IA|IC|Ko|La|MP|Ma|Mo|OS|O发|PC|PI|Pr|P就|P时|Sa|Sc|Sn|Sp|St|Vu|ab|ac|ai|ak|al|an|ar|be|ce|ch|ci|c谈|eC|eP|eS|el|er|es|e谈|fl|fo|he|hn|ic|in|is|i发|jc|ke|la|le|li|l参|na|ne|nn|no|n在|n讲|o1|oc|or|ou|ow|pa|rc|ri|rn|ro|r讲|sf|s讲|to|uj|ul|ur|wf|一代|一场|三季|上讲|下均|与一|与全|与宏|业人|业率|业绩|丹讲|为北|主要|举行|了解|于德|于欧|亚三|京时|人举|人数|仁勋|代空|以下|众议|会1|会M|会将|会成|会议|伟达|作证|信小|信息|债务|元区|全球|公开|兰阿|共同|关于|关注|兼法|内请|农时|出新|利亚|前梅|前英|副行|加德|务的|勋参|北京|区1|区共|历了|原油|参与|参议|发布|受众|同债|后S|告2|告微|员M|员S|员会|周报|国1|国2|国央|国能|国际|在一|在荷|场关|均为|士1|大利|央行|失业|头显|姆斯|委K|委S|委会|委兼|委员|字节|存周|季度|学家|宏观|定性|定李|定黄|审慎|家L|对收|对话|将与|将接|将推|小程|小非|就业|币政|布业|布会|布政|席经|序搜|库存|府版|度G|开作|强将|待定|律顾|微信|德国|德在|性与|总法|息署|慎政|成员|执委|报告|报次|拉加|接受|推出|提醒|搜索|收益|政府|政策|数小|斯特|新一|日0|日内|时间|显P|曲线|更多|月A|月C|月失|李强|梅西|次日|欧元|欧洲|油库|法2|法国|法律|注以|洲央|济学|济组|源信|澳大|点关|版原|特丹|率1|率曲|球主|瑞士|百货|的会|的看|的讨|的闭|益率|盘前|盘后|看法|程序|稳定|空间|策委|策美|算头|管委|索见|线的|组织|织负|经济|绩报|署E|美国|美股|股盘|能源|节P|英伟|英国|荷兰|融稳|行1|行副|行对|行执|行管|行行|行货|行长|行首|西百|要国|见闻|观审|解更|计算|讨论|议上|议院|讲话|论次|论欧|论金|证前|话1|话2|话会|话欧|话美|询2|请重|谈论|负责|责人|货发|货币|达总|醒日|重点|金融|长M|长V|长拉|门问|闭门|问将|问询|间0|间待|间计|闻历|阿姆|际经|院公|院的|非农|韩国|顾问|首席|黄仁"
-  ],
-  [
-   1796164892.06884,
-   "02|0票|0美|10|12|1日|20|29|2月|60|8美|9年|Ca|En|Ic|LP|P财|ah|ar|ca|er|es|hn|is|lI|nE|nt|n旗|pr|ri|rl|rp|sL|se|te|上市|下上|下跌|不断|业I|中跌|为例|交易|以其|企业|伊坎|体式|例该|债券|值的|公司|其2|再融|况的|分降|到期|券为|券交|券在|券重|剧伊|加剧|务状|升级|博数|卡尔|司伊|司的|国高|在1|在美|坎C|坎企|坎债|大彭|对卡|尔伊|市控|幅最|年到|式下|彭博|忧不|忧加|息债|担忧|据显|控股|收益|数据|断升|旗下|日下|日该|易中|显示|最大|月1|期的|机构|构对|款机|状况|由落|的1|的债|的担|的约|益债|着贷|示以|票息|约6|级1|美分|美国|股公|自由|至面|落体|融资|该债|该公|财务|贷款|资担|跌8|跌幅|跌着|重陷|降至|陷自|面值|高收"
-  ],
-  [
-   1796164894.3773122,
-   "00|0万|27|40|7万|Ca|Co|FR|Je|OF|R挂|SO|Sc|al|ap|ch|ef|fS|ff|hu|h表|io|it|l利|nC|ns|on|pi|st|ta|ti|tu|uh|ut|一年|一投|一步|一直|一种|一笔|万份|万美|上针|与担|与此|个月|中在|丰厚|为4|主要|也进|了市|些大|交易|人J|人工|仍在|付费|以防|份涉|会破|传递|使其|保隔|信号|储加|储坚|储最|储采|元C|关期|其迅|冲以|几个|几周|出的|利率|制通|前景|前相|剧了|力也|加剧|加息|加而|动力|动经|势头|即美|却在|厚回|及的|取更|可能|号相|同时|后的|向降|否持|员仍|员却|周市|品市|回报|在一|在与|在形|在持|在锁|场上|场对|场正|场目|坏经|坚持|增加|增即|增长|外市|夜融|大的|大至|大规|头寸|头迫|如果|定未|寸已|对一|对人|对冲|对经|将带|工智|已扩|币政|市场|带来|年后|庞大|张势|当明|形成|忧这|息的|息这|情景|成一|扩大|扩张|投资|报与|押注|担保|担忧|持续|持遏|挂钩|推动|政策|日益|早在|时交|时间|明确|易主|易员|易将|易部|是推|景的|智能|更激|最早|月美|期权|期近|未来|权头|权市|权费|来丰|来几|果美|模交|模庞|正在|此同|此外|步加|注如|注激|济前|济增|济扩|涉及|潮一|潮能|激增|激进|点转|热潮|率S|率交|生品|疑虑|的信|的押|的担|的政|的时|的期|的疑|的衍|的避|的重|的预|益增|目前|直是|相关|相当|破坏|确交|示传|种情|笔交|笔规|策可|策此|策转|约为|经济|续付|续的|美元|美联|而这|联储|胀的|能会|能否|能投|至2|虑日|融资|行风|衍生|表示|要动|要集|规模|负责|责人|货币|费约|费进|资利|资热|转向|转货|迅速|近几|这一|这些|这笔|进一|进的|进行|迫使|逆转|递出|通胀|速逆|遏制|避险|部门|采取|重要|针对|钩的|锁定|长的|门负|间点|防美|降息|险对|险押|隔夜|集中|预期|风险"
-  ],
-  [
-   1796165012.2277455,
-   "68|后跌|大至|威尔|尔科|幅扩|扩大|技美|盘后|科技|美股|股盘|至6|跌幅|迈威"
-  ],
-  [
-   1796165696.968763,
-   "11|1月|1至|2个|2亿|36|5亿|5商|65|Al|BC|CN|C报|FT|Ju|MS|NB|Ou|O商|SF|TO|ds|ff|f周|ho|k曾|lo|lt|nA|of|ok|on|oo|so|th|tl|ud|ut|一估|一天|一次|下电|下降|且尚|业业|业云|业务|个百|中断|也将|了一|事故|二表|云业|亿美|件服|估算|低值|使微|值计|元且|元的|入汇|公司|分点|务O|务中|务的|务首|区间|发生|可能|司损|同比|周二|响也|商业|因素|增速|天的|失近|子邮|官J|导致|将使|将超|尚未|席执|影响|微软|执行|报道|持续|按照|损失|据C|收增|收影|收微|故微|故障|故预|断事|旗下|曾发|最低|月微|服务|未计|次事|次持|次故|此次|比营|汇率|点按|照这|率因|生了|电子|百分|的同|的最|的服|的营|示此|示这|算区|算营|管表|续近|美元|能导|至2|致公|营收|行官|表示|计入|计将|计算|超过|软3|软M|软旗|软高|过2|近5|近一|这一|这次|速下|道1|邮件|间的|降1|障可|预计|首席|高管"
-  ],
-  [
-   1796165759.968771,
-   "AI|I身|Ok|a当|kt|ta|业务|任何|份可|何业|前A|务都|可能|当前|更大|比任|能比|身份|都更"
-  ],
-  [
-   1796165957.1709146,
-   "00|0亿|50|AO|DA|NV|O我|VD|与合|业岗|为美|亿美|们与|伙伴|伟达|伴正|作伙|元的|化为|合作|国就|国投|将5|就业|岗位|我们|投资|正将|的美|美元|美国|英伟|资转|转化|达N"
-  ],
-  [
-   1796166075.5207121,
-   "AG|EM|GG|Gr|MA|ou|ro|up|一份|人工|件显|份文|公司|具公|反垄|司E|器人|国反|国机|垄断|寻求|工具|德国|拉正|收购|文件|断监|斯拉|显示|机器|正寻|求收|特斯|监管|示特|管部|该国|购该|部门|门一"
-  ],
-  [
-   1796166077.447585,
-   "00|02|0亿|20|27|28|30|7年|80|MN|N预|OM|XO|为2|亿美|亿至|克森|出为|埃克|孚石|年现|支出|本支|森美|油X|现金|石油|美元|美孚|至3|计2|资本|金资|预计"
-  ],
   [
    1796166142.5098112,
    "00|02|0万|20|27|50|7年|MN|N预|OM|XO|万桶|上游|中2|二叠|产量|克森|其中|到5|叠纪|埃克|孚石|将达|年上|日其|来自|桶日|桶来|森美|油X|游产|盆地|石油|纪盆|美孚|自二|计2|达到|量将|预计"
@@ -10927,42 +10881,57 @@
   [
    1796390565.6626346,
    "0个|0加|11|12|1月|23|25|2月|2累|32|50|5个|5累|5美|67|75|76|87|CM|E美|ME|不变|个基|为0|为1|为6|为8|储1|储到|储观|公布|农公|利率|到明|前据|加息|变的|国1|基点|察美|布前|年1|息2|息5|持利|据C|明年|月累|月维|月非|概率|点的|率2|率不|率为|的概|累计|维持|美国|美联|联储|观察|计加|非农"
+  ],
+  [
+   1796390667.1492121,
+   "11|1月|一些|一指|一相|下波|下降|不确|业人|业数|业率|为何|也给|了不|了就|于非|些因|些调|人口|人数|今年|会出|低的|何会|作用|供给|储决|共同|关注|农就|决策|出现|分原|则有|到更|制也|剧了|力供|加剧|动力|动性|动此|劳动|劳工|化和|原因|受到|变部|口老|可能|同作|和移|因在|因素|国劳|在于|在这|增就|外人|外媒|多关|失业|媒报|学家|定性|实施|家预|对失|对月|对较|将维|小的|就业|工部|带来|平近|年美|度新|度有|度波|性今|性在|性相|所下|所提|报道|持在|指标|据外|据的|提高|数据|数这|整可|新增|施的|更多|月失|月度|有所|期美|来了|标的|此外|民限|水平|波动|注则|注度|济学|率受|率将|率的|现这|用下|的一|的共|的关|的失|的月|的水|的波|相对|确定|种转|移民|策者|素的|经济|给劳|给带|维持|美国|美联|老龄|者对|而对|联储|能加|计1|调整|转变|较低|较小|近期|这一|这些|这种|道经|部分|部实|降为|限制|非农|预计|高而|龄化"
+  ],
+  [
+   1796390908.014362,
+   "MN|N会|SM|TS|与台|今日|会面|台积|国总|总统|日与|普今|朗普|特朗|电T|积电|统特|美国"
+  ],
+  [
+   1796390967.98636,
+   "会在|克萨|可能|台积|国总|在得|州有|得克|总统|所行|斯州|普台|有所|朗普|特朗|电可|积电|统特|美国|能会|萨斯|行动"
+  ],
+  [
+   1796391033.3241916,
+   "06|11|16|1月|5万|65|6万|9万|万人|业人|人前|人口|人预|值1|农就|前值|动0|变动|口变|国1|就业|月非|期9|美国|非农|预期"
+  ],
+  [
+   1796391034.73063,
+   "11|18|19|1月|61|8预|9前|与率|值6|前值|力参|动力|劳动|参与|国1|月劳|期6|率6|美国|预期"
+  ],
+  [
+   1796391036.2826948,
+   "11|1月|34|44|4小|值3|前值|周工|国1|均每|小时|工时|平均|时3|时前|时预|月平|期3|每周|美国|预期"
+  ],
+  [
+   1796391038.427728,
+   "02|03|04|11|1月|2预|3前|值0|前值|国1|均每|小时|工资|平均|时工|月平|期0|每小|比0|环比|美国|资环|预期"
+  ],
+  [
+   1796391040.0842557,
+   "11|1前|1月|41|4预|业率|值4|前值|国1|失业|月失|期4|率4|美国|预期"
+  ],
+  [
+   1796391158.9364047,
+   "上涨|业数|储加|公布|减对|利率|削减|加息|后美|国就|国短|场削|大幅|对美|就业|市场|布后|幅上|息的|押注|据公|数据|期利|期货|涨市|率期|的押|短期|美国|美联|联储|货大"
+  ],
+  [
+   1796391286.6577544,
+   "02|04|10|2报|47|78|DX|XY|Y在|业数|元指|内转|后日|国就|在美|就业|报1|指数|据疲|数D|数据|日内|现跌|疲软|美元|美国|跌0|跌现|转跌|软后"
+  ],
+  [
+   1796391288.1611614,
+   "00|0指|11|1月|50|业报|农就|减跌|发布|后缩|告发|在1|就业|布后|报告|指数|数期|普5|月非|期货|标普|缩减|货在|跌幅|非农"
+  ],
+  [
+   1796391346.3420148,
+   "02|20|27|7年|一步|下周|储2|储下|公布|农数|减对|削减|加息|后市|员削|周加|场维|对美|市场|布后|年进|息的|押注|持对|据公|数据|步加|注员|的押|维持|美联|联储|进一|非农"
   ]
  ],
  "futu": [
-  "futu:1006389968",
-  "futu:1006389927",
-  "futu:1006389783",
-  "futu:1006389724",
-  "futu:1006389567",
-  "futu:1006389262",
-  "futu:1006389267",
-  "futu:1006389264",
-  "futu:1006389214",
-  "futu:1006389097",
-  "futu:1006389087",
-  "futu:1006389056",
-  "futu:1006388989",
-  "futu:1006391544",
-  "futu:1006391474",
-  "futu:1006391324",
-  "futu:1006391286",
-  "futu:1006391126",
-  "futu:1006391127",
-  "futu:1006391047",
-  "futu:1006391024",
-  "futu:1006390979",
-  "futu:1006390443",
-  "futu:1006390396",
-  "futu:1006390397",
-  "futu:1006393076",
-  "futu:1006393031",
-  "futu:1006392849",
-  "futu:1006392649",
-  "futu:1006392580",
-  "futu:1006392474",
-  "futu:1006392266",
-  "futu:1006392206",
   "futu:1006394356",
   "futu:1006394335",
   "futu:1006394051",
@@ -11729,49 +11698,42 @@
   "futu:1006524735",
   "futu:1006524199",
   "futu:1006524163",
-  "futu:1006523942"
+  "futu:1006523942",
+  "futu:1006526364",
+  "futu:1006526261",
+  "futu:1006526168",
+  "futu:1006526156",
+  "futu:1006526116",
+  "futu:1006526058",
+  "futu:1006526059",
+  "futu:1006525985",
+  "futu:1006525662",
+  "futu:1006525598",
+  "futu:1006525535",
+  "futu:1006525534",
+  "futu:1006525543",
+  "futu:1006525542",
+  "futu:1006525541",
+  "futu:1006525540",
+  "futu:1006525539",
+  "futu:1006525538",
+  "futu:1006525537",
+  "futu:1006525536",
+  "futu:1006525547",
+  "futu:1006525546",
+  "futu:1006525545",
+  "futu:1006525544",
+  "futu:1006525505",
+  "futu:1006525478",
+  "futu:1006525479",
+  "futu:1006525466",
+  "futu:1006525379",
+  "futu:1006525368",
+  "futu:1006525345",
+  "futu:1006525227",
+  "futu:1006525179"
  ],
  "news_recent": [
-  [
-   1795137606.3309896,
-   "agent anthropic apple breaking developing follow openai own take"
-  ],
-  [
-   1795137608.4523826,
-   "adapt allows economy fed gradual increases pace paulson rate"
-  ],
-  [
-   1795137610.312545,
-   "elevated employment fed full inflation labor market paulson remains"
-  ],
-  [
-   1795137612.215915,
-   "fed inflation moment paulson priority reducing top"
-  ],
-  [
-   1795137614.096872,
-   "aggregates fed limited monetary offer officials paulson value"
-  ],
-  [
-   1795137616.089548,
-   "credibility expectations fed inflation long paulson reflect steady term"
-  ],
-  [
-   1795137617.9829197,
-   "aligns fed growth indicator inflation paulson positive wage"
-  ],
-  [
-   1795165278.121139,
-   "$83 $97 $ant above advantest anthropic approximately aversion blockbuster broad but closed confidence declined disappointed electron fading fails gains group heavy highlighting hitting hoping investors ipo japan kioxia listing low market month much nearly nikkei opened plunged plunges price prime rally revive risk selling seven softbank stocks suffered technology tokyo trimming"
-  ],
-  [
-   1795165281.1162086,
-   "$macro actual forecast previous rate swedish unemployment"
-  ],
-  [
-   1795165729.7232363,
-   "2008 500 all another around bear become best biggest bookmark bubble buying callers capex cash cheap clear comments concerns creates crisis current decade democrats direction earnings ever expected extremely fear flow free friendly gone growth how investor key last leadership many market now nvidia off opportunity overblown parts polarized post posting prove remembered revolution sentiment show stocks survive tech through top ultimately unless view while worthless you your"
-  ],
   [
    1795197108.8229535,
    "accommodative action added additional affecting aggressive bring calls case characterizing conditions control cook current delaying described economic embedding employment enough evidence faded fed federal financial further governor growing growth healthy her hike hikes inflation insufficient interest labor later lisa little market monetary not policy potentially pressures rate rates reinforce related remarks requiring reserve restrictive risks sees september she significantly strong tariff tightening tighter too under warned warns while"
@@ -14931,6 +14893,46 @@
   [
    1796389090.3018007,
    "bill calling democrats immigration policy president public quote reilly shares since slavery trump worst"
+  ],
+  [
+   1796390910.8797402,
+   "$tsm meeting today trump tsmc"
+  ],
+  [
+   1796391043.6796806,
+   "$nvda company don him huang lose nvidia personally running say should still trump want"
+  ],
+  [
+   1796391045.6696298,
+   "$nvda nvidia republicans told trump want what you"
+  ],
+  [
+   1796391093.866113,
+   "000 economy expectations falls jobs loses lower november rate unemployment"
+  ],
+  [
+   1796391096.9565609,
+   "$macro actual average earnings forecast previous yoy"
+  ],
+  [
+   1796391210.6182015,
+   "nonfarm november payrolls"
+  ],
+  [
+   1796391212.6625018,
+   "bets data fed hikes jobs rate traders trim"
+  ],
+  [
+   1796391215.0577624,
+   "data futures interest jobs jump rate short term"
+  ],
+  [
+   1796391349.563481,
+   "144k 165k 90k actual breaking forecast nonfarm payrolls previous rate revision unemployment"
+  ],
+  [
+   1796391351.5931566,
+   "bets fed hike maintain next rate traders week"
   ]
  ],
  "opt_daily_embed": {
