@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42820",
-  "truth:https://www.trumpstruth.org/statuses/42818",
   "truth:https://www.trumpstruth.org/statuses/42819",
   "truth:https://www.trumpstruth.org/statuses/42817",
   "truth:https://www.trumpstruth.org/statuses/42824",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/43802",
   "truth:https://www.trumpstruth.org/statuses/43803",
   "truth:https://www.trumpstruth.org/statuses/43804",
-  "truth:https://www.trumpstruth.org/statuses/43805"
+  "truth:https://www.trumpstruth.org/statuses/43805",
+  "truth:https://www.trumpstruth.org/statuses/43806",
+  "truth:https://www.trumpstruth.org/statuses/43807"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3207500",
   "wscn:3207482",
   "wscn:3207475",
   "wscn:3207471",
@@ -1709,7 +1708,8 @@
   "wscn:3210320",
   "wscn:3210321",
   "wscn:3210322",
-  "wscn:3210328"
+  "wscn:3210328",
+  "wscn:3210335"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3352,7 +3352,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796343951.447197,
+ "congress_last_check": 1796345893.2766128,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3435,7 +3435,7 @@
   "market_close:2026-12-03",
   "movers_post:2026-12-03"
  ],
- "earnings_last_check": 1796345644.8829734,
+ "earnings_last_check": 1796346552.2442021,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5951,10 +5951,10 @@
   "tg:disclosetv/22312",
   "tg:disclosetv/22314",
   "tg:disclosetv/22315",
-  "tg:disclosetv/22316"
+  "tg:disclosetv/22316",
+  "tg:disclosetv/22317"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45503",
   "tg:insiderpaper/45505",
   "tg:insiderpaper/45507",
   "tg:insiderpaper/45506",
@@ -6753,7 +6753,8 @@
   "tg:insiderpaper/46362",
   "tg:insiderpaper/46363",
   "tg:insiderpaper/46364",
-  "tg:insiderpaper/46365"
+  "tg:insiderpaper/46365",
+  "tg:insiderpaper/46366"
  ],
  "opt_daily": "2026-12-03",
  "opt_flow_last": 1793045302.4056692,
@@ -6914,7 +6915,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150440",
   "tg:FinancialJuice/150439",
   "tg:FinancialJuice/150453",
   "tg:FinancialJuice/150452",
@@ -7713,18 +7713,11 @@
   "tg:FinancialJuice/151241",
   "tg:FinancialJuice/151242",
   "tg:FinancialJuice/151243",
-  "tg:FinancialJuice/151244"
+  "tg:FinancialJuice/151244",
+  "tg:FinancialJuice/151245"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796148497.9879663,
-   "02|20|27|7年|Bl|In|Ro|ac|ck|en|es|e的|it|kI|kR|la|me|ns|nt|nv|oc|st|tI|te|ti|tm|tu|ut|ve|一份|一步|一路|上升|上涨|中写|中受|临收|为有|义的|了保|二发|于升|亏损|些因|今再|份2|企的|保守|债收|偿投|充分|入和|全球|六年|再次|写道|分补|制进|削弱|力美|加速|动这|升如|升的|升至|去六|发布|受通|吸引|告中|周二|和潜|和股|和贝|回报|因素|国债|国国|在2|在周|在回|在过|基金|够充|够高|如今|守投|将限|展望|市上|布的|师在|平能|年中|年全|年面|引力|弱了|德投|德的|德表|德高|意义|成为|所B|投资|报告|报来|损贝|推动|攀升|收入|收益|有意|望报|来源|次成|步上|步亏|水平|涨的|潜在|率一|率将|率终|率进|球展|理和|略师|的一|的吸|的基|的推|的收|的水|的策|的美|的风|益率|研究|示美|究所|策略|素削|终于|经理|美债|美国|者在|股市|胀加|能够|至足|莱德|补偿|表示|贝莱|资的|资研|资者|足够|路攀|过去|这些|进一|通胀|速和|道在|金经|限制|险贝|面临|风险|高企|高的"
-  ],
-  [
-   1796148499.4998765,
-   "AI|Al|Am|Cr|EX|I达|NE|PU|TP|T大|U芯|Va|XT|ab|ah|at|be|da|et|ha|hd|in|lp|mi|nV|ph|ru|t在|t旗|ux|xA|一分|三方|上的|下谷|不会|与云|与更|与英|专家|中表|为这|也对|也预|了多|了我|争的|云服|些合|人公|人工|们已|们需|伙伴|会上|会成|伟达|伴关|作伙|作共|作归|作感|供商|公司|共同|关系|兴奋|其T|其与|分销|到兴|务提|司人|司预|合作|同销|售其|唯一|商我|商甲|商达|团支|在纽|基础|多合|多第|多进|多远|大会|奋该|家阿|对这|将与|将建|将有|工智|已与|已经|席技|并说|并预|底谷|建立|归根|感到|成为|成合|我们|技术|持的|提供|支持|文黑|方分|施负|施首|旗下|明了|明瓦|智能|更多|有更|服务|未来|术专|术的|来将|来销|根结|歌不|歌基|歌已|片A|片并|特A|瓦赫|甲骨|的C|的T|的唯|的采|着未|石集|础设|示并|示着|立更|竞争|第三|系也|系来|系证|约路|纽约|经走|结底|能基|芯片|英伟|表示|要这|计将|计未|设施|访中|证明|该公|说这|谷歌|负责|责人|赫达|走过|路透|达成|达特|达竞|过了|这些|这项|进展|远也|透N|采访|销售|销商|阿明|集团|需要|项技|预示|预计|首席|骨文|黑石"
-  ],
   [
    1796148617.6849356,
    "2P|7U|AO|AW|C2|DA|EC|NV|O推|P7|Ru|Se|S与|Ul|VD|Ve|WS|aR|aS|bi|er|in|lt|n的|ra|rs|rv|s服|tr|ub|ve|与英|云服|亚马|伟达|出搭|务A|务器|推出|搭载|服务|的E|英伟|载V|达N|逊云|马逊"
@@ -10916,15 +10909,17 @@
   [
    1796344396.2505116,
    "01|19|20|3月|9年|AO|CN|DA|NN|NV|N报|O首|Qa|Q级|VD|ac|at|au|cc|ce|es|ho|io|iz|n该|on|or|ri|sa|ss|th|ti|ut|za|一名|下属|不再|不确|不过|两名|为Q|为美|了解|予的|事的|二名|于2|些国|人士|人接|仁勋|今年|仍持|仍然|他不|他被|他过|以便|任命|会成|会议|伟达|但他|便进|信息|允许|充称|入某|全许|关美|再有|划的|别的|到今|前已|前是|勋于|勋周|勋是|勋的|去曾|及另|受美|受限|另一|可不|可以|可允|可因|可正|可目|可近|名了|名消|名知|名称|否仍|员会|员时|员质|周四|命为|四在|因此|国会|国国|国家|国总|国核|国能|在接|在美|士及|士称|士补|士透|多名|够接|委员|学技|安全|官黄|定自|实验|室但|室获|家实|密信|密直|属的|己的|已不|已被|席执|年3|年在|年获|度受|度机|式名|得Q|得美|得过|总统|息人|情人|成员|执行|技术|报道|拉莫|持有|据C|据一|授予|授权|接受|接触|撤销|效两|效第|斯国|斯阿|时仍|时表|是于|是否|普科|曾获|最高|月他|有人|有关|有效|有最|朗普|期已|术顾|机密|权Q|某些|核机|核计|正式|此事|此能|洛斯|消息|源部|然有|特朗|的人|的安|的洛|的许|的高|目前|直到|知情|确定|示他|科学|称为|称该|称黄|第二|级别|级安|级访|统特|美国|能够|能源|自己|英伟|莫斯|获得|行官|补充|表示|被任|被撤|解此|触有|触美|计划|议员|许可|许持|访问|询时|该许|质询|达N|过去|过安|过据|近期|进入|透露|道多|部下|部授|销黄|问委|问授|阿拉|限安|露英|露黄|顾问|首席|验室|高度|高级|黄仁"
+  ],
+  [
+   1796346198.4585528,
+   "00|0指|10|An|c将|hr|ic|nt|op|pi|ro|th|克1|入纳|将被|指数|斯达|纳入|纳斯|被纳|达克"
+  ],
+  [
+   1796346611.0168865,
+   "0F|0正|11|1月|20|26|4跟|6随|As|Fi|Gl|In|I指|Ju|KO|Ko|K海|Ma|OS|PI|SK|SP|Yu|ac|ag|al|an|ba|bo|cc|ci|em|en|et|gI|ge|iA|ib|i最|i第|lo|l首|me|nY|na|ng|nt|n表|ob|on|os|pi|se|sp|ss|tG|tM|un|一度|七个|三星|上涨|上行|上调|下跌|业盈|个交|个月|中一|为K|为市|为推|主要|买入|二次|于稳|五个|五继|五韩|交易|人工|仅用|他预|以及|以来|件制|企业|低点|体企|供支|便上|元走|入将|全需|其迅|内K|再度|准股|利预|到提|制造|力士|力量|加人|动指|势成|势趋|半导|历大|去五|去他|及外|反弹|受到|同行|后实|向技|周五|和S|商再|国K|国同|国投|国股|在经|场反|场预|均上|基准|增加|士均|外国|大幅|子和|安全|官J|定以|实现|导体|将为|将增|将是|尤其|工智|已经|市下|市周|市场|市式|席执|幅熊|幅超|度上|度受|度尤|式反|弹提|弹此|弹速|性牛|成为|我认|执行|技术|投资|持续|指数|指自|振权|推动|提供|提振|支撑|数上|数仅|数盘|日便|时期|易日|星电|是过|智能|最糟|月低|月内|期上|期已|期网|术性|权重|来的|次反|次在|正迈|此次|求将|海力|涨2|涨势|涨基|涨幅|涨逾|点以|熊市|牛市|猛指|现牛|用七|电子|的主|的时|的涨|的累|盈利|盘中|着市|硬件|示我|稳定|第二|糕的|糟糕|累计|经历|经过|络安|继续|续上|续买|网络|美国|者持|股三|股市|股指|能硬|自1|行官|行的|表示|要力|计半|计涨|认为|调韩|资者|走势|超过|趋于|跌后|跟随|迅猛|过2|过去|迈向|这将|速度|造商|逾4|重股|量这|随着|随美|需求|韩元|韩国|预期|预计|首席"
   ]
  ],
  "futu": [
-  "futu:1006295233",
-  "futu:1006294862",
-  "futu:1006294503",
-  "futu:1006294496",
-  "futu:1006294178",
-  "futu:1006295726",
   "futu:1006295687",
   "futu:1006297035",
   "futu:1006296940",
@@ -11718,17 +11713,15 @@
   "futu:1006439642",
   "futu:1006439352",
   "futu:1006439097",
-  "futu:1006438893"
+  "futu:1006438893",
+  "futu:1006442052",
+  "futu:1006441550",
+  "futu:1006441594",
+  "futu:1006441514",
+  "futu:1006441374",
+  "futu:1006440043"
  ],
  "news_recent": [
-  [
-   1795115562.3516037,
-   "economy fed goolsbee job now overheating prevent right surge"
-  ],
-  [
-   1795115564.2504008,
-   "$19 auction before billion tips treasury year yield"
-  ],
   [
    1795115566.1790774,
    "can fed goolsbee look persistent tariffs them through"
@@ -14920,6 +14913,14 @@
   [
    1796345282.7660973,
    "2019 access america breaking ceo clearance cnn earlier granting held him his huang jensen level nuclear nvidia recently reportedly revoked secrets security top until year"
+  ],
+  [
+   1796346070.8414948,
+   "2019 access alamos america but ceo clearance department disclose energy granting held here him https huang jensen laboratory least level los march mbdoj9sk93 national nuclear nvidia read reportedly revoked secrets since top until www"
+  ],
+  [
+   1796346248.2342713,
+   "100 2026 anthropic december effective enter index nasdaq pbc"
   ]
  ],
  "opt_daily_embed": {
