@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208742",
-  "wscn:3208758",
   "wscn:3208756",
   "wscn:3208755",
   "wscn:3208753",
@@ -1709,7 +1707,9 @@
   "wscn:3210912",
   "wscn:3210911",
   "wscn:3210915",
-  "wscn:3210914"
+  "wscn:3210914",
+  "wscn:3210919",
+  "wscn:3210918"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3205,7 +3205,8 @@
   "tg:WatcherGuru/16564",
   "tg:WatcherGuru/16567",
   "tg:WatcherGuru/16565",
-  "tg:WatcherGuru/16568"
+  "tg:WatcherGuru/16568",
+  "tg:WatcherGuru/16569"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3381,7 +3382,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796424686.8932705,
+ "congress_last_check": 1796426540.9228916,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3468,7 +3469,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796426147.0171838,
+ "earnings_last_check": 1796426779.6624224,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6008,7 +6009,8 @@
   "tg:disclosetv/22331",
   "tg:disclosetv/22332",
   "tg:disclosetv/22333",
-  "tg:disclosetv/22334"
+  "tg:disclosetv/22334",
+  "tg:disclosetv/22335"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45523",
@@ -6971,9 +6973,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150759",
-  "tg:FinancialJuice/150758",
-  "tg:FinancialJuice/150757",
   "tg:FinancialJuice/150756",
   "tg:FinancialJuice/150755",
   "tg:FinancialJuice/150754",
@@ -7770,18 +7769,13 @@
   "tg:FinancialJuice/151557",
   "tg:FinancialJuice/151559",
   "tg:FinancialJuice/151561",
-  "tg:FinancialJuice/151560"
+  "tg:FinancialJuice/151560",
+  "tg:FinancialJuice/151564",
+  "tg:FinancialJuice/151563",
+  "tg:FinancialJuice/151562"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796223412.2524774,
-   "01|11|1B|1月|Bu|Ci|Fu|In|We|ad|de|d在|el|er|es|gt|id|in|it|li|ll|l旗|nF|nd|ne|ng|ns|on|sI|si|ss|ta|to|un|us|份增|在1|增长|旗舰|月份|舰W|长0"
-  ],
-  [
-   1796223653.7567968,
-   "29|9创|上涨|克生|创历|历史|史新|技指|指数|数上|斯达|新高|涨2|物科|生物|科技|纳斯|达克"
-  ],
   [
    1796224191.888975,
    "12|2亿|AI|De|Di|I初|Je|Lo|an|co|ea|ef|er|ey|ff|fr|is|n旗|oo|op|ov|p募|re|ry|sc|ve|yD|yL|下A|亿美|元英|公司|创公|初创|募资|司D|国金|旗下|时报|美元|英国|融时|资1|金融"
@@ -10973,6 +10967,14 @@
   [
    1796425163.4336898,
    "16|6战|F1|一架|人艇|伊朗|华尔|员由|在伊|坠毁|尔街|战机|救起|无人|日报|朗附|机在|架F|毁飞|由无|艇救|行员|街日|起华|近坠|附近|飞行"
+  ],
+  [
+   1796426597.8347194,
+   "Ho|Ka|K海|SK|So|at|ch|di|gm|hu|hy|id|ig|li|l发|mS|oc|ol|th|ul|yH|人S|人感|们尊|但我|储芯|公司|决定|到失|力士|厂的|发言|司放|司的|国的|国纽|在本|在美|地建|士在|失望|存储|尊重|属公|州长|工厂|建设|弃在|感到|我们|打算|放弃|望但|本地|海力|片工|的决|的打|的附|算让|约州|纽约|美国|芯片|言人|让人|设存|该公|重该|长K|附属"
+  ],
+  [
+   1796426775.7612307,
+   "仁勋|们的|会议|到国|刻对|勋就|可能|员们|国会|国总|对待|就应|应该|总统|普可|朗普|特朗|的苛|统特|美国|能黄|苛刻|议员|该遭|遭到|黄仁"
   ]
  ],
  "futu": [
