@@ -86,9 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42855",
-  "truth:https://www.trumpstruth.org/statuses/42851",
-  "truth:https://www.trumpstruth.org/statuses/42852",
   "truth:https://www.trumpstruth.org/statuses/42853",
   "truth:https://www.trumpstruth.org/statuses/42854",
   "truth:https://www.trumpstruth.org/statuses/42850",
@@ -885,7 +882,10 @@
   "truth:https://www.trumpstruth.org/statuses/43832",
   "truth:https://www.trumpstruth.org/statuses/43830",
   "truth:https://www.trumpstruth.org/statuses/43831",
-  "truth:https://www.trumpstruth.org/statuses/43829"
+  "truth:https://www.trumpstruth.org/statuses/43829",
+  "truth:https://www.trumpstruth.org/statuses/43836",
+  "truth:https://www.trumpstruth.org/statuses/43835",
+  "truth:https://www.trumpstruth.org/statuses/43834"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3399,7 +3399,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796503585.7904818,
+ "congress_last_check": 1796505444.2138758,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3486,7 +3486,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796504998.1585696,
+ "earnings_last_check": 1796505745.9673872,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3881,7 +3881,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796504637.712695,
+ "gas_last_check": 1796505864.2814403,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7799,10 +7799,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1796228495.814512,
-   "Se|af|em|fo|ma|or|会参|会的|克将|务部|卢特|参议|受国|员会|商务|国会|国商|委员|将接|尼克|接受|特尼|的面|美国|行委|议院|谈S|部长|银行|长卢|院银|面谈"
-  ],
-  [
    1796228975.8006723,
    "会听|克希|加国|务部|卢特|参加|听证|商务|国会|国总|尼克|希望|总统|普商|朗普|望参|特尼|特朗|统特|美国|证会|部长|长卢"
   ],
@@ -10997,10 +10993,13 @@
   [
    1796492589.1142209,
    "02|20|27|7年|AI|An|BC|CA|Cr|I发|I就|I正|I的|Op|PB|Po|Qu|an|ap|cP|c与|c和|en|gr|hr|hy|ic|mC|nA|nt|og|op|os|pe|ph|pi|pt|ra|ro|ry|st|tQ|th|to|tu|ua|um|yp|y迁|一时|一直|上半|与O|与美|业模|两家|个月|了这|了部|于协|互联|些漏|人员|从原|作强|使用|保护|全的|全防|公司|公开|其被|内部|几个|分保|切合|前自|前至|加密|加强|加快|助开|半年|协助|原定|发布|发现|发针|司均|各自|合作|合声|后提|后量|向后|向美|告了|员各|和O|和内|商业|国政|在加|在测|在漏|均正|型和|型攻|型时|型的|域进|声明|大幅|子密|存在|学P|学领|安全|定的|家公|密切|密技|密码|对商|对广|就近|展发|已第|布的|布联|幅提|年上|年两|年后|并一|广泛|府报|开发|强对|强烈|快向|技术|护互|护防|报告|持加|据A|提前|支持|攻击|政府|数年|新型|方密|时A|时间|明近|月来|期密|未公|术存|术的|来在|模型|止其|正在|正大|泛使|洞已|洞并|洞据|测试|漏洞|烈支|现了|现部|用于|用加|的加|的安|的数|的新|的模|的研|的迁|的进|直与|码学|研究|移时|移的|程与|究人|第一|系统|统的|网安|美国|美方|联合|联网|自发|自身|至2|表从|被用|试未|身系|迁移|近几|近期|这些|进展|进程|部分|部模|量子|针对|间向|间表|防护|防止|领域"
+  ],
+  [
+   1796505682.9271183,
+   "02|20|27|7年|AP|Ge|Go|I技|PI|eG|em|gl|iA|in|le|mi|ni|og|oo|之一|乐面|产力|人员|从基|件正|价值|体验|供体|值这|具转|力工|变之|可能|向娱|向消|员表|和情|基础|大的|娱乐|工具|年最|很可|情绪|技术|提供|施生|是2|最大|术人|正迅|消费|生产|的转|础设|示软|绪价|能是|表示|设施|费提|转变|转向|软件|迅速|这很|速从|面向|验和"
   ]
  ],
  "futu": [
-  "futu:1006484484",
   "futu:1006484460",
   "futu:1006484423",
   "futu:1006484407",
@@ -11799,7 +11798,8 @@
   "futu:1006598824",
   "futu:1006598812",
   "futu:1006598941",
-  "futu:1006599141"
+  "futu:1006599141",
+  "futu:1006599270"
  ],
  "news_recent": [
   [
