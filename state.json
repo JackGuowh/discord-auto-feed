@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208768",
   "wscn:3208766",
   "wscn:3208765",
   "wscn:3208764",
@@ -1709,7 +1708,8 @@
   "wscn:3210930",
   "wscn:3210929",
   "wscn:3210928",
-  "wscn:3210952"
+  "wscn:3210952",
+  "wscn:3210973"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3389,7 +3389,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796444924.2064843,
+ "congress_last_check": 1796446776.4441264,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3476,7 +3476,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796446215.7500079,
+ "earnings_last_check": 1796447075.5262315,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3871,7 +3871,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796445464.4923947,
+ "gas_last_check": 1796446718.5456986,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3976,7 +3976,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi6gFBVV95cUxNNW0xY3lISy1xbGxWd0tONk9SQ0lfT2IwUzRMRFVRaldJejU5Y2tyRU15aHAxZFc2OG9iYTc2MTEwSW9kM3NwSjN0bWJfc1l5QmZSVVFMMnZmZElQOXBtLVN1TUZpdHQyOVh0N0JObVpNOVBzR0syQkFsM2s0YzdjSDlXbVJhYWZkYU1ueFMzRTBHc0VZUlpsMzNERTlPV1B1clRTYTRwRWQwSFdDLVdxc0RaZXBRZnJ6UWNsQXloaUN2bUt0NDlWNDU1MllhY21Sa0YxUWMySlp1SFlrTm9hYktRTWVJRWtOUHc",
   "gas:CBMimwFBVV95cUxNcElFZVRHQmtLQjNDVjZnTXhuY2tZZ1JSTWFTVktQVTRxa3dwMk01bFZ6TmlfWElEU1hpOVpkak5BUUFXLTdVbi1PSl9RX3d3eW0xUV9GeGNFOHJLcElBeF9NT0hNR053cWVTWGJLVEtOeWJlRk1YMDVYVHpBUWJYeHNWTTNsUGpUNXNUR2hiNkFRU3VjZ3NkRGE2VQ",
   "gas:CBMi2gJBVV95cUxOMTE3QWxFa090QnE0bk4xLUUzNk1XeXVxQ3lQYm1raFlUMjVzWTBBX3VpU293Sjh1akVsV2xfS19JUGxNd3RRbFVabUVLNmZZSmZFeS04Z0dEemVBZzluMnVHcjF5eTZaTFE2Y09nYmFNV1VJT0xOVWpFUFVlVUlHcEM4eDlhN0NsakJSal9EV3BZeFVSUXlhSENHcWw3N2VLMmRIN0xSVFJKblhsZlBDWktRNGJfazVQd1FvVGxyWHpoUlYzU1RnNWFKX01FMm1jMGpibTg3WEM5d2p2M3hrTkdFN3oxWnR0X0ZIUzNsRDJqUU8tNzhxLURxLW16dUlIU21QVy1pWF9pN1RiX1l0NUV4X0hGam4tcWlxQ1FIWkhkVENrM2wxeDJ4Z1M2TkpTOS1DXzVBTU1aa2tpcUVuMUJMbkdQMTZDdWxNNTRScmZzejUxSjhLVW93",
   "gas:CBMinwFBVV95cUxOWnpaMHp3MEFQbUZiNlB6T0RUZTdEYjRpbVJlQnk3dF9lU25QYkxtRmJjaldJdEM1QnlyRmotRjBJRE5JeHF1Umw0TzVia3RxbDh3SVJjWHlUNlQwT3BCNnM1VlNSaDlEOW1vbm9FUkFIWElYU3dGb2NnVkJIek9XRVRRVmJURWVhU2R2RW1iNEJ3WWhhY2M0RFVEQ0RkWU0",
@@ -4775,7 +4774,8 @@
   "gas:CBMid0FVX3lxTFBuRVRKLVB6SUlQRlIzb1ZWcGFRM1owSGdTR0hTVU9QSWVYLXJkd21YLVF0ekpjVU1LSVNVNFRZVzk4cVlQazNOOHdLMGlfb1E5YTJMR3NPQlBWdTlUUlZ6M3B1N1ZPeElXbmo1dGtLLWJUeVo0bmNn",
   "gas:CBMi5wFBVV95cUxQRHE0cC15NHRvTXJDWVNwUnk1MGFTTXc1c2ZwQ1FMNjlHWnFFemhQeW1qeVo0am96d3pJMUlzRG0tOEc5djVSYnF6d2M2d1R6djZRbGg1TVRaY2ZYUV9LT2s4NF91TUtFdU5wNF9Ma1JYM0RaMTMwVTdkTXY3aFJHcUlGbjJfR19zUmFDUGhNVjdvNVFwdW9jU0x6a0tkOS0tSXJTNnNINXp3TjJOMHM1dkZtWmY3bmphdVFiYnpSZ2djT1BRX05HVmRPUjZsVlo1aEpxRWRsMkZ6NU1WdGtibTZOWEhyNHc",
   "gas:CBMiYkFVX3lxTFBrOTdjX09iR3ZGcXp6ZGJBZE1mSUJ1R0tKVXJvalNKc0l3X1VQWnJrMEdsR21JN1ROZ3g1dTZxSW9hZmtWcnVQQ0VwWVJCYVhESklOdDhQQm5iVU1NdFZCTUp3",
-  "gas:CBMid0FVX3lxTE9WaGcyOTVKM2ZCUDUycnN0RHJRdjBlbl9YV0hNVzI2bDFlTHNYdVJieEhDVVgzZmN3Z1p0c3ZCN1hzUGJZVkhLSktUWnZLc09FVUN2OVRMWXFIdWYtcm0tSDdMblNycGtYendyUzRtUTBobE1jT2xj"
+  "gas:CBMid0FVX3lxTE9WaGcyOTVKM2ZCUDUycnN0RHJRdjBlbl9YV0hNVzI2bDFlTHNYdVJieEhDVVgzZmN3Z1p0c3ZCN1hzUGJZVkhLSktUWnZLc09FVUN2OVRMWXFIdWYtcm0tSDdMblNycGtYendyUzRtUTBobE1jT2xj",
+  "gas:CBMitgFBVV95cUxNUWlhWjZVcVBOZHB6ZEtDZTd3czFqZWhnM2xTVzVoZ29qLW1PZnNMLXJ2cFBlVG45eURPNFRTc0FHTXNHWGxCMWhJX2VhYXRDdVRLaEdwQTlibVdCc1MxNC1yRkg4T0tqaENTdWlzLWhGR19hWkdpUFY0WW9haHZ4LUN4c2pKcGt1dDF3VUxHRkRWVWhPeGhtMTM4RUh6N0lNYU9FTTF6b3Z3UjlBR0VlMHNHNFQzQQ"
  ],
  "shows_last_day": "2026-12-04",
  "shows_init": "2026-10-22",
@@ -7786,10 +7786,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796227245.797643,
-   "02|20|25|26|5年|6年|AI|Al|El|I主|I发|I并|I算|Wi|aW|an|do|dr|ex|il|iz|le|li|ls|nE|nd|on|o表|ra|so|xa|zo|一的|三倍|不是|业在|业随|中心|中的|为它|为支|主管|主题|二级|于承|些依|些因|交易|产为|产解|产高|人基|人短|人都|今公|以具|价值|价权|企业|会数|但市|但拒|体资|体金|供应|依赖|信贷|倍但|值的|全年|全球|公司|具体|具有|决方|力供|力的|力设|单一|发展|取的|司投|司获|合同|同和|和实|和技|和芯|和输|售价|因A|在私|场交|场非|域该|基础|备和|多资|它是|定价|实体|实物|家和|家逐|展造|工人|已接|市场|希望|常希|年全|年的|年迄|并不|应时|心二|惕那|成电|所有|承载|技术|投资|披露|拒绝|拥有|持的|据中|接近|提醒|支持|数据|数量|方案|施领|时间|明朗|易中|易但|易机|易该|是单|是高|更青|有人|有真|有约|朗高|望所|术工|机会|权的|束力|案主|款高|正定|渐明|片转|物资|球多|电力|的三|的交|的企|的信|的合|的实|的数|的贷|的赢|盛资|真正|着A|睐以|睐那|短缺|础设|示A|私人|称2|算力|管A|管全|管提|管称|管青|约束|级市|绝披|缺而|者警|而拥|芯片|获取|行更|表和|表示|解决|警惕|认为|设备|设施|该公|该行|贷交|贷款|资于|资产|资管|资者|赖电|赢家|转售|载A|输家|迄今|近2|逐渐|造成|那些|都认|醒投|量已|金额|间表|随着|露具|青睐|非常|领域|题交|高盛"
-  ],
   [
    1796227293.7358968,
    "AO|CE|DA|EO|NV|OC|O黄|VD|仁勋|伟达|勋需|华盛|在华|多时|待在|时间|更多|盛顿|花更|英伟|要花|达N|间待|需要|黄仁"
@@ -10985,6 +10981,10 @@
   [
    1796446030.6749823,
    "01|15|20|25|3月|56|5年|5日|6尽|6椭|6的|6目|A周|A早|A曾|CC|C这|EC|Mo|NS|P2|SA|a于|a在|il|la|ll|oz|zi|一则|一篇|一调|一项|三发|上仍|不详|不过|专家|中剔|中寻|临风|之后|也在|书具|书的|了P|了重|于人|于周|于椭|互联|五宣|些加|些发|人工|仍被|从N|从推|以判|们正|件不|任何|份伪|伪造|但P|位密|体措|体时|何用|使用|保护|光指|免受|全局|全屏|公司|其从|其并|具体|准基|准此|出全|出这|列表|则语|判断|利用|前在|前美|剔除|力淘|加密|努力|包括|博文|发商|发布|发数|发现|受窃|可能|司M|司也|后任|向了|听或|告火|告称|周三|周五|和火|哪些|商M|商谷|器开|器组|器都|国国|国家|图从|圆曲|在2|在一|在互|在努|基于|声明|多位|大威|威胁|字证|学E|学家|学特|安全|宣布|家们|家安|家都|密技|密标|密码|密算|对加|寻找|将其|将弹|将目|就已|尽管|局N|屏警|工智|已将|布一|布正|布的|年就|并未|广泛|开发|弃用|弹出|性来|成了|或身|户若|手弃|找线|技术|护数|括替|指向|换掉|据免|掉使|推荐|措施|数字|数学|数据|整的|文称|断哪|施包|日之|早在|时间|明中|智能|曲线|曾发|替换|月1|未给|术利|术构|来保|构成|某些|标准|椭圆|歌和|歌表|正着|正试|此前|母公|汰使|法可|法的|泛使|浏览|淘汰|火狐|焉不|特性|狐母|狐浏|现对|生算|用P|用一|用户|用椭|用的|用该|的具|的加|的声|的数|的某|的浏|的网|的警|的证|目光|目前|着手|码学|示3|种技|称基|称该|窃听|站浏|签发|算法|管N|篇博|索以|线密|线的|线签|线索|线衍|组件|给出|网上|网站|网页|美国|联网|胁该|能的|能面|若访|荐列|衍生|表专|表中|表示|被广|览器|警告|访问|证书|试图|该公|该曲|该标|详的|语焉|调整|谷歌|身份|过其|这一|这种|造谷|都将|重大|问使|间表|除但|险多|面临|页浏|项广|风险"
+  ],
+  [
+   1796446593.4437747,
+   "02|12|15|1谷|20|25|27|2月|3日|3月|56|5日|6r|6s|6密|6的|7年|A密|CA|Ch|LS|Mo|P2|S证|TL|a分|a则|cp|ec|e将|hr|il|la|ll|me|om|oz|p2|r1|ro|se|zi|上设|不再|与火|中含|中间|书上|书或|书链|任使|任证|使用|信任|停止|再信|分别|则未|别宣|加密|加速|发商|后量|向用|含使|告M|商M|器开|国当|圆曲|在T|地时|子迁|定硬|宣布|密算|密钥|将不|将停|将弃|布将|年3|并向|开发|弃用|当地|性期|或中|户显|整页|日谷|日起|时间|显示|曲线|月1|月3|期限|未在|根证|椭圆|歌与|歌将|歌称|止信|法P|浏览|火狐|点并|狐浏|用P|用户|用椭|的C|的根|的站|硬性|示整|称自|移美|站点|算法|线加|美国|自2|览器|警告|设定|证书|谷歌|起C|迁移|速后|量子|钥加|钥的|链中|间1|间C|页警"
   ]
  ],
  "futu": [
