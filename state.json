@@ -3216,7 +3216,8 @@
   "tg:WatcherGuru/16580",
   "tg:WatcherGuru/16582",
   "tg:WatcherGuru/16584",
-  "tg:WatcherGuru/16585"
+  "tg:WatcherGuru/16585",
+  "tg:WatcherGuru/16586"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3392,7 +3393,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796481548.227436,
+ "congress_last_check": 1796483355.4102483,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3479,7 +3480,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796483332.9080129,
+ "earnings_last_check": 1796483957.3345876,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3874,7 +3875,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796482408.0931184,
+ "gas_last_check": 1796483654.5806215,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3979,7 +3980,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiZEFVX3lxTE03ZVFVWHhiOVJRQmYyTndRZldnWUxia1dydHV4U0hneF9PeFRWSDJwME81VWllRTNuN3pQVnBqcHFCbjBFSVQ5NUFUU1FCWklHRmdkOFdwZUd6SHdYLVFXeWtRdVA",
   "gas:CBMiUEFVX3lxTE1jWmp6dnE2bGs3UUxsSzRudXp0X05sUGJPZERnd3NrTG1PQkFPMTViVUI4cU1TaDc3UlI2bmxOMVVXcmh0Yy16VGtpMkdfbE1R",
   "gas:CBMiY0FVX3lxTE1LSVh0dUlPNktxTjl6bUs4WjdGXzVyeFVzLVcydWU5QmJKRDhfUW9mOHBxN1pxZk9VNmFEVm14YlRkclVkcU5rNklWc0xYdkE5VGJORjA3aE5FODRDZzZaZlN0aw",
   "gas:CBMiYkFVX3lxTE1HczQwdXRubDI2QzctSXRSdG1DLTIzZHVObmtnaG9nTmdNUnVEMXQzdzZ5S2JOX2MyRVRxc0NfRURlbk5RMFQ0NGNvakl0Y0hzd0pWVWhBS09GbzRrdFlMWE1B",
@@ -4778,7 +4778,8 @@
   "gas:CBMiswFBVV95cUxQUldHVzBlMlliVmFpekNXTFB2TlRhVVRZR3liWThMMnl5eEU1SGt1RkgwNnY4MlM5a1U2UU1ua0ItZFk1akN6MnVvcGtqZnpPZnFWX2Y4VTFxZFNGSW83SEowZnAtVDBlQ2s0dDk0UGVZU0xlMkxmc1N4bVJOTGI4THdueGxydS11MmJQWmVJMGFDQmdtRTRNNXVEMzMxSFV0SmpfQXlvLUJ5WVFwZEZRRTNQMA",
   "gas:CBMiVkFVX3lxTE9iVkRqX2NucVRfTE12U1lKSkF6d0E4OHZ0dmVGZjhXdm9raW92QUpwaU1PVWxSQWQyVXdTUjBoQ19fYzJBSDZhdU0waGV1MFZJQThSQWRn",
   "gas:CBMieEFVX3lxTE5fWnpJQUZ6WHNoSFl5eGo1VGtqcWhLbXk2cmlZMk44MnV3YVdub2RydDlLZGVRQVBHdEl1SVVmUWMyNEpob0paTC1KdVVOSWxhX3ZsTkxpcXVGUWRXcVRxQTBmcldGXzJPYmtHblZEOFAzQWRXZlFMaA",
-  "gas:CBMijgFBVV95cUxPSlZrTFZ6aDRCRWpaeG03RkIweDh1Y1NxejQxSjJFSzdaVWE0OWlCOW05YkpHTnBmOWk5dzNiVVB3SzBJdmNTbTQxRXZZRG0xQ1RkWktuU1lfVWdHMjRZUEpwRlRxV2Z2bXRmclRJaHlwQzg3WkxNUnJvOU1LdHNYNFEtSjM5bWcydHlaVmlB"
+  "gas:CBMijgFBVV95cUxPSlZrTFZ6aDRCRWpaeG03RkIweDh1Y1NxejQxSjJFSzdaVWE0OWlCOW05YkpHTnBmOWk5dzNiVVB3SzBJdmNTbTQxRXZZRG0xQ1RkWktuU1lfVWdHMjRZUEpwRlRxV2Z2bXRmclRJaHlwQzg3WkxNUnJvOU1LdHNYNFEtSjM5bWcydHlaVmlB",
+  "gas:CBMiXEFVX3lxTFBrR0NXaFlUaHBHeVZyM2FFS0ZUNVlzV3ByaERCY0lPZkhHNEdyWDN6YTFzSTJPUkVVTFVTTVVOaktxRzliOU9lTVJXQUw3dXBzZGpqQjhhaUxQcXBT"
  ],
  "shows_last_day": "2026-12-05",
  "shows_init": "2026-10-22",
@@ -6988,7 +6989,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150846",
   "tg:FinancialJuice/150855",
   "tg:FinancialJuice/150854",
   "tg:FinancialJuice/150853",
@@ -7787,7 +7787,8 @@
   "tg:FinancialJuice/151646",
   "tg:FinancialJuice/151645",
   "tg:FinancialJuice/151644",
-  "tg:FinancialJuice/151643"
+  "tg:FinancialJuice/151643",
+  "tg:FinancialJuice/151648"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
