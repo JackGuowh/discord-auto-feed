@@ -3222,7 +3222,8 @@
   "tg:WatcherGuru/16589",
   "tg:WatcherGuru/16590",
   "tg:WatcherGuru/16594",
-  "tg:WatcherGuru/16596"
+  "tg:WatcherGuru/16596",
+  "tg:WatcherGuru/16597"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3485,7 +3486,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796498545.664684,
+ "earnings_last_check": 1796499350.874706,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6034,7 +6035,6 @@
   "tg:disclosetv/22339"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45527",
   "tg:insiderpaper/45528",
   "tg:insiderpaper/45531",
   "tg:insiderpaper/45530",
@@ -6833,7 +6833,8 @@
   "tg:insiderpaper/46385",
   "tg:insiderpaper/46386",
   "tg:insiderpaper/46387",
-  "tg:insiderpaper/46388"
+  "tg:insiderpaper/46388",
+  "tg:insiderpaper/46389"
  ],
  "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
@@ -10999,7 +11000,6 @@
   ]
  ],
  "futu": [
-  "futu:1006482105",
   "futu:1006481631",
   "futu:1006481565",
   "futu:1006481531",
@@ -11798,13 +11798,10 @@
   "futu:1006598550",
   "futu:1006598591",
   "futu:1006598582",
-  "futu:1006598634"
+  "futu:1006598634",
+  "futu:1006598659"
  ],
  "news_recent": [
-  [
-   1795364387.9345393,
-   "answers aware bessent business cbs committees confident determine level need nvidia secretary seeking swiftly treasury which"
-  ],
   [
    1795384651.275727,
    "$andd $anuu access alerts anthropic bookmark disclosures etfs follow full https idiaowcd75 leverage leveraged long monday now public risk set shares short starts trading your ztrelsculi"
@@ -15000,6 +14997,10 @@
   [
    1796491900.474601,
    "$ant anthropic cryptography disclosed discovered internet jointly models openai protects their unreleased weaknesses"
+  ],
+  [
+   1796498869.1125283,
+   "attacks computer cryptographic designed elon encryption money musk post quantum ready resist"
   ]
  ],
  "opt_daily_embed": {
