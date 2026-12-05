@@ -3389,7 +3389,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796459585.592627,
+ "congress_last_check": 1796461386.7438643,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3476,7 +3476,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796460752.1437192,
+ "earnings_last_check": 1796461566.6664474,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3871,7 +3871,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796460272.7052987,
+ "gas_last_check": 1796461503.9991007,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6983,10 +6983,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150801",
-  "tg:FinancialJuice/150800",
-  "tg:FinancialJuice/150799",
-  "tg:FinancialJuice/150798",
   "tg:FinancialJuice/150797",
   "tg:FinancialJuice/150802",
   "tg:FinancialJuice/150811",
@@ -7782,7 +7778,11 @@
   "tg:FinancialJuice/151590",
   "tg:FinancialJuice/151589",
   "tg:FinancialJuice/151588",
-  "tg:FinancialJuice/151587"
+  "tg:FinancialJuice/151587",
+  "tg:FinancialJuice/151600",
+  "tg:FinancialJuice/151599",
+  "tg:FinancialJuice/151598",
+  "tg:FinancialJuice/151597"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10988,11 +10988,6 @@
   ]
  ],
  "futu": [
-  "futu:1006467827",
-  "futu:1006467768",
-  "futu:1006467404",
-  "futu:1006469560",
-  "futu:1006469535",
   "futu:1006469207",
   "futu:1006471031",
   "futu:1006470371",
@@ -11787,13 +11782,14 @@
   "futu:1006585106",
   "futu:1006585093",
   "futu:1006585070",
-  "futu:1006584731"
+  "futu:1006584731",
+  "futu:1006585996",
+  "futu:1006585967",
+  "futu:1006585646",
+  "futu:1006585607",
+  "futu:1006585549"
  ],
  "news_recent": [
-  [
-   1795364370.677339,
-   "com congress control cuts democrats donald https next plan president reverse taking tax trump watcherguru year"
-  ],
   [
    1795364373.9664612,
    "anthropic approvals bankers changes concerns familiar hurried ipo last leak matter minute people plagued unusual"
@@ -14989,6 +14985,10 @@
   [
    1796437903.073601,
    "artists away cutting disclose effort entirely here https human jy4j12m6o2 low made market money off pulling read royalties saying share songs subscription tracks www youtube"
+  ],
+  [
+   1796461024.530752,
+   "billions caused closure energy hit hormuz kaabi losses minister qatar revenues severely strait"
   ]
  ],
  "opt_daily_embed": {
