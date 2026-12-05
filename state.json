@@ -3214,7 +3214,8 @@
   "tg:WatcherGuru/16575",
   "tg:WatcherGuru/16578",
   "tg:WatcherGuru/16580",
-  "tg:WatcherGuru/16582"
+  "tg:WatcherGuru/16582",
+  "tg:WatcherGuru/16584"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3390,7 +3391,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796477893.1875002,
+ "congress_last_check": 1796479744.7703588,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3477,7 +3478,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796479238.4602613,
+ "earnings_last_check": 1796480047.2296798,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3872,7 +3873,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796478758.8804927,
+ "gas_last_check": 1796479985.425628,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3977,7 +3978,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMimgFBVV95cUxNZHJiUi1pSWlER1ZubXZpYjczYS1LWlpDSkE3RFFQWk9SZVNQTS12eEpfTDFYbW1HaWIzM3NsVV9ad3c5SndXemZmbXVabzNfbVowQkRvbnRkOFpIcFN1RUt4OXZjR0hSdzdMVEdvSmVmdnM1cEUzLWd2cFdYV3doLTNFaG9TU2tWaEdUTkE2eFliUGRSZVdSS0JR",
   "gas:CBMi0wFBVV95cUxORFhoQ092Z3EtQ19yZm44ckt6eHlYVFRvbjFUY0NEU1pBRU5mcGdIejFkOGphc2JLODRIeXFnZWE5bkpGNW9BRzZhYjhud0lCcWstMDJsMjctSUE2SlFWYjU5c1ZJeFBlczhMYlN2WmhfNm5FOTh1MzZvX3F3ODB5NGRIX3UzTlgyRXFBdk1RcW1TcURDMWRYMk9fdmtNZXF1VnNBRm1KQ0YyUURTWFdyTjl5ZHR5a01RRUdYVHU3Q0ZtVTdOV25ZYk9hanNnNWtEQXU4",
   "gas:CBMiZEFVX3lxTE03ZVFVWHhiOVJRQmYyTndRZldnWUxia1dydHV4U0hneF9PeFRWSDJwME81VWllRTNuN3pQVnBqcHFCbjBFSVQ5NUFUU1FCWklHRmdkOFdwZUd6SHdYLVFXeWtRdVA",
   "gas:CBMiUEFVX3lxTE1jWmp6dnE2bGs3UUxsSzRudXp0X05sUGJPZERnd3NrTG1PQkFPMTViVUI4cU1TaDc3UlI2bmxOMVVXcmh0Yy16VGtpMkdfbE1R",
@@ -4776,7 +4776,8 @@
   "gas:CBMiYEFVX3lxTE9iRFRialpSS25TdVBVbFFxSEtNRktTdDNONTZCSmlrNnpmWjJsVFJVMGxwUHd4a0RvSWIyWjQwV3prWUIxclE3S3RFUnNWZXdpd2hwSmpyYjR2bHpkVGxHaQ",
   "gas:CBMiX0FVX3lxTE9hMGg1bVpGR3RYQVdNQ0czYVdkUC1lOWxSTEpoMTc2Ul9MYWVVRHZUcTlhRTVSbVFrSi16emZuMGRWN0Z2VUxyVHp0QkJZckFZN2FVTlp2Vm1RbmFQWTFj",
   "gas:CBMiswFBVV95cUxQUldHVzBlMlliVmFpekNXTFB2TlRhVVRZR3liWThMMnl5eEU1SGt1RkgwNnY4MlM5a1U2UU1ua0ItZFk1akN6MnVvcGtqZnpPZnFWX2Y4VTFxZFNGSW83SEowZnAtVDBlQ2s0dDk0UGVZU0xlMkxmc1N4bVJOTGI4THdueGxydS11MmJQWmVJMGFDQmdtRTRNNXVEMzMxSFV0SmpfQXlvLUJ5WVFwZEZRRTNQMA",
-  "gas:CBMiVkFVX3lxTE9iVkRqX2NucVRfTE12U1lKSkF6d0E4OHZ0dmVGZjhXdm9raW92QUpwaU1PVWxSQWQyVXdTUjBoQ19fYzJBSDZhdU0waGV1MFZJQThSQWRn"
+  "gas:CBMiVkFVX3lxTE9iVkRqX2NucVRfTE12U1lKSkF6d0E4OHZ0dmVGZjhXdm9raW92QUpwaU1PVWxSQWQyVXdTUjBoQ19fYzJBSDZhdU0waGV1MFZJQThSQWRn",
+  "gas:CBMieEFVX3lxTE5fWnpJQUZ6WHNoSFl5eGo1VGtqcWhLbXk2cmlZMk44MnV3YVdub2RydDlLZGVRQVBHdEl1SVVmUWMyNEpob0paTC1KdVVOSWxhX3ZsTkxpcXVGUWRXcVRxQTBmcldGXzJPYmtHblZEOFAzQWRXZlFMaA"
  ],
  "shows_last_day": "2026-12-05",
  "shows_init": "2026-10-22",
@@ -6984,9 +6985,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150832",
-  "tg:FinancialJuice/150831",
-  "tg:FinancialJuice/150845",
   "tg:FinancialJuice/150844",
   "tg:FinancialJuice/150843",
   "tg:FinancialJuice/150842",
@@ -7783,7 +7781,10 @@
   "tg:FinancialJuice/151635",
   "tg:FinancialJuice/151634",
   "tg:FinancialJuice/151633",
-  "tg:FinancialJuice/151632"
+  "tg:FinancialJuice/151632",
+  "tg:FinancialJuice/151642",
+  "tg:FinancialJuice/151641",
+  "tg:FinancialJuice/151640"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10989,12 +10990,6 @@
   ]
  ],
  "futu": [
-  "futu:1006479459",
-  "futu:1006479323",
-  "futu:1006479207",
-  "futu:1006479172",
-  "futu:1006479134",
-  "futu:1006479121",
   "futu:1006479026",
   "futu:1006478854",
   "futu:1006478782",
@@ -11788,7 +11783,13 @@
   "futu:1006594381",
   "futu:1006594339",
   "futu:1006594290",
-  "futu:1006594100"
+  "futu:1006594100",
+  "futu:1006594733",
+  "futu:1006594637",
+  "futu:1006594620",
+  "futu:1006594569",
+  "futu:1006594563",
+  "futu:1006594553"
  ],
  "news_recent": [
   [
