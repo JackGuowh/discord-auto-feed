@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208764",
   "wscn:3208763",
   "wscn:3208762",
   "wscn:3208760",
@@ -1709,7 +1708,8 @@
   "wscn:3210952",
   "wscn:3210973",
   "wscn:3210997",
-  "wscn:3211012"
+  "wscn:3211012",
+  "wscn:3211040"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3478,7 +3478,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796480047.2296798,
+ "earnings_last_check": 1796480922.583683,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6985,11 +6985,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150844",
-  "tg:FinancialJuice/150843",
-  "tg:FinancialJuice/150842",
-  "tg:FinancialJuice/150848",
-  "tg:FinancialJuice/150847",
   "tg:FinancialJuice/150846",
   "tg:FinancialJuice/150855",
   "tg:FinancialJuice/150854",
@@ -7784,14 +7779,15 @@
   "tg:FinancialJuice/151632",
   "tg:FinancialJuice/151642",
   "tg:FinancialJuice/151641",
-  "tg:FinancialJuice/151640"
+  "tg:FinancialJuice/151640",
+  "tg:FinancialJuice/151647",
+  "tg:FinancialJuice/151646",
+  "tg:FinancialJuice/151645",
+  "tg:FinancialJuice/151644",
+  "tg:FinancialJuice/151643"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796227571.6576445,
-   "0亿|17|70|GO|OG|OO|O今|中心|亚县|亚州|亿美|今日|伦比|佐治|元在|县开|发新|哥伦|园区|在佐|宣布|州哥|布投|开发|心园|投资|据中|数据|新的|日宣|歌G|比亚|治亚|的数|美元|谷歌|资1"
-  ],
   [
    1796227573.0232139,
    "0个|45|50|GO|OG|OO|O将|个建|个长|位和|包括|千个|和4|将带|岗位|带来|建筑|括数|接经|效益|数千|期运|来直|歌G|济效|益包|直接|筑岗|经济|营岗|谷歌|运营|长期"
@@ -10987,12 +10983,13 @@
   [
    1796471076.8112164,
    "0万|20|22|AO|LA|O汽|SL|TS|万辆|交通|全管|公路|关车|加速|及相|可能|国国|国家|在可|存在|安全|家公|对约|导致|局结|愿调|拉T|斯拉|期加|束针|查涉|查请|汽车|涉及|然非|特斯|理局|的缺|相关|突然|管理|约2|结束|缺陷|美国|能导|致车|请愿|调查|路交|车的|车辆|辆存|辆特|辆突|通安|速的|针对|陷调|非预|预期"
+  ],
+  [
+   1796480259.8869655,
+   "11|1月|2彭|35|42|5这|Ar|Ca|Ma|ag|al|an|ap|em|en|ge|iC|in|it|lM|me|na|ni|nt|pi|ri|ta|t旗|上月|下旗|下跌|专注|了4|于高|人士|今年|以来|使其|债券|其今|冲基|券的|势使|基金|士透|大至|家专|对冲|幅扩|年以|延续|彭博|情人|扩大|投资|收益|旗下|旗舰|月下|月延|机构|来的|构上|注于|的投|的累|益债|知情|累计|续跌|至3|舰对|计跌|资机|跌了|跌势|跌幅|这家|透露|金1|露A|高收"
   ]
  ],
  "futu": [
-  "futu:1006479026",
-  "futu:1006478854",
-  "futu:1006478782",
   "futu:1006481437",
   "futu:1006481299",
   "futu:1006481284",
@@ -11789,7 +11786,10 @@
   "futu:1006594620",
   "futu:1006594569",
   "futu:1006594563",
-  "futu:1006594553"
+  "futu:1006594553",
+  "futu:1006594978",
+  "futu:1006594977",
+  "futu:1006594925"
  ],
  "news_recent": [
   [
