@@ -3208,7 +3208,8 @@
   "tg:WatcherGuru/16568",
   "tg:WatcherGuru/16569",
   "tg:WatcherGuru/16571",
-  "tg:WatcherGuru/16573"
+  "tg:WatcherGuru/16573",
+  "tg:WatcherGuru/16574"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3471,7 +3472,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796432525.094576,
+ "earnings_last_check": 1796433384.1033242,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3866,7 +3867,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796431922.3573494,
+ "gas_last_check": 1796433142.971379,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3971,7 +3972,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMitwFBVV95cUxNMnZPNXFTMGRnMDFFLVV4RTNfMUU3OUxSUDFmVlN2dDR2SjVSdEVmeVdpRHZ3Qk9Wd1pJVVhkVHJSSmFyekhMSVMwc3MxQndHNUcwUVVkdkQyWUUtQ0tyR2x1SW9GYjhrd2RTaDBlZmxibnl1cFFWa2ozUy11RnFpMkpOMnhYMnZKb3owVExLOVlLbkZUV2Q5ZFQ1U29taTQ1cjJYZVIyZ25sRHh6QzNPQ3dzbHN3QjA",
   "gas:CBMimwFBVV95cUxQY3V6bkZ4bWJVTHNnUmJoX2F2N1lxQ0ppSTdzQlhkTlo4R1dRREhtdk5nMk1QcC1jOFJCclAzdmhlWk5HNTFTM3RFZFdoeGhyazJDbzVxZUdDSlFRdUJKWklxZlVlaGFDYThDYVc1aWhsTHViZEgzVmQ1bzU3dEVnMVM0Mi1vSzZUVWpVLUh1N2lwenRGZWpIMmI3VQ",
   "gas:CBMiXEFVX3lxTFBjQUpFQW43OVZWMm1qVVV0dTIyVGV0T3hqdEtVQ0xZRVdraUprelhIRC1Mb3Zoc1VWUk43elV5Z3pybmpEUDdWeTI1bnk5OHA0Y3hxbGxNYXQxOWZC",
   "gas:CBMidkFVX3lxTE9zcjJIdHRKdlZRczNSMmJ3VjFRYnVndXFZZkpGQlhnbzJYdEJWVWMwRW1ZZnRJbm56ZnJ6cFN3WWhjZ2g4ZXlRbFdpN3NlM2JyUkM1R3ZhdkU4TXFTbVVtX0NubHRrYVRMZ2ppOWg1OVlYLXc2X1E",
@@ -4770,7 +4770,8 @@
   "gas:CBMi0AFBVV95cUxPMDliSFBNcmNYbjQtcGtocVJ0NXZaeld1YWdjN1oxWDVIaUpZdG1saERzVHRmc2FWeGlOdjB4UVNydWRwcTM1c2xBbDR1ODMtWkZPWWJFYlNQYnotcE1uVUZPVXBMS1hvaS1ucHpKRXNzZkp3X3hzRmN6ZjVVU2htaE1wOGFwMTNQWDZYQUZrTmZuLUNnTHJza2cxTHl3eGNPNVJyNDR6N19RTDJ1Z0VBRVRCLXRRSFA2MjdqYjRpNzYtQ2xJN09WSnZCRV9HWVFB",
   "gas:CBMiX0FVX3lxTE5HSE5WaGZTMnFUUkNSbUpvUi1hX3RreTVQZWstMTVacVoxaEpnQy16TnVTc1BiY0NMRE10RFBNa01QNFhZaHp1cDVlbFVjTlVYV0JHYlBvV1IxYmlXdFpV",
   "gas:CBMi6gFBVV95cUxNbkd6MTh4YUx6eVJxZ1pac3FjbnBJVERoODNESV9Qdi1GcUJYTHBPT2t4V2JXZElubW5QLUlBaVVuQXRnZW9CTFh1RVlqWVFWbXdMcDE0NDQ2Y3NfbnoxRFU2b0F5N0diSVh5c0hKbjJjb3JPQlRjSE5jMlJVSDBIRzQxNU5ra1JGeE5iVERrNDBHWUR3b2dsQXdQa28yZUx0SjFiMTFyRjEtNDFqV3c4NnM0bnoxUUxxaEJDNE4yRnNQSHBEWnBiQlltZFZ0OWo2eFdscHhGS19mb19qbzcwMDc5TVBYNGYyd0HSAe8BQVVfeXFMUDFVWkFlMjZLYkdhTF9jVXh6Um92dGlOWU95UHpmSmM0ZGlpM2d4Vi1Vb191NWRJRXRKMnN6bDdfcHpYNkVLa3JNZ3ZwdUpHSHVRY0JvaF9ycXg5OC1FcXRjWWdrRk5oc1pQMFZHUDZJc0ZSeDh0MFJmeENRa1ZqRTBvdE9tdVZQZkdDaVMyMUpIam9FNVloRzlVb1NXVVR4S3NyNHBucnA1MmxxWWpMNjdSTF8zOTVVN1VTQ1oyYjBRcExqMkdIWkxFYjRia1FwM0d4SUJlVHV2UWlmZzJyelVEMVEyem91V0F4MHdJeDQ",
-  "gas:CBMingFBVV95cUxOMklMbktYa0VJUW9fcktNdW9CRU83XzdhRS1fTzN2bmlGR1hkMXprSHFQSnJFVHJvbFB3a1Q1VVdlamh6ZnBVNXFMbDUwQmM0ckxuWnZHaWoxaFl6LXo5Y1FTV3UtMG5LLVVCa2k0SlJwSzMyNjRVN0lpMWkyV29OQnJpaF8wZS10SkFNQTR6RVpSU3h5ajlDSUQzSHFTQQ"
+  "gas:CBMingFBVV95cUxOMklMbktYa0VJUW9fcktNdW9CRU83XzdhRS1fTzN2bmlGR1hkMXprSHFQSnJFVHJvbFB3a1Q1VVdlamh6ZnBVNXFMbDUwQmM0ckxuWnZHaWoxaFl6LXo5Y1FTV3UtMG5LLVVCa2k0SlJwSzMyNjRVN0lpMWkyV29OQnJpaF8wZS10SkFNQTR6RVpSU3h5ajlDSUQzSHFTQQ",
+  "gas:CBMiUEFVX3lxTE5xVUYyWmlsejVDa1lLLWhObE5mNzZjb1FJbF80Sm9wcHllRjh5VHhvSEZhRGxvbFhMd1FTSHUyRG5uZ1pzTXJGN3N5Umc2Z2Jo"
  ],
  "shows_last_day": "2026-12-04",
  "shows_init": "2026-10-22",
@@ -6977,8 +6978,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150781",
-  "tg:FinancialJuice/150780",
   "tg:FinancialJuice/150779",
   "tg:FinancialJuice/150778",
   "tg:FinancialJuice/150777",
@@ -7776,7 +7775,9 @@
   "tg:FinancialJuice/151566",
   "tg:FinancialJuice/151565",
   "tg:FinancialJuice/151567",
-  "tg:FinancialJuice/151568"
+  "tg:FinancialJuice/151568",
+  "tg:FinancialJuice/151570",
+  "tg:FinancialJuice/151569"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10982,11 +10983,6 @@
   ]
  ],
  "futu": [
-  "futu:1006445819",
-  "futu:1006445711",
-  "futu:1006448859",
-  "futu:1006448508",
-  "futu:1006447825",
   "futu:1006447731",
   "futu:1006447558",
   "futu:1006447374",
@@ -11781,7 +11777,12 @@
   "futu:1006565094",
   "futu:1006565053",
   "futu:1006564635",
-  "futu:1006564439"
+  "futu:1006564439",
+  "futu:1006566412",
+  "futu:1006566393",
+  "futu:1006566369",
+  "futu:1006566364",
+  "futu:1006566124"
  ],
  "news_recent": [
   [
