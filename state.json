@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42847",
   "truth:https://www.trumpstruth.org/statuses/42848",
   "truth:https://www.trumpstruth.org/statuses/42846",
   "truth:https://www.trumpstruth.org/statuses/42868",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43837",
   "truth:https://www.trumpstruth.org/statuses/43838",
   "truth:https://www.trumpstruth.org/statuses/43839",
-  "truth:https://www.trumpstruth.org/statuses/43840"
+  "truth:https://www.trumpstruth.org/statuses/43840",
+  "truth:https://www.trumpstruth.org/statuses/43841"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3488,7 +3488,7 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04"
  ],
- "earnings_last_check": 1796559109.5685096,
+ "earnings_last_check": 1796560033.7519069,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6998,7 +6998,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150861",
   "tg:FinancialJuice/150860",
   "tg:FinancialJuice/150864",
   "tg:FinancialJuice/150863",
@@ -7797,7 +7796,8 @@
   "tg:FinancialJuice/151656",
   "tg:FinancialJuice/151657",
   "tg:FinancialJuice/151658",
-  "tg:FinancialJuice/151659"
+  "tg:FinancialJuice/151659",
+  "tg:FinancialJuice/151660"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11003,9 +11003,6 @@
   ]
  ],
  "futu": [
-  "futu:1006507501",
-  "futu:1006506976",
-  "futu:1006506977",
   "futu:1006506964",
   "futu:1006506932",
   "futu:1006506911",
@@ -11802,7 +11799,10 @@
   "futu:1006604709",
   "futu:1006604810",
   "futu:1006604947",
-  "futu:1006604940"
+  "futu:1006604940",
+  "futu:1006605066",
+  "futu:1006605013",
+  "futu:1006605007"
  ],
  "news_recent": [
   [
