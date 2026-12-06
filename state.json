@@ -3225,7 +3225,8 @@
   "tg:WatcherGuru/16596",
   "tg:WatcherGuru/16597",
   "tg:WatcherGuru/16598",
-  "tg:WatcherGuru/16599"
+  "tg:WatcherGuru/16599",
+  "tg:WatcherGuru/16600"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3401,7 +3402,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796558689.0977554,
+ "congress_last_check": 1796560537.7068005,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3486,9 +3487,10 @@
   "market_fg:2026-12-04",
   "movers_pre:2026-12-04",
   "market_close:2026-12-04",
-  "movers_post:2026-12-04"
+  "movers_post:2026-12-04",
+  "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796560033.7519069,
+ "earnings_last_check": 1796560662.36629,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3883,7 +3885,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796558928.5758698,
+ "gas_last_check": 1796560177.8901875,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6038,7 +6040,6 @@
   "tg:disclosetv/22341"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45528",
   "tg:insiderpaper/45531",
   "tg:insiderpaper/45530",
   "tg:insiderpaper/45529",
@@ -6837,7 +6838,8 @@
   "tg:insiderpaper/46386",
   "tg:insiderpaper/46387",
   "tg:insiderpaper/46388",
-  "tg:insiderpaper/46389"
+  "tg:insiderpaper/46389",
+  "tg:insiderpaper/46390"
  ],
  "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
