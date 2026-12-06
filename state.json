@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208794",
-  "wscn:3208806",
   "wscn:3208805",
   "wscn:3208803",
   "wscn:3208802",
@@ -1709,7 +1707,9 @@
   "wscn:3211093",
   "wscn:3211098",
   "wscn:3211097",
-  "wscn:3211102"
+  "wscn:3211102",
+  "wscn:3211105",
+  "wscn:3211104"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3403,7 +3403,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796560537.7068005,
+ "congress_last_check": 1796562384.1658022,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3491,7 +3491,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796561578.391039,
+ "earnings_last_check": 1796562384.4936707,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6041,7 +6041,6 @@
   "tg:disclosetv/22341"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45531",
   "tg:insiderpaper/45530",
   "tg:insiderpaper/45529",
   "tg:insiderpaper/45532",
@@ -6840,7 +6839,8 @@
   "tg:insiderpaper/46387",
   "tg:insiderpaper/46388",
   "tg:insiderpaper/46389",
-  "tg:insiderpaper/46390"
+  "tg:insiderpaper/46390",
+  "tg:insiderpaper/46391"
  ],
  "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
@@ -7804,14 +7804,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796234307.3571644,
-   "CE|EO|MS|No|O黄|SN|ow|五在|亚利|仁勋|伟达|共同|利桑|勋考|同露|周五|国总|在亚|州共|总统|普英|朗普|桑那|特朗|统特|美国|考虑|英伟|虑周|达C|那州|露面|面M|黄仁"
-  ],
-  [
-   1796234547.732286,
-   "CE|EO|MS|NO|OW|O黄|SN|W美|于黄|仁勋|会的|伟达|公开|关安|决于|出席|勋周|勋露|参议|取决|听证|周四|和英|四出|国总|安排|席参|开听|总统|情况|据M|排取|普和|朗普|特朗|的情|的相|相关|统特|美国|英伟|议院|证会|达C|院公|露面|面的|黄仁"
-  ],
   [
    1796234549.2940478,
    "AO|Da|ET|Fa|In|ME|Me|OF|Pl|TA|aP|ac|ag|am|at|bo|ce|eb|et|fo|gr|g现|in|kD|k和|la|ms|m活|m照|ng|ns|ok|oo|or|ra|rm|sM|st|ta|tf|ti|允许|兴趣|加I|动推|和I|并根|户添|据F|推荐|根据|活动|添加|照片|片并|现允|用户|荐兴|许用"
@@ -11003,12 +10995,17 @@
   [
    1796561035.6453032,
    "00|0美|47|70|元日|内涨|升破|币升|日内|比特|涨超|特币|破4|美元|超9"
+  ],
+  [
+   1796562017.4621348,
+   "02|0美|14|17|18|19|1美|20|21|26|27|41|5美|6年|6美|79|7年|86|90|95|9美|AM|B1|B2|BM|DR|GB|HB|K海|M为|M价|M均|M平|M的|M野|RA|SK|一季|上半|上涨|上限|下行|下跌|下限|与普|中高|为1|为定|为每|于显|于普|些承|今披|从2|从每|以S|价2|价为|价参|价将|价条|价格|估计|作为|例迄|保护|储价|储协|元到|元升|元在|元普|元该|其与|其存|出货|利能|到2|力士|力差|助于|升至|半年|协议|参照|及其|可见|合同|同价|同期|和上|售价|四季|在2|在同|在接|在该|均价|均售|型中|士H|士作|士已|大幅|存储|季度|定价|客户|对下|将从|将在|将有|将缩|小其|差距|已披|幅度|平均|年上|年四|年温|年第|并在|度有|度的|度起|度预|户数|所获|承诺|护的|披露|接近|数量|时趋|显示|普通|更大|有助|有限|期从|期协|期限|村以|村估|村预|条款|格上|格下|格将|格更|模型|款对|每G|比例|海力|涨将|涨并|温和|照估|的1|的上|的出|的可|的定|的每|的盈|的程|盈利|盖的|示这|程度|稳S|第一|第四|缩小|美元|能力|至1|至2|若存|获保|行保|行模|行预|覆盖|见度|计H|计S|计普|议价|议覆|该行|诺出|货量|起超|超过|趋稳|跌合|距预|迄今|过普|近长|这些|通D|野村|量合|量所|量比|长期|限及|限将|限时|限若|露客|露的|预计|高于"
+  ],
+  [
+   1796562197.710165,
+   "0的|2在|50|上任|不到|中不|任时|使用|克表|到2|到满|制造|务部|卢特|商务|国5|国使|国制|国商|土得|在本|在美|将就|就在|尼克|得到|总统|时美|普上|朗普|本土|求将|满足|片中|特尼|特朗|现在|用的|的芯|的需|示总|统特|美国|芯片|表示|造现|部长|长卢|需求"
   ]
  ],
  "futu": [
-  "futu:1006506964",
-  "futu:1006506932",
-  "futu:1006506911",
   "futu:1006506905",
   "futu:1006506892",
   "futu:1006506885",
@@ -11805,13 +11802,12 @@
   "futu:1006604940",
   "futu:1006605066",
   "futu:1006605013",
-  "futu:1006605007"
+  "futu:1006605007",
+  "futu:1006605381",
+  "futu:1006605298",
+  "futu:1006605288"
  ],
  "news_recent": [
-  [
-   1795384651.275727,
-   "$andd $anuu access alerts anthropic bookmark disclosures etfs follow full https idiaowcd75 leverage leveraged long monday now public risk set shares short starts trading your ztrelsculi"
-  ],
   [
    1795384653.5741384,
    "$tsla all best com elon https humanoid musk optimus product robot tesla time watcherguru"
@@ -15007,6 +15003,10 @@
   [
    1796498869.1125283,
    "attacks computer cryptographic designed elon encryption money musk post quantum ready resist"
+  ],
+  [
+   1796561837.6513574,
+   "bites com expected federal follow https inflation insiderpaper raise rates read reserve"
   ]
  ],
  "opt_daily_embed": {
