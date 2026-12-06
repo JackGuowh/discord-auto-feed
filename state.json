@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42875",
   "truth:https://www.trumpstruth.org/statuses/42872",
   "truth:https://www.trumpstruth.org/statuses/42873",
   "truth:https://www.trumpstruth.org/statuses/42871",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43851",
   "truth:https://www.trumpstruth.org/statuses/43852",
   "truth:https://www.trumpstruth.org/statuses/43853",
-  "truth:https://www.trumpstruth.org/statuses/43854"
+  "truth:https://www.trumpstruth.org/statuses/43854",
+  "truth:https://www.trumpstruth.org/statuses/43857"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3406,7 +3406,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796578893.6422412,
+ "congress_last_check": 1796580741.6105254,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3494,7 +3494,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796580113.6673448,
+ "earnings_last_check": 1796580741.8498359,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -11009,8 +11009,6 @@
   ]
  ],
  "futu": [
-  "futu:1006512419",
-  "futu:1006512391",
   "futu:1006512349",
   "futu:1006514563",
   "futu:1006514389",
@@ -11808,7 +11806,9 @@
   "futu:1006607283",
   "futu:1006607275",
   "futu:1006607480",
-  "futu:1006607491"
+  "futu:1006607491",
+  "futu:1006607680",
+  "futu:1006607629"
  ],
  "news_recent": [
   [
