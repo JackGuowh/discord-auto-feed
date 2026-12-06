@@ -86,10 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42868",
-  "truth:https://www.trumpstruth.org/statuses/42869",
-  "truth:https://www.trumpstruth.org/statuses/42867",
-  "truth:https://www.trumpstruth.org/statuses/42866",
   "truth:https://www.trumpstruth.org/statuses/42865",
   "truth:https://www.trumpstruth.org/statuses/42860",
   "truth:https://www.trumpstruth.org/statuses/42859",
@@ -885,7 +881,11 @@
   "truth:https://www.trumpstruth.org/statuses/43840",
   "truth:https://www.trumpstruth.org/statuses/43841",
   "truth:https://www.trumpstruth.org/statuses/43842",
-  "truth:https://www.trumpstruth.org/statuses/43843"
+  "truth:https://www.trumpstruth.org/statuses/43843",
+  "truth:https://www.trumpstruth.org/statuses/43846",
+  "truth:https://www.trumpstruth.org/statuses/43847",
+  "truth:https://www.trumpstruth.org/statuses/43845",
+  "truth:https://www.trumpstruth.org/statuses/43844"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208802",
   "wscn:3208810",
   "wscn:3208809",
   "wscn:3208807",
@@ -1709,7 +1708,8 @@
   "wscn:3211105",
   "wscn:3211104",
   "wscn:3211109",
-  "wscn:3211108"
+  "wscn:3211108",
+  "wscn:3211111"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3403,7 +3403,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796564239.6775398,
+ "congress_last_check": 1796566091.1823015,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3491,7 +3491,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796565473.4166574,
+ "earnings_last_check": 1796566332.9819353,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3886,7 +3886,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796565100.723883,
+ "gas_last_check": 1796566333.158534,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7001,8 +7001,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150860",
-  "tg:FinancialJuice/150864",
   "tg:FinancialJuice/150863",
   "tg:FinancialJuice/150862",
   "tg:FinancialJuice/150870",
@@ -7800,14 +7798,12 @@
   "tg:FinancialJuice/151657",
   "tg:FinancialJuice/151658",
   "tg:FinancialJuice/151659",
-  "tg:FinancialJuice/151660"
+  "tg:FinancialJuice/151660",
+  "tg:FinancialJuice/151662",
+  "tg:FinancialJuice/151661"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796234610.0661125,
-   "AI|AO|ET|I约|ME|Me|O很|Pl|TA|aA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|与M|于你|享更|以及|会助|你将|你所|你自|信息|关于|分享|助手|及你|多关|对话|对象|寻找|将能|己以|很快|快你|所寻|手进|找对|更多|的信|约会|能与|自己|行语|话分|语音|象的|进行|音对"
-  ],
   [
    1796234667.9138794,
    "0多|50|AO|Da|ET|Fa|ME|Me|OF|Pl|TA|aP|ac|at|bo|ce|eb|et|fo|g是|in|kD|k应|la|ms|ng|ok|oo|or|rm|sM|ta|tf|ti|一项|上线|个国|会体|体验|免费|内的|前已|和5|国和|国家|在美|多个|家上|已在|应用|是F|用内|的一|目前|约会|美国|费约|项免|验目"
@@ -11003,13 +10999,13 @@
   [
    1796564720.1869252,
    "02|0日|11|12|16|17|18|1亿|1月|20|22|25|26|27|2日|2月|30|36|3日|4日|53|5周|5年|5日|5月|61|6亿|6年|6日|6月|71|79|7日|85|8亿|9亿|BI|Bl|ET|Fa|F分|F单|F合|IB|IT|In|So|TF|Th|T基|Va|al|ar|ck|de|eB|eI|eT|es|he|id|k数|lo|lu|nv|oS|oV|oc|or|rs|sS|si|st|to|ue|ve|下I|下旬|与6|东时|个交|中有|中美|中贝|为2|于2|五个|交易|亿美|仍低|以来|但仍|低于|元1|元五|元和|元据|元的|元相|其中|净流|出其|出约|出规|分别|别净|单周|单日|合计|周净|周流|周约|周美|和5|四日|国现|基金|大但|币E|年2|年5|当低|当周|德旗|据1|据F|数据|旗下|日1|日中|日以|日净|日当|日流|日的|日约|日纪|日美|日至|旬单|时间|易日|最大|月2|月3|月4|月下|有四|来最|模与|模为|比特|流出|点其|特币|献约|现货|的单|的高|相当|约1|约2|约7|约8|纪录|美东|美元|美国|至1|至2|莱德|规模|计净|贝莱|贡献|货比|金贡|间1|高点"
+  ],
+  [
+   1796566087.0784442,
+   "02|1月|20|25|3名|5年|6日|BB|BC|C6|C称|一事|一场|上接|与此|业即|业已|业预|业高|两院|严格|临严|为高|主党|主导|主管|之后|乌克|事环|于明|些科|人士|仁勋|他主|他和|他身|以及|以来|企业|会上|会两|会在|会接|会质|会马|伟达|何应|作战|使用|做准|克兰|克预|党将|党掌|党还|公司|公开|兰军|关情|内部|军队|况民|准备|减政|出现|削减|勋之|勋在|包括|华盛|即将|及他|受质|只是|可能|司B|司首|同时|名熟|名知|后美|听证|和特|国会|国国|国多|国大|国头|国广|国英|在一|在他|在国|场公|场甚|型科|士的|士称|备并|多名|多场|多家|多科|大型|大概|头成|头部|如何|官黄|审查|室为|室演|宫以|家科|对国|对的|导削|将于|将迎|将面|少会|届时|巨头|已经|席执|幕很|年1|年可|年重|并进|广播|序幕|应对|府效|府机|府的|开听|引多|往来|很多|息报|悉华|情人|情况|成立|或许|战室|所谓|执行|技企|技巨|报道|括他|掌控|接受|控国|控美|援引|播公|政府|故障|效率|斯克|日援|时主|时民|时这|明年|星链|是该|普2|普政|月掌|朗普|机构|来以|来美|来考|构的|查3|查乌|格审|概率|此同|民主|消息|演练|点大|熟悉|特朗|率包|率部|环球|现在|现故|球网|甚至|用星|白宫|的人|的序|的往|的消|的相|的质|盛顿|相关|着民|知情|科技|称美|称自|称随|立作|立所|管政|管明|管频|系统|练B|练如|经成|统出|美国|考验|能调|能面|自特|至多|至少|英伟|英国|行官|行演|计将|计至|讨论|许只|论的|证会|询做|询或|询英|询质|询重|该国|调查|谓作|质询|身边|边与|达公|迎来|返白|还可|这些|进行|道称|道黄|部时|部科|部讨|重点|重返|链系|队使|院届|随着|障一|面临|面对|顿内|预计|频出|频频|首席|马斯|验的|高管|黄仁"
   ]
  ],
  "futu": [
-  "futu:1006506827",
-  "futu:1006506668",
-  "futu:1006506613",
-  "futu:1006506467",
   "futu:1006506378",
   "futu:1006506379",
   "futu:1006506380",
@@ -11805,7 +11801,11 @@
   "futu:1006605834",
   "futu:1006605832",
   "futu:1006605821",
-  "futu:1006605800"
+  "futu:1006605800",
+  "futu:1006605963",
+  "futu:1006605921",
+  "futu:1006605920",
+  "futu:1006605908"
  ],
  "news_recent": [
   [
