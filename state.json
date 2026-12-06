@@ -3491,7 +3491,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796564661.8830605,
+ "earnings_last_check": 1796565473.4166574,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3886,7 +3886,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796563860.7041042,
+ "gas_last_check": 1796565100.723883,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4792,7 +4792,7 @@
   "gas:CBMi0gFBVV95cUxQelpLai1SMGVjalZXaWpfenR1ZUxfUV9zaEIxZmpTbHUyX1NoQkZqX1I5ZWlDeURkWnc1M2F5ZkI3SFlobjU3bkQ5VDlaZEN0aEUtbVp5SjRZU25zUVhmc2tiUHVDd3lkVE9kVWhHTnhiTl9VMjNBR1pydFpvcmVrX3RtbEJvbVFIaG8wYzh5cEZubW5LOHVxQi11ZDdGbDROcXZxNTdjR1p5RFhaS1lpbzBHUlp3cW1rdlBsTGl5YWxfM2xvYlJmQmQwcnkwa19UaGc",
   "gas:CBMi3AFBVV95cUxNTk9TcDB6NF9mc2FFVDA4ZmEyeVdtVGs2a2F4UnBRWVhoWG42UWg1VWkzcF9WeW9TUGJsTE9Fd3JMeW9oekREdDRDNzhlb1BIZ2FIbGxYTVFXbkl6enlEVVBFQnpRMEFNdndxdHRnN0NOeGExeW5XQlJEX213cjlZUk1jRjQ2d2otUW0tdEt1YkZBckhacVE3bjdmTUxjbnhBUmxPUnlNQ21ZdGhxRWF0dXpYN1V0dkZzLVduMFgtN3V6YThwaWNHN2RYWERLdFVNNVZLcktfdWpoWnl5"
  ],
- "shows_last_day": "2026-12-05",
+ "shows_last_day": "2026-12-06",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -6041,7 +6041,6 @@
   "tg:disclosetv/22341"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45529",
   "tg:insiderpaper/45532",
   "tg:insiderpaper/45533",
   "tg:insiderpaper/45534",
@@ -6840,7 +6839,8 @@
   "tg:insiderpaper/46389",
   "tg:insiderpaper/46390",
   "tg:insiderpaper/46391",
-  "tg:insiderpaper/46392"
+  "tg:insiderpaper/46392",
+  "tg:insiderpaper/46393"
  ],
  "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
@@ -11006,13 +11006,6 @@
   ]
  ],
  "futu": [
-  "futu:1006506905",
-  "futu:1006506892",
-  "futu:1006506885",
-  "futu:1006506867",
-  "futu:1006506852",
-  "futu:1006506845",
-  "futu:1006506826",
   "futu:1006506827",
   "futu:1006506668",
   "futu:1006506613",
@@ -11805,13 +11798,16 @@
   "futu:1006605007",
   "futu:1006605381",
   "futu:1006605298",
-  "futu:1006605288"
+  "futu:1006605288",
+  "futu:1006605851",
+  "futu:1006605848",
+  "futu:1006605840",
+  "futu:1006605834",
+  "futu:1006605832",
+  "futu:1006605821",
+  "futu:1006605800"
  ],
  "news_recent": [
-  [
-   1795384653.5741384,
-   "$tsla all best com elon https humanoid musk optimus product robot tesla time watcherguru"
-  ],
   [
    1795384655.5141609,
    "blames com crashing democrats get https market only president stock trump watcherguru worse"
@@ -15007,6 +15003,10 @@
   [
    1796561837.6513574,
    "bites com expected federal follow https inflation insiderpaper raise rates read reserve"
+  ],
+  [
+   1796565341.474421,
+   "anthropic but com cryptography find follow https immediate insiderpaper openai out read rule threat weaknesses"
   ]
  ],
  "opt_daily_embed": {
