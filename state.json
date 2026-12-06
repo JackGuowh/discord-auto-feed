@@ -3230,7 +3230,8 @@
   "tg:WatcherGuru/16601",
   "tg:WatcherGuru/16602",
   "tg:WatcherGuru/16603",
-  "tg:WatcherGuru/16604"
+  "tg:WatcherGuru/16604",
+  "tg:WatcherGuru/16605"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3406,7 +3407,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796586809.1561928,
+ "congress_last_check": 1796588651.6106827,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3494,7 +3495,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796588030.517878,
+ "earnings_last_check": 1796588952.2722433,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3889,7 +3890,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796587431.6639757,
+ "gas_last_check": 1796588652.0460684,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3994,7 +3995,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMilgFBVV95cUxNYzFuZkxvN0RXQnR5cGw3MHBHSHgwNkFiNXVURjc4Ynd0c0lqN25PbkpFdjBuX0xCRkdhZ0I3S0ZwWlR4UTVQUENvLWRoamxLMVR6eTllUGhBLWZ0OXVULVllZ0dVNEtpWUpxMTNXZElPQ0w5M3pWVGZib3VSNEd2QWZCM3NieGtDcVhNbXNIMFp3VHRPbWc",
   "gas:CBMipwFBVV95cUxPUkJObkM0RDcxSGd6Z2EzRERvV0pEYTZ4MjMtVkNlNUtIUmd0OFlVQk9lXzFiNnM4SWVlelVBczVUN1BEYXY1aGFmNnhIS3NGblNPeExhV2hKWF9VRW1ZYXZDU1MzcVNNSG14cnBtUXN3dkFiT2V1a21KN1JIR3RseUdKNVZ2N3hSLVN6VWg5T3dxeVBjUTVQQnJ0MkVraHdZWnM0XzRlTQ",
   "gas:CBMihwJBVV95cUxQRHNjeEN1ZGNyRzRhNWRDSjZwTWxpS1NYaHFSNWwtQU8zOXg2NkRQakdRcGhtbTQ3Uzlsd1I4Nm1nTjI3bkRRcVg4N1RDY0NidnEzQ1J4TFFMVjZKM3RrX2VNQy0wLS1RU2JqSDhMY2o4TVBRNlRzSWpYMnNRaFBCYXh6S1FOeGJRZktIenBtLXVnaXNqNDBZMnVVTk5JWm1oT2QzbUlJQVhVUTJaV0Q4X0xMU0JPdEtiUEs0YktQbG5STTNzemZBMzlySGxwYVZvZF80bW5mOW9yTnBfeXBRR2tOMzViUlVBM2RoaFRENl9MZnBCWWpsSUJfQnJHUUxROFQxSGtNSQ",
   "gas:CBMiZEFVX3lxTFBTcURHdnY0bmxtLXd4WTNkam56cjhNXzY2d3piNDhVOE9ndGMyTDJKVFFNeFpja1dVR0s0RWlzbW01aE9PLXlFWGxWY0hHdHI0TlF4SzZhZmtrUzhRejhqU3ZtVXo",
@@ -4793,7 +4793,8 @@
   "gas:CBMiYkFVX3lxTFBySHJ3dUhJZEF0RFpJZFc4LXJELXNzTi1oNlRSYmx1R3FoUWlQVFFyQ21oLTFHdi1OVnlFMzA1X09IV1hBNWZ6dHBkN2VuWklveWZBNVJrbm1JVi1GZXNsVU1R",
   "gas:CBMijgFBVV95cUxQRnBTZmVrM3Q4Z0V3VmdweTRMRW9oUy1YOEFNUDktREwxcEZBbjI1LVlIRlN0b25Eb1MzOHVndFlPTEZmcEJOMGZqcU1JT053OU5KNkk4YmdiSlZYNGYwSFlrMHZDeGpINmN5YlZ3WVFjY2ZQaDRiSDRBeGQ2Ui0xRUlvcUdwcF9vMTdyVWlR",
   "gas:CBMi0gFBVV95cUxQelpLai1SMGVjalZXaWpfenR1ZUxfUV9zaEIxZmpTbHUyX1NoQkZqX1I5ZWlDeURkWnc1M2F5ZkI3SFlobjU3bkQ5VDlaZEN0aEUtbVp5SjRZU25zUVhmc2tiUHVDd3lkVE9kVWhHTnhiTl9VMjNBR1pydFpvcmVrX3RtbEJvbVFIaG8wYzh5cEZubW5LOHVxQi11ZDdGbDROcXZxNTdjR1p5RFhaS1lpbzBHUlp3cW1rdlBsTGl5YWxfM2xvYlJmQmQwcnkwa19UaGc",
-  "gas:CBMi3AFBVV95cUxNTk9TcDB6NF9mc2FFVDA4ZmEyeVdtVGs2a2F4UnBRWVhoWG42UWg1VWkzcF9WeW9TUGJsTE9Fd3JMeW9oekREdDRDNzhlb1BIZ2FIbGxYTVFXbkl6enlEVVBFQnpRMEFNdndxdHRnN0NOeGExeW5XQlJEX213cjlZUk1jRjQ2d2otUW0tdEt1YkZBckhacVE3bjdmTUxjbnhBUmxPUnlNQ21ZdGhxRWF0dXpYN1V0dkZzLVduMFgtN3V6YThwaWNHN2RYWERLdFVNNVZLcktfdWpoWnl5"
+  "gas:CBMi3AFBVV95cUxNTk9TcDB6NF9mc2FFVDA4ZmEyeVdtVGs2a2F4UnBRWVhoWG42UWg1VWkzcF9WeW9TUGJsTE9Fd3JMeW9oekREdDRDNzhlb1BIZ2FIbGxYTVFXbkl6enlEVVBFQnpRMEFNdndxdHRnN0NOeGExeW5XQlJEX213cjlZUk1jRjQ2d2otUW0tdEt1YkZBckhacVE3bjdmTUxjbnhBUmxPUnlNQ21ZdGhxRWF0dXpYN1V0dkZzLVduMFgtN3V6YThwaWNHN2RYWERLdFVNNVZLcktfdWpoWnl5",
+  "gas:CBMi4wFBVV95cUxPeFZPaXZEN2lvNFo1bnpXVkZ4VEc2UHczeTJPcTZvV3JBQV9oakEyaV9SUDRPdEdNb1dpUEMyQ2p2cTkxX0ZWWWxfdU5QSjNsMFYwME1pQU80MnlQUVM1UDFBckJfYW81TDJPMWl5YnJVN3FpSklkcXhWamozS0ZQaTBKT0dYd2hIb1ZXM0hicmo4QVV0ZHVwX041X1QwV1ozNW5EWWNyTkdGdk1TcnI2U0NKaWhFSW0xc0dOV0tZTEdGQnRDdllnSGFqV2NiemZJdUJyN3hyRDNYWTRsTnZHelhibw"
  ],
  "shows_last_day": "2026-12-06",
  "shows_init": "2026-10-22",
@@ -7004,8 +7005,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150880",
-  "tg:FinancialJuice/150887",
   "tg:FinancialJuice/150886",
   "tg:FinancialJuice/150888",
   "tg:FinancialJuice/150891",
@@ -7803,7 +7802,9 @@
   "tg:FinancialJuice/151680",
   "tg:FinancialJuice/151684",
   "tg:FinancialJuice/151683",
-  "tg:FinancialJuice/151682"
+  "tg:FinancialJuice/151682",
+  "tg:FinancialJuice/151686",
+  "tg:FinancialJuice/151685"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11009,7 +11010,6 @@
   ]
  ],
  "futu": [
-  "futu:1006516403",
   "futu:1006516239",
   "futu:1006515993",
   "futu:1006517938",
@@ -11808,13 +11808,10 @@
   "futu:1006608639",
   "futu:1006608632",
   "futu:1006608581",
-  "futu:1006608557"
+  "futu:1006608557",
+  "futu:1006608652"
  ],
  "news_recent": [
-  [
-   1795401036.3898284,
-   "against attorney bonta california endangering filed general lawsuit model neglecting openai public safety security week"
-  ],
   [
    1795432325.3178358,
    "$nvda affair agency alice ceo china com contact during former https huang jensen nvidia spy top watcherguru"
@@ -15010,6 +15007,10 @@
   [
    1796572701.4160013,
    "american blanche company complying laws nvidia our phenomenal point today todd"
+  ],
+  [
+   1796588530.2379773,
+   "also any before break clearance considers cryptography encryption findings government informed nsa publicly released requiring researchers security significant they want working"
   ]
  ],
  "opt_daily_embed": {
