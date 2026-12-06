@@ -86,10 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42872",
-  "truth:https://www.trumpstruth.org/statuses/42873",
-  "truth:https://www.trumpstruth.org/statuses/42871",
-  "truth:https://www.trumpstruth.org/statuses/42870",
   "truth:https://www.trumpstruth.org/statuses/42876",
   "truth:https://www.trumpstruth.org/statuses/42883",
   "truth:https://www.trumpstruth.org/statuses/42881",
@@ -885,7 +881,11 @@
   "truth:https://www.trumpstruth.org/statuses/43852",
   "truth:https://www.trumpstruth.org/statuses/43853",
   "truth:https://www.trumpstruth.org/statuses/43854",
-  "truth:https://www.trumpstruth.org/statuses/43857"
+  "truth:https://www.trumpstruth.org/statuses/43857",
+  "truth:https://www.trumpstruth.org/statuses/43860",
+  "truth:https://www.trumpstruth.org/statuses/43861",
+  "truth:https://www.trumpstruth.org/statuses/43858",
+  "truth:https://www.trumpstruth.org/statuses/43859"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3406,7 +3406,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796584972.0908291,
+ "congress_last_check": 1796586809.1561928,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3494,7 +3494,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796586491.1643002,
+ "earnings_last_check": 1796587171.356441,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7004,9 +7004,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150883",
-  "tg:FinancialJuice/150882",
-  "tg:FinancialJuice/150881",
   "tg:FinancialJuice/150880",
   "tg:FinancialJuice/150887",
   "tg:FinancialJuice/150886",
@@ -7803,14 +7800,13 @@
   "tg:FinancialJuice/151676",
   "tg:FinancialJuice/151675",
   "tg:FinancialJuice/151681",
-  "tg:FinancialJuice/151680"
+  "tg:FinancialJuice/151680",
+  "tg:FinancialJuice/151684",
+  "tg:FinancialJuice/151683",
+  "tg:FinancialJuice/151682"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796238874.6119866,
-   "Bl|To|an|ch|dB|dd|e表|he|la|nc|od|不是|业公|么福|也从|什么|从来|他说|们将|任何|企业|会发|伟达|但调|何有|克斯|公司|公民|关潜|去也|发现|司是|司法|售调|售问|国司|在的|在进|在非|在预|多项|好的|对象|将来|就潜|并非|我不|我们|斯新|新闻|是在|是我|是良|是调|有关|未就|未来|来不|来会|来谁|查但|查对|查的|查英|正在|民他|法芯|法部|测未|潜在|片销|现什|的企|的对|的非|知道|示司|示英|福克|称未|美国|良好|芯片|英伟|行多|表示|该公|说英|谁知|调查|象B|象并|象过|达不|达并|达美|达该|过去|进行|道我|部任|部正|部长|销售|长T|长称|问题|非司|非法|非英|项调|预测|题调"
-  ],
   [
    1796239053.6811898,
    "MN|N在|OM|XO|人士|克森|内瑞|后考|在签|型重|埃克|士埃|备忘|大型|委内|孚石|察委|录后|忘录|息人|拉大|森美|油X|油项|消息|瑞拉|石油|签署|署谅|美孚|考察|解备|谅解|重油|项目"
@@ -11006,12 +11002,13 @@
   [
    1796583084.1481013,
    "0不|19|3的|43|60|9支|9赞|CE|EO|Go|O黄|Yo|ou|ov|uG|v的|一事|万斯|上特|不赞|与Y|与英|两党|严厉|中期|为特|为黄|主党|主要|举失|也就|也没|事6|事会|于特|人与|人可|仁勋|仅1|他们|他对|以自|们也|会上|会两|会推|伟达|伦的|但他|但共|党中|党人|党共|党参|党议|全风|公开|共同|共和|减弱|凸显|出共|出口|出特|出面|击民|初抨|利后|副总|力正|动黄|勋与|勋复|勋特|勋辩|却遭|厉追|压凸|参议|又公|反对|受访|口管|可以|同施|后他|后又|后表|听证|员也|员沃|员的|和党|和潜|响力|国会|国家|在减|在的|复职|失利|学人|安全|家安|对于|对本|对黄|尖锐|就芯|干预|应特|开为|弱应|影响|总统|成仅|成报|护经|报报|报道|抨击|持对|持英|指出|控和|推动|提问|支持|斯曾|施压|时报|显共|显示|普出|普的|普要|普起|普随|曾致|有为|朗普|期选|本党|查此|正在|此后|民主|民调|求副|沃伦|没有|济学|潜在|片出|特朗|电英|的受|的国|的尖|的干|的影|的民|的质|示4|示共|管控|约时|纽约|经济|统万|者反|职1|职却|职参|自行|致电|芯片|英伟|董事|行调|表示|要求|要针|议员|议院|访者|证会|询主|调显|调查|质询|赞成|起初|辩护|达C|达但|达董|追问|选举|遇国|道指|遭遇|针对|锐提|问但|问黄|院听|险严|随后|面干|面支|预一|预辩|风险|黄仁"
+  ],
+  [
+   1796587048.2035136,
+   "AI|An|A正|A的|A要|I和|I技|NS|Op|SA|cO|en|hr|ic|nA|nt|op|pe|pi|ro|th|下A|业内|了相|事敏|些利|人员|人士|人工|从事|作N|作实|停了|全局|全许|关的|内涉|利用|力下|压力|及A|可在|员必|和谷|国国|国安|国家|在N|士透|学工|学研|安全|实施|家安|密码|对人|局N|工作|工智|已暂|广泛|必须|情人|感密|技术|持有|敏感|施广|智能|暂停|有美|术的|歌已|正考|求那|泛限|涉及|用人|的压|的密|的敏|的研|相关|知情|码学|研究|究人|究工|究的|美国|考虑|能从|能行|虑对|行业|要求|许可|谷歌|透露|那些|限制|露美|须持"
   ]
  ],
  "futu": [
-  "futu:1006515069",
-  "futu:1006515013",
-  "futu:1006514857",
   "futu:1006514849",
   "futu:1006514752",
   "futu:1006514697",
@@ -11808,7 +11805,10 @@
   "futu:1006608330",
   "futu:1006608260",
   "futu:1006608234",
-  "futu:1006608385"
+  "futu:1006608385",
+  "futu:1006608494",
+  "futu:1006608476",
+  "futu:1006608423"
  ],
  "news_recent": [
   [
