@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208828",
   "wscn:3208843",
   "wscn:3208842",
   "wscn:3208840",
@@ -1709,7 +1708,8 @@
   "wscn:3211179",
   "wscn:3211208",
   "wscn:3211223",
-  "wscn:3211231"
+  "wscn:3211231",
+  "wscn:3211241"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3498,7 +3498,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796616344.465313,
+ "earnings_last_check": 1796617093.7546358,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3893,7 +3893,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796615801.6902997,
+ "gas_last_check": 1796617028.189516,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3998,7 +3998,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMivAFBVV95cUxOMHJJbWVCYXk1eFMydVBPdXNwb2J0WTNLWU9Yb3NYLVFodVJ3NGR4TWZkSy1IUldabW1hTjY1UlJDdElUdzFidkY2NGlDNmFWYUZvNHVNaW1EZlphVGVNbG1wOUFRSTVid2M0RmpaSllRVG9BOUJqbXJnT3hxcTlEWjdheWNfTWJIbTV1QXB0ZFNIYWxVaEhNRTkzb2xZOHN5R3FQRFFYOTZfSVM0WHJDRHJvRHV6TDlSQmVGSg",
   "gas:CBMizgJBVV95cUxPZEJwRGlXUndiLWdtMG4wQnhMZW1rTmx3cWdNUWp3Nzk2VEF2amdSRzF5VUx4c2k0ZDBaNXRaa3Jrc01WeHpNbGt3eHRJTFVnSGM1cm5YU2FxX29TOTFmZmZ6YXVFYWxTTmZIWEJOZl92Ul9XZGlhRndPNDRHQXZCeXhnN3ROZlFZcnVRS052aGpMSFdheDdmcW43OGVnTXV4dktXaE9xQkZiWnlzc1VJZmowOG5xR3NVZE9LTjJJSVVvU0l3bFFGWTI0ZWcxU29VbGhsSFNJRDdfaWgwTXV4c2QyUW12bjVRZndwalRyYWJmbE5rODRLRFdnWFh4YWcwQjBNd095dGxXZTVKdllvckEtZTFVVEJCSFhMS0dScV9xelNTNF9kQlcxc1FrZHRqUEV4dFc1VHVnWThUZjhIRUdGYXJhZHhNdDFheWtR",
   "gas:CBMi5wFBVV95cUxOYjBCZTFNU1NZVWtodnNtQVFxeGt4NUx2MXpVVmtCbWtwT2o5VHFQN0stSlRRQ25oYlE0SmZ0YktsWkNiTnh6MFBTZldQTC03NFJnSWhHZUpKNGYtOXlIb1pWYkFtSzFEMXF0NDJYZTZKVi1CWDZJOVZtcWpQRDV4TU92ZHY5TlQzU0lHVTBJSjk1eGZEaWE0dnpmWHR0OVpEaEIyN1BLMjdYcEJ3WWdGSFVnVUtEbVl5YndRWFZ1aUFfLVJnTjdqVHR0eXZXWXpZTE5MUHBOY0VBc1dIM3hBMWxOQXkyaXM",
   "gas:CBMiZkFVX3lxTE1LSi1NaGlJdVpHeGVCV0Zyb1VIMzJab2YzZDd3Tl9uMFp4UUhteTFYRG1vRF8wWHk5ZUVfRm5OS0JOSjFuTEQ5anZWUDJHdFhYQjdYbnl1WGcxYlEwTXNkUEtPMWRNdw",
@@ -4797,7 +4796,8 @@
   "gas:CBMi6AFBVV95cUxNQUFQZEo3M251a1FJRGZNRk00b1ppYm94NHFKR2NsMTZjZzVmd3dodURKYjZJRC1BQ296RXBmNVptSk0zWmlqVHBxOVFwWHlUM1p1N3dCTER3VzE2a2s3d093UGV3SHNoQjRjSmdRSDFOMFJUdjJSczRhOUtCdWRPSFlKT2NpQ01Qc0VmN2c5VW9mS0o3NEY4YnZTSkduZkZfaTc0VmRnc1ZPZUg0WkFNTkdld2VQNGR0NWJqSlpYQlBJOW42Vm9NNUtfejlMMExzSm1haHBKcG81bkxXbTJZLUtQRVh0SENJ",
   "gas:CBMi1wFBVV95cUxPZWhnM3FjRnNacy0zcld1OFVpWW5vUmloV2tDbUJlS0ZUNUxtMlFDajRlbEFXemJqaDdMMVVZeWNISUUybS1EUWxVLUZ6SE5iR0V4ampySUFXdElLUUktdzhrbU1hd20wYmVqalI3YWNRM2NJUDFTTVdyM0ZoSmo3bTJMN3lYMFdEdEFENDdBc3dsT0tIRE8zWUgtNWQ4dDVERXFmVXEtNXZET0tsRFEwV3lKTXNUU3FsSzkzNVhjc29Fd1ZMSVhhZUNaOXB4eU5Za0ltOTlrTQ",
   "gas:CBMi6AFBVV95cUxNMnJZSzN3N3gtUWpUVml2Wm5MQVE3S29RcmhyTUN3TFFtN2JiWF9fWTA3d0FKbzg1ZFA3b3NESF9vVU1YNE9FYUdKM1V3OGJxaGhDRTZYMk5tdlJiS0t1a3BEVUo4aG02QmlrWWlMRTc0RnpEcFJiRUhQeUJSRC1nUU05OWhUOVRWOThEdzFFX1pQa012Nkt3Z0lvTzc2N2ptNTFhY0hlSkJfVGc2OVh4TURSQ1UzbnF3M3VKMG5OWkJyVWVTSjd1cVNJNlYxZG92MnFVTktWczY4MW80Z3MzTk5mNFpDdmEx",
-  "gas:CBMi0AFBVV95cUxPQi10TEJpTEJneFhNODdKVGZFM1FJcDBmN2p2UFcwNEtrMU51S2dIV2I5OE5hZUh5dUliWEotU2hwQUhRaVBkM1IzdDZwd2dPbVpXdUNCbkcwM2NpLTM2dEgzRHhfQVNSYnB6VnlNOXBScFQ1ekRmS19XejR2RHV4dEc0RGR6ZE1fU2tXbTJMTjEzZlAxczFzcGtpd0RaUFhkaHl4d3pSUS1SRC1qQkFtZ3lPVXBQcUYwcnpPNkpfdTJ3VnEwMHBpQTBtdWJXRjA5"
+  "gas:CBMi0AFBVV95cUxPQi10TEJpTEJneFhNODdKVGZFM1FJcDBmN2p2UFcwNEtrMU51S2dIV2I5OE5hZUh5dUliWEotU2hwQUhRaVBkM1IzdDZwd2dPbVpXdUNCbkcwM2NpLTM2dEgzRHhfQVNSYnB6VnlNOXBScFQ1ekRmS19XejR2RHV4dEc0RGR6ZE1fU2tXbTJMTjEzZlAxczFzcGtpd0RaUFhkaHl4d3pSUS1SRC1qQkFtZ3lPVXBQcUYwcnpPNkpfdTJ3VnEwMHBpQTBtdWJXRjA5",
+  "gas:CBMijwFBVV95cUxPYURsNHBOSFhnU0RCN1pFRnJfOG5PaE5QT0xYMUwtdDIzMXpEWjV4S1ZSQk1tSS15SS1Qam53T21RdTdzYnRRd05rbkxJX3pzWkE0eDd6YUVDR3k5STRmVUphVWtvekVaaU9UajFabWtjdUhnVmtSam9Od1R6dnRyeW5CNmdCRWlRRFB3MHYzSQ"
  ],
  "shows_last_day": "2026-12-06",
  "shows_init": "2026-10-22",
@@ -7008,7 +7008,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150910",
   "tg:FinancialJuice/150912",
   "tg:FinancialJuice/150913",
   "tg:FinancialJuice/150914",
@@ -7807,14 +7806,11 @@
   "tg:FinancialJuice/151708",
   "tg:FinancialJuice/151707",
   "tg:FinancialJuice/151709",
-  "tg:FinancialJuice/151710"
+  "tg:FinancialJuice/151710",
+  "tg:FinancialJuice/151711"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796246364.3738697,
-   "00|02|05|08|0前|10|11|12|15|17|1点|26|27|2日|2月|2点|51|52|5微|67|6报|70|71|76|7刷|80|85|L形|三1|下挫|京时|价格|低至|体呈|内整|出长|刷新|前后|动汽|北京|博电|后显|呈现|周三|回报|尾L|形走|彭博|微涨|报2|报指|指数|挫1|数跌|整体|新日|日低|日内|日彭|日高|时间|显著|月2|格回|汽车|涨至|点刷|点北|点日|现出|电动|至2|著下|走势|跌1|车价|长尾|间0|高1"
-  ],
   [
    1796246424.4583323,
    "CL|C与|DC|D协|ED|LE|L华|OL|TC|UD|与T|华星|协议|新的|星签|期O|的长|签订|订新|长期"
@@ -11010,11 +11006,13 @@
   [
    1796615980.2916422,
    "EI|En|G全|IG|Mi|Oc|Sa|an|ce|dO|ea|er|gy|id|nE|ne|nt|os|rg|s公|to|y正|下液|与E|业M|亚S|人士|企业|伙伴|伴旗|作伙|全球|公司|初步|利亚|化天|司的|司进|合作|国家|国际|士称|大利|天然|家石|就联|布扎|情人|手收|扎比|投资|收购|旗下|正就|步洽|比国|气企|油公|洽谈|液化|源合|澳大|然气|球能|的国|知情|石油|称阿|联手|能源|行初|购澳|资部|进行|部门|门与|阿布|际投"
+  ],
+  [
+   1796617024.3306422,
+   "07|0日|11|12|13|14|1中|1月|20|21|23|25|26|2周|2月|30|31|32|35|44|4万|51|52|5T|5万|5中|5其|67|6万|6倍|6日|75|79|9同|AI|I大|OP|Op|P5|Ro|TO|To|en|er|ke|nR|n环|ok|ou|pe|r最|te|ut|万亿|上周|上榜|上每|下滑|且整|中上|中中|中国|为2|亿T|仍是|以上|位且|体体|体量|倍以|全球|其中|占四|同期|周1|周调|周超|四席|回落|国A|国占|国大|国模|国稳|型中|型周|型总|型的|增长|大模|居全|席根|总调|据O|据测|数据|整体|新数|新闻|日全|日经|日至|是美|最新|月3|月6|期美|根据|榜的|模型|每日|比下|比增|测算|济新|滑2|滑6|环比|球A|球首|用量|的6|的A|稳居|算上|经济|续3|美国|至1|落6|调用|超过|达1|过美|连续|量为|量仍|量回|量达|量连|长5|首位"
   ]
  ],
  "futu": [
-  "futu:1006527434",
-  "futu:1006527426",
   "futu:1006527418",
   "futu:1006527304",
   "futu:1006527293",
@@ -11812,13 +11810,11 @@
   "futu:1006624260",
   "futu:1006624140",
   "futu:1006624079",
-  "futu:1006623962"
+  "futu:1006623962",
+  "futu:1006624824",
+  "futu:1006624697"
  ],
  "news_recent": [
-  [
-   1795473791.8342566,
-   "$goog $msft $nvda become cap ceo com company google https huang jensen market microsoft nvidia officially reinstatement second surpasses trillion valuable watcherguru world"
-  ],
   [
    1795473794.6912453,
    "$nvda bernstein ceo com https huang jensen market nvidia outperform perform reinstatement upgrades watcherguru"
@@ -15014,6 +15010,10 @@
   [
    1796613327.1463084,
    "$137 dip hour nvidia shares start stocks trading"
+  ],
+  [
+   1796616968.8844826,
+   "arab composite emirates global november october pmi united versus"
   ]
  ],
  "opt_daily_embed": {
