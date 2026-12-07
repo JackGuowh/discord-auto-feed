@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42886",
-  "truth:https://www.trumpstruth.org/statuses/42887",
   "truth:https://www.trumpstruth.org/statuses/42888",
   "truth:https://www.trumpstruth.org/statuses/42889",
   "truth:https://www.trumpstruth.org/statuses/42890",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/43864",
   "truth:https://www.trumpstruth.org/statuses/43868",
   "truth:https://www.trumpstruth.org/statuses/43869",
-  "truth:https://www.trumpstruth.org/statuses/43870"
+  "truth:https://www.trumpstruth.org/statuses/43870",
+  "truth:https://www.trumpstruth.org/statuses/43872",
+  "truth:https://www.trumpstruth.org/statuses/43871"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3496,7 +3496,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796607415.9098825,
+ "earnings_last_check": 1796608283.901303,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3891,7 +3891,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796607114.4276974,
+ "gas_last_check": 1796608342.349257,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11011,10 +11011,6 @@
   ]
  ],
  "futu": [
-  "futu:1006522945",
-  "futu:1006524999",
-  "futu:1006525001",
-  "futu:1006524735",
   "futu:1006524199",
   "futu:1006524163",
   "futu:1006523942",
@@ -11810,7 +11806,11 @@
   "futu:1006614052",
   "futu:1006613996",
   "futu:1006613837",
-  "futu:1006613775"
+  "futu:1006613775",
+  "futu:1006614917",
+  "futu:1006614487",
+  "futu:1006614461",
+  "futu:1006614397"
  ],
  "news_recent": [
   [
