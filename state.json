@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208845",
   "wscn:3208844",
   "wscn:3208855",
   "wscn:3208854",
@@ -1709,7 +1708,8 @@
   "wscn:3211249",
   "wscn:3211257",
   "wscn:3211268",
-  "wscn:3211269"
+  "wscn:3211269",
+  "wscn:3211280"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3410,7 +3410,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796621532.7928605,
+ "congress_last_check": 1796623390.2806318,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3498,7 +3498,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796622699.9991777,
+ "earnings_last_check": 1796623571.6531165,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3893,7 +3893,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796621891.8881226,
+ "gas_last_check": 1796623156.1477463,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7009,8 +7009,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150916",
-  "tg:FinancialJuice/150915",
   "tg:FinancialJuice/150924",
   "tg:FinancialJuice/150923",
   "tg:FinancialJuice/150922",
@@ -7808,7 +7806,9 @@
   "tg:FinancialJuice/151717",
   "tg:FinancialJuice/151716",
   "tg:FinancialJuice/151715",
-  "tg:FinancialJuice/151718"
+  "tg:FinancialJuice/151718",
+  "tg:FinancialJuice/151720",
+  "tg:FinancialJuice/151719"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11014,10 +11014,6 @@
   ]
  ],
  "futu": [
-  "futu:1006528152",
-  "futu:1006528140",
-  "futu:1006528099",
-  "futu:1006528100",
   "futu:1006527938",
   "futu:1006527924",
   "futu:1006529919",
@@ -11813,7 +11809,11 @@
   "futu:1006627595",
   "futu:1006627591",
   "futu:1006627581",
-  "futu:1006627392"
+  "futu:1006627392",
+  "futu:1006628755",
+  "futu:1006628720",
+  "futu:1006628473",
+  "futu:1006628206"
  ],
  "news_recent": [
   [
