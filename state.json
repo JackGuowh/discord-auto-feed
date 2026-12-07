@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208902",
-  "wscn:3208911",
   "wscn:3208916",
   "wscn:3208914",
   "wscn:3208913",
@@ -1709,7 +1707,9 @@
   "wscn:3211557",
   "wscn:3211566",
   "wscn:3211563",
-  "wscn:3211565"
+  "wscn:3211565",
+  "wscn:3211569",
+  "wscn:3211568"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3415,7 +3415,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796649040.9972913,
+ "congress_last_check": 1796650844.9219728,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3504,7 +3504,7 @@
   "weekly:2026-12-06",
   "market_fg:2026-12-07"
  ],
- "earnings_last_check": 1796650270.8745973,
+ "earnings_last_check": 1796651072.9570422,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6989,15 +6989,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/150953",
-  "tg:FinancialJuice/150957",
-  "tg:FinancialJuice/150956",
-  "tg:FinancialJuice/150959",
-  "tg:FinancialJuice/150958",
-  "tg:FinancialJuice/150960",
-  "tg:FinancialJuice/150961",
-  "tg:FinancialJuice/150962",
-  "tg:FinancialJuice/150970",
   "tg:FinancialJuice/150969",
   "tg:FinancialJuice/150968",
   "tg:FinancialJuice/150967",
@@ -7788,34 +7779,19 @@
   "tg:FinancialJuice/151750",
   "tg:FinancialJuice/151749",
   "tg:FinancialJuice/151748",
-  "tg:FinancialJuice/151754"
+  "tg:FinancialJuice/151754",
+  "tg:FinancialJuice/151763",
+  "tg:FinancialJuice/151762",
+  "tg:FinancialJuice/151761",
+  "tg:FinancialJuice/151760",
+  "tg:FinancialJuice/151759",
+  "tg:FinancialJuice/151758",
+  "tg:FinancialJuice/151757",
+  "tg:FinancialJuice/151756",
+  "tg:FinancialJuice/151755"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796290602.7331614,
-   "AI|Br|I总|Op|an|ck|en|km|ma|nA|n我|oc|pe|ro|上运|人B|代理|但内|兼联|内存|分有|创始|十分|合创|大量|始人|子代|存资|总裁|我的|有限|本电|源十|理但|电脑|的笔|着大|笔记|联合|脑上|行着|裁兼|记本|资源|运行|量子"
-  ],
-  [
-   1796290604.8119996,
-   "05|09|10|12|1个|1月|21|2月|3月|50|8创|98|DX|EG|G数|LS|SE|XY|Y日|一份|一度|三次|三菱|个月|中表|为市|为美|主要|乎过|乏这|了很|了支|于激|他主|以维|份报|似乎|位因|供了|信号|储加|储将|储释|元兑|元可|元指|元提|兑其|其他|内一|几天|分析|创2|前的|前预|加息|势水|升至|可能|号美|号设|告中|和明|哈德|因为|在1|在3|在一|场对|天美|定了|实施|对美|将在|币可|市场|师李|年1|并可|度升|强势|当前|很高|德曼|息并|息的|息这|投资|报告|持当|持高|指数|据显|提供|撑哈|支撑|放超|数D|数据|新高|施第|日内|日联|明年|显示|曼在|曼表|月加|月和|月实|月新|期似|期鹰|未来|李哈|来几|析师|样的|槛若|次加|水平|派信|激进|的信|的强|的门|的预|目前|示投|示未|示这|第三|维持|缺乏|美元|美联|者目|联储|联银|能在|能难|至1|若缺|菱日|行分|表示|要货|计美|设定|货币|资者|超预|过于|这为|这样|进L|释放|银行|门槛|难以|预期|预计|高三|高位|高的|鹰派"
-  ],
-  [
-   1796290964.0848818,
-   "01|05|12|14|16|2月|47|4日|54|60|61|6至|7日|9日|一份|一步|三曾|三菱|上会|上行|下跌|与美|个月|中表|举行|乎过|了市|于周|于激|他表|以支|份报|会议|似乎|储1|储即|元兑|元创|元可|元日|元此|元汇|元的|元走|兑日|兑美|公布|内下|再决|再次|决定|决议|分析|创四|利率|前该|力是|加息|务大|即将|压力|及1|发了|召开|可能|后兑|后再|否再|否有|告中|员最|周三|周四|哈德|四个|四举|国加|国财|在一|在美|场对|大臣|好等|官员|定是|察美|对日|对美|将于|将召|山皋|市以|市场|市美|布利|师李|干预|开的|引发|强哈|待美|德曼|息的|所缓|报告|报道|撑日|支撑|政策|新高|日元|日公|日内|日本|日联|是否|曼在|曼表|曾触|最好|月9|月与|月新|有所|有报|期似|本可|本官|本财|李哈|束观|析师|森特|次干|此前|步引|汇市|汇率|测他|激进|然后|片山|特将|猜测|率决|率周|率的|的上|的政|的猜|的预|皋月|着市|示日|示有|示随|称日|等待|策会|线上|结束|缓解|美元|美国|美联|联储|联银|能在|能干|臣片|至1|菱日|行分|行压|行线|表示|观察|解然|触及|议后|议结|议这|该汇|贝森|财务|财长|走强|跌0|过于|这进|进一|进日|道称|银行|长贝|随着|预期|预汇"
-  ],
-  [
-   1796291412.082691,
-   "16|6黄|AO|DA|NV|O盘|VD|下跌|于今|仁勋|今日|会公|伟达|公开|出席|前下|勋将|参议|听证|员会|委员|将于|席参|开听|日出|盘前|英伟|行委|议院|证会|跌1|达N|银行|院银|黄仁"
-  ],
-  [
-   1796291532.2630415,
-   "00|02|0指|0点|20|27|30|50|7年|83|为8|位设|定为|将标|年年|年底|底目|指数|数2|旗将|普5|标普|标点|点位|目标|花旗|设定"
-  ],
-  [
-   1796292227.3024921,
-   "1亿|AI|Al|Fr|I基|Op|en|er|fo|ie|ll|l项|nA|nt|on|or|pe|rA|rf|ro|ti|亿美|会承|元推|入1|出F|基金|承诺|投入|推出|美元|诺投|金会|项目"
-  ],
   [
    1796292407.4523523,
    "00|07|0指|15|37|50|59|5报|71|7标|7现|9美|一度|元盎|内涨|升日|度跌|报3|拉升|持续|指数|指期|数期|日内|普5|期货|标普|水纳|涨约|现货|盎司|短线|约0|约1|纳指|线跳|续拉|美元|美股|股指|股股|货一|货短|货跌|货黄|超0|跌约|跌超|跳水|金持|黄金"
@@ -10991,30 +10967,33 @@
   [
    1796649461.0980375,
    "0亿|30|CR|Co|O追|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|亿美|加投|向C|投资|本向|简街|美元|街资|资3|资本|追加"
+  ],
+  [
+   1796650833.1362846,
+   "0亿|13|14|30|31|33|3亿|4亿|Co|We|av|eW|ea|e仍|or|re|ve|为1|亿美|亿至|仍预|估为|元市|全年|场预|市场|年营|收为|美元|至1|营收|计全|预估|预计"
+  ],
+  [
+   1796650835.2495754,
+   "00|0万|0美|30|43|60|CR|Co|O将|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|万份|为每|价定|份预|发行|定为|将4|权证|每股|的发|美元|股6|股权|融资|行价|认股|证的|资认|预融"
+  ],
+  [
+   1796650836.6275835,
+   "02|20|27|7年|CR|Co|O推|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|为截|供资|单提|压订|年的|截至|推进|提供|有积|现有|略为|的现|积压|策略|至2|融资|订单|资策|资金|进融"
+  ],
+  [
+   1796650838.016107,
+   "5亿|95|CR|Co|O相|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|交易|亿美|元资|关交|将带|带来|易预|来超|相关|美元|计将|资本|超过|过9|预计"
+  ],
+  [
+   1796650954.4521012,
+   "00|0万|50|5美|95|Co|We|av|eW|ea|e将|or|re|ve|万股|为每|价为|分离|可分|定价|将5|权证|每股|离认|美元|股9|股可|股权|认股|证定"
+  ],
+  [
+   1796650956.9764316,
+   "12|13|28|38|8亿|CR|Co|O仍|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|为1|亿美|亿至|仍预|全年|利润|后运|年调|整后|润为|美元|至1|营利|计全|调整|运营|预计"
   ]
  ],
  "futu": [
-  "futu:1006576819",
-  "futu:1006577363",
-  "futu:1006577854",
-  "futu:1006577614",
-  "futu:1006577590",
-  "futu:1006578264",
-  "futu:1006578242",
-  "futu:1006577956",
-  "futu:1006577947",
-  "futu:1006578605",
-  "futu:1006578557",
-  "futu:1006579109",
-  "futu:1006579143",
-  "futu:1006579121",
-  "futu:1006579727",
-  "futu:1006580296",
-  "futu:1006580196",
-  "futu:1006580028",
-  "futu:1006579976",
-  "futu:1006580743",
-  "futu:1006580340",
   "futu:1006581326",
   "futu:1006581299",
   "futu:1006581086",
@@ -11793,25 +11772,30 @@
   "futu:1006662083",
   "futu:1006664220",
   "futu:1006663601",
-  "futu:1006663346"
+  "futu:1006663346",
+  "futu:1006665343",
+  "futu:1006665330",
+  "futu:1006665324",
+  "futu:1006665312",
+  "futu:1006665300",
+  "futu:1006665301",
+  "futu:1006665292",
+  "futu:1006665278",
+  "futu:1006665262",
+  "futu:1006665256",
+  "futu:1006665201",
+  "futu:1006665181",
+  "futu:1006665066",
+  "futu:1006665044",
+  "futu:1006664995",
+  "futu:1006664937",
+  "futu:1006664916",
+  "futu:1006664886",
+  "futu:1006664865",
+  "futu:1006664696",
+  "futu:1006664447"
  ],
  "news_recent": [
-  [
-   1795473848.3633027,
-   "ceo corrected elon huang jensen mistake musk nvidia reinstatement"
-  ],
-  [
-   1795473851.5902352,
-   "board ceo company courage happy huang jensen nvidia president reinstatement right thing trump very"
-  ],
-  [
-   1795473854.0474498,
-   "4flun56 advanced bit breaking china chips didn follow going huang insiderpaper know news nvidia trump"
-  ],
-  [
-   1795473857.0038202,
-   "$80 4fnbci6 august below bit breaking contract falls first follow insiderpaper news oil since time wti"
-  ],
   [
    1795473859.5958948,
    "back bio ceo follow founder his huang insiderpaper jensen news nvidia updates"
@@ -14995,6 +14979,22 @@
   [
    1796649521.6619272,
    "$crwv additional billion coreweave invests jane street"
+  ],
+  [
+   1796650840.445353,
+   "$60 $95 $crwv billion class coreweave detachable equity funded mln offering plus pre prices shares warrants"
+  ],
+  [
+   1796650842.428931,
+   "coreweave deliver fy2026 guidance track"
+  ],
+  [
+   1796650892.7315364,
+   "$crwv bln coreweave delayed draw facility loan prices term"
+  ],
+  [
+   1796650959.4310706,
+   "$33 $37b $39b $crwv 13b additional bln capex coreweave customer est expects prepayment sees still"
   ]
  ],
  "opt_daily_embed": {
