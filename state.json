@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42915",
   "truth:https://www.trumpstruth.org/statuses/42907",
   "truth:https://www.trumpstruth.org/statuses/42908",
   "truth:https://www.trumpstruth.org/statuses/42909",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43884",
   "truth:https://www.trumpstruth.org/statuses/43882",
   "truth:https://www.trumpstruth.org/statuses/43890",
-  "truth:https://www.trumpstruth.org/statuses/43891"
+  "truth:https://www.trumpstruth.org/statuses/43891",
+  "truth:https://www.trumpstruth.org/statuses/43892"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209140",
-  "wscn:3209168",
   "wscn:3209172",
   "wscn:3209209",
   "wscn:3209256",
@@ -1709,7 +1707,9 @@
   "wscn:3211685",
   "wscn:3211684",
   "wscn:3211691",
-  "wscn:3211689"
+  "wscn:3211689",
+  "wscn:3211693",
+  "wscn:3211692"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3426,7 +3426,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796667211.3122978,
+ "congress_last_check": 1796669046.6948981,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3516,7 +3516,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796668952.452024,
+ "earnings_last_check": 1796669585.0001037,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7005,9 +7005,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151104",
-  "tg:FinancialJuice/151103",
-  "tg:FinancialJuice/151102",
   "tg:FinancialJuice/151101",
   "tg:FinancialJuice/151100",
   "tg:FinancialJuice/151099",
@@ -7804,18 +7801,13 @@
   "tg:FinancialJuice/151887",
   "tg:FinancialJuice/151895",
   "tg:FinancialJuice/151894",
-  "tg:FinancialJuice/151893"
+  "tg:FinancialJuice/151893",
+  "tg:FinancialJuice/151898",
+  "tg:FinancialJuice/151897",
+  "tg:FinancialJuice/151896"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796308478.9623857,
-   "15|57|6股|7万|An|c盘|hr|ic|nt|op|pi|ro|th|万亿|上市|为1|亿美|以来|价创|值为|创上|初涨|市以|市值|总市|新高|来新|涨超|盘初|美元|股价|超6|高总"
-  ],
-  [
-   1796308653.3728516,
-   "12|14|37|45|4I|4P|5S|7Q|9C|AL|Al|Ar|Cl|Co|Cr|EA|Io|LS|Ne|Pa|QC|Qu|Q涨|SE|SQ|St|al|an|ar|dS|df|et|e涨|fl|ik|in|it|ks|k涨|la|lo|lt|m张|m涨|nQ|nt|nu|oA|oN|on|or|ou|ow|p涨|qi|re|ri|rk|ro|rp|rq|sC|tQ|ti|to|tr|tu|tw|ua|ud|um|uu|wd|wo|全线|子计|安股|张超|强A|涨超|涨近|算网|线走|网安|美股|股全|股量|计算|走强|超1|超3|超4|超9|近1|量子"
-  ],
   [
    1796308654.7704782,
    "CO|IN|NT|O盘|TC|上涨|初上|尔I|涨3|特尔|盘初|英特"
@@ -11007,13 +10999,17 @@
   [
    1796668769.6539927,
    "CE|EO|O黄|万斯|为他|仁勋|他并|他确|们曾|伟达|到调|副总|勋表|受到|因为|国副|实没|对英|并未|总统|我们|斯我|曾对|有受|未受|查因|没有|确实|示他|统万|美国|英伟|表示|调查|达C|黄仁"
+  ],
+  [
+   1796669280.6525059,
+   "5亿|65|G接|He|PG|Pa|TP|al|ar|ea|et|h达|lt|oH|re|th|to|一份|人士|亿美|份协|元收|协议|士透|就6|彭博|情人|成一|据知|接近|收购|知情|美元|议彭|购P|达成|近就|透露|露T"
+  ],
+  [
+   1796669580.9820466,
+   "09|10|12|13|14|16|19|21|22|23|26|29|2亿|2月|31|32|3亿|41|45|4日|5亿|62|6亿|79|97|99|9亿|ET|F中|F录|TF|一半|上市|不到|中国|中港|中资|为2|为印|也超|了中|于发|五周|亿美|体而|债共|债券|元中|元也|元其|元巴|元整|元流|元远|入不|入了|入最|入韩|共计|兴市|其次|内地|出最|到前|券E|前周|加速|半这|博汇|印度|及特|发展|吸金|周一|周中|周录|周的|和债|和香|国上|国内|国家|国流|在美|地和|地香|场E|场股|大为|大达|定国|家及|家的|展中|巴西|市场|市新|市的|度2|当周|录得|彭博|得4|得资|总的|截至|投资|据显|数据|整体|新兴|日当|是连|显示|最大|月4|次为|汇总|流入|流出|港股|特定|的1|的数|的新|的美|示截|票吸|票和|票彭|第五|续第|美元|美国|而言|股债|股票|至1|西流|言投|计吸|资于|资金|超前|超过|达3|过前|这是|远超|连续|速流|金1|金2|金加|金流|韩国|香港"
   ]
  ],
  "futu": [
-  "futu:1006602241",
-  "futu:1006602379",
-  "futu:1006602372",
-  "futu:1006602345",
   "futu:1006602409",
   "futu:1006602527",
   "futu:1006602511",
@@ -11809,7 +11805,11 @@
   "futu:1006689886",
   "futu:1006689867",
   "futu:1006689689",
-  "futu:1006689428"
+  "futu:1006689428",
+  "futu:1006690779",
+  "futu:1006690534",
+  "futu:1006690468",
+  "futu:1006690399"
  ],
  "news_recent": [
   [
