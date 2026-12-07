@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209017",
-  "wscn:3209016",
-  "wscn:3209021",
   "wscn:3209031",
   "wscn:3209024",
   "wscn:3209042",
@@ -1709,7 +1706,10 @@
   "wscn:3211651",
   "wscn:3211650",
   "wscn:3211649",
-  "wscn:3211648"
+  "wscn:3211648",
+  "wscn:3211655",
+  "wscn:3211654",
+  "wscn:3211653"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3245,7 +3245,8 @@
   "tg:WatcherGuru/16621",
   "tg:WatcherGuru/16619",
   "tg:WatcherGuru/16622",
-  "tg:WatcherGuru/16623"
+  "tg:WatcherGuru/16623",
+  "tg:WatcherGuru/16624"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3511,7 +3512,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796662366.0774646,
+ "earnings_last_check": 1796663236.3475637,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3906,7 +3907,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796661493.1549804,
+ "gas_last_check": 1796662749.0883648,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4011,7 +4012,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi5AFBVV95cUxONF9Zdm5RVDZXclE2eTU0UHRmMUJGOG1YaERlOHRTbDQ2N25HdmJZdVhDUHZJY2F5OUR6WS1mczV1N085NzNLTEFQcm1ESk5vVWNZMkstS1lQMk1rZmQ0al8tX3ZRWlcwQ2pLbGpjZTlxT2h3ajJiMnQxYkxwWDNMWXUzc25qMGotOFF3M2hYVkl0d0d0RzBsMlY5ZTJYTTNtajVDUFp0TDF4VENRYTlJUnd4TW1KUWd3aU5Sc0VPQWZVZmV0Q3Y2dE5wOGpXOWp6R29FcVFtSDd0Ulh2VTIwNEVVYkY",
   "gas:CBMikwFBVV95cUxNQWRrdXJVLVRqNElZemw3VFlfLTlnRU1Ga19Yd1lodTZDOXVEcGg5VkZaUkJlMVJaYWpmTlBkclVIUFNOUHdzTVhzek5VNnBWLTIyM0loeW1uUS1nQnpvRy1hREdiVnZacFBobUNVUnZvcEJIellGUm81RldCVGpYc1p1S21COHJBNE5VR3dVcjFpY2M",
   "gas:CBMilwFBVV95cUxPRjVMVWhsRF93OHNpSDJ0U2NNQ2JOYXlLTTU0SlJtLWx2NGdkdW45a1M1V0Nua1V4bXZGa0xlNF9KcF96dEJybmF6bDFzSTYzTVl5UlJTM0RoYmlhVnUwU3JXUTRfTnBwd1ZPNlpENmFjLUFyTEJVUjZORmR1aUo5QzFJeHU3STgxT1l5R2dmOXlIZWc1Rkd30gGXAUFVX3lxTE9GNUxVaGxEX3c4c2lIMnRTY01DYk5heUtNNTRKUm0tbHY0Z2R1bjlrUzVXQ25rVXhtdkZrTGU0X0pwX3p0QnJuYXpsMXNJNjNNWXlSUlMzRGhiaWFWdTBTcldRNF9OcHB3Vk82WkQ2YWMtQXJMQlVSNk5GZHVpSjlDMUl4dTdJODFPWXlHZ2Y5eUhlZzVGR3c",
   "gas:CBMilgFBVV95cUxNb0V4bUdBT0FHR2Fsc1l1Y3NkN0E2aFIzLUNUM0E3UktlVG9acjJ2dFJaeUhpM3RaVWdXWEJsQnFLZkxGWUZSRWlhdFg4TVJFaFBzMTV5R2ptNFFkQmpZdFdEd2JIUlMxdTNuclc0UHhUSDZVbU5wTThOUlBOcHVNTlJBNEZNTjkxR211aUhmdzJXQWRxUmc",
@@ -4810,7 +4810,8 @@
   "gas:CBMi0wFBVV95cUxNbFNsM0NZQTgwbGdObXlqSUFiUTJaQWJIZllaaVJBaGlyQ1lRME5Nb3o2Y0xTTkFoZEhhRTNicm9sOWVKYWIwSnZISF9IZk9RcTVBWTVUYmNjYnZONVdkZzhSdGpjMkpMQ212X1ZZOWhUNlNTRkQ3WjhUQ3h2QnpYMURSaEFjQkp6X2tDSDVNbU1Fem9rSXlVYkZoSkNPMTUzUWswTUhZQkJuNkpleXd1UDNJN0JGNEs4blFiNUlyMmhrU3hMM19qNE96MC1fc1lsRUdF",
   "gas:CBMiqwFBVV95cUxOYlltMkVNWmNqLUtNX1hKMk9mU3JlMGQzSVpBM2JTLWRYcE92dmgybkY2U002LWc3OXhYT3hoVEd5LWo3d0c2YkhtN2tjeFkxR0pOZUo4VERlUmdZN1BuSHk0Ump6NzF4YkVaUGphOElFTlBHVHIybFVtVnB2QWVMc21OejFZRWMwOC1iTTRQalYyemlDeDVnSkZFM0NlaDdOY2pJYTQwUzRqUjA",
   "gas:CBMiqgFBVV95cUxOV2hNc1ozYmNCSklpdUVUbUFWSzI3TzB0eEtqUVMzcS1VaXlFUjhHYXZsV25nSUVEejZhQ3hkNzJuelZQX3NsMjFyZ2F1OEgzWTRMVVJCYlZqbzVLdzA2MVN4djNfX01hc0hxeHNhZ2FEUEJOSmVuczRpaS1IalZsY0R2X0NpZGtlcWgzOENhTDcwRDEzdUlxRzQ2eURJQnJPVHZSY2hkb2FPdw",
-  "gas:CBMiogFBVV95cUxQUUJmbElfZ2RUMWwxUG5Ta203TUpfcWtjOFRCenZnbkoydHFRVmNMZ2Y2alY5eFNESU5OWG1wNjk1Y2ZmV2MxVkpUYWRDQXlCRmt1eEVLd0tuSDJzZzlmek5PVndMNHBtVkZjT3R2Wnd4d2VMemhQdDAwOEIzWFNuRE9hQWFwc09fVGhXdGl5ODg2VG44MkFXeWQ0c21qWkpuQUE"
+  "gas:CBMiogFBVV95cUxQUUJmbElfZ2RUMWwxUG5Ta203TUpfcWtjOFRCenZnbkoydHFRVmNMZ2Y2alY5eFNESU5OWG1wNjk1Y2ZmV2MxVkpUYWRDQXlCRmt1eEVLd0tuSDJzZzlmek5PVndMNHBtVkZjT3R2Wnd4d2VMemhQdDAwOEIzWFNuRE9hQWFwc09fVGhXdGl5ODg2VG44MkFXeWQ0c21qWkpuQUE",
+  "gas:CBMifEFVX3lxTE5sQjlVRFprSE01ejNSTVEtY2xST0dZMjZyV1M5cFZWcnR6TVVWLUhwNkRWSkJMTEVwbFZPVm5BNUx6anBna29QLWRzamhqR2ppRHJuR3Zuems1WG9DSHhqTXcyd3RrWjE5bWJoUnFoOEZBNWJ4cDNrLTBVbHc"
  ],
  "shows_last_day": "2026-12-07",
  "shows_init": "2026-10-22",
@@ -6064,7 +6065,6 @@
   "tg:disclosetv/22343"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45557",
   "tg:insiderpaper/45559",
   "tg:insiderpaper/45558",
   "tg:insiderpaper/45561",
@@ -6863,7 +6863,8 @@
   "tg:insiderpaper/46414",
   "tg:insiderpaper/46415",
   "tg:insiderpaper/46417",
-  "tg:insiderpaper/46416"
+  "tg:insiderpaper/46416",
+  "tg:insiderpaper/46419"
  ],
  "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
@@ -6998,11 +6999,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151056",
-  "tg:FinancialJuice/151055",
-  "tg:FinancialJuice/151054",
-  "tg:FinancialJuice/151053",
-  "tg:FinancialJuice/151052",
   "tg:FinancialJuice/151051",
   "tg:FinancialJuice/151073",
   "tg:FinancialJuice/151072",
@@ -7797,26 +7793,15 @@
   "tg:FinancialJuice/151840",
   "tg:FinancialJuice/151839",
   "tg:FinancialJuice/151838",
-  "tg:FinancialJuice/151854"
+  "tg:FinancialJuice/151854",
+  "tg:FinancialJuice/151859",
+  "tg:FinancialJuice/151858",
+  "tg:FinancialJuice/151857",
+  "tg:FinancialJuice/151856",
+  "tg:FinancialJuice/151855"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796304826.5903666,
-   "11|16|3报|43|57|65|7美|AN|An|IP|NT|O上|O盘|PO|TO|cA|hr|ic|nt|op|pi|ro|th|上市|上涨|元突|前上|后的|市后|报1|最高|水平|涨4|的最|盘前|破I|突破|美元|高水"
-  ],
-  [
-   1796305005.422421,
-   "00|07|09|0指|50|78|8标|三大|上涨|公布|初请|后美|大股|布后|幅收|指数|指期|据公|收窄|数据|数期|普5|期货|标普|涨纳|短线|窄至|纳指|线上|美股|股三|股指|至0|请数|货短|货跌|跌幅"
-  ],
-  [
-   1796305576.053685,
-   "丽莎|仁勋|伊丽|会聚|伦黄|全和|勋听|参议|听证|员伊|和腐|国参|国家|安全|家安|沃伦|焦国|白沃|美国|聚焦|腐败|莎白|议员|证会|败问|问题|黄仁"
-  ],
-  [
-   1796305753.0657024,
-   "DR|FG|FR|GF|RS|R突|S在|S针|ai|da|er|iD|rd|一差|一项|上显|且具|中优|中其|中危|临床|为e|义该|于化|于标|优于|供详|公司|其试|具有|内化|准化|化方|化疗|危膀|即F|发或|受新|受膀|变即|变的|司未|司的|司表|名为|向治|因突|在一|在晚|在癌|在统|型膀|基因|复发|存期|学上|定基|定类|对特|对的|差异|带特|床意|床试|异在|强生|性靶|恶化|患者|意义|或恶|接受|提供|携带|效果|数据|新疗|方面|是肿|显著|晚期|更长|有临|期临|期比|未复|未提|果优|标准|比接|治疗|法e|法名|法的|特定|生公|生存|疗强|疗法|疗的|疗该|症未|瘤携|癌患|癌疗|癌症|的中|的患|的效|的是|的晚|的生|的膀|示在|示接|突变|类型|细数|统计|者在|者强|者更|者的|肿瘤|胱内|胱癌|膀胱|著且|表示|计学|试验|该公|该疗|详细|这一|针对|长这|面的|靶向|项针|验中|验性"
-  ],
   [
    1796305874.4588723,
    "La|Qa|Qu|XL|X通|ab|ac|an|at|bs|b加|co|mX|mb|nt|om|s宣|ta|tu|ua|um|专利|了加|交Q|全性|其向|利申|加密|向美|国提|子物|学证|安全|宣布|密安|密技|局限|布其|性的|技术|提交|明了|术专|物理|理学|申请|的局|美国|证明|请Q|过量|通过|量子|限性"
@@ -11000,12 +10985,25 @@
   [
    1796662483.8240159,
    "AI|Bo|I是|e人|ne|on|oo|一项|人工|关键|员B|国官|官员|定风|工智|是一|智能|法国|的金|稳定|能A|融稳|金融|键的|项关|风险"
+  ],
+  [
+   1796663111.947276,
+   "In|JP|MN|N正|PM|Th|at|eI|fo|he|io|ma|nf|n摩|on|or|rm|ti|与人|业洽|个人|人工|人智|企业|体接|信用|入信|卡支|大通|将个|工智|拟将|据T|接入|摩根|支付|智能|根大|正与|洽谈|用卡|能企|能体|谈拟|通J"
+  ],
+  [
+   1796663227.525305,
+   "Re|Ru|ds|el|ey|lR|ld|ll|no|ol|se|ss|us|yn|伟达|合规|官就|寻找|就此|席合|找首|接触|此接|英伟|规官|触R|达寻|首席"
+  ],
+  [
+   1796663228.9807818,
+   "0万|17|19|1亿|26|2亿|2年|34|40|67|71|72|82|98|一部|一项|万桶|上周|下自|中的|中释|了约|亿桶|从该|以来|低水|储备|减少|分该|创下|协议|原油|周美|国战|国能|国达|备中|备库|存减|存降|定从|少了|少是|平最|平根|年有|库中|库存|录以|成的|战略|据上|据美|放1|数据|是美|最低|最近|有记|来的|根据|桶创|桶原|桶降|水平|油储|油库|源部|略石|的一|的原|的库|的数|的最|的石|石油|约3|美国|能源|自1|至2|至有|规定|议的|议规|记录|该储|该协|达成|近的|部分|部的|释放|降至|项协"
+  ],
+  [
+   1796663287.9832294,
+   "AO|DA|NV|O委|VD|伟达|合规|咨询|场消|委托|市场|席合|息英|托罗|消息|物色|盛咨|罗盛|色首|英伟|规官|询物|达N|首席"
   ]
  ],
  "futu": [
-  "futu:1006600874",
-  "futu:1006600851",
-  "futu:1006600808",
   "futu:1006600923",
   "futu:1006600921",
   "futu:1006600898",
@@ -11802,25 +11800,12 @@
   "futu:1006682455",
   "futu:1006682450",
   "futu:1006682342",
-  "futu:1006682205"
+  "futu:1006682205",
+  "futu:1006683895",
+  "futu:1006683744",
+  "futu:1006683383"
  ],
  "news_recent": [
-  [
-   1795501772.007562,
-   "$34 2003 500 added adding biggest billion board convinced day follow gains huang jensen market nvidia one posts rally reinstate reinstatement since surges trillion trump value"
-  ],
-  [
-   1795544008.4345007,
-   "$ant anthropic becoming com employees fear https models openai powerful release safely too unreleased watcherguru"
-  ],
-  [
-   1795544010.6906283,
-   "china com countries european https other prepares raise tariffs union watcherguru"
-  ],
-  [
-   1795544013.0325785,
-   "000 com https market open out stock watcherguru wiped"
-  ],
   [
    1795544015.523034,
    "$83 $ant anthropic below com crashes https ipo officially price share watcherguru"
@@ -15004,6 +14989,22 @@
   [
    1796662309.8119178,
    "$msft $nvda agents between can consortium data ensuring exchange focused form microsoft nvidia openai users various"
+  ],
+  [
+   1796662569.4480922,
+   "$ant anthropic attacks cryptographic efforts increase openai prevent"
+  ],
+  [
+   1796662827.9525576,
+   "267 barrels crude fell last level lowest mln oil record spr stocks week"
+  ],
+  [
+   1796663049.8733582,
+   "$jpm card information integrate jpmorgan payments talks"
+  ],
+  [
+   1796663232.408527,
+   "$nvda chief compliance find nvidia officer reynolds russell taps"
   ]
  ],
  "opt_daily_embed": {
