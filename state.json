@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208890",
   "wscn:3208888",
   "wscn:3208893",
   "wscn:3208892",
@@ -1709,7 +1708,8 @@
   "wscn:3211452",
   "wscn:3211475",
   "wscn:3211474",
-  "wscn:3211470"
+  "wscn:3211470",
+  "wscn:3211498"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3235,7 +3235,8 @@
   "tg:WatcherGuru/16606",
   "tg:WatcherGuru/16608",
   "tg:WatcherGuru/16609",
-  "tg:WatcherGuru/16610"
+  "tg:WatcherGuru/16610",
+  "tg:WatcherGuru/16611"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3499,7 +3500,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796640529.5698612,
+ "earnings_last_check": 1796641463.4856095,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7010,9 +7011,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150937",
-  "tg:FinancialJuice/150939",
-  "tg:FinancialJuice/150938",
   "tg:FinancialJuice/150943",
   "tg:FinancialJuice/150942",
   "tg:FinancialJuice/150941",
@@ -7809,14 +7807,13 @@
   "tg:FinancialJuice/151733",
   "tg:FinancialJuice/151736",
   "tg:FinancialJuice/151735",
-  "tg:FinancialJuice/151734"
+  "tg:FinancialJuice/151734",
+  "tg:FinancialJuice/151739",
+  "tg:FinancialJuice/151738",
+  "tg:FinancialJuice/151737"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796260043.3288229,
-   "0Q|10|4指|7上|Az|O增|PO|Q4|RP|Sn|ak|cR|e合|e绩|fl|ke|la|no|ow|re|ur|wf|zu|上调|与微|产品|化与|升逾|合作|后升|品营|增长|夜盘|富时|年度|度产|引深|引逊|微软|指引|挫逾|收指|放缓|时夜|深化|盘重|绩后|缓S|色c|营收|调年|赛富|软A|逊色|逾1|逾7|重挫|长放"
-  ],
   [
    1796260264.6055849,
    "01|0H|10|18|81|8本|HK|K全|全新|即将|发布|团0|将发|小米|新小|月即|本月|米1|米集|集团"
@@ -11012,27 +11009,13 @@
   [
    1796640405.2277057,
    "02|20|27|7年|二季|于2|出口|刚果|制度|口配|可刚|嘉能|复实|季度|实施|将于|年第|度恢|度预|恢复|果金|第二|能可|计将|配额|金钴|钴出|预计|额制"
+  ],
+  [
+   1796641344.7446632,
+   "Al|Da|Do|GO|OG|OO|O旗|Wi|ab|as|be|et|g正|ha|h的|in|lp|ng|oo|or|ph|rD|sh|tG|下的|与外|人机|作关|公司|关系|华尔|卖平|台D|司W|合作|在扩|外卖|大与|尔街|平台|扩大|报A|据华|旗下|无人|日报|机配|正在|的合|的无|街日|送公|配送"
   ]
  ],
  "futu": [
-  "futu:1006552526",
-  "futu:1006552486",
-  "futu:1006553276",
-  "futu:1006553226",
-  "futu:1006553166",
-  "futu:1006554545",
-  "futu:1006554503",
-  "futu:1006554213",
-  "futu:1006553907",
-  "futu:1006553860",
-  "futu:1006553397",
-  "futu:1006555489",
-  "futu:1006555479",
-  "futu:1006555199",
-  "futu:1006555198",
-  "futu:1006555161",
-  "futu:1006555155",
-  "futu:1006555150",
   "futu:1006555133",
   "futu:1006555122",
   "futu:1006555039",
@@ -11814,7 +11797,25 @@
   "futu:1006651814",
   "futu:1006651800",
   "futu:1006651763",
-  "futu:1006651712"
+  "futu:1006651712",
+  "futu:1006653208",
+  "futu:1006653176",
+  "futu:1006652967",
+  "futu:1006652889",
+  "futu:1006652760",
+  "futu:1006652749",
+  "futu:1006652715",
+  "futu:1006652708",
+  "futu:1006652683",
+  "futu:1006652684",
+  "futu:1006652650",
+  "futu:1006652640",
+  "futu:1006652627",
+  "futu:1006652557",
+  "futu:1006652513",
+  "futu:1006652493",
+  "futu:1006652494",
+  "futu:1006652495"
  ],
  "news_recent": [
   [
