@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208905",
-  "wscn:3208904",
   "wscn:3208903",
   "wscn:3208902",
   "wscn:3208911",
@@ -1709,7 +1707,9 @@
   "wscn:3211549",
   "wscn:3211554",
   "wscn:3211558",
-  "wscn:3211557"
+  "wscn:3211557",
+  "wscn:3211566",
+  "wscn:3211563"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3415,7 +3415,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796647185.699796,
+ "congress_last_check": 1796649040.9972913,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3503,7 +3503,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796648714.6564293,
+ "earnings_last_check": 1796649401.0765336,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3898,7 +3898,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796647864.91659,
+ "gas_last_check": 1796649101.1758606,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4003,8 +4003,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi7wFBVV95cUxOa2RiZUpHc0dVU2JlX1NOd2YtWWlnWkUyU2U2Q0NuX1VjZUZfM0xrSzctcnFVUUF0bUstNXBmSUxyT08ybnlCNi1EelVEV0h1ZFlOUGhnY1huTnZ3cmxjeFJ0bHRwdkkzX1hEenlyaWdKeWxGQ1lWdFp1cFZOVkhYTGhoWlVSNi1jUmgxZm83VHVwS2ZmTlFpWTF1elozSGYyNzZQVVJXdHRTZnhRWVN1dkpxUkQ0eVE4Rm1WbU94d09PbUk2cUktdWI1MjVUbEllUUtJbTdEcWNYeFNtZTl2X2JoNWd2Sm5xWDhPSG1vMNIB7wFBVV95cUxOa2RiZUpHc0dVU2JlX1NOd2YtWWlnWkUyU2U2Q0NuX1VjZUZfM0xrSzctcnFVUUF0bUstNXBmSUxyT08ybnlCNi1EelVEV0h1ZFlOUGhnY1huTnZ3cmxjeFJ0bHRwdkkzX1hEenlyaWdKeWxGQ1lWdFp1cFZOVkhYTGhoWlVSNi1jUmgxZm83VHVwS2ZmTlFpWTF1elozSGYyNzZQVVJXdHRTZnhRWVN1dkpxUkQ0eVE4Rm1WbU94d09PbUk2cUktdWI1MjVUbEllUUtJbTdEcWNYeFNtZTl2X2JoNWd2Sm5xWDhPSG1vMA",
-  "gas:CBMi8AFBVV95cUxQT0JXSnlQQ1NRMDVMdHE5dWVGaWNEdUo1NGN1QndlNWNQODlqV1RkT3M3NHhiS1lTeTFLcEp6dW9XRDBTVDJCZWd1a1pQMFFycEdidkJhVTRCeTZ5Nk1pcGM5aFYyVVRhVEM3NFhNSFNrT0Q2RjFBZ1hiYjRxSXUydkJNaTN4NWN4TWtkbloxdGdlQTUxZU04dm4tUEI5VExEOEgxT2RfakU5Ymd2ZEstRmxwUEMyNkU4ci1fMnQ1bkNkcTZWTVpJYnpqcTQyOGZUbUlUZ25xdHpmbG9lUWhMcmJmZ1JpMXJvSnZhWVJkYXnSAfABQVVfeXFMUE9CV0p5UENTUTA1THRxOXVlRmljRHVKNTRjdUJ3ZTVjUDg5aldUZE9zNzR4YktZU3kxS3BKenVvV0QwU1QyQmVndWtaUDBRcnBHYnZCYVU0Qnk2eTZNaXBjOWhWMlVUYVRDNzRYTUhTa09ENkYxQWdYYmI0cUl1MnZCTWkzeDVjeE1rZG5aMXRnZUE1MWVNOHZuLVBCOVRMRDhIMU9kX2pFOWJndmRLLUZscFBDMjZFOHItXzJ0NW5DZHE2Vk1aSWJ6anE0MjhmVG1JVGducXR6ZmxvZVFoTHJiZmdSaTFyb0p2YVlSZGF5",
   "gas:CBMi6gFBVV95cUxPWUJVemg2ZElTZ2VnWDNaTkhoN3VJSjQ4a3F6ME0yQjJMdFhqNEpXdlRSTENURTZ1RUQyRk9uREUxb2hveFVQWGVjWENkMXNXVTRNWDhTNVZlTE5YSlZSMEVfYkJBOVVYeU95X3NmMUhuckRSbjBzTEFuZFJFUHpZTGZVaWFDd2Q5TTZBSXZrOFAyTWdFWHRRd1V6YTN5Tm5SRnQweFBXaXlyWDFpYnJLUlVWakpiYUhzemdiRDE1LWpVSGt2TVhXU1d0Qy1adnpfMklfanJxRmFmeF9lcXJLRElfWWtfZWxlaHc",
   "gas:CBMiwAFBVV95cUxNa1c5eXVCS1NHdG9BQVlzcWtzOE1VYjFMUFJ5bjlUWkhSZkh3UEFRbW9mTXBOd0ZmbEpPS0JMRVdPUjZGM0ZKREJFdVpqSVRZUlpicHRXd1BzSktLYVQ2OWdGczRlV19FcjNrR053X3p1ZUk5UURMdlhUVzFhWHY1dUgzZ3V1bGNETjcwTmQ2SHhkZm5tX21ZaFRteEtTVGN1NXREd3Vjb1oyMTFIdldKZ2RaUC1LRHF2NGRjbHhtUjk",
   "gas:CBMi1gFBVV95cUxOYkpfbHlzdUhHZHBMZmFMQ0g3ZDNFbDVNajJELXhJbkRRaklSQmI0UFhEMDdlcXAxZ3pNaC1WZ1U3MWtVMnhXYVhuQUJCanRqcUJPb1RmRUF3T2JFYW45dl8tT1REUnBTa1hkc3VFSFlPWUdyMks2d0pUNzMycHFINFZWMlpZV0FlRVpnNlR2T25hSzN5cGItWjhCb2E3ZkdUYXJtekxvM1EwZXFwMmU0dlozUWIwMC1BaS10WEVpQzdxMjNSZEFVbmdCZlNaWnJiV3ZhXzVB0gHWAUFVX3lxTE5iSl9seXN1SEdkcExmYUxDSDdkM0VsNU1qMkQteEluRFFqSVJCYjRQWEQwN2VxcDFnek1oLVZnVTcxa1UyeFdhWG5BQkJqdGpxQk9vVGZFQXdPYkVhbjl2Xy1PVERScFNrWGRzdUVIWU9ZR3IySzZ3SlQ3MzJwcUg0VlYyWllXQWVFWmc2VHZPbmFLM3lwYi1aOEJvYTdmR1Rhcm16TG8zUTBlcXAyZTR2WjNRYjAwLUFpLXRYRWlDN3EyM1JkQVVuZ0JmU1pacmJXdmFfNUE",
@@ -4802,7 +4800,9 @@
   "gas:CBMilwFBVV95cUxOUUhoM1ZBTlR0ZnZfREg3dXJ0d0p5a1Z6b1lKSXItVXNzWmxyRVcwOWxUZ3B1Z2lKUDFrY1U3Z0lIdHZSeFVsVzZ2eWw5TDZfSWVtZGtoWXYwbFlkUlVMYUM2UVp2NTVacXFsWDBhemxkS2RxSGZSRDBuZ1BFMThoUjdOOEpKTHl2eWRRNHhfOVYxTmJnZGpn",
   "gas:CBMirgFBVV95cUxPYlByZTRzTWVqOGdlRDBKaEJDZlZjTE5saGhvV25KSHN3aktiUjdvd3dMd0RjN1R2eGFMUUVlZkdpRVpxdm81OXJPdzRMbjZxUm9aRUlVLW1DNUJqVEhEUkNSRVBsTFFmNWZMdms2VUJhM0dxanBVbE5jWFFFUmZQbXl4Rk9oR2Zra3RUZVg4ZlFZMTNOb2xaOXZfTy1zNVVoeEhKT0tkeE51T1NPbGc",
   "gas:CBMiqwFBVV95cUxOdXVobFU2UjFrRmNiRTZWNzRQSkdwTTVqakpkX241NFZ0a0ZNcWJ1ZzJqc3lrdDJST3RseE0yU2RWNV9JekJZWkx0SUQ3VWJNNE9YWnlYck9rUG5ROHNnWURvQzhxMjFRZGJHSjg0dXYwdzdpaU4wQ2VlazNjSTVYNGxvdFdSaE9IRnZlVk9mMGQ2MVhGcFVKcEVjdWhudF96WVJxVHJYZVVsMDg",
-  "gas:CBMimwFBVV95cUxQcVVWUEtUbHk5YWlHWlJEM1pISndYaUNOcEFic2RHd2lsZlZzMTg3eE4zb1NuNkFUandNOTZEUDBQTVZNWDhiMjVKOFVNVzFTcWlJN2phdkQzNU81c2paY0FpNmgtUk5BTWlUbFlJVFhyMXpaU3ptcms0cXJ1QnBDNF9IRk83dktNdTBsamhMbUxNamFOY25vS2lsNA"
+  "gas:CBMimwFBVV95cUxQcVVWUEtUbHk5YWlHWlJEM1pISndYaUNOcEFic2RHd2lsZlZzMTg3eE4zb1NuNkFUandNOTZEUDBQTVZNWDhiMjVKOFVNVzFTcWlJN2phdkQzNU81c2paY0FpNmgtUk5BTWlUbFlJVFhyMXpaU3ptcms0cXJ1QnBDNF9IRk83dktNdTBsamhMbUxNamFOY25vS2lsNA",
+  "gas:CBMimgFBVV95cUxNSVZHTXZzc3o4MFZqNEVOMG5BRTA0QXhRSURxRGRmYnZQM2RDMl9LeG5yek84bk5NZ3o2M2xfNWhIWG9Vc3JIOXlCNHRvakxqbTRBLURKdFloeUMwUEM2UjdyUEJqVExVMUNqY1RMNXd6UDJNVnROTUJoVUk2R3M3UGZGd1lnUm1xT3VmckRvWDFSQkEwdzFzVlhn",
+  "gas:CBMi0AFBVV95cUxOYlBEVkpubzVOMzdtZmlpZnlJNXVNRDlTaENPcU50TThSQVNZeDBJNGFmRXZIVERKdTNlXzVORzB6SG5ETWNJX0tMb0Z1NDllX0N1UDhnbE5kQk9xMzY4aXNqTi1ialRJcnJ2Qm80ZHJKZmJ1MXRQY3dYai1KTHNDdlk1aGU1RS1sZzZlX2gzU0hKaFFsY3pXbDlfTzNGb0Q2dmhBLXl0R0s2TzBYSnJqQ1VMMmpfMl9WYVVFLTdiR0NmWVllLUNtcF9jZGNpSTNj"
  ],
  "shows_last_day": "2026-12-06",
  "shows_init": "2026-10-22",
@@ -6054,7 +6054,6 @@
   "tg:disclosetv/22342"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45546",
   "tg:insiderpaper/45547",
   "tg:insiderpaper/45548",
   "tg:insiderpaper/45549",
@@ -6853,7 +6852,8 @@
   "tg:insiderpaper/46403",
   "tg:insiderpaper/46404",
   "tg:insiderpaper/46405",
-  "tg:insiderpaper/46406"
+  "tg:insiderpaper/46406",
+  "tg:insiderpaper/46407"
  ],
  "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
@@ -7014,12 +7014,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150949",
-  "tg:FinancialJuice/150948",
-  "tg:FinancialJuice/150947",
-  "tg:FinancialJuice/150946",
-  "tg:FinancialJuice/150952",
-  "tg:FinancialJuice/150955",
   "tg:FinancialJuice/150954",
   "tg:FinancialJuice/150953",
   "tg:FinancialJuice/150957",
@@ -7813,46 +7807,16 @@
   "tg:FinancialJuice/151743",
   "tg:FinancialJuice/151746",
   "tg:FinancialJuice/151745",
-  "tg:FinancialJuice/151747"
+  "tg:FinancialJuice/151747",
+  "tg:FinancialJuice/151753",
+  "tg:FinancialJuice/151752",
+  "tg:FinancialJuice/151751",
+  "tg:FinancialJuice/151750",
+  "tg:FinancialJuice/151749",
+  "tg:FinancialJuice/151748"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796288770.2660363,
-   "7I|9D|BM|DW|IB|Io|M涨|Qu|Q涨|Wa|an|av|eQ|m涨|nQ|nt|on|tu|ua|um|ve|上涨|前上|子计|念股|概念|涨I|涨超|涨近|盘前|算概|美股|股盘|股量|计算|超7|超9|近4|量子"
-  ],
-  [
-   1796288834.6217673,
-   "18|3a|8此|C3|ai|i股|下跌|业绩|了全|价盘|全年|公司|前下|前公|司撤|回了|年业|指引|撤回|此前|盘前|绩指|股价|跌1"
-  ],
-  [
-   1796288928.207211,
-   "0A|0C|10|22|2I|30|56|6万|7C|7消|8C|9C|9P|AE|AI|AR|Al|Ci|Cl|Co|Cr|ES|IO|I等|LA|NQ|Ne|ON|Op|Pa|QQ|Q涨|RQ|St|S大|al|ar|as|at|ba|cl|dS|df|eg|en|et|e涨|e跌|fl|gy|ik|in|ir|ke|ks|la|le|lo|lt|nA|nb|oA|oN|oi|or|ou|ow|pe|ra|rc|re|ri|rk|ro|se|s涨|te|to|tr|tw|ud|wd|wo|y大|万美|上苹|亚马|低S|体走|促加|元加|全股|八大|前走|前集|加密|加速|升级|合声|后量|声明|大涨|大科|大跌|头联|子密|子计|安全|密码|密货|巨头|币概|币跌|强L|念股|息面|技巨|敦促|明敦|果亚|概念|比特|消息|涨超|涨近|特币|盘前|码升|破5|科技|等八|算网|级比|络安|网络|美元|美股|联合|股盘|股量|苹果|计算|货币|走低|走强|超2|超3|超7|超8|超9|跌破|跌超|跌近|近1|近7|逊O|速后|量子|集体|面上|马逊"
-  ],
-  [
-   1796289226.3006713,
-   "02|03|0起|10|12|20|26|2月|30|4日|6年|ET|F景|TF|业务|于2|停牌|办理|务照|回业|基金|复牌|将于|市起|常办|年1|开市|技E|指科|日1|日开|景顺|月4|期间|本基|照常|牌停|牌期|牌自|科技|纳指|自2|赎回|起停|起复|金赎|间本|顺将"
-  ],
-  [
-   1796289287.246035,
-   "11|1公|2A|2光|3美|4闪|9上|An|Az|K海|Lu|O增|PO|RP|SK|Sn|ak|cR|c涨|en|e合|e盘|fl|hr|ic|ke|la|me|m涨|no|nt|op|ow|pi|re|ro|th|tu|um|ur|wf|zu|上调|与微|产品|作赛|信股|储股|光涨|光通|公司|利指|前涨|力士|化与|司本|合作|品营|增长|士盘|威尔|存储|季营|富时|尔科|年度|度产|引深|引逊|微软|技L|指引|收指|收盈|放缓|时跌|本季|海力|涨超|涨近|深化|盈利|盘前|科技|缓美|美光|美股|股S|股存|股迈|色c|营收|调年|赛富|超2|超3|超9|跌近|软A|迈威|近1|近3|近4|迪涨|逊色|通信|长放|闪迪"
-  ],
-  [
-   1796289918.9198747,
-   "28|45|5欧|8欧|NV|St|V评|an|el|is|la|ll|nt|sN|te|ti|下调|中性|从4|从中|价从|元下|出目|卖出|团将|将S|性下|标价|欧元|瑞银|目标|级从|至2|至卖|评级|调至|银集|集团"
-  ],
-  [
-   1796290098.601535,
-   "42|St|an|el|is|la|ll|nt|s股|te|ti|上市|下调|下跌|兰上|出后|势下|卖出|后米|团将|在瑞|将评|市的|延续|瑞银|的S|票延|米兰|级下|续跌|股票|至卖|评级|调至|跌4|跌势|银集|集团"
-  ],
-  [
-   1796290219.2833345,
-   "02|10|2I|3F|3I|4C|4D|4R|54|56|63|68|6C|73|74|76|79|8Z|9Q|Al|BM|CR|Cl|Co|Cr|DO|DW|ET|Fo|IB|Io|MI|MN|NE|Ne|N上|O上|Pa|Qu|Q上|RW|Ri|St|TN|WD|Wa|Zs|al|an|ar|av|ca|dS|df|eC|eN|eQ|er|et|fl|ge|g上|iC|ig|ik|in|ke|ks|la|le|lo|lt|mC|mp|m上|nQ|ne|ng|nt|oA|oN|om|on|or|ou|ow|pu|re|ri|rk|ro|rt|r上|sc|s上|ti|to|tr|tt|tu|tw|t上|ua|ud|um|ut|ve|wd|wo|上涨|先进|全及|公司|前上|加密|及量|受大|司呼|吁各|各类|呼吁|型科|大型|子计|安全|密技|急采|息提|技公|技术|振美|提振|术的|机构|构紧|消息|涨1|涨4|涨5|涨6|涨7|涨P|用先|的消|盘前|票盘|科技|算类|类机|类股|紧急|络安|网络|美股|股票|股网|计算|进加|采用|量子"
-  ],
-  [
-   1796290400.9296136,
-   "02|0数|0月|10|11|1月|20|26|28|29|2月|33|34|3创|4同|52|53|6年|8升|9升|I从|I指|MI|PM|一系|上周|上调|下2|不过|业1|业P|业企|业反|业投|业经|个月|个服|九个|也有|于最|于缓|五个|产出|从1|以及|以来|价格|企业|企正|伊冲|低点|值显|全球|公布|再次|冲击|冲突|出P|出疲|出的|击的|列表|创2|创下|创九|初值|初预|利率|力综|力高|加息|务业|务需|助于|劲的|升至|单月|即在|压力|及价|及科|反映|发以|可能|合产|同样|后本|否需|周公|因素|国央|国服|国经|在1|在带|场财|增强|增长|够抵|央行|好于|姆摩|学总|将降|尔表|市场|布的|带来|年底|底这|延续|张的|强以|强劲|御能|忧即|性可|总监|息后|或有|所反|扩张|技服|投资|抵御|担忧|指数|据所|据显|摩尔|撑整|支出|支撑|数从|数将|数据|整个|新高|明英|映出|映消|是否|是支|显示|普全|智经|最初|最强|最高|月以|月低|月加|月新|月是|月的|月美|月表|有企|有助|服务|期创|本月|来最|来阻|标普|样创|格冲|格压|次上|正在|水平|求增|济学|济扩|济数|济能|消费|源价|点5|爆发|率标|现标|现远|球市|球英|疲软|的5|的初|的单|的因|的担|的经|的表|的韧|监蒂|示一|示企|示该|科技|突爆|系列|素不|经济|续至|综合|缓解|美伊|者支|而上|能够|能延|能源|至1|至2|至5|至五|英国|蒂姆|行的|表明|表现|表示|要再|解英|该指|调利|财智|费者|资增|软以|过也|这或|远好|长是|阻力|降至|需求|需要|韧性|预期|高企|高水|高而"
-  ],
   [
    1796290602.7331614,
    "AI|Br|I总|Op|an|ck|en|km|ma|nA|n我|oc|pe|ro|上运|人B|代理|但内|兼联|内存|分有|创始|十分|合创|大量|始人|子代|存资|总裁|我的|有限|本电|源十|理但|电脑|的笔|着大|笔记|联合|脑上|行着|裁兼|记本|资源|运行|量子"
@@ -11016,19 +10980,45 @@
   [
    1796648526.9848063,
    "AI|I基|Ke|Ma|ax|er|et|ne|r为|tn|tt|xK|一步|一美|上涨|下空|不太|中受|丰策|为A|为全|为最|为科|为进|为首|之一|之美|买入|买盘|于温|人工|仍有|仍然|从中|仓仍|仓谨|他们|以M|们还|但策|低为|体市|使美|供应|促使|信号|偏低|储无|储立|储软|入留|全球|全问|内可|况趋|前仍|前持|剧短|加之|加剧|动买|化立|受益|可能|号就|向的|和有|和汇|售不|商可|回流|团队|在年|场可|场对|场彭|场或|场投|基础|大政|大赢|太可|安全|家之|对人|就可|工智|币遭|市但|市在|市场|市年|师团|师称|师认|年底|应商|底前|彭博|忧日|慎加|成为|或趋|技股|投资|抛售|担忧|拖累|持仓|振市|推动|提振|放重|政策|整体|施供|无需|日益|智能|最大|有上|有望|望推|期内|步买|比特|汇丰|流以|涨空|温和|然偏|特币|状况|球股|留下|略师|的信|的担|的策|益他|益加|盘回|目前|短期|础设|示比|科技|称全|空间|立场|策略|策转|紧可|累整|累股|美联|者持|者目|而金|联储|股可|股市|能从|能促|能安|能成|能拖|能提|能趋|融状|表示|认为|设施|谨慎|资者|赢家|趋于|趋温|趋紧|转向|软化|还表|进一|遇抛|遭遇|释放|重大|金融|问题|间投|间美|间而|队认|需释|题的|首的"
+  ],
+  [
+   1796648858.9039774,
+   "0万|19|31|40|44|7亿|97|St|at|eg|gy|ra|te|tr|y出|万股|亿美|元彭|出售|售4|彭博|票筹|筹资|美元|股票|股股|资3"
+  ],
+  [
+   1796649219.0040662,
+   "00|0万|30|70|93|CR|Co|O提|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|万份|万股|交文|件拟|份认|及9|发行|拟发|提交|文件|权证|票及|股权|股票|股股|行7|认股"
+  ],
+  [
+   1796649220.4301426,
+   "02|20|27|7年|一份|一局|不过|与美|与避|世报|业警|两大|为根|为棘|为该|之间|也在|于拥|人士|他可|他同|他国|们可|们在|价可|价条|价格|价降|份有|企业|众的|会至|会采|低售|低的|低美|低较|作出|使它|免与|免激|关系|关该|其他|其提|内医|决定|出决|出新|出部|分措|创新|到2|到一|制国|制药|前收|力在|动特|努力|医疗|升级|华两|压要|取相|可比|可能|同时|向其|告将|告据|告称|员会|周日|和诺|品价|品定|品支|售价|因为|国内|国家|国市|国总|国政|国正|国民|国药|圣诞|在向|在圣|在控|在瑞|在规|场降|型创|士将|士推|士政|士新|士相|士而|士联|士表|士透|多的|大制|大得|头的|委员|它们|定价|定因|家施|家的|对于|对较|寻求|将在|将建|将推|将美|少要|尤为|就药|局面|巨头|市场|希望|平他|平衡|年才|应行|府希|府的|府预|建议|张关|得多|怒美|总统|情人|成本|手瑞|才会|报告|报周|报道|拥有|据特|据瑞|据知|控制|推出|推迟|措施|提高|支出|收到|政府|政策|新型|新苏|新药|施压|施是|日版|时也|时降|易紧|是将|普之|普希|普的|有关|有罗|朗普|望避|望降|本与|条款|根据|格不|格同|格对|棘手|模大|款作|正努|比国|氏和|民众|水平|求其|求平|激怒|版报|物的|特朗|瑞士|疗成|的价|的报|的政|的水|的瑞|的美|的药|的贸|相对|相应|知情|示瑞|称它|策瑞|系升|紧张|级制|统特|罗氏|美国|老药|而言|联邦|能推|能迫|至其|至少|节前|苏黎|药价|药企|药品|药因|药巨|药物|行动|衡瑞|表示|要到|要求|规模|言这|警告|计将|议提|诞节|该国|该报|该问|诺华|贸易|较低|较老|过知|这一|迟在|迟就|迫使|透露|道该|避免|邦委|部分|采取|问题|间寻|降低|降至|露瑞|面尤|预计|题的|高新|高药|黎世"
+  ],
+  [
+   1796649221.9470005,
+   "0日|13|25|30|32|5亿|9月|CR|Co|O营|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|亿美|单达|压订|截至|收积|日C|月3|积压|美元|至9|营收|订单|达1"
+  ],
+  [
+   1796649286.3128479,
+   "10|CR|Co|O美|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|下挫|前下|大至|幅扩|扩大|挫跌|盘前|美股|股盘|至逾|跌幅|逾1"
+  ],
+  [
+   1796649287.7735515,
+   "CR|Co|O正|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|事宜|办理|取定|在办|定期|延迟|提取|期贷|款事|正在|理延|贷款|迟提"
+  ],
+  [
+   1796649340.0425491,
+   "0美|30|38|43|80|AO|LA|O目|SL|TS|下调|从4|价从|元下|大通|将特|拉T|摩根|斯拉|标价|根大|特斯|目标|美元|至3|调至|通将"
+  ],
+  [
+   1796649458.7567399,
+   "0亿|30|Co|Ja|St|We|an|av|eS|eW|ea|ee|et|e追|ne|or|re|tr|t向|ve|亿美|元彭|加投|向C|彭博|投资|美元|资3|追加"
+  ],
+  [
+   1796649461.0980375,
+   "0亿|30|CR|Co|O追|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|亿美|加投|向C|投资|本向|简街|美元|街资|资3|资本|追加"
   ]
  ],
  "futu": [
-  "futu:1006573084",
-  "futu:1006573076",
-  "futu:1006573048",
-  "futu:1006573455",
-  "futu:1006574195",
-  "futu:1006573760",
-  "futu:1006574447",
-  "futu:1006574434",
-  "futu:1006574428",
-  "futu:1006574387",
   "futu:1006574827",
   "futu:1006575653",
   "futu:1006575615",
@@ -11818,33 +11808,19 @@
   "futu:1006661492",
   "futu:1006661275",
   "futu:1006661276",
-  "futu:1006661081"
+  "futu:1006661081",
+  "futu:1006662894",
+  "futu:1006662747",
+  "futu:1006662679",
+  "futu:1006662667",
+  "futu:1006662610",
+  "futu:1006662611",
+  "futu:1006662581",
+  "futu:1006662471",
+  "futu:1006662155",
+  "futu:1006662083"
  ],
  "news_recent": [
-  [
-   1795473831.0566564,
-   "affair any backs believe ceo chinese government huang jensen less national nvidia poses reason resigned return risk saying security spy suspected trump two weeks"
-  ],
-  [
-   1795473834.191009,
-   "adds breaking market nearly nvidia trillion value"
-  ],
-  [
-   1795473836.8216634,
-   "back can ceo get huang nvidia wait work"
-  ],
-  [
-   1795473839.468345,
-   "breaking decision follow government https huang input insiderpaper news nvidia read reinstate taken wtut1zvfwl"
-  ],
-  [
-   1795473842.1126394,
-   "breaking correct eu5uqj1jlc follow https huang insiderpaper news nvidia proper read reinstatement trump"
-  ],
-  [
-   1795473845.950701,
-   "4cin3wd before bit board breaking directly follow huang insiderpaper news nvidia reinstatement spoke trump"
-  ],
   [
    1795473848.3633027,
    "ceo corrected elon huang jensen mistake musk nvidia reinstatement"
@@ -15020,6 +14996,30 @@
   [
    1796646686.617786,
    "combination discontinues evaluation filing potential sec spacex tesla"
+  ],
+  [
+   1796649163.072807,
+   "$crwv class common coreweave files mln offering shares stock"
+  ],
+  [
+   1796649224.6671777,
+   "agreement calling com corporate discussions ever filing https insiderpaper largest merger monday off one reach read sec spacex talks terminated tesla tie unable ups what"
+  ],
+  [
+   1796649227.5880291,
+   "$crwv buy coreweave files funded mln pre shares warrants"
+  ],
+  [
+   1796649290.725527,
+   "$crwv amount coreweave delayed draw exceeding loan not sees term"
+  ],
+  [
+   1796649464.2224133,
+   "$380 $430 $tsla cuts morgan price target tesla"
+  ],
+  [
+   1796649521.6619272,
+   "$crwv additional billion coreweave invests jane street"
   ]
  ],
  "opt_daily_embed": {
