@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42914",
   "truth:https://www.trumpstruth.org/statuses/42915",
   "truth:https://www.trumpstruth.org/statuses/42907",
   "truth:https://www.trumpstruth.org/statuses/42908",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43886",
   "truth:https://www.trumpstruth.org/statuses/43884",
   "truth:https://www.trumpstruth.org/statuses/43882",
-  "truth:https://www.trumpstruth.org/statuses/43890"
+  "truth:https://www.trumpstruth.org/statuses/43890",
+  "truth:https://www.trumpstruth.org/statuses/43891"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209087",
-  "wscn:3209084",
-  "wscn:3209078",
-  "wscn:3209095",
-  "wscn:3209110",
   "wscn:3209132",
   "wscn:3209131",
   "wscn:3209140",
@@ -1709,7 +1704,12 @@
   "wscn:3211681",
   "wscn:3211680",
   "wscn:3211678",
-  "wscn:3211677"
+  "wscn:3211677",
+  "wscn:3211688",
+  "wscn:3211687",
+  "wscn:3211686",
+  "wscn:3211685",
+  "wscn:3211684"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3249,7 +3249,8 @@
   "tg:WatcherGuru/16624",
   "tg:WatcherGuru/16625",
   "tg:WatcherGuru/16626",
-  "tg:WatcherGuru/16628"
+  "tg:WatcherGuru/16628",
+  "tg:WatcherGuru/16629"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3515,7 +3516,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796667335.456603,
+ "earnings_last_check": 1796668147.9238167,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3910,7 +3911,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796666460.4825966,
+ "gas_last_check": 1796667669.8482025,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4015,7 +4016,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMilwFBVV95cUxPRjVMVWhsRF93OHNpSDJ0U2NNQ2JOYXlLTTU0SlJtLWx2NGdkdW45a1M1V0Nua1V4bXZGa0xlNF9KcF96dEJybmF6bDFzSTYzTVl5UlJTM0RoYmlhVnUwU3JXUTRfTnBwd1ZPNlpENmFjLUFyTEJVUjZORmR1aUo5QzFJeHU3STgxT1l5R2dmOXlIZWc1Rkd30gGXAUFVX3lxTE9GNUxVaGxEX3c4c2lIMnRTY01DYk5heUtNNTRKUm0tbHY0Z2R1bjlrUzVXQ25rVXhtdkZrTGU0X0pwX3p0QnJuYXpsMXNJNjNNWXlSUlMzRGhiaWFWdTBTcldRNF9OcHB3Vk82WkQ2YWMtQXJMQlVSNk5GZHVpSjlDMUl4dTdJODFPWXlHZ2Y5eUhlZzVGR3c",
   "gas:CBMilgFBVV95cUxNb0V4bUdBT0FHR2Fsc1l1Y3NkN0E2aFIzLUNUM0E3UktlVG9acjJ2dFJaeUhpM3RaVWdXWEJsQnFLZkxGWUZSRWlhdFg4TVJFaFBzMTV5R2ptNFFkQmpZdFdEd2JIUlMxdTNuclc0UHhUSDZVbU5wTThOUlBOcHVNTlJBNEZNTjkxR211aUhmdzJXQWRxUmc",
   "gas:CBMitgFBVV95cUxNRmU3d3llR2RuSDNSTlJOQ2hzN2NhSnRnekVMazRjRXBoNXk1Vmg3cl9TX1hqRjNiQTQ1VF9QQ0wxSDFNX3BhLTE1NVRaM1BfTXBrVkx0Qmd1cU1sU1gzNjdQNlpCQTlUcHFLY3A0UHh5V3V4VFhKam9qVll4WW1NdFlHV05ac3dnNVNiUkJBWG8yZ2pNLUk3RFVlSHBSR3JPX0xNdVMwMXZuUTZaLVk4clBZNHVyQQ",
   "gas:CBMiqgFBVV95cUxQNVJPdFRKNk1Hejh6eGZrWXNJcndPVDRVNWJKNXhaelZKeElQc1NMeUFwb19wMGU5SVlERElyaXFkZXZtSWx5LUFjYzVPZm9MN3lsQ2g1bjYxRjZLcW5jeDZVSlNzbVJvQjhpWjR2c095WkNTbU9ndmNFdk1LUm13Z2R0bnJfMnQtXzJleTU2eFQxSnZJMjlNbUZYNmJ5UFNqQTBabks2aFZaUQ",
@@ -4814,7 +4814,8 @@
   "gas:CBMiqgFBVV95cUxOV2hNc1ozYmNCSklpdUVUbUFWSzI3TzB0eEtqUVMzcS1VaXlFUjhHYXZsV25nSUVEejZhQ3hkNzJuelZQX3NsMjFyZ2F1OEgzWTRMVVJCYlZqbzVLdzA2MVN4djNfX01hc0hxeHNhZ2FEUEJOSmVuczRpaS1IalZsY0R2X0NpZGtlcWgzOENhTDcwRDEzdUlxRzQ2eURJQnJPVHZSY2hkb2FPdw",
   "gas:CBMiogFBVV95cUxQUUJmbElfZ2RUMWwxUG5Ta203TUpfcWtjOFRCenZnbkoydHFRVmNMZ2Y2alY5eFNESU5OWG1wNjk1Y2ZmV2MxVkpUYWRDQXlCRmt1eEVLd0tuSDJzZzlmek5PVndMNHBtVkZjT3R2Wnd4d2VMemhQdDAwOEIzWFNuRE9hQWFwc09fVGhXdGl5ODg2VG44MkFXeWQ0c21qWkpuQUE",
   "gas:CBMifEFVX3lxTE5sQjlVRFprSE01ejNSTVEtY2xST0dZMjZyV1M5cFZWcnR6TVVWLUhwNkRWSkJMTEVwbFZPVm5BNUx6anBna29QLWRzamhqR2ppRHJuR3Zuems1WG9DSHhqTXcyd3RrWjE5bWJoUnFoOEZBNWJ4cDNrLTBVbHc",
-  "gas:CBMiW0FVX3lxTE5xbnFGODhEcENCMy1MSHQxQzBjXzZ4QXhub1hJeVNzUmo0RDlRY1c1eUMtX29aa0ZwaHdMQnFzdDYxSjZua1NHeXIyV2h3YVlFekRlSkFTdGV2Nkk"
+  "gas:CBMiW0FVX3lxTE5xbnFGODhEcENCMy1MSHQxQzBjXzZ4QXhub1hJeVNzUmo0RDlRY1c1eUMtX29aa0ZwaHdMQnFzdDYxSjZua1NHeXIyV2h3YVlFekRlSkFTdGV2Nkk",
+  "gas:CBMiywFBVV95cUxOWmlNOVRiaVZCNHl4b2V3bkp2Vmh1U3VTSHBKZXpjVEcxcmFoQk8tX1pFQnIzSjFNZXNNU3BybWlIVzZyMDBEcE1HUUdxTmFjeWlLcWtMVHFUa0FpQmVFMDJSWmZkTGgtbGhWajJTLTA2S2Ztb3ZrRU1rNDY3eWU4OUdvUUVsaUMxNklEUnNpZklXRVFlbGdONXRfOHhhMDQzb0ZIZ1BvUWU5eDQ1WUZaVmlhaHJKMmZ0SW9OVGNQYVUzZGwwODRBajd1aw"
  ],
  "shows_last_day": "2026-12-07",
  "shows_init": "2026-10-22",
@@ -7004,12 +7005,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151093",
-  "tg:FinancialJuice/151092",
-  "tg:FinancialJuice/151091",
-  "tg:FinancialJuice/151090",
-  "tg:FinancialJuice/151089",
-  "tg:FinancialJuice/151088",
   "tg:FinancialJuice/151087",
   "tg:FinancialJuice/151086",
   "tg:FinancialJuice/151085",
@@ -7803,38 +7798,16 @@
   "tg:FinancialJuice/151885",
   "tg:FinancialJuice/151884",
   "tg:FinancialJuice/151883",
-  "tg:FinancialJuice/151882"
+  "tg:FinancialJuice/151882",
+  "tg:FinancialJuice/151892",
+  "tg:FinancialJuice/151891",
+  "tg:FinancialJuice/151890",
+  "tg:FinancialJuice/151889",
+  "tg:FinancialJuice/151888",
+  "tg:FinancialJuice/151887"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796308314.5045116,
-   "00|04|06|07|08|0报|0指|0点|10|12|14|21|22|24|2点|31|35|40|42|44|45|49|4点|50|53|56|60|66|67|68|6点|73|76|79|7点|85|87|9报|业平|低开|克综|合指|均指|工业|幅0|平均|开1|开4|报2|报5|报7|指数|数低|斯工|斯达|普5|标普|点纳|点跌|点道|琼斯|纳斯|综合|跌幅|达克|道琼"
-  ],
-  [
-   1796308316.1212542,
-   "00|06|07|09|0指|11|12|1英|21|25|33|34|3加|50|5Q|6道|7美|9半|Bu|Ci|Co|DW|Di|Ga|La|Mo|Qu|Wa|XL|ab|al|an|as|av|ax|ba|bs|cl|eB|eC|eM|eQ|gi|g也|h等|ig|in|io|ir|is|it|lC|la|le|li|ll|mC|mD|mQ|mX|me|mp|nQ|nb|ng|nt|nu|oi|om|on|ot|pu|rc|se|sh|s涨|ta|ti|tu|ua|ul|um|ut|uu|ve|xy|yD|也至|伟达|体指|初量|加密|半导|多涨|多跌|子计|密货|导体|币概|开盘|念股|指数|指跌|数涨|数跌|普5|标普|概念|涨0|涨2|涨3|盘初|盘标|等至|算概|美股|股G|股Q|股开|股盘|至多|英伟|计算|货币|跌0|跌1|跌3|达跌|道指|量子"
-  ],
-  [
-   1796308318.909461,
-   "05|10|5期|CR|MU|M期|RM|S盘|US|下跌|不及|业绩|中下|价格|击查|动较|及市|受第|响赛|四季|场预|大请|季度|富时|市场|度业|引不|影响|意风|指引|时C|期影|期权|权价|权链|查看|格波|波动|注意|点击|盘中|看C|第四|绩指|请注|赛富|跌1|较大|险点|预期|风险"
-  ],
-  [
-   1796308320.3329391,
-   "11|1月|47|48|77|7前|81|I4|MI|PM|业P|值4|全球|前值|加拿|务业|大1|拿大|普全|月标|服务|标普|球服"
-  ],
-  [
-   1796308413.450586,
-   "14|47|中国|克金|初跌|国指|指数|数美|斯达|盘初|纳斯|美股|股盘|跌1|达克|金龙|龙中"
-  ],
-  [
-   1796308415.4446297,
-   "11|12|2此|CR|MN|N股|RM|Sa|al|ce|eC|es|fo|le|or|rc|sf|下跌|于预|价下|其第|前其|四季|季度|度营|弱于|收预|此前|测弱|第四|股价|营收|跌1|预期|预测"
-  ],
-  [
-   1796308416.881224,
-   "00|04|05|06|07|09|0指|10|11|12|13|1点|21|24|28|2报|2月|35|37|3日|41|45|46|4点|50|51|55|56|5点|68|69|6报|73|74|77|78|82|88|8报|8点|91|92|下跌|克综|合指|周四|四开|幅0|开盘|报2|报5|报7|指数|数1|斯指|斯达|日周|普5|月3|标普|点标|点跌|点道|琼斯|盘下|纳斯|综合|跌1|跌4|跌5|跌幅|达克|道琼"
-  ],
   [
    1796308472.9518318,
    "35|5两|65|AO|DA|NV|O盘|VD|下跌|两日|伟达|初下|幅达|日累|盘初|累计|英伟|计跌|跌3|跌幅|达6|达N"
@@ -11006,16 +10979,37 @@
   [
    1796667087.621227,
    "一切|三方|与公|专家|中现|事件|们的|件回|任何|何对|作调|全专|全事|公司|切正|发现|司团|合作|响运|回应|团队|在进|安全|家与|对我|尚未|就网|巢就|已聘|应称|影响|成影|我们|方网|未发|查正|正在|正常|段尚|现任|现阶|的运|称已|第三|络安|网络|聘请|营一|营造|行中|请第|调查|运营|进行|造成|队合|阶段|雀巢"
+  ],
+  [
+   1796667425.3422651,
+   "04|12|13|2月|3家|4亿|50|68|6亿|7日|86|P使|RP|RR|一1|上个|个交|为6|交易|亿美|使用|储隔|元交|协议|周一|回购|夜逆|家上|对手|手1|报5|日报|日美|易对|易日|月7|模为|用规|美元|美联|联储|规模|议R|购协|逆回|隔夜"
+  ],
+  [
+   1796667428.011323,
+   "0现|1成|3张|43|44|80|91|AI|An|CO|Co|IN|I与|NU|N期|OI|Op|S盘|US|as|ba|c缓|eC|en|hr|ic|in|nA|nb|nt|oi|op|pe|pi|ro|se|th|上涨|与A|中上|为9|交量|交额|以太|价格|全担|击查|到4|加密|动比|动较|参考|反弹|受O|可参|和以|响C|坊反|大请|太坊|安全|密技|币和|幅为|张详|弹影|影响|忧推|情可|意风|成交|技术|担忧|排行|推动|最高|期权|术安|权价|权排|权涨|权链|权页|查看|格波|比特|波动|注意|涨8|涨期|涨跌|点击|特币|现最|的期|的看|盘中|看C|看涨|缓解|考期|行期|解加|详情|请注|跌幅|较大|达到|量达|险点|面的|页面|额的|风险|高成"
+  ],
+  [
+   1796667499.3584564,
+   "CF|C出|FT|Ka|TC|al|hi|i正|i请|ls|sh|一起|下级|不要|与体|了新|争议|事相|于各|于美|于谁|交易|件的|件该|会C|体育|作出|先前|公司|关的|其先|决的|出台|出有|判决|利于|前作|前的|及新|受理|台K|台了|司表|各州|合约|员会|品期|商品|国商|国新|国最|在于|场平|委员|定此|审视|州政|州案|州的|州裁|市场|平台|府该|府还|心争|政府|新审|新泽|新的|易委|是各|是联|最高|有利|有权|期货|权监|核心|案件|案预|正请|此前|求最|求美|法院|泽西|测市|涉及|理一|理美|由于|的下|的判|的合|的核|的案|的监|监管|相关|示由|管与|管规|约是|级法|美国|联邦|育赛|表示|裁决|西州|要受|要重|规定|视其|议在|该公|该案|请求|谁有|货交|赛事|起涉|还是|邦政|重新|院不|院需|需要|预测|高法"
+  ],
+  [
+   1796667501.581984,
+   "13|3个|68|6亿|86|个对|中总|了1|亿美|作中|储在|利率|回购|固定|在固|定利|对手|总计|手方|接纳|操作|方的|率逆|的6|纳了|美元|美联|联储|计接|购操|逆回"
+  ],
+  [
+   1796667907.2499008,
+   "主党|亚洲|从亚|党强|关门|国总|如果|将从|强迫|总统|撤兵|普如|朗普|果民|欧洲|民主|洲撤|洲欧|洲非|特朗|统特|美国|迫关|门将|非洲"
+  ],
+  [
+   1796667908.7255282,
+   "与国|二讨|于周|于明|伊朗|克莱|出席|发布|周二|国家|国财|家情|将于|布会|席财|总监|情报|报总|政部|新闻|日出|明日|朗经|森特|济问|特与|的新|监克|经济|美国|莱顿|讨论|论伊|贝森|财政|财长|部的|长贝|问题|闻发|顿将|题克"
+  ],
+  [
+   1796667967.7614555,
+   "19|3月|9日|一项|与美|临时|主任|交谈|任米|众议|公厅|公布|划公|办公|勒交|厅主|员科|和白|国众|国总|宫办|将拨|尔计|就这|已就|布一|延长|总统|拨款|日的|时拨|普和|月1|朗普|案与|案已|款延|款法|法案|特朗|白宫|的临|科尔|米勒|统特|美国|至3|计划|议员|这项|长至|项临|项将"
   ]
  ],
  "futu": [
-  "futu:1006601972",
-  "futu:1006601920",
-  "futu:1006602064",
-  "futu:1006602062",
-  "futu:1006602048",
-  "futu:1006602032",
-  "futu:1006601999",
   "futu:1006602134",
   "futu:1006602109",
   "futu:1006602182",
@@ -11808,21 +11802,16 @@
   "futu:1006687895",
   "futu:1006687854",
   "futu:1006687848",
-  "futu:1006687801"
+  "futu:1006687801",
+  "futu:1006689086",
+  "futu:1006689051",
+  "futu:1006689016",
+  "futu:1006688994",
+  "futu:1006688896",
+  "futu:1006688359",
+  "futu:1006688356"
  ],
  "news_recent": [
-  [
-   1795544037.054405,
-   "chant com holler https huang huangs hug insiderpaper nvidia read return staff triumphant"
-  ],
-  [
-   1795544039.3381796,
-   "anthropic below breaking debut fall market price shares stock"
-  ],
-  [
-   1795544041.334084,
-   "4j2fsky bit breaking follow insiderpaper nasdaq news nvidia shares tumble weighing"
-  ],
   [
    1795544043.4487362,
    "alert breaking code declares global historic microsoft outage red reuters severe urgent"
@@ -15010,6 +14999,18 @@
   [
    1796666727.600144,
    "$58 819 auction awards bid bids bln bps cover dealers direct high indirect note primary sells stop take through year yield"
+  ],
+  [
+   1796667667.0056775,
+   "$nvda board ceo huang jensen nvidia reinstating sued"
+  ],
+  [
+   1796667911.5410798,
+   "bessent business clayton director discuss economy fox intelligence iran national secretary treasury tuesday"
+  ],
+  [
+   1796667913.4312868,
+   "democrats force removed shutdown social troops trump truth"
   ]
  ],
  "opt_daily_embed": {
