@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208997",
-  "wscn:3209001",
-  "wscn:3209000",
-  "wscn:3209005",
   "wscn:3209017",
   "wscn:3209016",
   "wscn:3209021",
@@ -1709,7 +1705,11 @@
   "wscn:3211644",
   "wscn:3211643",
   "wscn:3211642",
-  "wscn:3211641"
+  "wscn:3211641",
+  "wscn:3211651",
+  "wscn:3211650",
+  "wscn:3211649",
+  "wscn:3211648"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3421,7 +3421,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796659886.0660994,
+ "congress_last_check": 1796661707.3648677,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3511,7 +3511,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796661559.2959085,
+ "earnings_last_check": 1796662366.0774646,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6064,8 +6064,6 @@
   "tg:disclosetv/22343"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45555",
-  "tg:insiderpaper/45556",
   "tg:insiderpaper/45557",
   "tg:insiderpaper/45559",
   "tg:insiderpaper/45558",
@@ -6863,7 +6861,9 @@
   "tg:insiderpaper/46412",
   "tg:insiderpaper/46413",
   "tg:insiderpaper/46414",
-  "tg:insiderpaper/46415"
+  "tg:insiderpaper/46415",
+  "tg:insiderpaper/46417",
+  "tg:insiderpaper/46416"
  ],
  "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
@@ -6998,7 +6998,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151057",
   "tg:FinancialJuice/151056",
   "tg:FinancialJuice/151055",
   "tg:FinancialJuice/151054",
@@ -7797,18 +7796,11 @@
   "tg:FinancialJuice/151841",
   "tg:FinancialJuice/151840",
   "tg:FinancialJuice/151839",
-  "tg:FinancialJuice/151838"
+  "tg:FinancialJuice/151838",
+  "tg:FinancialJuice/151854"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796304706.0724807,
-   "08|11|16|17|1日|1月|21|3万|69|70|73|7万|8万|97|万人|业救|人前|人数|人预|值1|前值|周续|国1|失业|当周|救济|数1|日当|月2|期1|济人|续请|美国|请失|预期"
-  ],
-  [
-   1796304707.4904203,
-   "00|01|05|0亿|0次|0点|0美|0货|0颗|10|11|12|13|16|1恒|1月|20|22|25|2月|37|3创|40|56|5万|5基|5指|6沪|70|75|8周|AI|AS|In|I安|I恐|I服|I芯|L采|ML|SM|Te|ab|af|at|b考|er|fa|fo|io|ma|nf|n特|on|or|ra|rm|ti|一代|万人|上1|上3|上会|下T|下一|下跌|业1|两年|举行|买家|了解|于北|亚马|京时|人创|亿美|仁勋|仍难|付1|代汽|任务|企业|会A|会议|伟达|低多|体屠|你需|供应|元八|元大|元汇|光刻|克旗|全恐|全球|全网|八大|再上|再战|准7|划日|划裁|创两|创四|判断|刻机|刻重|前你|前普|加息|加购|务器|务瞄|动摇|势仍|勋再|北京|单马|卫星|卷币|发射|发计|取消|可能|右举|合声|合规|同期|向A|向蓝|员逾|周供|周四|商要|器合|四年|四晚|四美|国企|国会|圈比|在动|基点|声明|多头|大单|大科|央行|头联|头遭|委1|子计|学全|学纳|安全|审核|家最|密码|射任|将于|屠杀|左右|巨头|币圈|币重|席卷|年新|年来|年走|应商|开发|很高|御必|必须|性很|恐慌|恐颠|恒指|息2|慌席|战国|技巨|报道|拉取|指收|指数|指期|挫1|挫黄|摇现|收涨|收跌|数收|断美|斯克|斯拉|新低|旗下|日元|日经|日美|时间|明年|明超|星网|晚上|普涨|智能|最高|月加|月计|有密|服务|期最|期货|机I|杀欧|来同|构A|核超|次发|欧洲|款4|正在|比特|求买|汇率|汽车|沪指|洲央|消下|涨1|涨比|源加|点可|点左|片的|特币|特斯|率亚|现有|球要|的全|的开|盘前|瞄准|码学|科技|立刻|算盘|管委|级智|纳指|线上|经2|络报|网络|网防|美元|美国|美股|美财|考虑|联合|股盘|能性|能正|色起|芯片|英伟|蓝色|虑向|行管|行线|裁员|要了|要求|要闻|覆密|规审|解的|计划|计算|讨论|议讨|论日|财长|货下|货款|购1|购光|走势|起源|超8|超级|跌0|跌量|车A|达A|逊向|逾7|遇集|道日|道英|遭遇|采购|重挫|重构|量子|金再|长将|间周|闻黄|防御|难判|集体|需要|须立|预付|颗卫|颠覆|马斯|马逊|高报|高明|高预|黄仁|黄金"
-  ],
   [
    1796304826.5903666,
    "11|16|3报|43|57|65|7美|AN|An|IP|NT|O上|O盘|PO|TO|cA|hr|ic|nt|op|pi|ro|th|上市|上涨|元突|前上|后的|市后|报1|最高|水平|涨4|的最|盘前|破I|突破|美元|高水"
@@ -11000,15 +10992,17 @@
   [
    1796661433.923414,
    "02|20|27|7年|AN|LA|N通|ST|St|TL|an|el|is|la|ll|nt|sS|te|ti|下限|不下|争压|仍将|利润|制S|力仍|升利|压力|大销|将居|居高|年竞|扩大|提升|润率|率的|的能|穆迪|竞争|能力|计2|过扩|迪预|通过|量提|销量|限制|预计|高不"
+  ],
+  [
+   1796661950.8431368,
+   "11|1月|23|3架|88|8架|中客|交付|付8|体订|单2|客车|总体|月飞|机交|架总|空中|订单|车1|飞机"
+  ],
+  [
+   1796662483.8240159,
+   "AI|Bo|I是|e人|ne|on|oo|一项|人工|关键|员B|国官|官员|定风|工智|是一|智能|法国|的金|稳定|能A|融稳|金融|键的|项关|风险"
   ]
  ],
  "futu": [
-  "futu:1006600591",
-  "futu:1006600581",
-  "futu:1006600729",
-  "futu:1006600709",
-  "futu:1006600770",
-  "futu:1006600733",
   "futu:1006600874",
   "futu:1006600851",
   "futu:1006600808",
@@ -11802,13 +11796,15 @@
   "futu:1006681582",
   "futu:1006681584",
   "futu:1006681294",
-  "futu:1006681271"
+  "futu:1006681271",
+  "futu:1006682820",
+  "futu:1006682522",
+  "futu:1006682455",
+  "futu:1006682450",
+  "futu:1006682342",
+  "futu:1006682205"
  ],
  "news_recent": [
-  [
-   1795501769.3960762,
-   "$nvda additional admitted affairs before being board ceo com during https huang jensen nvidia reinstated talks watcherguru wsj"
-  ],
   [
    1795501772.007562,
    "$34 2003 500 added adding biggest billion board convinced day follow gains huang jensen market nvidia one posts rally reinstate reinstatement since surges trillion trump value"
@@ -15004,6 +15000,10 @@
   [
    1796661253.0774374,
    "$95 255 auction awards bid bids bill bln cover high month sells yield"
+  ],
+  [
+   1796662309.8119178,
+   "$msft $nvda agents between can consortium data ensuring exchange focused form microsoft nvidia openai users various"
   ]
  ],
  "opt_daily_embed": {
