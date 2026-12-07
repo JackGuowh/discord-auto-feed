@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208962",
   "wscn:3208961",
   "wscn:3208956",
   "wscn:3208966",
@@ -1709,7 +1708,8 @@
   "wscn:3211630",
   "wscn:3211613",
   "wscn:3211632",
-  "wscn:3211631"
+  "wscn:3211631",
+  "wscn:3211634"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3243,7 +3243,8 @@
   "tg:WatcherGuru/16616",
   "tg:WatcherGuru/16618",
   "tg:WatcherGuru/16621",
-  "tg:WatcherGuru/16619"
+  "tg:WatcherGuru/16619",
+  "tg:WatcherGuru/16622"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3419,7 +3420,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796658073.4689746,
+ "congress_last_check": 1796659886.0660994,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3509,7 +3510,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796659184.4716985,
+ "earnings_last_check": 1796659886.498315,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6060,7 +6061,6 @@
   "tg:disclosetv/22342"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45553",
   "tg:insiderpaper/45554",
   "tg:insiderpaper/45555",
   "tg:insiderpaper/45556",
@@ -6859,7 +6859,8 @@
   "tg:insiderpaper/46410",
   "tg:insiderpaper/46411",
   "tg:insiderpaper/46412",
-  "tg:insiderpaper/46413"
+  "tg:insiderpaper/46413",
+  "tg:insiderpaper/46414"
  ],
  "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
@@ -6994,15 +6995,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151015",
-  "tg:FinancialJuice/151024",
-  "tg:FinancialJuice/151023",
-  "tg:FinancialJuice/151022",
-  "tg:FinancialJuice/151021",
-  "tg:FinancialJuice/151028",
-  "tg:FinancialJuice/151027",
-  "tg:FinancialJuice/151026",
-  "tg:FinancialJuice/151025",
   "tg:FinancialJuice/151030",
   "tg:FinancialJuice/151029",
   "tg:FinancialJuice/151040",
@@ -7793,7 +7785,16 @@
   "tg:FinancialJuice/151813",
   "tg:FinancialJuice/151818",
   "tg:FinancialJuice/151817",
-  "tg:FinancialJuice/151819"
+  "tg:FinancialJuice/151819",
+  "tg:FinancialJuice/151828",
+  "tg:FinancialJuice/151827",
+  "tg:FinancialJuice/151826",
+  "tg:FinancialJuice/151825",
+  "tg:FinancialJuice/151824",
+  "tg:FinancialJuice/151823",
+  "tg:FinancialJuice/151822",
+  "tg:FinancialJuice/151821",
+  "tg:FinancialJuice/151820"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -10999,18 +11000,6 @@
   ]
  ],
  "futu": [
-  "futu:1006598480",
-  "futu:1006598563",
-  "futu:1006598550",
-  "futu:1006598591",
-  "futu:1006598582",
-  "futu:1006598634",
-  "futu:1006598659",
-  "futu:1006598731",
-  "futu:1006598754",
-  "futu:1006598752",
-  "futu:1006598824",
-  "futu:1006598812",
   "futu:1006598941",
   "futu:1006599141",
   "futu:1006599270",
@@ -11798,45 +11787,21 @@
   "futu:1006677547",
   "futu:1006677069",
   "futu:1006679079",
-  "futu:1006678532"
+  "futu:1006678532",
+  "futu:1006680297",
+  "futu:1006680284",
+  "futu:1006680228",
+  "futu:1006679836",
+  "futu:1006679837",
+  "futu:1006679816",
+  "futu:1006679815",
+  "futu:1006679796",
+  "futu:1006679737",
+  "futu:1006679725",
+  "futu:1006679619",
+  "futu:1006679540"
  ],
  "news_recent": [
-  [
-   1795473887.4536602,
-   "bofa bowman clients dinner fed probes source watchdog"
-  ],
-  [
-   1795473889.4758942,
-   "2025 april biggest huang market nvidia rally reinstates since stage stocks wrap"
-  ],
-  [
-   1795473891.503305,
-   "ceo event holds huang jensen live nvidia public reinstated trump watch"
-  ],
-  [
-   1795473895.5623832,
-   "challenges fed growth some strong underpinnings williams"
-  ],
-  [
-   1795473898.5598593,
-   "down fed get hard inflation made progress very williams working"
-  ],
-  [
-   1795473900.6420233,
-   "challenges economy face fed large many resilient williams"
-  ],
-  [
-   1795473904.2545385,
-   "driven factors fed inflation recently unusual what williams"
-  ],
-  [
-   1795473906.4058323,
-   "2027 fed inflation lower williams year"
-  ],
-  [
-   1795473908.5967913,
-   "being but cautious companies fed hire they want williams"
-  ],
   [
    1795473910.592508,
    "banks better central deliver economic fed independent outcomes there understanding williams"
@@ -15000,6 +14965,42 @@
   [
    1796657616.004573,
    "dead defunct firms inoperative lifted people removed sanctions some treasury vessels"
+  ],
+  [
+   1796659277.4019332,
+   "$macro actual expectations fed forecast inflation previous"
+  ],
+  [
+   1796659331.8332436,
+   "down expectations fed infl nov"
+  ],
+  [
+   1796659334.1956902,
+   "deteriorated fed finances households last say year"
+  ],
+  [
+   1796659336.3369045,
+   "chance drop expected fed job loss perceived quits rises"
+  ],
+  [
+   1796659338.329965,
+   "eased expectations fed higher household jobless november now october rate year"
+  ],
+  [
+   1796659340.3198948,
+   "access credit current fed finds future november pessimism survey"
+  ],
+  [
+   1796659391.7718346,
+   "current fed financial finds future mixed november situations survey views"
+  ],
+  [
+   1796659393.8196042,
+   "2025 expectation fed future highest job loss march november since"
+  ],
+  [
+   1796659451.6946137,
+   "2026 fed november"
   ]
  ],
  "opt_daily_embed": {
