@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208858",
-  "wscn:3208856",
-  "wscn:3208866",
   "wscn:3208865",
   "wscn:3208864",
   "wscn:3208863",
@@ -1709,7 +1706,10 @@
   "wscn:3211297",
   "wscn:3211304",
   "wscn:3211302",
-  "wscn:3211306"
+  "wscn:3211306",
+  "wscn:3211329",
+  "wscn:3211327",
+  "wscn:3211324"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3499,7 +3499,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796627653.068461,
+ "earnings_last_check": 1796628544.7553334,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3894,7 +3894,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796626867.909019,
+ "gas_last_check": 1796628113.4649127,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3999,7 +3999,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMimgFBVV95cUxPRzNiM1N5dkdzeTctSDZLWGpxdjVOOU1JRXBEM1JOVHhpYUpQSGF5MVlSblNoWEdSV0NJb2p1b1ptYmZOZzRlWWtXdDJ6S0pJa3BnUzdzX2VrbUtJcUFMQ0pSbEhuU0c5TExMQ05ObHFrSS0td2p6SHE0M1RmOWlHc1c5UjRmbnYybDlYYkFFY2s5SzBoWHV2NERR0gGaAUFVX3lxTE9HM2IzU3l2R3N5Ny1INktYanF2NU45TUlFcEQzUk5UeGlhSlBIYXkxWVJuU2hYR1JXQ0lvanVvWm1iZk5nNGVZa1d0MnpLSklrcGdTN3NfZWttS0lxQUxDSlJsSG5TRzlMTExDTk5scWtJLS13anpIcTQzVGY5aUdzVzlSNGZudjJsOVhiQUVjazlLMGhYdXY0RFE",
   "gas:CBMiY0FVX3lxTE9ZQzNwRVZnNWNBVWdKcV9VN3FEYk1EbU5hWWEyTFNsdFRqUFZtVGpicUNSM0RsR3lTMDBVRmRVdTlBX1BDWmxSNlktbUdtemlCS0Qxa2NycWF0QjJlb2pvaUwtUQ",
   "gas:CBMiyAFBVV95cUxON24wUnlZS0lFLUl2cHJ6UGI0VmYzU0ZjZDlwMzZGQmdRNkZUdVg3cmlORUMxeDgyeENSQ09oQjY4TVUyQmR1Q0J4eHZTWHV5cmFSNW01Z1BsYVc3YTB4WDEydUQ1bUxyLVlucTBUTktFY1gzYVlDazdGNVBwQUtRT3VwazBfeHB6ak41b2kzZWFYRlRpN2dySHRacXhEb2NZYVI4OUNuTTFBbVhXZUNCRllSVmNvenRSZk04ZGNBaDdUQmZuUWlnMA",
   "gas:CBMiuwFBVV95cUxPdnVtXzZBZldwN3hMX2FvU2pGMVU2bzVLUkZ6eUJFU3RKTjA4OUlaaFhkYjdwMTJsQ1h5aXoxZGhqWXBUbExrMGNsT2RCN2Z4R0txbjZzbmxaSnJib0xuMnprYkJMY2ZxSDZNdFMtaDdhc0xPdmVxX1ZfejY5aEpwNlVUMzJqSzEzLTV1TGFwVVNWWFdrcXllX21seXRiSEMyZnRwdDA2ODBGOVU2UXdHa1lOaWZsVW9IeXo4",
@@ -4798,7 +4797,8 @@
   "gas:CBMijwFBVV95cUxPYURsNHBOSFhnU0RCN1pFRnJfOG5PaE5QT0xYMUwtdDIzMXpEWjV4S1ZSQk1tSS15SS1Qam53T21RdTdzYnRRd05rbkxJX3pzWkE0eDd6YUVDR3k5STRmVUphVWtvekVaaU9UajFabWtjdUhnVmtSam9Od1R6dnRyeW5CNmdCRWlRRFB3MHYzSQ",
   "gas:CBMikwFBVV95cUxNQnN1aW5JcGpsVVlwQUpvTmg5a3Y4VlJVMDNBYmFOTHpCb3lvTEZ4cnpWZU10bTB2RFFtVmZXeU5TM05hQ0dabGp2YkwwRU5ocUNFWHZaWU8zT1lXMm9YMWd3dWVsN3dJN3ltWlRkLVQ3Q29WQVRvdlUwMEdSbDFQalQzbVJvQ0lYbVY0Q1JHT3JYcEE",
   "gas:CBMiiAFBVV95cUxPTnFrTEJZRjlxbnkwZ2duY252RVBUbzdKOWl5RHVPd2VvbHlXNFVHVnNqN0pZUjNaME9vNUpucmVyRWtLVmRXV3h6RFh2MDhhdFdPbnJ0ajZtWm1MTGI0VURhbWFkdlZKSHdKb2h2N2ZlbUtLQXpfb1gycXc5SmpGd0RfVnBQT01W",
-  "gas:CBMikwFBVV95cUxQaXBMUmMwN2dxZlFqWkI4R3NhYndMV1hQRmVXNjc5SFBYWVJ5MG5sNGhjblBFYmpKX0M5ZGU3bHVEMExhYkpxUlFBT1BuaTUtRGVSZE9mQkVKMHpodEp0WXlBaDJuSTUyTUpRdERYNnFEMTVaUVk2TzRrM3B1TWZYdEJsOUNiRkxLNTBVWkJBM3FkREU"
+  "gas:CBMikwFBVV95cUxQaXBMUmMwN2dxZlFqWkI4R3NhYndMV1hQRmVXNjc5SFBYWVJ5MG5sNGhjblBFYmpKX0M5ZGU3bHVEMExhYkpxUlFBT1BuaTUtRGVSZE9mQkVKMHpodEp0WXlBaDJuSTUyTUpRdERYNnFEMTVaUVk2TzRrM3B1TWZYdEJsOUNiRkxLNTBVWkJBM3FkREU",
+  "gas:CBMijAFBVV95cUxONzFnUnRkMmE1cVFCUXhUU21jUzhGMWtkODctdFZkdFljUlA4MHIwTWpBM0lVUU5udUhwTlFLQ0hFTWFYUlFISGhEd3BvX3VGRlRXNGRLMm84dVRHUXBUQVNkdm54a1pRRlJ5UHk5OUFEU2JxZkF5elVvTWhvbXA2MklmV054cE5LTzRNcg"
  ],
  "shows_last_day": "2026-12-06",
  "shows_init": "2026-10-22",
@@ -7010,7 +7010,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150925",
   "tg:FinancialJuice/150936",
   "tg:FinancialJuice/150935",
   "tg:FinancialJuice/150934",
@@ -7809,22 +7808,11 @@
   "tg:FinancialJuice/151722",
   "tg:FinancialJuice/151724",
   "tg:FinancialJuice/151726",
-  "tg:FinancialJuice/151725"
+  "tg:FinancialJuice/151725",
+  "tg:FinancialJuice/151727"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796250711.8348603,
-   "A与|CL|Co|DV|LR|PD|Re|R签|SA|VS|al|ce|en|es|in|lR|ne|nt|on|ou|rc|sC|so|ta|ti|ur|与美|公司|内瑞|协议|司P|国C|委内|拉石|油公|油协|瑞拉|石油|签署|署石|美国"
-  ],
-  [
-   1796251041.813802,
-   "人士|以接|任国|出任|华盛|可以|国总|国防|塞思|士透|思出|总统|情人|据知|接替|普询|替赫|朗普|格塞|特朗|盛顿|知情|统特|美国|询问|谁可|赫格|透露|邮报|部长|长华|问谁|防部|露美|顿邮"
-  ],
-  [
-   1796251102.0945766,
-   "09|8美|98|不变|元不|在每|季度|度股|微软|息在|持季|每股|维持|美元|股0|股息|软维"
-  ],
   [
    1796251283.3570247,
    "09|8美|98|FT|MS|O宣|SF|TO|为每|季度|宣布|布季|度股|微软|息为|每股|美元|股0|股息|软M"
@@ -11012,15 +11000,21 @@
   [
    1796626667.3146555,
    "1月|25|3月|5个|一个|一季|三将|下未|个关|个基|为这|乎没|也可|于预|亏平|产管|仍保|他指|他认|们预|使美|保持|值得|储也|储关|储周|储将|储有|关注|关键|况下|准情|几乎|出如|利率|加息|动吉|化而|取耐|取行|变化|可能|吉齐|周三|周期|因素|固定|国际|在1|在3|在市|场普|基准|基点|如果|季度|官格|定他|定收|将加|将在|将延|市场|席投|平衡|年第|度基|延续|径比|得关|心而|息2|息他|息周|息本|情况|情景|我们|投资|持稳|指出|据高|收益|政策|数据|明年|是美|是长|显示|普遍|景是|更值|月加|月采|有变|有空|期仍|期几|期将|期美|期通|未来|本身|村资|来的|果通|格吉|格雷|次加|此次|比此|没有|注吉|注的|激进|点的|率显|率路|理国|的一|的利|的情|的政|盈亏|益首|示在|示我|示美|示通|稳定|空间|立场|第一|策立|管理|素是|续至|美联|而盈|而非|耐心|联储|胀数|胀率|胀预|能在|至明|行动|衡通|表示|计加|计美|认为|资产|资官|路径|身更|这使|进的|通胀|遍预|采取|野村|键因|长期|间采|际固|雷格|非激|预期|预计|首席|高于|齐表"
+  ],
+  [
+   1796628291.2958043,
+   "02|1日|1月|20|27|7年|Ap|Me|Wh|at|a的|et|ha|pp|p将|sA|ta|ts|上调|下国|下调|云根|交易|以下|份验|分下|分国|务对|区的|区费|及服|及营|和身|国家|国际|地区|家地|对以|对话|将对|年1|息及|息费|息部|据M|整涉|新本|日起|易类|更新|月1|服务|本次|根据|次调|消息|涉及|率上|率进|的消|的通|知自|类交|类和|类消|类身|自2|营销|行更|证国|证类|话类|调整|调部|费率|起W|身份|进行|通知|部分|里云|销类|阿里|际类|验证"
+  ],
+  [
+   1796628470.703586,
+   "12|2月|7日|严惩|中国|为中|为为|主持|事者|亡外|亡案|交涉|交部|人毛|人表|他的|们注|件毛|会就|例行|供安|供必|依法|全及|全友|公正|公民|关报|关注|出交|切关|切实|到严|到依|到有|前在|力行|助中|协助|及合|友善|反映|发言|取切|受到|受害|合法|向美|哀悼|善的|回应|国公|国政|国驻|在纽|在美|境央|处理|外中|外交|央视|宁主|宁表|安全|实有|害人|家人|家属|密切|对他|对受|将根|就中|属的|已向|希望|应1|府高|度重|得到|必要|性的|总领|悼对|惩中|意到|慰问|我们|护海|报道|持例|据家|措施|提供|提出|政府|效措|新闻|方提|方重|施防|日前|日外|映的|暴力|月7|有关|有效|望此|望美|权益|杰财|根据|案件|案反|案已|案得|梁杰|止歧|正处|此案|歧视|毛宁|民在|民安|民梁|沉痛|法公|法提|法权|注意|注此|活提|海外|涉将|环境|理肇|生活|痛哀|的家|的暴|的环|的问|的需|益希|示慰|示我|示沉|约总|约遇|纽约|维护|美方|美生|者会|者受|肇事|行为|行记|表示|袭身|要依|要协|视性|视新|视此|视维|言人|记者|财在|财日|身亡|遇袭|道对|部发|部回|采取|重视|问希|问题|防止|需要|领馆|题采|馆密|驻纽|高度"
+  ],
+  [
+   1796628540.5570595,
+   "12|2月|7日|一事|一贯|中方|主持|事提|交部|产品|人毛|会有|伟达|估其|例行|其产|出口|制措|发言|口一|口管|品出|场是|外交|央视|宁主|宁表|对美|就英|持例|措施|提问|新评|新闻|方的|方立|施中|日外|是一|月7|有记|正重|毛宁|的1|的出|的央|的立|示对|立场|管制|美方|者会|者就|英伟|行记|表示|视新|言人|记者|评估|贯的|达正|部发|部对|重新|问毛"
   ]
  ],
  "futu": [
-  "futu:1006533546",
-  "futu:1006533531",
-  "futu:1006533483",
-  "futu:1006533465",
-  "futu:1006533285",
-  "futu:1006533032",
   "futu:1006532927",
   "futu:1006532883",
   "futu:1006532761",
@@ -11814,7 +11808,13 @@
   "futu:1006630762",
   "futu:1006630725",
   "futu:1006631599",
-  "futu:1006631280"
+  "futu:1006631280",
+  "futu:1006632716",
+  "futu:1006632539",
+  "futu:1006632466",
+  "futu:1006632467",
+  "futu:1006632339",
+  "futu:1006632104"
  ],
  "news_recent": [
   [
