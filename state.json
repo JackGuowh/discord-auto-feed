@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42913",
   "truth:https://www.trumpstruth.org/statuses/42914",
   "truth:https://www.trumpstruth.org/statuses/42915",
   "truth:https://www.trumpstruth.org/statuses/42907",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43888",
   "truth:https://www.trumpstruth.org/statuses/43886",
   "truth:https://www.trumpstruth.org/statuses/43884",
-  "truth:https://www.trumpstruth.org/statuses/43882"
+  "truth:https://www.trumpstruth.org/statuses/43882",
+  "truth:https://www.trumpstruth.org/statuses/43890"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209064",
-  "wscn:3209076",
-  "wscn:3209071",
-  "wscn:3209090",
-  "wscn:3209088",
   "wscn:3209087",
   "wscn:3209084",
   "wscn:3209078",
@@ -1709,7 +1704,12 @@
   "wscn:3211669",
   "wscn:3211676",
   "wscn:3211675",
-  "wscn:3211674"
+  "wscn:3211674",
+  "wscn:3211682",
+  "wscn:3211681",
+  "wscn:3211680",
+  "wscn:3211678",
+  "wscn:3211677"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3425,7 +3425,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796665409.533593,
+ "congress_last_check": 1796667211.3122978,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3515,7 +3515,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796666521.8253314,
+ "earnings_last_check": 1796667335.456603,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7004,11 +7004,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151076",
-  "tg:FinancialJuice/151075",
-  "tg:FinancialJuice/151074",
-  "tg:FinancialJuice/151095",
-  "tg:FinancialJuice/151094",
   "tg:FinancialJuice/151093",
   "tg:FinancialJuice/151092",
   "tg:FinancialJuice/151091",
@@ -7803,26 +7798,15 @@
   "tg:FinancialJuice/151880",
   "tg:FinancialJuice/151879",
   "tg:FinancialJuice/151878",
-  "tg:FinancialJuice/151877"
+  "tg:FinancialJuice/151877",
+  "tg:FinancialJuice/151886",
+  "tg:FinancialJuice/151885",
+  "tg:FinancialJuice/151884",
+  "tg:FinancialJuice/151883",
+  "tg:FinancialJuice/151882"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796308135.5055227,
-   "AI|AO|ET|I诈|ME|Me|O发|Pl|TA|aP|at|a的|et|fo|la|ms|or|rm|sM|ta|tf|人明|其涉|击A|前欧|升级|发言|否认|因其|嫌未|对M|广告|打击|效打|明确|有效|未有|查因|查结|欧盟|此前|涉嫌|的调|盟升|盟的|确否|级对|结论|言人|认欧|论此|诈骗|调查|骗广"
-  ],
-  [
-   1796308136.9368298,
-   "CE|EO|O黄|一直|上最|不得|不是|不知|不记|不问|世界|两个|个委|为你|么高|之所|了或|些时|人却|什么|仁勋|他一|他州|他表|以我|以被|众议|会听|会成|会时|会的|伟达|作答|你之|你到|你显|依我|候闭|偏偏|偏要|傻依|克拉|克莱|党参|共和|关据|凯文|出席|到底|加本|勋周|勋在|勋如|北达|却偏|参加|参议|受众|召回|可不|听证|员他|员会|员凯|员提|员透|员问|周四|周早|和党|和我|四出|回应|回答|回英|因为|国北|在接|在这|坦诚|多次|如果|委员|将无|就不|就是|州共|席参|应坦|应问|底是|得不|得了|得回|愚蠢|成员|我不|我就|我看|或者|所以|把戏|报会|拉默|拒绝|据参|掌舵|接受|提问|文克|无法|早些|时候|时多|时应|明你|明明|明的|是世|是什|是参|是因|是愚|是腐|显然|最聪|本周|果他|果拒|次以|法蒙|混过|然是|界上|的人|的把|的议|直说|看这|知道|示英|示黄|科他|答将|答议|简报|绝坦|继续|续掌|美国|者我|聪明|腐败|舵就|英伟|莱默|蒙混|蠢克|行委|表示|被召|装傻|要在|议员|议院|记得|证会|诚作|诚回|询时|说如|说我|说明|败还|达C|达科|达继|过关|还是|这可|这里|透露|道和|道那|那我|里装|银行|门简|闭门|问你|问克|问询|问题|院两|院银|露黄|题克|高明|黄仁|默是|默表|默说"
-  ],
-  [
-   1796308138.3579307,
-   "AO|ET|ME|Me|O发|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|不到|与全|人该|们与|们所|但外|作我|作打|做但|充分|全球|全部|击犯|分反|切合|到的|反映|发言|合作|外界|密切|工作|我们|所做|打击|执法|映我|未充|机构|构密|法机|犯罪|球执|界看|的全|看不|窝点|结论|罪诈|言人|论未|诈骗|该结|部工|骗窝"
-  ],
-  [
-   1796308254.691528,
-   "00|04|06|07|0跌|12|16|1英|26|30|36|49|50|5纳|61|65|66|6亚|6哔|6明|6理|79|9标|9纳|中国|亚马|伟达|克中|公司|司涨|哔哩|哩哔|哩跌|国超|国金|开盘|微公|想汽|技股|指开|指数|指跌|数跌|斯达|明星|星科|普5|标普|汽车|涨1|理想|盘跌|科技|纳指|纳斯|美国|股美|英伟|超微|跌0|跌1|跌3|车跌|达克|达跌|逊跌|道指|金龙|马逊|龙指"
-  ],
   [
    1796308314.5045116,
    "00|04|06|07|08|0报|0指|0点|10|12|14|21|22|24|2点|31|35|40|42|44|45|49|4点|50|53|56|60|66|67|68|6点|73|76|79|7点|85|87|9报|业平|低开|克综|合指|均指|工业|幅0|平均|开1|开4|报2|报5|报7|指数|数低|斯工|斯达|普5|标普|点纳|点跌|点道|琼斯|纳斯|综合|跌幅|达克|道琼"
@@ -11006,13 +10990,25 @@
   [
    1796666335.9247775,
    "02|07|0年|10|12|13|18|1个|1希|1整|20|21|26|27|2月|30|37|3个|40|42|44|48|51|53|5个|6个|75|78|7年|7日|81|8西|Le|Ma|Pe|ar|eL|eP|en|in|ne|n警|ri|一1|下降|两年|个基|丽娜|人玛|会作|低开|低走|体低|作出|候选|债收|出2|出负|利1|勒庞|反应|可能|右翼|告称|周一|国1|国债|国政|国极|场可|基点|大利|如果|娜勒|尾盘|市场|市尾|希腊|年期|年预|应意|府未|府融|庞M|开低|总统|意大|成本|报3|报4|拿出|收益|政府|整体|日欧|月7|期国|期法|未能|本下|极右|果政|案市|欧市|法债|法国|点3|点周|点报|点法|牙1|率跌|玛丽|班牙|益率|盘法|称如|算案|统候|翼总|能会|能拿|腊1|融资|西班|警告|负面|资成|走两|超5|跌1|跌2|跌5|选人|降超|面反|预算"
+  ],
+  [
+   1796666790.4072926,
+   "QT|S数|TS|中心|众议|会拟|克及|华尔|及Q|司法|员会|国众|委员|尔街|心项|报美|拟调|据中|据华|数据|斯克|日报|查马|法委|美国|街日|议院|调查|院司|项目|马斯"
+  ],
+  [
+   1796666906.8759978,
+   "02|20|26|6年|上升|上半|况改|半年|善美|国封|基金|封闭|年上|年随|式基|惠誉|收益|改善|杆率|杠杆|状况|率上|率状|益率|着收|级2|美国|誉评|评级|金杠|闭式|随着"
+  ],
+  [
+   1796667027.6908817,
+   "Ja|QT|Ra|S公|TS|am|as|eR|ie|in|ki|mi|n致|sk|与Q|中心|主党|人加|众议|会众|会民|供其|信息|信马|克与|克及|党人|公司|其数|力度|加大|包括|华尔|及数|司要|员杰|响华|国会|国国|境影|大对|审查|对马|尔街|度美|影响|心的|心项|息包|拉斯|括环|据中|提供|数据|斯克|斯金|日报|杰米|查力|民主|求提|环境|的审|的详|目的|米拉|细信|美国|致信|街日|要求|议员|详细|金J|项目|马斯"
+  ],
+  [
+   1796667087.621227,
+   "一切|三方|与公|专家|中现|事件|们的|件回|任何|何对|作调|全专|全事|公司|切正|发现|司团|合作|响运|回应|团队|在进|安全|家与|对我|尚未|就网|巢就|已聘|应称|影响|成影|我们|方网|未发|查正|正在|正常|段尚|现任|现阶|的运|称已|第三|络安|网络|聘请|营一|营造|行中|请第|调查|运营|进行|造成|队合|阶段|雀巢"
   ]
  ],
  "futu": [
-  "futu:1006601736",
-  "futu:1006601789",
-  "futu:1006601753",
-  "futu:1006601872",
   "futu:1006601972",
   "futu:1006601920",
   "futu:1006602064",
@@ -11808,25 +11804,13 @@
   "futu:1006687374",
   "futu:1006687304",
   "futu:1006687055",
-  "futu:1006686764"
+  "futu:1006686764",
+  "futu:1006687895",
+  "futu:1006687854",
+  "futu:1006687848",
+  "futu:1006687801"
  ],
  "news_recent": [
-  [
-   1795544027.6294346,
-   "biggest breaking directors financial follow history merger negotiating potential spacex tesla times trillion"
-  ],
-  [
-   1795544029.9360595,
-   "breaking china countries expected face follow higher japan korea likely lower many other others prepares raise rate rates south tariffs while wsj"
-  ],
-  [
-   1795544032.0655918,
-   "com currency fresh https insiderpaper iran plunges read sanctions"
-  ],
-  [
-   1795544034.237696,
-   "blacklisted business com firm https insiderpaper megaspeed network opaque read"
-  ],
   [
    1795544037.054405,
    "chant com holler https huang huangs hug insiderpaper nvidia read return staff triumphant"
@@ -15010,6 +14994,22 @@
   [
    1796666518.364743,
    "$58 827 auction before billion treasury yield"
+  ],
+  [
+   1796666548.9021282,
+   "centers congressional data democrats elon musk ramp scrutiny wsj"
+  ],
+  [
+   1796666551.0834086,
+   "center data details environmental gts impacts including jamie letters musk projects raskin representative seeking sent their wsj"
+  ],
+  [
+   1796666668.4555628,
+   "$macro 627 819 actual forecast high note previous year yield"
+  ],
+  [
+   1796666727.600144,
+   "$58 819 auction awards bid bids bln bps cover dealers direct high indirect note primary sells stop take through year yield"
   ]
  ],
  "opt_daily_embed": {
