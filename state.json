@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208846",
   "wscn:3208845",
   "wscn:3208844",
   "wscn:3208855",
@@ -1709,7 +1708,8 @@
   "wscn:3211251",
   "wscn:3211249",
   "wscn:3211257",
-  "wscn:3211268"
+  "wscn:3211268",
+  "wscn:3211269"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3410,7 +3410,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796619728.624276,
+ "congress_last_check": 1796621532.7928605,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3498,7 +3498,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796621261.3051038,
+ "earnings_last_check": 1796622071.4385507,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3893,7 +3893,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796620661.4423823,
+ "gas_last_check": 1796621891.8881226,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7008,9 +7008,6 @@
   "ONDS": 16.1
  },
  "tg:financialjuice": [
-  "tg:FinancialJuice/150920",
-  "tg:FinancialJuice/150919",
-  "tg:FinancialJuice/150918",
   "tg:FinancialJuice/150917",
   "tg:FinancialJuice/150916",
   "tg:FinancialJuice/150915",
@@ -7807,14 +7804,13 @@
   "tg:FinancialJuice/151711",
   "tg:FinancialJuice/151713",
   "tg:FinancialJuice/151712",
-  "tg:FinancialJuice/151714"
+  "tg:FinancialJuice/151714",
+  "tg:FinancialJuice/151717",
+  "tg:FinancialJuice/151716",
+  "tg:FinancialJuice/151715"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796247594.3626184,
-   "00|01|02|06|07|0E|0年|0指|10|11|12|14|19|1欧|1道|20|26|2日|2月|45|4与|50|5美|65|68|6恐|6新|6日|6纳|76|8大|9农|ET|F做|F周|F收|F罗|F美|F至|F跌|TF|三1|与布|产E|产品|产类|价基|伦特|债2|债E|做多|元做|元指|克1|克莱|兴市|农产|可转|周三|品基|国债|国可|国国|国布|国房|地产|场E|基金|多收|多涨|多美|多跌|大类|大豆|巴克|市场|布伦|布油|平标|年E|恐慌|慌指|房地|指E|指数|收平|收涨|数E|数做|数至|斯达|新兴|日元|日黄|普5|月2|标普|欧元|油价|油基|涨0|涨1|涨超|特油|类E|类资|素2|纳斯|罗素|美元|美国|美股|股大|至多|莱美|豆基|资产|超1|跌0|跌2|跑美|转债|达克|道指|金E|金巴|金涨|金跌|金领|领跑|黄金"
-  ],
   [
    1796247920.741065,
    "67|7亿|事能|事装|于今|交德|亿欧|今年|元加|元研|关采|军事|军在|划于|划斥|前提|力德|力方|加强|发和|和采|国拟|国政|国联|国防|在太|填补|备填|太空|央视|审批|年年|年底|底前|府计|强太|德国|批央|拟斥|提交|攻能|政府|斥资|方案|方面|案计|欧元|白相|的空|相关|研发|空军|空白|空进|联邦|能力|补德|装备|计划|议院|购太|购方|资6|进攻|邦国|邦议|采购|防军|院审|面的"
@@ -11010,16 +11006,13 @@
   [
    1796620899.6031508,
    "AN|An|NT|O股|TO|cA|hr|ic|nt|op|pi|ro|th|交易|价在|在夜|夜盘|时段|易时|段跌|盘交|股价|超2|跌超"
+  ],
+  [
+   1796621528.0782669,
+   "Am|An|c首|de|ei|hr|ic|i将|mo|nt|od|op|pi|ro|th|与推|人工|动人|参与|官A|将积|工智|席执|执行|推动|智能|极参|积极|立法|能立|行官|首席"
   ]
  ],
  "futu": [
-  "futu:1006528639",
-  "futu:1006528634",
-  "futu:1006528507",
-  "futu:1006528499",
-  "futu:1006528452",
-  "futu:1006528425",
-  "futu:1006528393",
   "futu:1006528372",
   "futu:1006528348",
   "futu:1006528219",
@@ -11812,7 +11805,14 @@
   "futu:1006626699",
   "futu:1006626647",
   "futu:1006626433",
-  "futu:1006626388"
+  "futu:1006626388",
+  "futu:1006627341",
+  "futu:1006627342",
+  "futu:1006627311",
+  "futu:1006627292",
+  "futu:1006627282",
+  "futu:1006627111",
+  "futu:1006626987"
  ],
  "news_recent": [
   [
