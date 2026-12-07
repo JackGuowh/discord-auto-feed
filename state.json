@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208927",
-  "wscn:3208926",
-  "wscn:3208925",
-  "wscn:3208924",
-  "wscn:3208923",
   "wscn:3208922",
   "wscn:3208921",
   "wscn:3208919",
@@ -1709,7 +1704,12 @@
   "wscn:3211578",
   "wscn:3211577",
   "wscn:3211576",
-  "wscn:3211571"
+  "wscn:3211571",
+  "wscn:3211584",
+  "wscn:3211583",
+  "wscn:3211582",
+  "wscn:3211581",
+  "wscn:3211580"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3415,7 +3415,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796650844.9219728,
+ "congress_last_check": 1796652646.3137326,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3502,9 +3502,10 @@
   "market_close:2026-12-04",
   "movers_post:2026-12-04",
   "weekly:2026-12-06",
-  "market_fg:2026-12-07"
+  "market_fg:2026-12-07",
+  "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796651897.3322139,
+ "earnings_last_check": 1796652749.9695916,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4805,7 +4806,7 @@
   "gas:CBMi0AFBVV95cUxOYlBEVkpubzVOMzdtZmlpZnlJNXVNRDlTaENPcU50TThSQVNZeDBJNGFmRXZIVERKdTNlXzVORzB6SG5ETWNJX0tMb0Z1NDllX0N1UDhnbE5kQk9xMzY4aXNqTi1ialRJcnJ2Qm80ZHJKZmJ1MXRQY3dYai1KTHNDdlk1aGU1RS1sZzZlX2gzU0hKaFFsY3pXbDlfTzNGb0Q2dmhBLXl0R0s2TzBYSnJqQ1VMMmpfMl9WYVVFLTdiR0NmWVllLUNtcF9jZGNpSTNj",
   "gas:CBMiUEFVX3lxTE1GaEpWTDZ0REU2OFpNSXNLVklsRWl4cG1sSXhYaGVZME9GaWZvS21DeG9FODhyTDFoRS1kai1henVRU3RWRWR4MThuUGNfeVQ3"
  ],
- "shows_last_day": "2026-12-06",
+ "shows_last_day": "2026-12-07",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -6989,19 +6990,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/150972",
-  "tg:FinancialJuice/150978",
-  "tg:FinancialJuice/150980",
-  "tg:FinancialJuice/150979",
-  "tg:FinancialJuice/150984",
-  "tg:FinancialJuice/150983",
-  "tg:FinancialJuice/150982",
-  "tg:FinancialJuice/150981",
-  "tg:FinancialJuice/150985",
-  "tg:FinancialJuice/150990",
-  "tg:FinancialJuice/150989",
-  "tg:FinancialJuice/150988",
-  "tg:FinancialJuice/150987",
   "tg:FinancialJuice/150986",
   "tg:FinancialJuice/150992",
   "tg:FinancialJuice/150991",
@@ -7788,38 +7776,23 @@
   "tg:FinancialJuice/151767",
   "tg:FinancialJuice/151766",
   "tg:FinancialJuice/151765",
-  "tg:FinancialJuice/151764"
+  "tg:FinancialJuice/151764",
+  "tg:FinancialJuice/151789",
+  "tg:FinancialJuice/151788",
+  "tg:FinancialJuice/151787",
+  "tg:FinancialJuice/151786",
+  "tg:FinancialJuice/151785",
+  "tg:FinancialJuice/151784",
+  "tg:FinancialJuice/151783",
+  "tg:FinancialJuice/151782",
+  "tg:FinancialJuice/151781",
+  "tg:FinancialJuice/151780",
+  "tg:FinancialJuice/151779",
+  "tg:FinancialJuice/151778",
+  "tg:FinancialJuice/151777"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796293166.1173124,
-   "15|18|3美|46|4美|53|57|6美|7美|84|BP|CO|N目|OP|PN|下调|从1|从5|价从|元下|元将|国石|将康|将英|康菲|投资|杰投|标价|油B|油C|派杰|目标|石油|美元|至1|至4|英国|菲石|调至|资将"
-  ],
-  [
-   1796293224.7742672,
-   "24|26|2美|3美|43|62|CV|N目|VX|XN|下调|从2|价从|佛龙|元下|将雪|投资|杰投|标价|派杰|目标|美元|至2|调至|资将|雪佛|龙C"
-  ],
-  [
-   1796293524.6166182,
-   "18|19|4美|5美|85|94|MN|N目|OM|XO|上调|从1|价从|元上|克森|埃克|孚石|将埃|投资|杰投|标价|森美|油X|派杰|目标|石油|美元|美孚|至1|调至|资将"
-  ],
-  [
-   1796293526.06187,
-   "AI|CE|Cl|EO|I标|O马|ar|df|eC|e发|fl|la|lo|ou|re|ud|上升|不是|不能|业联|业采|为后|之前|也别|习了|了C|了他|了有|了负|事也|事确|些标|亟须|人员|他强|他补|他说|以应|们并|们收|们目|们还|件事|任何|任的|企业|估它|但我|但这|低估|何潜|修普|做法|充说|先进|全威|公布|公开|关情|写道|况的|准他|准或|别低|别忽|到了|前我|前还|加密|升的|发了|发布|发现|取了|取得|可施|吁企|合声|合称|后A|后多|后量|员采|周四|呼吁|四呼|在任|在密|在的|声明|多家|大但|大突|头周|威胁|子标|子计|学发|它是|安全|实很|家科|密技|密码|对但|对先|巨头|已经|布所|布的|带来|并写|并非|应对|开之|强的|强调|很重|得重|忽视|情况|我们|或许|所有|技巨|技术|报这|收到|斯转|施研|无计|日益|时间|明并|是演|是的|普林|更强|更适|有关|有时|有细|术以|术公|术的|机带|来的|林斯|标准|法在|演习|潜在|现取|用加|用更|的做|的加|的安|的我|的日|的破|的系|的行|的通|益上|目前|码学|研究|破后|破解|确实|科技|称为|移至|究人|突破|算机|系统|细节|经不|统亟|联合|胁C|能公|至后|节他|行业|补充|视这|解技|计可|计算|许更|说我|说这|调采|负责|责任|转发|迁移|还不|还有|这些|这件|这已|进量|适合|通报|道别|采取|采用|重大|量子|间应|非无|须迁|马修"
-  ],
-  [
-   1796293854.1491327,
-   "11|13|1月|56|6前|71|业裁|人数|企业|值7|前值|同比|员人|国1|战者|挑战|数同|月挑|比5|美国|者企|裁员"
-  ],
-  [
-   1796293856.2910776,
-   "11|1月|25|29|2辆|57|62|7达|92|AO|A数|BA|KB|LA|O1|SL|TS|册量|到6|动车|同比|国的|国联|在德|增长|局K|德国|拉T|据显|数据|斯拉|显示|月在|机动|比增|注册|特斯|理局|的注|示特|管理|联邦|车管|达到|邦机|量同|长2"
-  ],
-  [
-   1796294093.6349614,
-   "4月|7月|8并|一周|一系|一项|下周|与此|与美|两年|个月|为获|为防|主要|之前|于近|交易|付的|以及|以来|价相|位彭|体现|作出|保护|储下|储决|元兑|元对|元波|兑主|八个|公布|冲成|决定|决议|出政|出的|列重|前交|前的|前美|动幅|动支|动率|升破|升至|单日|及八|及美|同时|员为|周作|周美|国一|国重|在美|大单|大至|定之|实际|对冲|已经|币实|币预|布以|幅与|幅度|平已|平衡|年前|并录|度所|录得|彭博|得7|得保|成本|所体|所支|扩大|护所|指标|据与|据公|接近|支付|政策|数据|新高|日涨|时交|易员|最大|最高|月以|月新|月来|期波|期货|未来|本升|本触|来一|来最|来首|标自|次升|此同|水平|波动|济数|涨幅|溢价|率的|现出|的一|的成|的水|的溢|的高|相较|破8|磅数|策决|系列|经扩|经济|美元|美国|美联|联储|自4|至八|至接|范美|获得|衡量|要经|要货|触及|议前|货币|较于|近两|近期|重磅|重要|量未|防范|际波|项指|预期|首次|高位|高在|高水"
-  ],
   [
    1796294154.1947634,
    "MU|O其|UO|上调|中性|买入|从中|光科|其评|将美|性上|技M|盛将|科技|级从|美光|至买|评级|调至|高盛"
@@ -10991,28 +10964,37 @@
   [
    1796651893.2031689,
    "12|1之|2月|39|4日|91|93|FR|OF|R报|SO|一天|上个|个交|之前|交易|保隔|储数|农日|利率|前一|国纽|夜融|天报|报3|担保|据上|据美|数据|日1|日担|日非|易日|月4|率S|约联|纽约|美国|联储|融资|资利|隔夜|非农"
+  ],
+  [
+   1796652146.4168987,
+   "15|5亿|Ar|Ba|CB|Sp|Ve|an|ay|ct|dS|ec|er|iz|m许|nd|on|pe|ra|ri|rr|ru|tr|um|y将|zo|亿美|元出|出售|可给|售C|将按|按1|给V|美元|许可"
+  ],
+  [
+   1796652147.8146043,
+   "5亿|65|Fi|Ve|di|er|id|iu|iz|n将|on|ri|um|zo|亿美|元收|大约|将按|按大|收购|约6|美元|购F"
+  ],
+  [
+   1796652150.6500795,
+   "15|5亿|Ar|C波|N出|VZ|Ve|ZN|ay|er|iz|nV|on|ra|ri|rr|y将|zo|交易|亿美|全部|出售|向V|售全|将向|易金|段频|波段|照交|牌照|美元|谱牌|部C|金额|频谱|额1"
+  ],
+  [
+   1796652152.1109226,
+   "AI|AO|ET|I助|ME|Me|Mu|O在|Pl|TA|aP|at|et|e个|fo|la|ms|or|rm|sM|se|ta|tf|us|两种|个人|人A|供免|免费|出M|助手|和订|在欧|手提|推出|提供|欧盟|盟推|种选|订阅|费和|选择|阅两"
+  ],
+  [
+   1796652205.3933153,
+   "00|0万|13|20|3个|Fi|N光|VZ|Ve|ZN|di|er|id|iu|iz|m将|nV|on|ri|um|zo|万个|个光|个州|光纤|商F|在1|增约|宽带|将在|州新|带运|新增|盖点|纤宽|纤覆|约2|营商|覆盖|运营"
+  ],
+  [
+   1796652264.4196613,
+   "18|8岁|Me|Mu|aM|et|e面|se|ta|us|上用|以上|及以|向欧|岁及|开放|彭博|户开|放彭|欧盟|用户|盟1|面向"
+  ],
+  [
+   1796652446.469593,
+   "3美|63|DE|EL|LL|LN|N季|与此|为每|分与|分的|前每|季度|尔D|常规|度股|息为|息持|戴尔|持平|此前|每股|的常|美分|股6|股息|规股"
   ]
  ],
  "futu": [
-  "futu:1006585117",
-  "futu:1006585106",
-  "futu:1006585093",
-  "futu:1006585070",
-  "futu:1006584731",
-  "futu:1006585996",
-  "futu:1006585967",
-  "futu:1006585646",
-  "futu:1006585607",
-  "futu:1006585549",
-  "futu:1006586463",
-  "futu:1006586436",
-  "futu:1006586370",
-  "futu:1006586972",
-  "futu:1006586803",
-  "futu:1006586732",
-  "futu:1006586729",
-  "futu:1006587210",
-  "futu:1006587151",
   "futu:1006587716",
   "futu:1006588059",
   "futu:1006588018",
@@ -11793,17 +11775,28 @@
   "futu:1006665540",
   "futu:1006665494",
   "futu:1006665466",
-  "futu:1006665426"
+  "futu:1006665426",
+  "futu:1006667800",
+  "futu:1006667658",
+  "futu:1006667659",
+  "futu:1006667636",
+  "futu:1006667608",
+  "futu:1006667564",
+  "futu:1006667565",
+  "futu:1006667431",
+  "futu:1006667413",
+  "futu:1006667306",
+  "futu:1006667230",
+  "futu:1006667190",
+  "futu:1006667153",
+  "futu:1006667067",
+  "futu:1006667028",
+  "futu:1006667009",
+  "futu:1006666979",
+  "futu:1006666505",
+  "futu:1006666478"
  ],
  "news_recent": [
-  [
-   1795473859.5958948,
-   "back bio ceo follow founder his huang insiderpaper jensen news nvidia updates"
-  ],
-  [
-   1795473862.3274176,
-   "boss breaking democrat follow full https huang insiderpaper jensen news nvidia probe read top trump vows z7iqg3ronx"
-  ],
   [
    1795473865.6301844,
    "alongside back board breaking bringing ceo huang jensen nvidia played president push reinstatement role semafor toward trump vance weekend working"
@@ -14995,6 +14988,14 @@
   [
    1796650959.4310706,
    "$33 $37b $39b $crwv 13b additional bln capex coreweave customer est expects prepayment sees still"
+  ],
+  [
+   1796652031.0826447,
+   "3rd 4th dec effective fed funds rate"
+  ],
+  [
+   1796652207.776498,
+   "$meta agent free launches meta muse options personal subscription"
   ]
  ],
  "opt_daily_embed": {
