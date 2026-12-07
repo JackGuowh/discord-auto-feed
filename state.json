@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208903",
   "wscn:3208902",
   "wscn:3208911",
   "wscn:3208916",
@@ -1709,7 +1708,8 @@
   "wscn:3211558",
   "wscn:3211557",
   "wscn:3211566",
-  "wscn:3211563"
+  "wscn:3211563",
+  "wscn:3211565"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3501,9 +3501,10 @@
   "movers_pre:2026-12-04",
   "market_close:2026-12-04",
   "movers_post:2026-12-04",
-  "weekly:2026-12-06"
+  "weekly:2026-12-06",
+  "market_fg:2026-12-07"
  ],
- "earnings_last_check": 1796649401.0765336,
+ "earnings_last_check": 1796650270.8745973,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3898,7 +3899,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796649101.1758606,
+ "gas_last_check": 1796650329.0189905,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6985,36 +6986,9 @@
   "2026-10-26:NVDA:2026-10-30:C:205.0",
   "2026-10-26:TSLA:2026-10-30:P:385.0"
  ],
- "opt_weekly": "2026-11-09",
- "opt_em": {
-  "ASTS": 18.1,
-  "B": 6.4,
-  "CEG": 7.5,
-  "HIMS": 15.9,
-  "KKR": 6.1,
-  "MARA": 15.5,
-  "MNDY": 22.5,
-  "NRG": 9.9,
-  "OXY": 5.4,
-  "RDNT": 12.6,
-  "RKLB": 14.7,
-  "TTD": 16.2,
-  "TTWO": 9.1,
-  "ZETA": 15.0,
-  "CRWV": 22.0,
-  "ONON": 10.3,
-  "QBTS": 15.1,
-  "RGTI": 14.9,
-  "SE": 12.5,
-  "AMAT": 10.7,
-  "CBRS": 21.4,
-  "CSCO": 9.6,
-  "NBIS": 19.9,
-  "NU": 7.2,
-  "ONDS": 16.1
- },
+ "opt_weekly": "2026-12-07",
+ "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/150954",
   "tg:FinancialJuice/150953",
   "tg:FinancialJuice/150957",
   "tg:FinancialJuice/150956",
@@ -7813,7 +7787,8 @@
   "tg:FinancialJuice/151751",
   "tg:FinancialJuice/151750",
   "tg:FinancialJuice/151749",
-  "tg:FinancialJuice/151748"
+  "tg:FinancialJuice/151748",
+  "tg:FinancialJuice/151754"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11019,9 +10994,6 @@
   ]
  ],
  "futu": [
-  "futu:1006574827",
-  "futu:1006575653",
-  "futu:1006575615",
   "futu:1006576819",
   "futu:1006577363",
   "futu:1006577854",
@@ -11818,7 +11790,10 @@
   "futu:1006662581",
   "futu:1006662471",
   "futu:1006662155",
-  "futu:1006662083"
+  "futu:1006662083",
+  "futu:1006664220",
+  "futu:1006663601",
+  "futu:1006663346"
  ],
  "news_recent": [
   [
