@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208887",
-  "wscn:3208886",
-  "wscn:3208882",
   "wscn:3208890",
   "wscn:3208888",
   "wscn:3208893",
@@ -1709,7 +1706,10 @@
   "wscn:3211382",
   "wscn:3211448",
   "wscn:3211459",
-  "wscn:3211452"
+  "wscn:3211452",
+  "wscn:3211475",
+  "wscn:3211474",
+  "wscn:3211470"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3411,7 +3411,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796638003.9933763,
+ "congress_last_check": 1796639841.1205647,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3499,7 +3499,7 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06"
  ],
- "earnings_last_check": 1796639034.2812047,
+ "earnings_last_check": 1796639727.0998256,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3894,7 +3894,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796638004.4858878,
+ "gas_last_check": 1796639244.8332279,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -3999,7 +3999,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiY0FVX3lxTE1CcEZSMldhRkRmdUVDQUp4dEV2eFNkRzZ1dzdPc3gzQ1dxWnMzc2ttSVVYc2xGM2UzOVhxdXRMeE1VVDFLOTdkUWR5ZS1xemdrX1NXTnhpWWdGcEJVWFpnMkxuTQ",
   "gas:CBMivwFBVV95cUxPM2VXYUlFNHNlYUhmYnlRYjVIM2c2Q1p2QVo0Y09IZl9FbHV5N2tlMmNBa2dmQnFwSnVST1ljeWhHN0Q1LVVGYm1yVEI2eDBlMENKQm9qM3ZPaW9FUHdvMEhtbE5UdGNFdGxfckxnTHB2YTlpZlBmSE42MjVPb1FtdDlGVGlsNnhZYjB0Ujk5WW85QXNyc21tWm9QdkY4QWkwRlJnbEY3Z1piNkZtMl9vcFM5SnlpWkFHbjZBdHUwMA",
   "gas:CBMiZEFVX3lxTFAzck1EYmhJSkZFLWh2N0dfVmtiSk5tZ1pVZ3o5OWt5S0NwMXBwcVNMc0tfRnNaeU9ZMHlzbUxUUFBEVV9zTVFNZ3E5NEU4NFpxNHJRbG1SN3FTWloyLW41MzFQeHc",
   "gas:CBMiZkFVX3lxTE5lbS1zeXFBdWplWHhmd1dJeURzZTN2dXpOYkozeXViaVE1R3U5ZmZHSVUzRUhCZFc3UXhVMk9kaEpPQWo3VzIydWlEbC1ERjlTazJnWXRqUDJISEdLMUZXdmVydnNqdw",
@@ -4798,7 +4797,8 @@
   "gas:CBMilAFBVV95cUxQSzktcklYeTNkZmg4N1N2WDhLMTRkQ2Y5RFFGNWVvRnZucGxyU3dJamlDenVKWTNCaFNxbWtYWG1TQ0pZeXZHeUZkbGdDLXNWazhRRzREWWZnS1ZfcFBfSzhFeVVsREJEY1RTME00bHk5eGVReGRaQWV1aWRmdjZJNV9oS1lGV0lnQWpuR3NLQnd3M1Q3",
   "gas:CBMi3AFBVV95cUxPOWhlelRxMjlBVU1HZGdHdlltSmVyalY3czJIc1FHZXU0ZFRrY0p6SkhRMm5RbFFPek1lUVBnVHJiSXpJUjRfVTItMm5vOFFsQ1ZGbFhyRlZTNEtJNmNUUnlXOWVqYTBCZTFDRVREYWdQa0l4Q2NQbnBYcmtaVS1kQkp6dGdZZXE2SEFjdFRkOWN2bE9ZUDZvbmNzOGMwbktTaU9HX3E4V19hcm9RYmN4QWJ1Nm1IVlBnMHRleGVWbTVGTjhmX28xUG5Pa2RCYXFZRkxuUGFVZkJTLUts",
   "gas:CBMipAFBVV95cUxPNVpBVHY2ckh3VkFqS2VJUGdvOHc4XzduUkY2Q2huZGVQN0pUZWNsWjA1M0k0cVk1WHd3NkhhdjBCMm9OaElaOVN3RHhxZnJpbFdPWHZ6RlRRUnoyMmhYS1JIaTZxNnVlNGx5aUVkYWdZbFhJb2RwdDhXN3JlU2k5TFVFdjhvU205eTJaWkM0UnZ3TUVYbEZCRGJFeUY1Tjc4eDBSTw",
-  "gas:CBMikgFBVV95cUxNakhJd0VYYlhDVk94eHc4bmZvZG5xOEZMYjg4NTBpME9IQzBSNG5BYXFBUUhfbHZwQWZGUFFWTTRiMHRXZVBFcF9hQXZZaXZTZjBRYXRTSm1XSnNxMzliOHc1VmdNdlhPcWRSZV93Z3VPY29yRGl2RGh0SFBldHFCSW82S3lRNGR3QTdqemlZWW1idw"
+  "gas:CBMikgFBVV95cUxNakhJd0VYYlhDVk94eHc4bmZvZG5xOEZMYjg4NTBpME9IQzBSNG5BYXFBUUhfbHZwQWZGUFFWTTRiMHRXZVBFcF9hQXZZaXZTZjBRYXRTSm1XSnNxMzliOHc1VmdNdlhPcWRSZV93Z3VPY29yRGl2RGh0SFBldHFCSW82S3lRNGR3QTdqemlZWW1idw",
+  "gas:CBMioAFBVV95cUxOang2ZVlkZkMybDllU3BCblozMW1yLXRlVkVMYUpiVGVnSmpsS19aOFdranZlWENsaW9FaDEtUWZFTUdEMHE5SENCaG9oQTBuOG05YzVoNHBDS1I3U0NCeDU0a1VWaVNlY183VmJIamtDSmktUjJja2dZS2I5dGhEMEZZckdqRmFteDBxMWRVaEQ3YW5WRW05YkdoeFVwSzdK"
  ],
  "shows_last_day": "2026-12-06",
  "shows_init": "2026-10-22",
@@ -7813,30 +7813,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796257853.1500964,
-   "02|11|1月|2前|49|50|92|I4|MI|PM|业P|中国|值5|全球|制造|前值|国香|普全|月标|标普|港1|球制|造业|香港"
-  ],
-  [
-   1796257971.6902606,
-   "AO|In|LA|O已|SL|TS|Th|at|eI|fo|he|io|ma|nf|n据|on|or|rm|ti|一代|下一|两位|于实|人士|代芯|件战|位知|使该|全自|公司|其车|划用|功能|动驾|原计|取消|司重|士透|完全|实现|已取|思考|情人|战略|拉T|据T|据两|斯拉|新思|消原|片项|特斯|现完|用于|的下|目迫|知情|硬件|考其|能的|自动|芯片|计划|该公|车辆|辆硬|迫使|透露|重新|露特|项目|驶功|驾驶"
-  ],
-  [
-   1796257973.121235,
-   "BC|CN|C报|NB|一天|一家|三表|不应|不知|不记|与了|与前|与黄|两人|个问|为一|为有|主席|了当|事务|二的|交事|人表|仁勋|从黄|众议|会主|会后|会山|伟达|位律|佛罗|作为|党众|公司|共和|几个|出回|到的|前一|加闭|务委|勋周|勋处|勒纳|参与|参加|及这|司的|后当|否与|听到|听证|员众|员会|员约|周三|周二|和党|和密|回答|回避|国会|国佛|在国|在泰|均参|坦率|处听|外交|天从|天在|好几|如此|姆泰|委员|官回|实如|家公|密歇|对泰|对记|尔均|山对|州共|布莱|师的|席布|席执|常坦|应该|当天|当被|很明|律师|律顾|得是|态度|总法|恩马|我不|我认|或我|执行|报道|据C|斯特|时非|时马|明显|是不|是否|是的|显作|有好|有表|根州|歇根|此马|没有|法律|法相|泰特|特参|特周|特和|特回|特对|特的|特表|率没|现出|的确|的表|的言|的证|的说|的问|的首|的马|相矛|盾在|盾时|矛盾|知道|确实|示我|示泰|示英|穆勒|答我|答道|答问|约翰|纳尔|罗里|美国|翰穆|者回|英伟|莱恩|蒂姆|行官|表现|表示|表述|被问|言论|认为|议员|议院|记得|记者|论是|证会|证词|词与|询两|该的|说法|达州|达总|这位|述相|道或|道是|道美|避态|里达|门听|闭门|问及|问蒂|问询|问题|院外|非常|顾问|题很|题时|首席|马斯|黄仁"
-  ],
-  [
-   1796258150.751931,
-   "45|5和|5芯|6芯|AI|I4|I5|I6|In|I芯|Op|Th|at|eI|fo|he|im|io|ma|mu|nf|on|or|pt|rm|s设|ti|us|中遇|为人|主要|了A|于汽|人O|人形|内存|到内|原本|发过|取消|后废|和A|器人|在研|存带|宽问|将原|带宽|废弃|弃了|形机|拉取|拉在|拉正|斯拉|本主|机器|正考|汽车|消车|片特|片适|片项|特斯|用于|的A|目特|研发|程中|考虑|芯片|虑将|要为|计的|设计|车T|车载|载A|过程|适配|遇到|配用|问题|项目|题后"
-  ],
-  [
-   1796258601.4332013,
-   "00|0芯|0采|20|AO|DA|EE|EK|H2|KS|ME|NV|O总|S英|VD|中抽|为因|为美|了变|事务|于非|交事|从英|众议|会首|伟达|务委|取了|变通|员M|员会|售中|因此|国从|国众|外交|委员|对H|属于|席成|律顾|总法|成员|成属|抽成|方案|此针|法律|法行|泰特|片销|特认|美国|芯片|英伟|行为|认为|议院|达H|达N|通方|采取|针对|销售|问泰|院外|非法|顾问|首席"
-  ],
-  [
-   1796258661.1291506,
-   "仁勋|会发|勋的|参议|发布|员会|国参|委员|布黄|的证|美国|行委|议院|证词|银行|院银|黄仁"
-  ],
   [
    1796258902.4213693,
    "Jo|Mo|Te|aa|ar|en|er|et|hn|le|nM|na|oh|ol|oo|rT|r无|r的|te|与黄|仁勋|出直|勋证|参议|同的|员J|回答|国参|在与|存在|接的|无法|法给|的回|的缺|的证|直接|相同|给出|缺陷|美国|议员|证词|词存|词相|陷T|黄仁"
@@ -11012,21 +10988,33 @@
   [
    1796638434.385607,
    "Ho|ch|hu|l提|oc|ul|业和|企业|入者|分企|和高|增税|对部|州州|州长|提议|收入|税纽|约州|约邮|纽约|者增|议对|邮报|部分|长H|高收"
+  ],
+  [
+   1796639478.2591734,
+   "0美|50|68|8美|BL|LX|N目|RB|Ro|XN|bl|lo|ob|ox|xR|上调|丹利|从5|价从|元上|利将|士丹|将R|摩根|标价|根士|目标|美元|至6|调至"
+  ],
+  [
+   1796639597.6051013,
+   "00|0亿|10|A轮|中筹|亿美|元彭|在A|彭博|源在|筹集|美元|色起|蓝色|融资|资中|起源|轮融|逾1|集逾"
+  ],
+  [
+   1796639599.6320946,
+   "0亿|20|AM|MZ|NO|O创|ZN|亚马|人贝|亿美|佐斯|出资|创始|动出|向蓝|国金|始人|报亚|据英|斯向|时报|活动|源的|的融|美元|色起|英国|蓝色|融时|融资|贝佐|资2|资活|起源|逊A|金融|马逊"
+  ],
+  [
+   1796639722.0574436,
+   "0亿|50|55|5亿|业务|于5|亿美|元此|全年|利润|前利|前预|务息|可预|后营|嘉能|年调|息税|整后|期高|此前|润高|税前|美元|能可|营销|计全|调整|销业|预期|预计|高于"
+  ],
+  [
+   1796639777.405501,
+   "AN|LA|N将|ST|TL|临时|兰蒂|厂临|合同|员工|奥里|将终|工厂|工合|拉菲|斯S|斯泰|时员|止米|泰兰|米拉|终止|菲奥|蒂斯|里工"
+  ],
+  [
+   1796639837.4264798,
+   "临时|兰蒂|厂的|员工|奥里|将裁|工厂|工彭|彭博|拉菲|斯将|斯特|时员|特兰|的临|米拉|菲奥|蒂斯|裁退|退米|里工"
   ]
  ],
  "futu": [
-  "futu:1006549322",
-  "futu:1006549297",
-  "futu:1006549925",
-  "futu:1006549680",
-  "futu:1006550347",
-  "futu:1006550334",
-  "futu:1006550298",
-  "futu:1006550087",
-  "futu:1006549987",
-  "futu:1006551080",
-  "futu:1006551077",
-  "futu:1006551069",
   "futu:1006551061",
   "futu:1006551062",
   "futu:1006551048",
@@ -11814,7 +11802,19 @@
   "futu:1006649952",
   "futu:1006649795",
   "futu:1006649596",
-  "futu:1006649226"
+  "futu:1006649226",
+  "futu:1006651642",
+  "futu:1006651624",
+  "futu:1006651625",
+  "futu:1006651601",
+  "futu:1006651467",
+  "futu:1006651397",
+  "futu:1006651312",
+  "futu:1006651288",
+  "futu:1006651250",
+  "futu:1006651197",
+  "futu:1006651126",
+  "futu:1006650940"
  ],
  "news_recent": [
   [
