@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3208935",
-  "wscn:3208942",
-  "wscn:3208940",
-  "wscn:3208939",
   "wscn:3208946",
   "wscn:3208945",
   "wscn:3208944",
@@ -1709,7 +1705,11 @@
   "wscn:3211594",
   "wscn:3211593",
   "wscn:3211612",
-  "wscn:3211609"
+  "wscn:3211609",
+  "wscn:3211621",
+  "wscn:3211619",
+  "wscn:3211618",
+  "wscn:3211617"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3241,7 +3241,9 @@
   "tg:WatcherGuru/16614",
   "tg:WatcherGuru/16615",
   "tg:WatcherGuru/16616",
-  "tg:WatcherGuru/16618"
+  "tg:WatcherGuru/16618",
+  "tg:WatcherGuru/16621",
+  "tg:WatcherGuru/16619"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3417,7 +3419,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796654461.2348137,
+ "congress_last_check": 1796656261.428867,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3507,7 +3509,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796655861.0976062,
+ "earnings_last_check": 1796656683.7657733,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3902,7 +3904,7 @@
   "er:2026-12-03:RY",
   "er:2026-12-03:CM"
  ],
- "gas_last_check": 1796655333.762988,
+ "gas_last_check": 1796656562.3942153,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4007,7 +4009,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi6wFBVV95cUxNTUVyTnlwMER0ZEF4TTk0VnRfcU9uRmJUcE4tVVJvRFpKeTAxekZubkhHQ29aWExWRGJweFZGcWk2ZnN5czhFOFJHU2tRTEtGdmctek14NVg5Nk9ncGxtRzdudUtfUnZyLVVBQTQzNk93WER0dlVuUERDUTl0MEpJS2ljczh6eGN4bHJlRGtjZjFnVVJEeF9IQTdlS29LcURhSzNGV3I4OW9LWFM2WlQ4S1Nfa29oa1hBbDhUa25DVG5PMk9HWXNBM2N3VTFHTUp6dUwwY1lJaHY5enNDUkRESDZOWk1oei1GUGlV0gHwAUFVX3lxTE4wZk5VTUpIME1JSjZQS2xSNFRRYzVTZE9QTDZfeTFNWENKX1hXYmt0MXFhcjI2UzVsTklaRTVpblVac0drSVJqYVNfcXYtOFU5YWROZjdqSmxIc1liaFVMSVVLM0dPbzl4S3V2a0VQNUdRREFzQUE2a1g2MG5PVTZxME9XNzVodkc1alJaWTdLdldNN1BGTEdCS0RQUVJDa0d4MVFOZ3dMTVBXaUpPS0tHYXdRallKQ3FHQWFJZ3p6alI0VHVjaUwtdEtDSFJaVVZYTFRZbHcwODkyTi1jUlFjVG5zeEx5TllXZ0gyZzVfRQ",
   "gas:CBMigwFBVV95cUxPSkJMTUo3cHhyV1JjRDZRcUV4Y1FRdzBXTUpwVGhiempYQmhrbTlfVHpUNVRFdWpSaDhPazN1LTR4UGNfOC1qeGxGWXJTeFJMV3Fld0I0WWlIcHZfWEZ0a3FPSG5RaDV6MURvaVNnSmhOTTRZbkxQUi1hMTRxRXlvV0dZbw",
   "gas:CBMikAFBVV95cUxON0J5MW5DNWZfMVk4NzJUTU5mS2MwMnFtLTBKNVdkWEc0YzZJT3BZSXZISURnbEtycTZLaWNFY3lJNHd1b1VsZi1nRGw2VGkxSmI5R2pKVnRSZ25OOVo3VlpJV1dtUzBMS1N3ZTBUU3R2cExxWHlLaHdKTGpzNVdibnB6Q0xSdEFXWWxVblRJR2Q",
   "gas:CBMi5AFBVV95cUxONF9Zdm5RVDZXclE2eTU0UHRmMUJGOG1YaERlOHRTbDQ2N25HdmJZdVhDUHZJY2F5OUR6WS1mczV1N085NzNLTEFQcm1ESk5vVWNZMkstS1lQMk1rZmQ0al8tX3ZRWlcwQ2pLbGpjZTlxT2h3ajJiMnQxYkxwWDNMWXUzc25qMGotOFF3M2hYVkl0d0d0RzBsMlY5ZTJYTTNtajVDUFp0TDF4VENRYTlJUnd4TW1KUWd3aU5Sc0VPQWZVZmV0Q3Y2dE5wOGpXOWp6R29FcVFtSDd0Ulh2VTIwNEVVYkY",
@@ -4806,7 +4807,8 @@
   "gas:CBMiUEFVX3lxTE1GaEpWTDZ0REU2OFpNSXNLVklsRWl4cG1sSXhYaGVZME9GaWZvS21DeG9FODhyTDFoRS1kai1henVRU3RWRWR4MThuUGNfeVQ3",
   "gas:CBMiswFBVV95cUxQZV82UGFpY2U5amtYOHVOTEtRUndyRm5GOER0VU42UHA0RmtBd0NJZWk5cC0yQ3pmOFM5NTlLRFIyaUgzR1pHbF9oaGxNTk1MdHc3Sk9KelRpM094ZTk1aWJlbUZya05ubHlwYzZFNnljZEw4Q0ZFcVZCNFFvaUdHMWdBOG54V1ItTWgxcWEyVDZNYXh0anM4aDZEdUxVV01WUkxRVzhVNXRfVURjVlFMWXhMYw",
   "gas:CBMiswFBVV95cUxOQ3l0ck9KWXFVUWlZdDFucXg3bWg0SGQwbEx3SkZmQmtJT0s0UlRKd2ZDc2t4c0xJY1lIRjh5LUoyblBRdDNmVlpnRGV1YThVMmtyeXpXZU5aLUQ4NVl6ajZ1OUZDSkNvbHVfTklNV1czUndHXzBHZHpaUTR6TFd3dTFiSHBfOU1md1FUTUxDREUyWlhWRy1ya3dSZ3loSnFlWHVQdV9tWmcyZTd4LU1VLUw4WQ",
-  "gas:CBMi0wFBVV95cUxNbFNsM0NZQTgwbGdObXlqSUFiUTJaQWJIZllaaVJBaGlyQ1lRME5Nb3o2Y0xTTkFoZEhhRTNicm9sOWVKYWIwSnZISF9IZk9RcTVBWTVUYmNjYnZONVdkZzhSdGpjMkpMQ212X1ZZOWhUNlNTRkQ3WjhUQ3h2QnpYMURSaEFjQkp6X2tDSDVNbU1Fem9rSXlVYkZoSkNPMTUzUWswTUhZQkJuNkpleXd1UDNJN0JGNEs4blFiNUlyMmhrU3hMM19qNE96MC1fc1lsRUdF"
+  "gas:CBMi0wFBVV95cUxNbFNsM0NZQTgwbGdObXlqSUFiUTJaQWJIZllaaVJBaGlyQ1lRME5Nb3o2Y0xTTkFoZEhhRTNicm9sOWVKYWIwSnZISF9IZk9RcTVBWTVUYmNjYnZONVdkZzhSdGpjMkpMQ212X1ZZOWhUNlNTRkQ3WjhUQ3h2QnpYMURSaEFjQkp6X2tDSDVNbU1Fem9rSXlVYkZoSkNPMTUzUWswTUhZQkJuNkpleXd1UDNJN0JGNEs4blFiNUlyMmhrU3hMM19qNE96MC1fc1lsRUdF",
+  "gas:CBMiqwFBVV95cUxOYlltMkVNWmNqLUtNX1hKMk9mU3JlMGQzSVpBM2JTLWRYcE92dmgybkY2U002LWc3OXhYT3hoVEd5LWo3d0c2YkhtN2tjeFkxR0pOZUo4VERlUmdZN1BuSHk0Ump6NzF4YkVaUGphOElFTlBHVHIybFVtVnB2QWVMc21OejFZRWMwOC1iTTRQalYyemlDeDVnSkZFM0NlaDdOY2pJYTQwUzRqUjA"
  ],
  "shows_last_day": "2026-12-07",
  "shows_init": "2026-10-22",
@@ -6058,7 +6060,6 @@
   "tg:disclosetv/22342"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45551",
   "tg:insiderpaper/45550",
   "tg:insiderpaper/45552",
   "tg:insiderpaper/45553",
@@ -6857,7 +6858,8 @@
   "tg:insiderpaper/46407",
   "tg:insiderpaper/46408",
   "tg:insiderpaper/46409",
-  "tg:insiderpaper/46410"
+  "tg:insiderpaper/46410",
+  "tg:insiderpaper/46411"
  ],
  "opt_daily": "2026-12-04",
  "opt_flow_last": 1793045302.4056692,
@@ -6992,8 +6994,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151010",
-  "tg:FinancialJuice/151014",
   "tg:FinancialJuice/151013",
   "tg:FinancialJuice/151012",
   "tg:FinancialJuice/151020",
@@ -7791,22 +7791,12 @@
   "tg:FinancialJuice/151804",
   "tg:FinancialJuice/151803",
   "tg:FinancialJuice/151802",
-  "tg:FinancialJuice/151801"
+  "tg:FinancialJuice/151801",
+  "tg:FinancialJuice/151812",
+  "tg:FinancialJuice/151811"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796298760.8332365,
-   "15|35|53|56|6辆|FN|N提|交召|交通|全管|公路|及美|召回|回备|国国|国家|国市|场的|备案|安全|家公|局福|市场|提交|案涉|汽车|涉及|特汽|理局|的1|福特|管理|美国|路交|车F|辆汽|通安"
-  ],
-  [
-   1796299061.212669,
-   "11|1月|29|3个|93|Cr|Eu|IS|M分|M整|M非|SM|Tr|XM|ax|eC|er|iT|op|os|ov|pe|ra|ro|r指|so|ss|ur|ve|xE|xx|一份|一步|上升|下跌|下降|业分|业指|个基|中表|为美|之际|仍有|价格|份报|体指|供线|保护|信用|债信|储明|储未|元区|全球|公布|分析|分项|判断|制造|力继|加息|劲同|区信|区高|升可|反映|可能|同时|告中|和就|固市|国1|国经|在一|场对|场情|基点|奏提|如果|对美|就业|巩固|市场|布之|师在|年仍|并为|弱并|强劲|强弱|待美|息的|息节|情报|成本|所下|投资|护成|报告|报数|指数|据可|据显|提供|收益|数上|数下|数公|数据|数表|整体|断标|时价|明年|映美|显示|普全|月I|有所|有能|未来|本有|来可|析师|果I|标普|格和|欧元|步巩|济的|点至|现强|球市|用违|的i|的判|的加|的强|益债|示如|示衡|等待|索X|约保|约风|线索|经济|继续|续加|美国|美联|者等|联储|能力|能反|能的|能进|至2|节奏|衡量|表现|表示|该数|资者|跌3|进一|违约|造业|量欧|际欧|降该|险的|非制|项指|风险|高收"
-  ],
-  [
-   1796299120.3503232,
-   "IS|M服|SM|一份|一定|一步|上涨|业报|业调|中即|中表|于市|五发|些数|仍有|仓位|他表|以及|份报|但由|佩索|使投|促使|值但|值的|储将|元仍|元升|元可|元多|元近|公布|兰国|其中|再次|农就|出如|分析|切斯|利率|加息|加美|务业|势表|升值|即将|即押|及周|发布|可能|告中|告佩|周五|团分|国I|国经|国际|在一|场预|增加|多头|头头|头寸|如果|定上|寸即|将公|将进|就业|峰值|已接|市场|布的|师弗|弗朗|强势|性峰|息美|投机|报告|押注|指出|据可|接近|数据|斯科|有一|服务|朗切|期利|期的|期美|机者|析师|果短|查以|检验|次走|步加|步增|段性|注美|济数|涨空|率再|现其|由于|的仓|的强|的美|的非|短期|示即|示美|科佩|空间|索莱|经济|美元|美国|美联|者进|联储|能促|能已|能检|荷兰|莱在|莱指|表现|表示|调查|走高|近期|近阶|这些|进一|间他|阶段|际集|集团|非农|预期|验美|高这"
-  ],
   [
    1796299180.3245566,
    "02|0个|12|1月|20|25|27|2月|5个|7年|80|9日|Ge|In|al|en|er|es|iI|li|me|ne|nt|nv|ra|st|s经|s预|tm|ts|ve|一份|一次|一致|与市|个基|中美|中表|为8|为美|于市|于明|从而|他表|们认|件他|价G|份报|低于|供应|保罗|停加|储2|储将|储此|储累|再进|冲击|减弱|击逐|创造|到2|到通|前的|前货|前预|力预|加息|压力|可能|吉耶|后一|后于|后长|告中|回落|在1|在2|在一|场目|场预|基点|学家|定价|家保|家表|将低|将在|将逐|币市|币政|市场|幅度|年1|年中|年年|年持|年最|应冲|度可|度将|度约|弱我|当前|心通|息2|息创|息幅|息经|我们|报告|持续|收紧|政策|日加|明年|暂停|最后|最终|月9|月再|有望|望在|期一|期当|期暂|条件|核心|次加|此后|步减|济学|消退|渐消|点与|率有|的定|的幅|的预|目前|着供|示美|示考|示随|策的|紧货|累计|约为|终收|经济|续回|罗赞|美联|考虑|而为|耶里|联储|胀压|胀率|能低|致随|落从|虑到|行最|表示|计到|计加|计将|计美|认为|货币|赞吉|进行|退核|逐步|逐渐|通胀|造条|里在|长期|随后|随着|预期|预计"
@@ -10994,13 +10984,21 @@
   [
    1796655625.430884,
    "CE|Da|EO|Me|O公|Ri|ar|av|ca|ck|di|eR|ed|e等|ic|ks|re|s在|ve|一段|一种|下去|且通|为止|些适|仅是|今为|仍远|从百|从绝|们能|们计|会永|会议|但从|保健|保持|保险|值来|健计|克斯|公司|内保|刀该|分比|分需|划在|划有|创新|初试|到巅|到满|制但|前景|前表|助的|医疗|去从|及性|召开|可及|司创|司在|司迄|司首|否持|和神|国政|在公|在未|在炎|在肥|在限|场仍|场的|均有|域仅|域均|增长|多慢|大规|大部|如果|存在|学等|官D|实存|实现|对值|对路|将证|尚未|就能|峰礼|巅峰|市场|席执|广泛|应用|应症|府资|开前|很难|得到|性公|性病|性的|想象|慢性|我们|执行|持增|持的|持续|政府|斯对|新日|日会|时间|明肥|是一|是初|更广|有应|有望|望实|未得|未来|未达|本性|来C|来一|来公|来看|果我|根本|模治|止保|正大|段时|比计|永远|求尚|治疗|法在|泛的|满足|炎症|牛刀|物可|率能|现更|用前|疗保|疗市|疗法|疗肥|疾病|病这|病通|症和|症将|症就|症是|症治|症领|百分|的医|的增|的大|的疾|的药|看我|看确|真正|确实|示公|示如|礼来|神经|种增|种根|科学|等美|等领|算来|经科|绝对|续下|续很|美国|联邦|肥胖|胖症|能否|能真|能预|药物|行官|表示|规模|计划|计算|议召|许多|证明|试牛|该市|该疗|象这|资助|足且|路该|路透|达到|迄今|过联|这些|这种|远持|远未|适应|透表|通路|通过|邦医|部分|里克|长会|长率|长里|间内|防许|限制|险M|难想|需求|预防|领域|首席"
+  ],
+  [
+   1796656017.496763,
+   "03|20|36|6年|EN|KE|NK|N与|与卡|伙伴|会宣|伴关|作伙|作期|克N|关系|卡塔|合作|塔尔|奥委|委会|宣布|尔奥|布建|建立|期至|立合|系合|耐克|至2"
+  ],
+  [
+   1796656136.2379267,
+   "02|19|20|26|27|62|7产|99|9年|Be|Da|Ma|Pa|Su|af|ag|an|ar|av|a的|ca|ds|eB|eh|en|er|fi|gP|gi|hr|in|na|nd|ne|ng|re|rt|r管|s表|tn|uc|ve|一产|上一|上月|不确|不符|不足|不齐|业内|为日|于历|交割|交易|产季|产量|人D|今年|以有|以来|伙人|但参|但支|位的|低位|低水|使市|供应|保持|充彭|充满|入供|全球|其加|内保|内或|出库|分为|创纪|到实|剩状|割规|加工|动上|却未|历史|参差|发持|可能|史低|合交|合伙|后交|后库|味着|咖啡|品质|商S|啡其|啡创|啡豆|啡贸|在上|在更|场可|场在|场的|增的|处于|复但|大部|始逐|存今|存却|存开|存这|存降|季巴|季新|定性|实质|将使|工方|差不|已转|巴西|市场|平此|年以|年巴|库后|库存|应过|度充|建交|建处|建速|开始|式不|引发|录业|录产|彭博|得到|态但|性咖|性补|恢复|意味|或难|所库|所的|持续|持高|撑期|支撑|收引|效重|新增|方式|日晒|时间|易商|易所|晒咖|更长|最低|月在|有效|期货|未能|来的|格这|歉收|此后|水平|波动|渐恢|满不|状态|球市|理合|的M|的交|的咖|的最|的认|着全|确定|示2|符合|管理|纪录|续出|能不|能已|能得|至1|补充|表示|西产|西歉|西的|规格|认证|让重|证库|豆品|豆大|货市|质性|质让|贸易|足以|转入|过剩|这将|这意|逐渐|速度|部分|重建|量可|量咖|长时|间内|降至|难重|高波|齐的"
+  ],
+  [
+   1796656197.0554779,
+   "00|05|11|16|1月|20|26|58|5年|65|66|69|8亿|9亿|F今|IF|II|上与|与此|两倍|了2|亿美|今全|今年|以上|以来|会I|倍以|债券|元是|元资|全球|净流|出达|券市|协会|历年|同时|同期|吸引|国际|场吸|市场|年1|年以|年迄|引了|录的|时债|是自|最高|月同|月至|期最|来历|此同|流入|流出|球股|的两|票资|纪录|美元|股票|自2|至1|融协|资金|达1|迄今|金净|金流|金融|际金|高纪"
   ]
  ],
  "futu": [
-  "futu:1006594978",
-  "futu:1006594977",
-  "futu:1006594925",
-  "futu:1006594992",
   "futu:1006595289",
   "futu:1006595284",
   "futu:1006597045",
@@ -11796,17 +11794,13 @@
   "futu:1006672918",
   "futu:1006672897",
   "futu:1006672871",
-  "futu:1006672724"
+  "futu:1006672724",
+  "futu:1006675563",
+  "futu:1006675289",
+  "futu:1006674547",
+  "futu:1006674187"
  ],
  "news_recent": [
-  [
-   1795473878.3075173,
-   "fed job market stable williams"
-  ],
-  [
-   1795473880.255878,
-   "economy fed resilience showing strong williams"
-  ],
   [
    1795473883.4773893,
    "broadening fed inflation much not pressures see williams"
@@ -14998,6 +14992,14 @@
   [
    1796655742.011446,
    "2022 emerging first fourth iif markets marks monthly november outflow run since straight such"
+  ],
+  [
+   1796656080.5923934,
+   "concerns continue despite expects jpmorgan market recent supercycle"
+  ],
+  [
+   1796656140.0385234,
+   "iran linked list removes sanctions some vessels"
   ]
  ],
  "opt_daily_embed": {
