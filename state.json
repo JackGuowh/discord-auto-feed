@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209499",
   "wscn:3209498",
   "wscn:3209496",
   "wscn:3209495",
@@ -1709,7 +1708,8 @@
   "wscn:3211914",
   "wscn:3211913",
   "wscn:3211921",
-  "wscn:3211919"
+  "wscn:3211919",
+  "wscn:3211952"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3521,7 +3521,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796708084.504409,
+ "earnings_last_check": 1796708892.9958518,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3917,7 +3917,7 @@
   "er:2026-12-03:CM",
   "er:2026-12-07:TOL"
  ],
- "gas_last_check": 1796707090.7050977,
+ "gas_last_check": 1796708356.5524635,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4022,7 +4022,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMikwFBVV95cUxQaTZRUUltSlVqRkNMd3lHek90a2Z1ZGpENU96cDZ4bHZjYmJfODVtYUpzclE1NElxYUV4cUF4dFFlT2VVUjBpcnhodGJ3YVhMckxhdmtqbkJFZmQ1aURDY0YwT25hd0MxNE0xRlVzX0Y0LTN2bDVReFJTYU1zdW9rTUJvdHBMdkYwODRsUXpMS042RVU",
   "gas:CBMigAJBVV95cUxPaGlFUGoyNWpSRjJpVXVjeHoyVmNtTWRpODMtaU1qSXppVVlmU1FyQ1ZOODhhMjl0WnZXckRPc0ROdjlxUC1OSWlfbDNhal9jLUYtcG1YZ2ROQ2JjRVQ1XzV1c25oeUs4V3hZN1RkQi1qRU9HbmxUNERpYk9BUjJpMm45d1YyOWgtOXczR3JPRHFla0RBMFNCMTdWSkFwS3l4cnBKaGZmZFY3RDJic3ludmxBU2hmSnhhUnlVaHItY2VCemhzbXpMSFUwTk5IbXdpRFVTQVJZZXd6TzBoajM5TndscksxN0pDVVE5MVI0bmlfUkQwUmZ3UVlycXI5U0lW0gGGAkFVX3lxTFBQWTRRMHlNdjYtNHpwNWRIQlJISjJka2R0RFBBUEhzT1U3VkpEdldzd3lEa2dRcFJ3MkdTZ2hhczQ5aURzUHBZb0p6NEpjeGQzRGM0RXpDaU5vZDBVNUpNZ3pwZC1fRHRWZ3h2ZVh1Nm9abVdWaUVyem9TaWhnejFhTnhpa1lZSFJoTnN6LWxNX0hqeVdPSl9sV3VESGlVZ1Jvb0pKTGtadVQtQV9keXk5OUdLQjVmNkNfdkZlUjdjWWt2ek1XbDdYQkg0bFdCQVdfTkJwd2hNZFF4dE1iSkpjYU9ZUkJhdG1sNlRQNmh4Yk5SM3p0cWU0azlhb1BuRXhUOExXU0E",
   "gas:CBMi1wFBVV95cUxPWURGMHNDMV9jNGVCakJqcGlBdlF4LXVxc0tLODNPbWZFUk13dVhCRGwxd3E0Y2pHaDE0eksxMDk3MjI0dk80WHJvNTF2ZWs4Z2MwRjllOUl6a2JUM3VqZnlSMGJyN2NldVJmb0huN1o3YVZUeTk0cTY1cjJHakNEd2YwTDJ1Y3ZmeGtmS08yaHRrZmZrVzBBUjlDZnhnWV9OV3dBODc1RHR4R3BTUzdRT1ZwRHBudUs1YlhGNmlINVVScVVobUVUQzRLWXdTSVZYX1dCQ1h1bw",
   "gas:CBMilgFBVV95cUxPUWFiUUlyYlRJbVVNenBiSmZLT0dSUlNIZF85QUVzcDI0dy1iaXZoUEV6Rlc2d3diSE9CSG1QQ0M1TlFoVl9sczZ0TzhleFpNZzZ4djY1RVI3THJISTI2bDllRGdnMDc5Mk5PckhVdTQ5V0pCYjYxUm1DTUR6d1dlcWpRbnNjRkNmQ3VfVUFNYlh4dmVoRXc",
@@ -4821,7 +4820,8 @@
   "gas:CBMiuAFBVV95cUxNTThqWGt2RFd6Rl9WSU93ZkRoSDRoYUZpM20tMjRLazFnd1FFZ0hqaGhVcU16dFFpTGl5THRIR2FFdGZVd3A1aHFGVmF1d1V3b3ljaXBIeExjVTR4OG1STGlZNnNiNTNMbHBaS0NEU29BcXMwc3hNMGYzNlZjSkZfVlVZSmZDSUxEVXhpU1gzQ3FwdXBrUjVOR3pLdnJyTTdVNW1GRlJpSm5vcTFhQ0VycEVEODZseld5",
   "gas:CBMipAFBVV95cUxQekhMN2VxX2U1WDZyQTZJbnUxR0U4d2hyXy1sV2pmOFd0QmVseGp1T1pyRWloa2pJQ09qVUhHYUNwSDNQV21KTEZfX2tnaHJUZ2Y5TFl6NXB2TlhfeHBPY1V5ZW5icks0VzA5SnpFR2ZCbFQ3d2tvRXBnRXVHREk2QTJ0d0NmRFdYWHdUVFlINmlvaGgxMGxDeW5IdjVlSWpBMmtCNg",
   "gas:CBMipgFBVV95cUxQV25wZWJfNC1CTkFoVXpFd1dEMXhYeFRCUkdheC1yOFdVMVMyVEJiWk5sejNMMHhnT1ZCb3piZnFQYzIxWk8wUi1fZTNzMFpqSHFHelpwb1JHVWJlTXhEQjA3cXVGS2ZOS2s1SG5Nb3oxMTRqNWtkOXdQcmFSLXRIZ1pVR2RIMDFLYnlucDR3T3lUYnhHeGV3MURhT2dGTUtaejlZUkdB",
-  "gas:CBMikgFBVV95cUxPcmJnYU5na0FudlUxRzBJQll5UGtUZjBaVktTdElvdDR0eGxDYmRNUUVqcEpRakFuNzUxcU9LNmtwN3hJeWRuS1l1UUc2RUIyaG1mT25rTWNmT3JnZzNYeTN4amk4cHR3SVBWc2gzajdXQ0dmdld2OWE1OGZOMkZuS2prT25xZHFoWDFKbS02TFgwQQ"
+  "gas:CBMikgFBVV95cUxPcmJnYU5na0FudlUxRzBJQll5UGtUZjBaVktTdElvdDR0eGxDYmRNUUVqcEpRakFuNzUxcU9LNmtwN3hJeWRuS1l1UUc2RUIyaG1mT25rTWNmT3JnZzNYeTN4amk4cHR3SVBWc2gzajdXQ0dmdld2OWE1OGZOMkZuS2prT25xZHFoWDFKbS02TFgwQQ",
+  "gas:CBMi2gFBVV95cUxOTGNyU1pVcHV5a2p1MFA5SUFQYy1FREZJcHo4TUhPVElyRlJXN1ZHcmtMbm5zTW1objdCMWp3ZmNsSWFJUnJpTUlkVVkyOWxYNkNzVldNcEttMFBJbEFlVUJscHJpc190dG5TbW92cW9BdVZrY1JSeENTQTdfRHV5YjJVVUR4WDlmX0dCMjFhZUtCSW90OHNHMTEzN1BSRW5zYTZyQW5MNV9aYWFSbS1oTHJySElfVWQyN2hWR1RLcjdPVk42U05Ub1BpNUNQM1JDTkxLWTNjczY4UQ"
  ],
  "shows_last_day": "2026-12-07",
  "shows_init": "2026-10-22",
@@ -7013,9 +7013,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151209",
-  "tg:FinancialJuice/151208",
-  "tg:FinancialJuice/151207",
   "tg:FinancialJuice/151206",
   "tg:FinancialJuice/151205",
   "tg:FinancialJuice/151204",
@@ -7812,18 +7809,13 @@
   "tg:FinancialJuice/152088",
   "tg:FinancialJuice/152108",
   "tg:FinancialJuice/152110",
-  "tg:FinancialJuice/152109"
+  "tg:FinancialJuice/152109",
+  "tg:FinancialJuice/152113",
+  "tg:FinancialJuice/152112",
+  "tg:FinancialJuice/152111"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796313203.155684,
-   "AO|BS|CB|DA|NV|O芯|S美|VD|了针|亚广|伟达|伦比|克及|公司|其副|副手|务部|卢特|及其|司C|哥伦|商务|国哥|国商|对英|尼克|广播|手阻|据美|播公|比亚|片问|特尼|的调|碍了|美国|芯片|英伟|调查|达N|部长|针对|长卢|问题|阻碍|题的"
-  ],
-  [
-   1796313359.5007489,
-   "CN|NN|业美|企业|保护|制C|制度|包括|向包|国针|场营|场调|对联|对预|市场|度针|护制|括针|方向|方的|查方|查消|测企|测市|消费|的市|的调|美国|美方|者保|联邦|营销|调查|费者|邦的|针对|销限|限制|预测"
-  ],
   [
    1796313418.2871602,
    "CN|Dr|NN|N报|af|ft|gs|in|ki|ng|ra|s刷|tk|保护|刷新|围绕|国围|场展|展开|市场|开消|护调|报道|新日|日高|测市|消费|称美|绕预|美国|者保|调查|费者|道称|预测|高C"
@@ -11015,11 +11007,17 @@
   [
    1796707274.4474757,
    "11|13|1月|31|38|8辆|中国|乘联|会1|出口|分会|口3|国乘|国出|拉中|斯拉|月特|特斯|联分"
+  ],
+  [
+   1796708767.2411754,
+   "AI|Gr|I原|I指|I聊|SI|Sp|XS|ac|ce|eX|ok|pa|ro|xA|万篇|下的|人G|克旗|其滥|原名|名x|器人|天机|报起|指控|控其|数百|文章|斯克|旗下|时报|机器|滥用|用数|百万|的S|章训|篇文|约时|纽约|练A|聊天|训练|诉马|起诉|马斯"
+  ],
+  [
+   1796708889.3797894,
+   "00|0美|27|30|70|BM|IB|MI|MN|N目|上调|从2|价从|元上|加拿|大皇|家银|将I|拿大|标价|皇家|目标|美元|至3|行将|调至|银行"
   ]
  ],
  "futu": [
-  "futu:1006612559",
-  "futu:1006613710",
   "futu:1006613624",
   "futu:1006613609",
   "futu:1006613605",
@@ -11817,17 +11815,11 @@
   "futu:1006741332",
   "futu:1006740712",
   "futu:1006740637",
-  "futu:1006740309"
+  "futu:1006740309",
+  "futu:1006742439",
+  "futu:1006742317"
  ],
  "news_recent": [
-  [
-   1795574153.108636,
-   "$macro 100 1371 1645 2761 4058 500 dow imbalance mag mln moc nasdaq"
-  ],
-  [
-   1795574154.9437237,
-   "$117 $132 $15 $19 $192b $193 $202b $22 $25 $25b $29 $41 $49 $53 $54 $56 $60 $74b $78b $dell 01b 03b 33b 47b 58b 83b 94b 97b adjusted backlog boosts buyback dell earnings eps est group guidance income infrastructure midpoint net networking operating optimized orders prior program revenue sees server servers solutions technologies total traditional"
-  ],
   [
    1795574157.008477,
    "100 fears hit market nasdaq selloff sentiment slides tariff wrap"
@@ -15019,6 +15011,14 @@
   [
    1796707904.4750533,
    "cbs cpi dutch nov oct rises"
+  ],
+  [
+   1796708350.411696,
+   "catfish china compete cpca cui customer dongshu effect experience fsd general genuine industry launch pushing secretary tesla trigger"
+  ],
+  [
+   1796708353.4600792,
+   "catfish china compete create customer driving effect experience full genuine industry pushing rollout self tesla"
   ]
  ],
  "opt_daily_embed": {
