@@ -86,9 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42902",
-  "truth:https://www.trumpstruth.org/statuses/42903",
-  "truth:https://www.trumpstruth.org/statuses/42901",
   "truth:https://www.trumpstruth.org/statuses/42899",
   "truth:https://www.trumpstruth.org/statuses/42900",
   "truth:https://www.trumpstruth.org/statuses/42897",
@@ -885,7 +882,10 @@
   "truth:https://www.trumpstruth.org/statuses/43897",
   "truth:https://www.trumpstruth.org/statuses/43898",
   "truth:https://www.trumpstruth.org/statuses/43895",
-  "truth:https://www.trumpstruth.org/statuses/43894"
+  "truth:https://www.trumpstruth.org/statuses/43894",
+  "truth:https://www.trumpstruth.org/statuses/43909",
+  "truth:https://www.trumpstruth.org/statuses/43907",
+  "truth:https://www.trumpstruth.org/statuses/43908"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209524",
   "wscn:3209523",
   "wscn:3209522",
   "wscn:3209521",
@@ -1709,7 +1708,8 @@
   "wscn:3212159",
   "wscn:3212168",
   "wscn:3212167",
-  "wscn:3212171"
+  "wscn:3212171",
+  "wscn:3212198"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3431,7 +3431,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796729610.2090805,
+ "congress_last_check": 1796731411.3297875,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3521,7 +3521,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796730898.2904634,
+ "earnings_last_check": 1796731708.1281488,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3915,9 +3915,11 @@
   "er:2026-12-03:GWRE",
   "er:2026-12-03:RY",
   "er:2026-12-03:CM",
-  "er:2026-12-07:TOL"
+  "er:2026-12-07:TOL",
+  "er:2026-12-08:AZO",
+  "er:2026-12-08:OLLI"
  ],
- "gas_last_check": 1796730482.023057,
+ "gas_last_check": 1796731708.3882306,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4022,7 +4024,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMijwFBVV95cUxPcEZsZ2dfeGc5WDlScWR4WW02ZFkwTW4zWG1xc1BMc29ObTgtU2RidWRUWFgzSEVFUVJxTlF6dXNZTXlnNXFEcVJBOG1QVkhWeTNLbUNZRV8wcWYxR0Rqa0VCR1lOejBGazRfb2VxYTJJTHJ3TjVkTnVoaDZrMFJlenZyVldSSl9hb1NNMXF1Yw",
   "gas:CBMivgFBVV95cUxNSXdqMENUdG5fNDYxZUZnSXVmejBjMnlMNmFWZGFEd0FIRFFEOU1tMGJxLVJxczNNWWxDOV9QUHo4bkpQUXpqWjNEc0o4OC1uODBWYzBDNkVpM201RHFqYXpwRi1KWGctdkhadS1kelROT3ZFYzNGN1dIUkxmYlBxVWM4Q2pDMi0taGhKVmVQdjN6UHVqaXBWSkpVLTJjaTZiWnQ3UGZuYlpHd2FYMGxxWlI0ZzZUZmpxZjRKRUxR",
   "gas:CBMi7wFBVV95cUxNUmlyQlRLXzlienJ2WGxqaW42R3ZqanhmVUhNOVVwX2lJb0x2YmxlUTVwRG83M2dKVVpNa080N2dPZ3hNYU14N2FwWHB3UHJGTGZzVTFwek90VHZQMHZpbF9jSDMtUHIydDJzbFFsVS1Ycy1vN0ZwRzRldzhJanJFbERyNHZpRnhCeHROVXFHQUJXUWhjclFFb1BGeVd6X3l1TldwRTNfazN1MS1rVy1SM3AzN2JST3FheVB5SVpaV2Fxa0NwbGNBdjQzcHlWTkgyd0hPMk0zakZKeWdYVWVjc3V4MFlfU2pmbDNUMEd4VQ",
   "gas:CBMiygFBVV95cUxPRV9KYURUdDVRXzdBV3dtamtmYllOVDRJYmN2ZUtDTS1fOWdfQWFwTEhpNmEydUtVUERlc3Q4ekxfdWFjTEUzOGo0aUJWTjFYazBzVl9Da080TWlhQ2ptRWFWdDJXYXF6Z0hPT0drQzU4Q2hmSkhXSEhXTWU3anBhOHZjeHpvMzV6R204cDBVNVpYTjV4TW53bG1YYXdIZzRIZnI2T2N5d0oxR0E4MWx6blplVlpIN1hxbTJlOHZiZk5Sei1Nd0JIZllB",
@@ -4821,7 +4822,8 @@
   "gas:CBMi6gFBVV95cUxPLXZlNVlOUGxlc1MzSGVFTkhLbl9YT2UxcEFDVUUzNTRFd2I4QVhxbElKSS1JdVAxX240cnJXbDJCR0FoRDFDRU1MNVBRMUVTcFoteTVQMVVjM1U1bExOaGVGcWk1eXNBaGFxQzN4c0FBQXZFTlZSaGRQUE5qSktlNEZ4TFhyODNFRlpqTjB1R3A4Smpsb1NwdGV6S3h2TzRaNTRPWHNkZzBDWEkyY28yVEZEMmdFQzFXSTk3bU15dnU5elNMeHNFd1VVTHVZYU83Z183QmFNWGN0WFdZVUxxbnlLeXNEVFpLaUE",
   "gas:CBMiygFBVV95cUxOSlFWVHFlVXEyZ05pWmQ4Mmpfb3drN0laQW05SzNCaWRkUVRMSkpuaHBtTHlCeWxFOFpzYU5RMlB6bnlvMGEyR203cW8xMmVSeFJzMDJobjFuMVgwdVJOUzRpTG4tQzFoTXBfc2phczJfQ09SRWdLdEdSUlpMUzZZbHVJZjdPWUJvM0dBZ05lZHRxZUJfU3Nkc09Ua2VZT0NsbmR0WmVIUGcyTUxiQmdfcURhT2tUNnlFRmFYdWY2TzQ3WVZJclBkWGNn",
   "gas:CBMizAFBVV95cUxNUGc0dzNnWjF0WmNxVEN6c1hMNVdNV24xOUVTR2E2MUZIdHdzU3hPdGxyV085aFE3LWdPMG56YUZhWWtwMDhvX1ZpT1M0Ukc1Z3hpMUY3YjZSdC1wZ0FSc09oNnAwRVdYRmtKT0xHc0ZCMVlfZXBOUFUtdUs2YzZNejJCUXZFREtzTnFjRGhxUkJwUkw0bTFFX0d4TFZGWVoyMVFwT3N5a09zbmJSQzNZNEdJcmNaWTRRYzk1dUtjM3ZBQnBLS0pNYUVwaFA",
-  "gas:CBMivAFBVV95cUxOQmxjeUwzUkdWaDlmRmlGdFMxcXV2ejFVVkt3dFBFbVdJUlBIQ1dzZk1xYWlfMnJ2VzlYRHprbTJsektQeUU5MDhFSnd6ZTFGVFYyd2szR0djWGhLZGc3QTZiM1ZZTDg0eVJBWHY0aHpBN0cxZ1RYZ3VkYUNGUl9HMDNhaktwaFRLdmt6MmZleV9PRXVNQy10NG9TNVlTeHotSW1ENEpKQVE2ekoxY3lJcVV6bm0xMmtINVlUaw"
+  "gas:CBMivAFBVV95cUxOQmxjeUwzUkdWaDlmRmlGdFMxcXV2ejFVVkt3dFBFbVdJUlBIQ1dzZk1xYWlfMnJ2VzlYRHprbTJsektQeUU5MDhFSnd6ZTFGVFYyd2szR0djWGhLZGc3QTZiM1ZZTDg0eVJBWHY0aHpBN0cxZ1RYZ3VkYUNGUl9HMDNhaktwaFRLdmt6MmZleV9PRXVNQy10NG9TNVlTeHotSW1ENEpKQVE2ekoxY3lJcVV6bm0xMmtINVlUaw",
+  "gas:CBMiggFBVV95cUxOSDNpOXFiMzJuY1lLamo4SmtHREVYbjI0XzRkQ25Td280b3BIUUJjSHlHb3pFTzEtTWdUSnB3WkVzZUxoTVR5bHlFYVQ4T2dSa2xWckduZF9LNEQ3ckFFWkMyUHBwM18ydFhiVkxYcFo3aEM1T3IzTVo1LThqZkVaMkJB"
  ],
  "shows_last_day": "2026-12-07",
  "shows_init": "2026-10-22",
@@ -7015,8 +7017,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151227",
-  "tg:FinancialJuice/151232",
   "tg:FinancialJuice/151231",
   "tg:FinancialJuice/151230",
   "tg:FinancialJuice/151229",
@@ -7814,54 +7814,12 @@
   "tg:FinancialJuice/152133",
   "tg:FinancialJuice/152132",
   "tg:FinancialJuice/152135",
-  "tg:FinancialJuice/152134"
+  "tg:FinancialJuice/152134",
+  "tg:FinancialJuice/152137",
+  "tg:FinancialJuice/152136"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796320362.7910018,
-   "CE|EO|O黄|仁勋|伟达|公司|勋我|司走|向新|将带|带领|我将|新的|的高|英伟|走向|达C|领公|高度|黄仁"
-  ],
-  [
-   1796320422.8512132,
-   "00|0个|13|1个|30|41|44|AS|LO|ML|O目|SM|个岗|为裁|位此|兰技|减1|减4|划在|前目|前计|在荷|岗位|技术|斯麦|术部|标为|此前|目前|目标|荷兰|裁减|计划|部门|门裁|阿斯|麦A"
-  ],
-  [
-   1796320483.1176267,
-   "00|0美|10|12|15|18|20|24|28|35|39|3美|42|45|49|4美|55|56|57|58|5美|66|6美|79|83|85|88|8美|95|98|9美|E期|LM|ME|元吨|元报|吨L|平报|报1|报2|报3|报4|收平|收涨|收跌|期钴|期铅|期铜|期铝|期锌|期锡|期镍|涨2|涨3|涨6|涨8|美元|跌1|跌8|钴收|铅收|铜收|铝收|锌收|锡收|镍收"
-  ],
-  [
-   1796320514.2991989,
-   "10|CO|CS|OO|O涨|SC|中高|大至|幅扩|思科|扩大|涨幅|涨至|点涨|盘中|科C|至1|至盘|高点"
-  ],
-  [
-   1796320812.1798067,
-   "AO|CE|DA|EO|NV|OC|O黄|VD|主党|仁勋|今天|伟达|党领|勋来|参议|只是|国参|天对|对英|开始|是开|来说|民主|美国|舒默|英伟|袖舒|议院|说只|达N|院民|领袖|黄仁|默今"
-  ],
-  [
-   1796320869.092801,
-   "0亿|78|80|AI|Co|I编|gn|io|it|ni|n在|og|on|ti|一轮|亿美|估值|元估|公司|创公|初创|司C|在新|得7|新一|程初|编程|美元|获得|融资|资获|轮融"
-  ],
-  [
-   1796320928.5269399,
-   "Ma|Wa|ar|er|kW|ne|rk|rn|r在|一次|上问|不知|与总|中总|也不|也没|了你|了自|了英|亚州|些交|些黄|交谈|仁勋|从未|从来|他不|他从|他们|他恢|他政|他高|以我|们可|会上|伟达|你与|你他|你或|你所|你的|信你|先生|入了|公司|公开|关注|其他|冲突|利益|务而|勋告|勋回|勋在|勋称|参议|可能|司我|吉尼|听证|告诉|员M|员他|员先|员投|和其|哪詹|回答|因他|国参|在你|在公|复职|复首|天哪|官员|官曾|官职|官黄|尼亚|州参|己的|席执|常相|府高|开听|引关|弗吉|得经|总统|恢复|我投|我相|我非|或其|或者|所以|所有|执行|投入|投资|持你|提过|支持|政府|普和|普或|曾投|有提|有议|有这|朗普|未表|来没|森我|次也|没有|注黄|济利|特朗|的公|的所|的资|益冲|益弗|相信|知特|知道|示过|称不|突问|答一|级官|经济|统从|统特|统的|美国|者我|而获|职利|职务|能因|自己|英伟|获得|行官|表示|詹森|议员|证会|诉美|谈中|资了|资英|资金|达也|达英|达首|过天|过这|这些|道他|道总|金支|问题|问黄|非常|题引|首席|高官|高级|黄仁"
-  ],
-  [
-   1796321289.0481484,
-   "C都|DO|EC|J证|OJ|SE|与美|交易|仁勋|们与|会S|券交|勋我|司法|员会|国司|委员|我们|易委|有沟|沟通|法部|美国|证券|部D|都有|黄仁"
-  ],
-  [
-   1796321291.6334689,
-   "AP|GO|Ge|I中|OG|OO|O在|PI|em|iA|in|mi|ni|中引|中途|令功|入对|功能|在G|对话|引入|指令|歌G|话中|谷歌|途指"
-  ],
-  [
-   1796321615.7958672,
-   "12|17|2月|7日|会将|会投|传票|克未|其发|出传|出席|务部|卢特|参议|发出|听证|员会|商务|国参|委员|对其|将对|尼克|席1|投票|授权|日的|月1|未出|权若|特尼|的听|票授|美国|若商|行委|议院|证会|部长|银行|长卢|院银"
-  ],
-  [
-   1796321735.5325801,
-   "00|02|0指|0表|14|20|26|4但|50|6年|Sp|X与|X之|X在|X将|X投|ac|ce|eX|pa|一家|上最|上涨|下跌|不利|与S|与特|业务|两家|中S|中处|中面|临溢|为一|为史|为特|之间|了市|事会|于不|于标|于特|于高|交易|仍下|付出|付过|代价|以来|价仍|价已|价意|价水|价过|价部|会为|会正|估值|但太|但该|位自|值差|克希|克表|公司|出基|出过|分分|分析|利地|前的|务板|发了|可能|史上|司2|司董|司这|合并|味着|在合|在研|在这|地位|场担|块的|埃隆|基于|处于|大规|太空|家公|将S|将付|差异|已累|市场|师指|希望|平S|年以|并中|并为|并交|并以|并购|异引|引发|忧在|悬殊|意味|成为|投资|担忧|拉与|拉合|拉支|拉目|拉股|拉高|指出|指数|探索|支付|数特|斯克|斯拉|昂的|昂股|易中|普5|最大|最终|望将|来特|来的|板块|析师|标普|案但|模的|正在|殊的|水平|涨超|溢价|潜在|特斯|现逊|的代|的估|的并|的投|的溢|的股|目前|着S|研究|示两|究潜|空探|笔交|索业|累计|终可|者可|者最|股价|能会|能在|能成|自马|董事|表现|表示|规模|计上|该公|购案|资者|超过|跌5|过1|过于|过高|这可|这笔|逊于|部分|间悬|险埃|隆马|面临|风险|马斯|高昂|高的|高风"
-  ],
   [
    1796321795.3811095,
    "12|17|2家|2月|3日|4亿|6亿|76|7家|87|94|P使|RP|RR|上个|个交|为9|交易|亿美|使用|储隔|元交|协议|周四|四1|回购|夜逆|家上|对手|手1|报8|日报|日美|易对|易日|月3|模为|用规|美元|美联|联储|规模|议R|购协|逆回|隔夜"
@@ -11017,26 +10975,53 @@
   [
    1796730083.1114008,
    "0美|60|68|8美|CR|Co|O目|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|下调|从6|价从|元下|将C|标价|瑞穗|目标|穗银|美元|至6|行将|调至|银行"
+  ],
+  [
+   1796731344.206528,
+   "人工|以保|保护|公众|动以|取大|在人|大胆|工智|微软|总裁|护公|方面|智能|胆行|能方|行动|裁需|要在|软总|采取|需要|面采"
+  ],
+  [
+   1796731346.3060305,
+   "Me|Pl|aP|at|et|fo|la|ms|or|rm|s当|ta|tf|与疑|互动|人员|似实|其父|出警|动时|勒索|发出|向其|员互|实施|将向|少年|年与|当青|性勒|施性|时将|母发|父母|疑似|的人|索诈|警报|诈骗|青少|骗的"
+  ],
+  [
+   1796731347.771777,
+   "FI|IL|LT|Me|NO|OF|Pl|R青|TR|aP|at|et|fo|la|ms|or|rm|s与|ta|tf|与N|会合|作提|供青|内容|创新|合作|员会|委员|少年|年创|年教|提供|教育|新委|育内|青少|青年"
+  ],
+  [
+   1796731408.2474604,
+   "In|Me|Pl|aP|ag|am|at|et|fo|gr|la|ms|m上|ns|or|ra|rm|st|s在|ta|tf|上推|亚的|出家|利亚|功能|加拿|和澳|国加|国英|在美|大利|大和|家长|报功|拿大|推出|澳大|的I|美国|英国|警报|长警"
+  ],
+  [
+   1796731464.716802,
+   "FT|MS|O呼|SF|TO|全监|前沿|吁对|呼吁|型采|安全|对前|微软|模型|沿模|监管|纳安|软M|采纳"
+  ],
+  [
+   1796731466.1450331,
+   "FT|MS|O总|SF|TO|动员|员更|广泛|应动|微软|态系|总裁|技术|更广|术生|泛的|生态|的技|系统|裁应|软M"
+  ],
+  [
+   1796731524.9172146,
+   "FT|MS|O总|SF|TO|人工|力设|危险|定法|对危|工智|律限|微软|总裁|智能|法律|的人|能力|能能|裁需|要对|设定|软M|限制|险的|需要"
+  ],
+  [
+   1796731584.562933,
+   "FT|MS|O呼|SF|TO|人人|人工|加密|可能|吁对|呼吁|坏加|密技|对可|工智|微软|技术|智能|术的|的私|破坏|私人|能破|能设|设限|软M"
+  ],
+  [
+   1796731643.7281861,
+   "0天|90|BI|IL|IO|LI|O9|上行|予哔|催化|剂观|化剂|哔哩|哩B|哩哔|天上|旗给|给予|花旗|行催|观察"
+  ],
+  [
+   1796731645.1927717,
+   "FT|MS|O服|SF|TO|了解|供商|务提|商应|型客|客户|应了|微软|户是|提供|是谁|服务|模型|解模|软M"
+  ],
+  [
+   1796731705.289612,
+   "FT|MS|O多|SF|TO|为禁|人工|列为|力列|危险|国政|多国|将危|工智|府将|微软|政府|智能|的人|禁区|能力|能能|软M|险的"
   ]
  ],
  "futu": [
-  "futu:1006641568",
-  "futu:1006644321",
-  "futu:1006644322",
-  "futu:1006644304",
-  "futu:1006644292",
-  "futu:1006644282",
-  "futu:1006644253",
-  "futu:1006644247",
-  "futu:1006644241",
-  "futu:1006644182",
-  "futu:1006644143",
-  "futu:1006643847",
-  "futu:1006645243",
-  "futu:1006645154",
-  "futu:1006645118",
-  "futu:1006645015",
-  "futu:1006644950",
   "futu:1006644855",
   "futu:1006644682",
   "futu:1006644641",
@@ -11819,17 +11804,26 @@
   "futu:1006786278",
   "futu:1006786132",
   "futu:1006786009",
-  "futu:1006785714"
+  "futu:1006785714",
+  "futu:1006788499",
+  "futu:1006788449",
+  "futu:1006788440",
+  "futu:1006788390",
+  "futu:1006788275",
+  "futu:1006788266",
+  "futu:1006788257",
+  "futu:1006788220",
+  "futu:1006788144",
+  "futu:1006788125",
+  "futu:1006788113",
+  "futu:1006788082",
+  "futu:1006787826",
+  "futu:1006787249",
+  "futu:1006787240",
+  "futu:1006787233",
+  "futu:1006787093"
  ],
  "news_recent": [
-  [
-   1795574160.6871917,
-   "$macro actual australian cpi forecast mean previous trimmed yoy"
-  ],
-  [
-   1795607254.2213829,
-   "agency breach com crimes cyberattack cybersecurity financial fincen https investigating offline precaution some suffers systems taken treasury watcherguru"
-  ],
   [
    1795607256.2676382,
    "$13 $aapl 365 agency airlines all america app apple asset bank banking banks charles chase cia com crimes cyberattack data equinor europe events experienced exposing faa fargo financial flights gas government ground hit https icloud including intelligence issues jpmorgan largest major manager microsoft nationwide natural nov online outage outages pay schwab service services stop store suffer suffered suffers supplier suspending system systems targeting temporary timeline treasury trillion unclassified united watcherguru website wells widespread"
@@ -15021,6 +15015,14 @@
   [
    1796730895.0094516,
    "center chip cnbc data deals favor nvidia sellers some"
+  ],
+  [
+   1796731468.774746,
+   "adopting frontier microsoft models regulation safety urges"
+  ],
+  [
+   1796731529.9982386,
+   "effective frontier microsoft model outpace oversight warns"
   ]
  ],
  "opt_daily_embed": {
