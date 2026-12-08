@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209612",
-  "wscn:3209611",
   "wscn:3209622",
   "wscn:3209621",
   "wscn:3209620",
@@ -1709,7 +1707,9 @@
   "wscn:3212331",
   "wscn:3212330",
   "wscn:3212328",
-  "wscn:3212310"
+  "wscn:3212310",
+  "wscn:3212333",
+  "wscn:3212332"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3263,7 +3263,8 @@
   "tg:WatcherGuru/16640",
   "tg:WatcherGuru/16641",
   "tg:WatcherGuru/16642",
-  "tg:WatcherGuru/16643"
+  "tg:WatcherGuru/16643",
+  "tg:WatcherGuru/16644"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3439,7 +3440,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796751523.447974,
+ "congress_last_check": 1796753375.1645827,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3531,7 +3532,7 @@
   "market_fg:2026-12-08",
   "movers_pre:2026-12-08"
  ],
- "earnings_last_check": 1796752753.811622,
+ "earnings_last_check": 1796753436.8608737,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7040,17 +7041,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151314",
-  "tg:FinancialJuice/151313",
-  "tg:FinancialJuice/151322",
-  "tg:FinancialJuice/151321",
-  "tg:FinancialJuice/151320",
-  "tg:FinancialJuice/151319",
-  "tg:FinancialJuice/151318",
-  "tg:FinancialJuice/151317",
-  "tg:FinancialJuice/151316",
-  "tg:FinancialJuice/151325",
-  "tg:FinancialJuice/151324",
   "tg:FinancialJuice/151323",
   "tg:FinancialJuice/151329",
   "tg:FinancialJuice/151328",
@@ -7839,14 +7829,21 @@
   "tg:FinancialJuice/152219",
   "tg:FinancialJuice/152218",
   "tg:FinancialJuice/152217",
-  "tg:FinancialJuice/152221"
+  "tg:FinancialJuice/152221",
+  "tg:FinancialJuice/152232",
+  "tg:FinancialJuice/152231",
+  "tg:FinancialJuice/152230",
+  "tg:FinancialJuice/152229",
+  "tg:FinancialJuice/152228",
+  "tg:FinancialJuice/152227",
+  "tg:FinancialJuice/152226",
+  "tg:FinancialJuice/152225",
+  "tg:FinancialJuice/152224",
+  "tg:FinancialJuice/152223",
+  "tg:FinancialJuice/152222"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796370952.5810173,
-   "0欧|15|17|21|50|75|下调|从2|价从|元下|将阿|德意|志银|意志|斯麦|标价|欧元|目标|至1|行将|调至|银行|阿斯|麦目"
-  ],
   [
    1796371588.1089137,
    "4E|4H|4将|AI|An|BM|E两|HB|In|I芯|K海|La|M4|SK|Tr|aL|ab|ai|ap|bs|eI|en|in|iu|m4|na|ni|nn|nt|nv|pu|ra|re|rn|s芯|t大|um|ur|ve|一代|三星|下一|与韩|两代|为自|亚布|亚马|人纳|仍在|代A|代最|件亚|会间|供货|储大|储组|先进|内存|创始|判仍|力士|协议|厂三|双方|受采|合创|国存|在r|在推|士洽|大会|大厂|始人|媒报|子S|存储|存报|宽内|将采|尚未|布沙|带宽|报道|拉在|据韩|接受|推进|新高|方谈|时表|星电|最新|未签|正与|沙拉|洽谈|海力|片T|片部|片采|用H|电子|研A|示亚|称双|签署|纳菲|组件|署供|联合|自研|芯片|菲亚|表示|访时|谈为|谈判|货协|购先|进存|进尚|逊A|逊下|逊正|道亚|道称|部门|采用|采访|采购|门联|间隙|隙接|韩国|韩媒|马逊|高带"
@@ -11042,19 +11039,13 @@
   [
    1796752512.3772352,
    "12|2月|8日|一条|下试|不意|东发|东海|两艘|个小|中掩|中触|也不|了水|事护|以东|以无|任何|伊斯|伊朗|何保|供保|供的|便有|保护|保证|保违|停航|免受|兰革|兹海|内一|内两|军事|军当|军战|军提|军警|军队|几个|前船|南部|卫队|危险|即便|去几|发生|受潜|只可|只能|只被|可以|告无|告称|味着|命卫|和保|和起|响央|国军|图经|在危|在美|在该|在过|在霍|地时|域伊|域触|外国|够免|央视|小时|尔木|峡以|峡内|并发|当地|影响|意味|战机|护下|护也|护和|护航|授权|掩护|提供|斯兰|无法|无视|无论|日晚|时内|时间|是军|是美|晚表|月8|有外|朗伊|朗称|朗警|木兹|未经|机的|权的|条未|水雷|油轮|法确|海军|海域|海峡|滞留|潜在|火这|炸伊|炸和|爆炸|生爆|由霍|留在|的任|的南|的影|的空|的船|目前|着船|确保|碰了|示在|称两|称即|空中|线航|经授|经由|美军|能够|航滞|航线|航行|航还|船只|艘油|行的|行途|表示|被迫|规航|视伊|触碰|触雷|警告|论是|证都|试图|该海|起火|轮在|过去|还是|这两|违规|迫停|途中|部航|都无|间1|队提|队海|险的|雷并|雷目|霍尔|革命"
+  ],
+  [
+   1796753011.9223812,
+   "2和|2的|52|55|56|57|5F|66|6A|6纳|7E|An|ET|FM|Fa|F涨|Gl|G网|MG|My|Op|TF|X网|ab|al|ba|bl|c将|e5|ho|hr|ic|lX|le|lo|nt|ob|op|os|pi|pu|ro|s5|th|us|yt|克网|全E|全防|和M|大对|大网|大至|安全|对O|将扩|幅扩|扩大|护措|措施|斯达|施扩|涨5|涨幅|的安|约6|纳斯|络安|网络|美股|股G|至5|至约|达克|防护"
   ]
  ],
  "futu": [
-  "futu:1006667413",
-  "futu:1006667306",
-  "futu:1006667230",
-  "futu:1006667190",
-  "futu:1006667153",
-  "futu:1006667067",
-  "futu:1006667028",
-  "futu:1006667009",
-  "futu:1006666979",
-  "futu:1006666505",
   "futu:1006666478",
   "futu:1006668999",
   "futu:1006668968",
@@ -11844,37 +11835,19 @@
   "futu:1006818896",
   "futu:1006818889",
   "futu:1006818883",
-  "futu:1006818867"
+  "futu:1006818867",
+  "futu:1006820050",
+  "futu:1006819953",
+  "futu:1006819890",
+  "futu:1006819854",
+  "futu:1006819847",
+  "futu:1006819796",
+  "futu:1006819794",
+  "futu:1006819529",
+  "futu:1006819511",
+  "futu:1006819484"
  ],
  "news_recent": [
-  [
-   1795819650.946258,
-   "allow bot build company elon entire goal grok musk users"
-  ],
-  [
-   1795819653.0574315,
-   "$300 3eymdtzjyt already armed called counter deal deep disclose drones forces help here https maven military million palantir plan platform polish program read russian saturn signs smart strikes systems ukrainian under use www"
-  ],
-  [
-   1795819655.2623851,
-   "authorities belgian centre com construction data due force google halt https insiderpaper lack official permit read"
-  ],
-  [
-   1795819657.161442,
-   "apple breaking countersues follow openai secrets stealing trade"
-  ],
-  [
-   1795819659.0982172,
-   "4439 december futures gallon gasoline nymex settle"
-  ],
-  [
-   1795819663.1924272,
-   "4910 futures gas january mmbtu natural nymex settle"
-  ],
-  [
-   1795819665.1306481,
-   "$95 bbl brent crude down futures settle"
-  ],
   [
    1795819666.8680816,
    "changed france negative outlook stable"
@@ -15046,6 +15019,34 @@
   [
    1796751164.7216375,
    "cfo citigroup expecting luchetti markets revenue yoy"
+  ],
+  [
+   1796752894.814269,
+   "$39 10y 986 auction before billion treasury yield"
+  ],
+  [
+   1796753015.6929853,
+   "$ant anthropic cyber expanded safeguards"
+  ],
+  [
+   1796753017.5840163,
+   "$macro 020 977 actual forecast high note previous year yield"
+  ],
+  [
+   1796753074.8904765,
+   "$39 977 auction awards bid bids bln bps cover dealers direct high indirect note primary sells stop take through year yield"
+  ],
+  [
+   1796753313.8828838,
+   "$ant anthropic ban breaking claude cryptography work"
+  ],
+  [
+   1796753433.3694482,
+   "anthropic bans claude crack cryptography develop users using ways"
+  ],
+  [
+   1796753553.1852298,
+   "$ant anthropic break claude cryptography develop improved methods novel our policy prohibit starting today usage used using widely"
   ]
  ],
  "opt_daily_embed": {
