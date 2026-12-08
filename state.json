@@ -86,14 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42908",
-  "truth:https://www.trumpstruth.org/statuses/42909",
-  "truth:https://www.trumpstruth.org/statuses/42910",
-  "truth:https://www.trumpstruth.org/statuses/42911",
-  "truth:https://www.trumpstruth.org/statuses/42912",
-  "truth:https://www.trumpstruth.org/statuses/42905",
-  "truth:https://www.trumpstruth.org/statuses/42906",
-  "truth:https://www.trumpstruth.org/statuses/42904",
   "truth:https://www.trumpstruth.org/statuses/42902",
   "truth:https://www.trumpstruth.org/statuses/42903",
   "truth:https://www.trumpstruth.org/statuses/42901",
@@ -885,7 +877,15 @@
   "truth:https://www.trumpstruth.org/statuses/43890",
   "truth:https://www.trumpstruth.org/statuses/43891",
   "truth:https://www.trumpstruth.org/statuses/43892",
-  "truth:https://www.trumpstruth.org/statuses/43893"
+  "truth:https://www.trumpstruth.org/statuses/43893",
+  "truth:https://www.trumpstruth.org/statuses/43906",
+  "truth:https://www.trumpstruth.org/statuses/43904",
+  "truth:https://www.trumpstruth.org/statuses/43902",
+  "truth:https://www.trumpstruth.org/statuses/43900",
+  "truth:https://www.trumpstruth.org/statuses/43897",
+  "truth:https://www.trumpstruth.org/statuses/43898",
+  "truth:https://www.trumpstruth.org/statuses/43895",
+  "truth:https://www.trumpstruth.org/statuses/43894"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209525",
   "wscn:3209524",
   "wscn:3209523",
   "wscn:3209522",
@@ -1709,7 +1708,8 @@
   "wscn:3212149",
   "wscn:3212159",
   "wscn:3212168",
-  "wscn:3212167"
+  "wscn:3212167",
+  "wscn:3212171"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3431,7 +3431,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796727787.2269094,
+ "congress_last_check": 1796729610.2090805,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3521,7 +3521,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796729260.1494944,
+ "earnings_last_check": 1796730089.7465394,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6077,7 +6077,8 @@
   "tg:disclosetv/22346",
   "tg:disclosetv/22348",
   "tg:disclosetv/22347",
-  "tg:disclosetv/22349"
+  "tg:disclosetv/22349",
+  "tg:disclosetv/22350"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45569",
@@ -7817,26 +7818,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796319549.8702433,
-   "CE|C调|EC|EO|O黄|SE|交易|仁勋|会S|伟达|使我|免受|券交|勋白|受美|员会|国证|委员|宫未|我免|承诺|易委|未承|白宫|美国|英伟|证券|诺使|调查|达C|黄仁"
-  ],
-  [
-   1796319670.693039,
-   "不认|乌克|俄罗|克兰|兰和|务卿|北约|华尔|卿鲁|员表|和平|国务|国国|奥对|官员|对乌|对北|尔街|平并|并不|报美|据华|斯对|日报|比奥|示俄|约官|罗斯|美国|街日|表示|认真|鲁比"
-  ],
-  [
-   1796319823.0660777,
-   "AO|DA|NV|O华|RT|Sp|TX|VD|XS|ar|k紧|pa|rk|今日|伟达|凑型|华硕|发售|台式|和微|型台|尔和|式机|微星|戴尔|新款|日起|星的|机今|款英|的新|硕戴|紧凑|英伟|起发|达N|达R"
-  ],
-  [
-   1796319882.8955572,
-   "Ba|Sc|Ta|ar|as|at|ce|ci|dT|eB|ed|en|et|ge|ia|ie|in|it|iv|nc|ni|rg|se|si|ti|ts|ve|伟达|倡议|出科|学碳|标倡|目标|碳目|科学|英伟|议S|达退|退出"
-  ],
-  [
-   1796320062.7090547,
-   "00|03|05|08|0D|0亿|0元|0超|1美|20|27|2和|31|3D|3元|4万|4拥|4算|4能|4都|50|5元|5美|60|66|74|89|8美|90|95|A2|AI|AP|BM|Co|DT|D建|Fl|Gr|HB|In|I定|I模|I芯|KV|M4|M8|MF|MS|Ma|Mi|M容|PI|RS|SA|SI|To|T和|Us|V降|as|ax|c推|en|er|e上|hK|iM|in|ke|la|mp|nc|ni|n上|n激|n输|ok|om|ou|pI|pu|rU|ro|se|sh|te|up|ut|xG|xM|x推|一代|万T|万亿|上M|上下|上包|下文|下的|专业|业知|业设|为每|为的|也是|了国|产芯|亿参|今训|代A|以及|们能|们迄|价为|任务|低对|作以|依赖|元海|元缓|元输|充分|入0|入5|内A|内模|出2|出3|出新|出最|分利|分我|利用|制作|前沿|力利|力约|务上|包括|化算|华为|单T|原生|参数|及C|取0|和商|和平|和开|和配|哥的|商业|国产|国内|在了|在大|型M|型也|型和|型在|型的|型结|基础|外A|多模|大化|大部|头哥|套的|存读|定价|容量|对H|平头|建模|开源|态模|戏视|我们|拥有|括华|括编|持百|推出|支持|效率|数单|数支|文的|新一|新基|新的|是我|智能|最大|最新|最智|有2|束下|构M|模型|模态|模游|武M|每百|沿M|沿通|活6|测的|海外|游戏|源模|激活|点国|片包|片设|率M|生多|用国|用效|百万|的9|的M|的任|的依|的原|的智|的最|的模|的真|真武|知识|础模|程专|站在|算力|约束|练过|结构|缓存|编程|美元|能充|能前|能的|能观|节点|芯片|融和|观测|视频|计3|计金|训练|设计|识R|读取|赖最|超节|输入|输出|迄今|过新|过的|通过|部分|都站|配套|量的|金融|降低|频制"
-  ],
   [
    1796320362.7910018,
    "CE|EO|O黄|仁勋|伟达|公司|勋我|司走|向新|将带|带领|我将|新的|的高|英伟|走向|达C|领公|高度|黄仁"
@@ -11016,20 +10997,29 @@
   [
    1796729198.0268202,
    "02|15|20|27|5此|7年|JN|NJ|N股|下跌|业绩|价盘|公司|前下|前公|发布|司发|展望|布2|年业|强生|此前|生J|盘前|绩展|股价|跌1"
+  ],
+  [
+   1796729602.3990757,
+   "伟达|克鲁|兹回|击对|分参|参议|员克|员正|回击|在对|害特|对英|成损|扬参|批评|损害|普批|普赞|朗普|正在|特朗|的批|英伟|议员|评部|赞扬|达的|达造|造成|部分|鲁兹"
+  ],
+  [
+   1796730021.9071023,
+   "AI|AO|ET|I捐|ME|Me|O监|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|一段|会维|允许|公司|具有|决定|动视|即允|可能|台上|司的|员会|在平|委员|定即|导性|平台|性的|持公|捐款|有误|款活|段可|活动|留在|的A|的决|监督|督委|继续|续留|维持|能具|视频|许一|误导|频继"
+  ],
+  [
+   1796730023.4227345,
+   "AO|ET|Fa|ME|Me|O监|Pl|TA|Th|aP|ac|ad|at|a公|bo|ce|ds|ea|eb|et|fo|hr|k和|la|ms|ok|oo|or|re|rm|sM|s上|ta|tf|上启|个人|人工|人资|会建|公司|司在|启用|员会|和T|在F|委员|工智|建议|成的|料标|智能|标识|生成|用人|的个|监督|督委|能生|议M|资料"
+  ],
+  [
+   1796730081.6702292,
+   "AO|ET|ME|Me|O监|Pl|TA|aP|at|a公|et|fo|la|ms|or|rm|sM|ta|tf|为违|会建|作为|公司|反禁|取消|司取|员会|善欺|委员|将紧|建议|性作|慈善|政策|条款|槛要|欺诈|款的|止慈|消将|的门|监督|督委|禁止|策条|紧迫|要求|议M|诈政|违反|迫性|门槛"
+  ],
+  [
+   1796730083.1114008,
+   "0美|60|68|8美|CR|Co|O目|RW|VO|WV|av|eC|ea|ew|or|re|ve|we|下调|从6|价从|元下|将C|标价|瑞穗|目标|穗银|美元|至6|行将|调至|银行"
   ]
  ],
  "futu": [
-  "futu:1006639831",
-  "futu:1006639794",
-  "futu:1006639418",
-  "futu:1006643230",
-  "futu:1006643045",
-  "futu:1006643038",
-  "futu:1006642966",
-  "futu:1006642751",
-  "futu:1006642736",
-  "futu:1006642716",
-  "futu:1006642489",
   "futu:1006642498",
   "futu:1006642450",
   "futu:1006642333",
@@ -11818,7 +11808,18 @@
   "futu:1006783512",
   "futu:1006783299",
   "futu:1006783056",
-  "futu:1006783014"
+  "futu:1006783014",
+  "futu:1006785673",
+  "futu:1006785625",
+  "futu:1006785594",
+  "futu:1006785526",
+  "futu:1006785442",
+  "futu:1006785402",
+  "futu:1006785382",
+  "futu:1006785250",
+  "futu:1006785206",
+  "futu:1006785120",
+  "futu:1006784979"
  ],
  "news_recent": [
   [
