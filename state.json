@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209486",
-  "wscn:3209485",
   "wscn:3209483",
   "wscn:3209482",
   "wscn:3209499",
@@ -1709,7 +1707,9 @@
   "wscn:3211737",
   "wscn:3211736",
   "wscn:3211735",
-  "wscn:3211734"
+  "wscn:3211734",
+  "wscn:3211914",
+  "wscn:3211913"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3521,7 +3521,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796704151.6573107,
+ "earnings_last_check": 1796704971.4753785,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3917,7 +3917,7 @@
   "er:2026-12-03:CM",
   "er:2026-12-07:TOL"
  ],
- "gas_last_check": 1796703440.1236014,
+ "gas_last_check": 1796704663.5964348,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4022,7 +4022,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiigFBVV95cUxQdXpUWTF6TFNJM0RvVnFGUzI4T29NcVl2VUxwRmdMeFpuUGNiZjRoUkljNldYVmJYTVpPaHFvay1JNVdUNV8zNHMzUHVJM0U3b2JlTEhXbHdzOGUxWHN0dHNiVm5mQzYxb2VWMU4wQlJNU3JJbzBXUE1yTDZ6dmFSVWF5QlZaTm1QQUE",
   "gas:CBMi4gFBVV95cUxOYTZMQXhsU2w0c1hQOF9zZ1JkdkVlYy0zSjNUa1JRN0VhVXRnVHJmZFptOGRULVFyekhETUE1OVBUREJENUNLYlZURXlKUnZ4MnEwa1pWVkNyQ2ZHbEt1VTRuc0ljZks3S3dCd3RIcnBIMk5ZV0J1N21NRFI3MzBHYzRUakE0c2N0dUpINHQ5TnJFMTlDSk1iTEZ3VGVZS2Y0dDZuelhtVFB1eTBqTDE5Z3FQZnJfcXI1WnpBWm5UNUE2OFhLYXdwX0tfWU51N2VNdkdwelBMYlltT3BHcFJGUmt3",
   "gas:CBMiigFBVV95cUxNNVNIcGp3RFdXNHpha1pHc1lEMnFRMkQ1SjNjUFVLWFppTXNWOFJWOUw2N1IzWTNEX21PbDRiUFlIZWg3WmJwRVhrbjJwQXI1ZDZ5STl3NEtpbXVFRkJpRFU5RGJSd3Z3TG8tX2ZsZkZKS2hTekZuc1IxVVVLZks3aXBYZGxVdkZqY3c",
   "gas:CBMikwFBVV95cUxQaTZRUUltSlVqRkNMd3lHek90a2Z1ZGpENU96cDZ4bHZjYmJfODVtYUpzclE1NElxYUV4cUF4dFFlT2VVUjBpcnhodGJ3YVhMckxhdmtqbkJFZmQ1aURDY0YwT25hd0MxNE0xRlVzX0Y0LTN2bDVReFJTYU1zdW9rTUJvdHBMdkYwODRsUXpMS042RVU",
@@ -4821,7 +4820,8 @@
   "gas:CBMi8wFBVV95cUxNam45X3hRb2xWa0Y3S092VkI4Y25uNVZEb1dHcmNncnJ6cUphaFVENUhkcHF3RDdwQlVRTm9kQ216NDhEV2M5enRqRk5mOS1ycm1RUnRiSDFJMEtPRUt2STRpXzQ2SXBnSF94STFBa0dER0l4VC1zb1ZwNlBlcGpSWE9BbmZ6dGJCSTlPcC1VQzNXaFlsakZla2RmbDFrWDlYX3dzY0YyeU9CRzFCOUpOeVJZQWZlUmJyWnhOT1hhRDhFTWZ5NDdlQ1hZeEgyU2MteVJuSHhWSmtObFVnWjdmZDd3cTR0aDZ5R0tiUHZhc2pxb0U",
   "gas:CBMiU0FVX3lxTE1nU3JaYkxsZUdwYVNZdkY1bUhwSDIza2pjd0FtcFJIV0UwcWxWVWN2cWxMQ29FQXQ5OWN5dTEweTlMMWRpcDRkUXhTb0JNT2dfNnY0",
   "gas:CBMitAFBVV95cUxPd3JlSWdFU0h3XzlOMndZVzh2c3hlSEt4NWdvSlRKSWxhRzdCSUFLTjdPVHJsOU95czhLM2dkVUxHRGVCZkNhaHFmSGFlOTczQ3MzOHdTSUQtX2VSbUNfdW83Q25HeDBWXzI4WXRjSjQwVGNWMV9OQi01dlg5TU1MQ0JYeEtkVl9XTEZBd0M5VDA1MXRZRTlDNl9aRnVvSnZtTTlEbWxfdzY3VGtjU0dGRllXLUQ",
-  "gas:CBMiuAFBVV95cUxNTThqWGt2RFd6Rl9WSU93ZkRoSDRoYUZpM20tMjRLazFnd1FFZ0hqaGhVcU16dFFpTGl5THRIR2FFdGZVd3A1aHFGVmF1d1V3b3ljaXBIeExjVTR4OG1STGlZNnNiNTNMbHBaS0NEU29BcXMwc3hNMGYzNlZjSkZfVlVZSmZDSUxEVXhpU1gzQ3FwdXBrUjVOR3pLdnJyTTdVNW1GRlJpSm5vcTFhQ0VycEVEODZseld5"
+  "gas:CBMiuAFBVV95cUxNTThqWGt2RFd6Rl9WSU93ZkRoSDRoYUZpM20tMjRLazFnd1FFZ0hqaGhVcU16dFFpTGl5THRIR2FFdGZVd3A1aHFGVmF1d1V3b3ljaXBIeExjVTR4OG1STGlZNnNiNTNMbHBaS0NEU29BcXMwc3hNMGYzNlZjSkZfVlVZSmZDSUxEVXhpU1gzQ3FwdXBrUjVOR3pLdnJyTTdVNW1GRlJpSm5vcTFhQ0VycEVEODZseld5",
+  "gas:CBMipAFBVV95cUxQekhMN2VxX2U1WDZyQTZJbnUxR0U4d2hyXy1sV2pmOFd0QmVseGp1T1pyRWloa2pJQ09qVUhHYUNwSDNQV21KTEZfX2tnaHJUZ2Y5TFl6NXB2TlhfeHBPY1V5ZW5icks0VzA5SnpFR2ZCbFQ3d2tvRXBnRXVHREk2QTJ0d0NmRFdYWHdUVFlINmlvaGgxMGxDeW5IdjVlSWpBMmtCNg"
  ],
  "shows_last_day": "2026-12-07",
  "shows_init": "2026-10-22",
@@ -7013,22 +7013,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151155",
-  "tg:FinancialJuice/151154",
-  "tg:FinancialJuice/151153",
-  "tg:FinancialJuice/151152",
-  "tg:FinancialJuice/151151",
-  "tg:FinancialJuice/151150",
-  "tg:FinancialJuice/151149",
-  "tg:FinancialJuice/151148",
-  "tg:FinancialJuice/151147",
-  "tg:FinancialJuice/151146",
-  "tg:FinancialJuice/151145",
-  "tg:FinancialJuice/151165",
-  "tg:FinancialJuice/151164",
-  "tg:FinancialJuice/151163",
-  "tg:FinancialJuice/151162",
-  "tg:FinancialJuice/151161",
   "tg:FinancialJuice/151160",
   "tg:FinancialJuice/151159",
   "tg:FinancialJuice/151158",
@@ -7812,7 +7796,23 @@
   "tg:FinancialJuice/152050",
   "tg:FinancialJuice/152049",
   "tg:FinancialJuice/152048",
-  "tg:FinancialJuice/152047"
+  "tg:FinancialJuice/152047",
+  "tg:FinancialJuice/152068",
+  "tg:FinancialJuice/152067",
+  "tg:FinancialJuice/152066",
+  "tg:FinancialJuice/152065",
+  "tg:FinancialJuice/152064",
+  "tg:FinancialJuice/152063",
+  "tg:FinancialJuice/152062",
+  "tg:FinancialJuice/152061",
+  "tg:FinancialJuice/152060",
+  "tg:FinancialJuice/152059",
+  "tg:FinancialJuice/152058",
+  "tg:FinancialJuice/152057",
+  "tg:FinancialJuice/152056",
+  "tg:FinancialJuice/152055",
+  "tg:FinancialJuice/152054",
+  "tg:FinancialJuice/152053"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11018,24 +11018,6 @@
   ]
  ],
  "futu": [
-  "futu:1006608117",
-  "futu:1006608089",
-  "futu:1006608066",
-  "futu:1006608183",
-  "futu:1006608164",
-  "futu:1006608163",
-  "futu:1006608335",
-  "futu:1006608330",
-  "futu:1006608260",
-  "futu:1006608234",
-  "futu:1006608385",
-  "futu:1006608494",
-  "futu:1006608476",
-  "futu:1006608423",
-  "futu:1006608639",
-  "futu:1006608632",
-  "futu:1006608581",
-  "futu:1006608557",
   "futu:1006608652",
   "futu:1006608797",
   "futu:1006608934",
@@ -11817,13 +11799,27 @@
   "futu:1006735764",
   "futu:1006735750",
   "futu:1006735481",
-  "futu:1006735315"
+  "futu:1006735315",
+  "futu:1006736789",
+  "futu:1006736750",
+  "futu:1006736712",
+  "futu:1006736678",
+  "futu:1006736659",
+  "futu:1006736630",
+  "futu:1006736631",
+  "futu:1006736597",
+  "futu:1006736593",
+  "futu:1006736564",
+  "futu:1006736552",
+  "futu:1006736506",
+  "futu:1006736501",
+  "futu:1006736440",
+  "futu:1006736394",
+  "futu:1006736343",
+  "futu:1006736191",
+  "futu:1006736192"
  ],
  "news_recent": [
-  [
-   1795544063.0645297,
-   "$70 716 auction before billion treasury yield"
-  ],
   [
    1795544065.0259697,
    "$macro 719 845 actual forecast high note previous year yield"
@@ -15019,6 +15015,10 @@
   [
    1796700848.9374113,
    "australia forecasts full impact increases next rate rba show treasurer treasury two unfold week year"
+  ],
+  [
+   1796704897.804997,
+   "easy inflation reduce way"
   ]
  ],
  "opt_daily_embed": {
