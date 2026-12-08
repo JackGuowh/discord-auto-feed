@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209512",
   "wscn:3209511",
   "wscn:3209510",
   "wscn:3209509",
@@ -1709,7 +1708,8 @@
   "wscn:3212053",
   "wscn:3212061",
   "wscn:3212120",
-  "wscn:3212115"
+  "wscn:3212115",
+  "wscn:3212126"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3431,7 +3431,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796724086.9380264,
+ "congress_last_check": 1796725938.8321147,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3521,7 +3521,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796725010.6934867,
+ "earnings_last_check": 1796725878.4261277,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3917,7 +3917,7 @@
   "er:2026-12-03:CM",
   "er:2026-12-07:TOL"
  ],
- "gas_last_check": 1796724369.1447515,
+ "gas_last_check": 1796725581.9531507,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6079,7 +6079,6 @@
   "tg:disclosetv/22347"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45565",
   "tg:insiderpaper/45566",
   "tg:insiderpaper/45567",
   "tg:insiderpaper/45569",
@@ -6878,7 +6877,8 @@
   "tg:insiderpaper/46422",
   "tg:insiderpaper/46424",
   "tg:insiderpaper/46423",
-  "tg:insiderpaper/46425"
+  "tg:insiderpaper/46425",
+  "tg:insiderpaper/46426"
  ],
  "opt_daily": "2026-12-07",
  "opt_flow_last": 1793045302.4056692,
@@ -7013,8 +7013,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151224",
-  "tg:FinancialJuice/151223",
   "tg:FinancialJuice/151222",
   "tg:FinancialJuice/151226",
   "tg:FinancialJuice/151225",
@@ -7812,18 +7810,12 @@
   "tg:FinancialJuice/152127",
   "tg:FinancialJuice/152126",
   "tg:FinancialJuice/152129",
-  "tg:FinancialJuice/152128"
+  "tg:FinancialJuice/152128",
+  "tg:FinancialJuice/152131",
+  "tg:FinancialJuice/152130"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796317643.4716604,
-   "Ar|m控|rm|幅收|控股|收窄|涨幅|窄至|股涨|至2"
-  ],
-  [
-   1796317826.3595166,
-   "AO|Ch|ET|ME|Me|Mu|O新|Pl|TA|aP|ar|at|eC|et|fo|ha|la|ms|m人|or|rm|sM|se|ta|tf|us|人工|出首|场消|备销|官预|工智|市场|席技|息M|技术|新款|智能|术官|款M|消息|能设|设备|超出|量超|销量|预期|首席"
-  ],
   [
    1796317884.7049768,
    "AR|Ar|Hu|MO|RM|br|er|k资|mA|nt|ok|oo|rb|rm|ro|te|un|做空|宣布|布做|本宣|空A|资本"
@@ -11015,21 +11007,17 @@
   [
    1796725006.8318965,
    "10|2上|AO|LA|O股|SL|TS|一交|一度|上一|交易|价盘|前一|度跌|拉T|收跌|斯拉|日收|易日|特斯|盘前|股价|超1|跌超|跌近|近2"
+  ],
+  [
+   1796725464.2412,
+   "0确|0首|1财|21|30|AI|AP|Ag|Ha|I也|I服|PI|Se|Wa|an|ap|ce|da|e3|ed|ee|en|e的|e系|ge|nc|nt|n并|n所|pp|py|t平|yW|一传|一位|一即|一时|上线|下的|不可|不存|不成|个主|个平|主流|也不|也第|二选|于首|以也|传闻|但目|位负|作要|作该|入H|入阿|关方|关注|击H|列模|到二|前确|务都|即梦|发权|发现|受到|可能|台发|台均|台已|合作|向客|向特|告诉|咨询|响甚|售经|回应|在二|在面|均接|型一|型面|基于|多个|多客|多平|字节|存在|定客|实关|实没|客户|宣布|家合|已上|布接|平台|并不|并未|应称|度很|开放|影响|很多|很高|成立|户来|户的|所以|所谓|接入|放并|方辟|方面|旗下|时间|是统|有基|有这|服务|未受|权不|权所|权的|来咨|查阅|梦A|梦等|模型|求S|没有|注度|流视|特定|狙击|独家|现多|理告|理回|甚至|的A|的即|的独|的销|的首|目前|相关|确实|称S|立2|第一|等多|系列|线H|线开|经理|统一|者查|能有|至字|节旗|要求|视频|记者|诉记|询但|该销|谓狙|谣S|负责|财经|责S|辟谣|这方|选一|都是|里模|销售|间上|间宣|闻影|阅多|阿里|面向|面的|频A|首发|高很"
+  ],
+  [
+   1796725996.9627426,
+   "0美|27|30|33|70|CL|LN|N目|OR|RC|下调|从3|价从|元下|将甲|文O|旗将|标价|甲骨|目标|美元|至2|花旗|调至|骨文"
   ]
  ],
  "futu": [
-  "futu:1006634249",
-  "futu:1006634182",
-  "futu:1006634148",
-  "futu:1006633937",
-  "futu:1006633760",
-  "futu:1006636243",
-  "futu:1006635664",
-  "futu:1006635555",
-  "futu:1006635484",
-  "futu:1006635405",
-  "futu:1006635296",
-  "futu:1006635166",
   "futu:1006635169",
   "futu:1006634978",
   "futu:1006637144",
@@ -11817,7 +11805,19 @@
   "futu:1006776017",
   "futu:1006775713",
   "futu:1006775040",
-  "futu:1006775030"
+  "futu:1006775030",
+  "futu:1006778150",
+  "futu:1006778149",
+  "futu:1006777676",
+  "futu:1006777570",
+  "futu:1006777523",
+  "futu:1006777412",
+  "futu:1006777406",
+  "futu:1006777316",
+  "futu:1006777299",
+  "futu:1006777255",
+  "futu:1006777195",
+  "futu:1006777013"
  ],
  "news_recent": [
   [
