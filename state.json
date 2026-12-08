@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209537",
   "wscn:3209536",
   "wscn:3209535",
   "wscn:3209534",
@@ -1709,7 +1708,8 @@
   "wscn:3212240",
   "wscn:3212237",
   "wscn:3212235",
-  "wscn:3212234"
+  "wscn:3212234",
+  "wscn:3212244"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3432,7 +3432,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796736894.652695,
+ "congress_last_check": 1796738737.974015,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3521,9 +3521,10 @@
   "weekly:2026-12-06",
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07",
-  "market_fg:2026-12-08"
+  "market_fg:2026-12-08",
+  "movers_pre:2026-12-08"
  ],
- "earnings_last_check": 1796738056.7339032,
+ "earnings_last_check": 1796738856.5057616,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4828,7 +4829,7 @@
   "gas:CBMivAFBVV95cUxOQmxjeUwzUkdWaDlmRmlGdFMxcXV2ejFVVkt3dFBFbVdJUlBIQ1dzZk1xYWlfMnJ2VzlYRHprbTJsektQeUU5MDhFSnd6ZTFGVFYyd2szR0djWGhLZGc3QTZiM1ZZTDg0eVJBWHY0aHpBN0cxZ1RYZ3VkYUNGUl9HMDNhaktwaFRLdmt6MmZleV9PRXVNQy10NG9TNVlTeHotSW1ENEpKQVE2ekoxY3lJcVV6bm0xMmtINVlUaw",
   "gas:CBMiggFBVV95cUxOSDNpOXFiMzJuY1lLamo4SmtHREVYbjI0XzRkQ25Td280b3BIUUJjSHlHb3pFTzEtTWdUSnB3WkVzZUxoTVR5bHlFYVQ4T2dSa2xWckduZF9LNEQ3ckFFWkMyUHBwM18ydFhiVkxYcFo3aEM1T3IzTVo1LThqZkVaMkJB"
  ],
- "shows_last_day": "2026-12-07",
+ "shows_last_day": "2026-12-08",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -4857,7 +4858,9 @@
   "Glass Expo West 2027|90",
   "Glass TEXpo 2027|180",
   "AIAA ASCEND 2027|180",
-  "SPIE Advanced Lithography + Patterning 2027|90"
+  "SPIE Advanced Lithography + Patterning 2027|90",
+  "ASMS 2027（美国质谱学会年会）|180",
+  "SATELLITE 2027（SATSHOW Week）|90"
  ],
  "shows_v2": 1,
  "reset_id": "2026-10-22-1",
@@ -6084,7 +6087,9 @@
   "tg:disclosetv/22347",
   "tg:disclosetv/22349",
   "tg:disclosetv/22350",
-  "tg:disclosetv/22351"
+  "tg:disclosetv/22351",
+  "tg:disclosetv/22353",
+  "tg:disclosetv/22352"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45571",
@@ -7021,8 +7026,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151243",
-  "tg:FinancialJuice/151244",
   "tg:FinancialJuice/151245",
   "tg:FinancialJuice/151247",
   "tg:FinancialJuice/151246",
@@ -7820,30 +7823,12 @@
   "tg:FinancialJuice/152145",
   "tg:FinancialJuice/152144",
   "tg:FinancialJuice/152150",
-  "tg:FinancialJuice/152149"
+  "tg:FinancialJuice/152149",
+  "tg:FinancialJuice/152152",
+  "tg:FinancialJuice/152151"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796328170.4713104,
-   "Wa|ar|en|n传|re|rr|一个|个绝|主党|主意|事会|会是|伟达|传唤|党成|参议|员W|唤英|国参|妙的|成员|是一|民主|的主|绝妙|美国|英伟|董事|议院|达董|院民"
-  ],
-  [
-   1796328410.3779023,
-   "02|03|05|06|10|12|25|26|29|2月|38|39|3日|59|5美|60|6报|8点|93|99|9C|9报|BO|CB|OT|T大|T小|T玉|元蒲|分类|博谷|周四|四1|大豆|小麦|尾盘|平C|式耳|彭博|报1|报2|持平|指数|数跌|日纽|月3|期货|点C|物分|玉米|盘彭|米期|类指|约尾|纽约|美元|蒲式|谷物|豆期|货持|货跌|跌0|跌1|麦期"
-  ],
-  [
-   1796328530.4055514,
-   "加快|可法|国总|审批|快能|总统|普签|朗普|案加|法案|源项|特朗|目审|签署|统特|署许|美国|能源|许可|项目"
-  ],
-  [
-   1796328624.214729,
-   "AI|An|IA|Op|c披|en|hr|ic|nA|nt|op|pe|pi|ro|th|信息|全预|加密|发美|国加|安全|密安|息触|披露|的信|美国|触发|露的|预警"
-  ],
-  [
-   1796328922.6517794,
-   "与政|于与|仁勋|伟达|公司|力于|勋的|司致|合作|府合|政府|政策|明公|的政|策表|致力|英伟|表明|达黄|黄仁"
-  ],
   [
    1796328924.1148233,
    "00|0美|10|11|17|31|51|53|70|98|上扬|从5|体跌|元整|元附|升从|币短|幅收|扬至|拉升|收窄|整体|比特|特币|短线|窄至|线拉|美元|至5|至9|跌幅|近上|附近"
@@ -11023,19 +11008,29 @@
   [
    1796738052.1418493,
    "0天|10|12|2月|8天|8日|业普|于目|亿兜|低于|兜底|全量|前电|务将|动收|千亿|升级|及千|商家|商行|多多|多宣|多自|天低|天预|宣布|家的|将全|布升|底资|拼多|提现|收货|效缩|日拼|时效|普遍|月8|服务|涉及|现服|用的|电商|的1|的自|目前|短至|级自|缩短|缩至|自动|至8|行业|计涉|货提|货时|资金|遍采|采用|量商|金1|预计"
+  ],
+  [
+   1796738495.2600024,
+   "12|1上|1之|2月|38|39|7日|89|91|9之|FR|OF|R报|SO|一天|上个|个交|之前|交易|保隔|储数|利率|前一|国纽|基金|夜融|天报|报3|担保|据上|据美|效的|数据|日1|日担|日有|易日|月7|有效|率S|率报|的联|约联|纽约|美国|联储|联邦|融资|资利|邦基|金利|隔夜"
+  ],
+  [
+   1796738558.9478717,
+   "At|CI|DO|Gr|ID|LC|Lu|O发|as|ci|dG|d下|id|la|ou|pL|ro|s驱|tl|uc|up|一代|下一|中型|代中|代平|价电|元构|动单|动车|单元|及A|发布|型车|基础|家族|布下|平价|成L|族的|构及|构成|架构|电动|的基|车家|车架|驱动"
+  ],
+  [
+   1796738560.3923814,
+   "AO|Co|DA|Er|NV|O多|Qu|VD|aC|g发|in|mp|ng|om|pu|ra|ti|uE|ut|与英|伟达|作的|其与|发布|合作|多年|子数|字孪|孪生|布开|年研|开源|成果|数字|早期|是其|期成|架这|框架|源量|生框|的早|研究|究合|英伟|达N|这是|量子"
+  ],
+  [
+   1796738615.4820113,
+   "02|0美|13|20|28|37|70|8财|JN|NJ|N首|为1|务官|后每|官预|少为|席财|年调|强生|收益|整后|每股|生J|益至|美元|股收|至少|计2|调整|财务|财年|预计|首席"
+  ],
+  [
+   1796738734.5249987,
+   "BI|Cl|ET|IS|NB|NE|Ne|N与|O达|SO|TN|ar|bi|df|eN|eb|fl|iu|la|lo|ou|re|sN|ud|us|与N|务集|协议|及服|应用|成协|成应|服务|用及|达成|集成"
   ]
  ],
  "futu": [
-  "futu:1006652760",
-  "futu:1006652749",
-  "futu:1006652715",
-  "futu:1006652708",
-  "futu:1006652683",
-  "futu:1006652684",
-  "futu:1006652650",
-  "futu:1006652640",
-  "futu:1006652627",
-  "futu:1006652557",
   "futu:1006652513",
   "futu:1006652493",
   "futu:1006652494",
@@ -11825,17 +11820,19 @@
   "futu:1006798842",
   "futu:1006798727",
   "futu:1006798570",
-  "futu:1006798519"
+  "futu:1006798519",
+  "futu:1006801041",
+  "futu:1006800889",
+  "futu:1006800841",
+  "futu:1006800824",
+  "futu:1006800679",
+  "futu:1006800662",
+  "futu:1006800599",
+  "futu:1006800594",
+  "futu:1006800534",
+  "futu:1006799928"
  ],
  "news_recent": [
-  [
-   1795642151.2133849,
-   "$spcx 000 authorizes centers com data deploy fcc https space spacex watcherguru"
-  ],
-  [
-   1795642153.7276726,
-   "401 all ballot because before booming but crashing democrats different elections like market midterm much president results stock stocks three times trump wasn won your"
-  ],
   [
    1795642156.9692147,
    "basis chance fed fomc hikes interest meeting next points rates"
@@ -15027,6 +15024,14 @@
   [
    1796738113.7207847,
    "9th december interest prep rate"
+  ],
+  [
+   1796738197.3127942,
+   "$amzn $msft act amazon cloud commission designates digital european markets microsoft services under"
+  ],
+  [
+   1796738498.6841452,
+   "dec effective fed funds rate"
   ]
  ],
  "opt_daily_embed": {
