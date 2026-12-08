@@ -3533,7 +3533,7 @@
   "market_fg:2026-12-08",
   "movers_pre:2026-12-08"
  ],
- "earnings_last_check": 1796759193.824095,
+ "earnings_last_check": 1796759995.7301185,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3932,7 +3932,7 @@
   "er:2026-12-08:OLLI",
   "er:2026-12-08:SAIL"
  ],
- "gas_last_check": 1796758656.3355322,
+ "gas_last_check": 1796759875.886062,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6108,7 +6108,6 @@
   "tg:disclosetv/22361"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45584",
   "tg:insiderpaper/45585",
   "tg:insiderpaper/45586",
   "tg:insiderpaper/45587",
@@ -6907,7 +6906,8 @@
   "tg:insiderpaper/46441",
   "tg:insiderpaper/46442",
   "tg:insiderpaper/46443",
-  "tg:insiderpaper/46444"
+  "tg:insiderpaper/46444",
+  "tg:insiderpaper/46445"
  ],
  "opt_daily": "2026-12-07",
  "opt_flow_last": 1793045302.4056692,
@@ -7042,8 +7042,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151345",
-  "tg:FinancialJuice/151344",
   "tg:FinancialJuice/151343",
   "tg:FinancialJuice/151342",
   "tg:FinancialJuice/151341",
@@ -7841,7 +7839,9 @@
   "tg:FinancialJuice/152241",
   "tg:FinancialJuice/152240",
   "tg:FinancialJuice/152239",
-  "tg:FinancialJuice/152238"
+  "tg:FinancialJuice/152238",
+  "tg:FinancialJuice/152243",
+  "tg:FinancialJuice/152242"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11047,12 +11047,6 @@
   ]
  ],
  "futu": [
-  "futu:1006669502",
-  "futu:1006669434",
-  "futu:1006669310",
-  "futu:1006669199",
-  "futu:1006669180",
-  "futu:1006672651",
   "futu:1006672570",
   "futu:1006672571",
   "futu:1006672346",
@@ -11846,17 +11840,15 @@
   "futu:1006823619",
   "futu:1006823606",
   "futu:1006823554",
-  "futu:1006824542"
+  "futu:1006824542",
+  "futu:1006825075",
+  "futu:1006825071",
+  "futu:1006825044",
+  "futu:1006825033",
+  "futu:1006824995",
+  "futu:1006824634"
  ],
  "news_recent": [
-  [
-   1795873251.827827,
-   "2024 april bank biggest billion com down failure federal fidelity https marking officially regulators shut since united watcherguru"
-  ],
-  [
-   1795873255.1363642,
-   "capacity computing elon google interested musk renting spacex"
-  ],
   [
    1795873257.3072197,
    "additional capacity compute google interest leasing musk shows spacex"
@@ -15048,6 +15040,14 @@
   [
    1796758381.9813943,
    "6070 futures gas jan mmbtu nat nymex settle"
+  ],
+  [
+   1796759815.194101,
+   "700 anthropic available beyond claude data discover dwarf estimated helped hidden neptune object phd planet potential publicly student telescope wide"
+  ],
+  [
+   1796759936.6230013,
+   "$90 bbl brent cents crude futures settle"
   ]
  ],
  "opt_daily_embed": {
