@@ -3440,7 +3440,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796755179.965188,
+ "congress_last_check": 1796757024.2664628,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3532,7 +3532,7 @@
   "market_fg:2026-12-08",
   "movers_pre:2026-12-08"
  ],
- "earnings_last_check": 1796756821.4978905,
+ "earnings_last_check": 1796757450.8329709,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3931,7 +3931,7 @@
   "er:2026-12-08:OLLI",
   "er:2026-12-08:SAIL"
  ],
- "gas_last_check": 1796756228.4443388,
+ "gas_last_check": 1796757451.165836,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7041,7 +7041,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151326",
   "tg:FinancialJuice/151349",
   "tg:FinancialJuice/151348",
   "tg:FinancialJuice/151347",
@@ -7840,7 +7839,8 @@
   "tg:FinancialJuice/152233",
   "tg:FinancialJuice/152234",
   "tg:FinancialJuice/152236",
-  "tg:FinancialJuice/152235"
+  "tg:FinancialJuice/152235",
+  "tg:FinancialJuice/152237"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11046,10 +11046,6 @@
   ]
  ],
  "futu": [
-  "futu:1006670187",
-  "futu:1006670080",
-  "futu:1006670030",
-  "futu:1006670005",
   "futu:1006669958",
   "futu:1006669929",
   "futu:1006669900",
@@ -11845,13 +11841,13 @@
   "futu:1006822656",
   "futu:1006822492",
   "futu:1006822252",
-  "futu:1006822204"
+  "futu:1006822204",
+  "futu:1006823140",
+  "futu:1006823123",
+  "futu:1006822694",
+  "futu:1006822663"
  ],
  "news_recent": [
-  [
-   1795819676.8104556,
-   "budget fin france lescure min secure urgent"
-  ],
   [
    1795819678.5047562,
    "alliance cryptostar forms holdings platform provider strategic"
@@ -15047,6 +15043,10 @@
   [
    1796756637.5333579,
    "bonds january nz$700m offer treasury zealand"
+  ],
+  [
+   1796756844.9194317,
+   "$184b budget cbo deficit estimate november"
   ]
  ],
  "opt_daily_embed": {
