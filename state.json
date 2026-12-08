@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209581",
-  "wscn:3209585",
-  "wscn:3209583",
-  "wscn:3209589",
   "wscn:3209591",
   "wscn:3209590",
   "wscn:3209584",
@@ -1709,7 +1705,11 @@
   "wscn:3212293",
   "wscn:3212299",
   "wscn:3212298",
-  "wscn:3212297"
+  "wscn:3212297",
+  "wscn:3212304",
+  "wscn:3212303",
+  "wscn:3212302",
+  "wscn:3212301"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3436,7 +3436,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796746033.3029222,
+ "congress_last_check": 1796747890.2893174,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3528,7 +3528,7 @@
   "market_fg:2026-12-08",
   "movers_pre:2026-12-08"
  ],
- "earnings_last_check": 1796747017.7887688,
+ "earnings_last_check": 1796747712.534341,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3927,7 +3927,7 @@
   "er:2026-12-08:OLLI",
   "er:2026-12-08:SAIL"
  ],
- "gas_last_check": 1796746425.28599,
+ "gas_last_check": 1796747650.281506,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6098,7 +6098,8 @@
   "tg:disclosetv/22355",
   "tg:disclosetv/22356",
   "tg:disclosetv/22359",
-  "tg:disclosetv/22357"
+  "tg:disclosetv/22357",
+  "tg:disclosetv/22360"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45580",
@@ -7035,10 +7036,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151291",
-  "tg:FinancialJuice/151290",
-  "tg:FinancialJuice/151289",
-  "tg:FinancialJuice/151303",
   "tg:FinancialJuice/151302",
   "tg:FinancialJuice/151301",
   "tg:FinancialJuice/151300",
@@ -7834,14 +7831,14 @@
   "tg:FinancialJuice/152196",
   "tg:FinancialJuice/152195",
   "tg:FinancialJuice/152202",
-  "tg:FinancialJuice/152201"
+  "tg:FinancialJuice/152201",
+  "tg:FinancialJuice/152206",
+  "tg:FinancialJuice/152205",
+  "tg:FinancialJuice/152204",
+  "tg:FinancialJuice/152203"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796351771.6277258,
-   "00|0指|10|1此|AI|I营|Op|en|nA|pe|下跌|克1|前有|报道|指数|收未|数期|斯达|有报|期货|未达|此前|目标|称O|纳斯|营收|货下|跌1|达克|达目|道称"
-  ],
   [
    1796352250.9028077,
    "05|10|12|1至|2月|4各|4日|5道|AI|B开|Fr|IB|IP|LI|MI|Ma|PL|Ti|at|er|h公|ie|nt|on|r1|r4|rM|ro|th|ti|与实|专业|业优|业知|两个|个月|个领|中为|为1|于千|于历|于数|人员|优于|优化|传机|体遗|充专|全球|公开|凝聚|出猜|分过|到优|制及|化M|化等|千问|历史|去两|及工|及结|发的|取得|史纪|各层|向全|向多|员提|和复|在F|在运|均取|型推|型研|型系|域学|基于|复核|多个|大模|大科|学家|学者|学药|实验|宣布|家开|对模|层级|工业|已向|巴向|巴宣|巴巴|巴披|布向|并对|应用|开放|开评|录的|得满|想补|慕大|找到|披露|持科|据并|据阿|推理|提出|支持|放基|放测|放百|放难|数学|数据|日阿|月4|月系|机制|果进|核据|模型|测试|测集|溯和|满分|猜想|球科|理过|用于|用凝|百慕|的百|的解|目找|知识|研人|研发|研大|研究|硬A|科学|科研|程及|究硬|等研|筹优|系统|级均|纪录|结果|统1|统在|统已|统支|者开|聚体|至T|药用|行追|补充|解在|评测|识与|试应|该系|过去|过程|运筹|进行|追溯|道题|遗传|里巴|问大|阿里|难题|集T|集中|露该|领域|题目|题集|验数"
@@ -11037,14 +11034,13 @@
   [
    1796746955.4167562,
    "A球|BA|B球|CM|E集|HL|Ka|LB|L美|ME|ML|NB|NH|al|hi|i与|i联|ls|sh|上线|与标|业交|业棒|业相|个成|主体|之前|了针|于本|于风|些时|交易|产品|仍然|但目|体提|体育|作落|供对|候上|公司|关风|具但|具可|冰球|冲工|出了|出绑|前它|前市|前美|加哥|华尔|双方|受度|口主|可用|司宣|合作|合华|同类|品体|品支|品给|哥商|商业|团表|国家|国职|国芝|在此|地的|场接|大联|它已|定N|宣布|家冰|对冲|对国|将于|尔街|工具|已经|市场|布推|度仍|成果|所C|打造|持者|指数|接受|推出|提供|支持|敞口|数公|数称|数这|斯指|方合|时候|易所|是双|晚些|普道|月晚|有限|期货|本月|果在|标普|棒球|此之|此前|然有|现期|现的|球大|球联|球队|理K|琼斯|生品|用于|的同|的指|的首|盟M|盟N|目前|相关|示将|称对|称这|管理|类产|类衍|线N|经推|绑定|给体|美国|者称|职业|联合|联盟|育指|育行|育衍|芝加|落地|行业|衍生|街打|表现|表示|货此|这是|这类|造体|道琼|针对|队的|队表|险敞|险管|集团|风险|首个"
+  ],
+  [
+   1796747528.3978775,
+   "13|27|3投|41|78|倍数|债得|六周|利率|卖六|周期|国债|国财|得标|投标|拍卖|政部|数2|期国|标倍|标利|率4|美国|财政|部拍"
   ]
  ],
  "futu": [
-  "futu:1006665300",
-  "futu:1006665301",
-  "futu:1006665292",
-  "futu:1006665278",
-  "futu:1006665262",
   "futu:1006665256",
   "futu:1006665201",
   "futu:1006665181",
@@ -11839,21 +11835,14 @@
   "futu:1006814155",
   "futu:1006813835",
   "futu:1006813750",
-  "futu:1006813735"
+  "futu:1006813735",
+  "futu:1006814734",
+  "futu:1006814668",
+  "futu:1006814669",
+  "futu:1006814615",
+  "futu:1006814304"
  ],
  "news_recent": [
-  [
-   1795732057.9464316,
-   "$amzn $googl $msft amazon ceo chair discussions energy global google group jera microsoft nikkei"
-  ],
-  [
-   1795732059.823219,
-   "$meta aims anthropic build centers data japan jera meta near nikkei plants power"
-  ],
-  [
-   1795753773.126822,
-   "$macro actual core cpi forecast previous tokyo yoy"
-  ],
   [
    1795753775.0097792,
    "huang likely nvidia shortly talk trump"
@@ -15041,6 +15030,18 @@
   [
    1796746779.576766,
    "advanced alarm ban beyond breaking calling com control development evolve follow https human improvement insiderpaper limits meaningful microsoft models news oversight rapidly read risks self sounds urges warns without"
+  ],
+  [
+   1796747111.0917184,
+   "$nvda charged china conspiring defendants department divert indictment justice superseding technology three"
+  ],
+  [
+   1796747170.1091018,
+   "$nvda china divert doj megaspeed shao tech worked"
+  ],
+  [
+   1796747469.0362258,
+   "$nvda blanche buying firms front megaspeed obscure shao used"
   ]
  ],
  "opt_daily_embed": {
