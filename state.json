@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209636",
-  "wscn:3209635",
   "wscn:3209634",
   "wscn:3209633",
   "wscn:3209640",
@@ -1709,7 +1707,9 @@
   "wscn:3212352",
   "wscn:3212351",
   "wscn:3212348",
-  "wscn:3212347"
+  "wscn:3212347",
+  "wscn:3212357",
+  "wscn:3212356"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3532,7 +3532,7 @@
   "market_fg:2026-12-08",
   "movers_pre:2026-12-08"
  ],
- "earnings_last_check": 1796757450.8329709,
+ "earnings_last_check": 1796758330.17298,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6107,7 +6107,6 @@
   "tg:disclosetv/22361"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45583",
   "tg:insiderpaper/45584",
   "tg:insiderpaper/45585",
   "tg:insiderpaper/45586",
@@ -6906,7 +6905,8 @@
   "tg:insiderpaper/46440",
   "tg:insiderpaper/46441",
   "tg:insiderpaper/46442",
-  "tg:insiderpaper/46443"
+  "tg:insiderpaper/46443",
+  "tg:insiderpaper/46444"
  ],
  "opt_daily": "2026-12-07",
  "opt_flow_last": 1793045302.4056692,
@@ -7041,10 +7041,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151349",
-  "tg:FinancialJuice/151348",
-  "tg:FinancialJuice/151347",
-  "tg:FinancialJuice/151346",
   "tg:FinancialJuice/151345",
   "tg:FinancialJuice/151344",
   "tg:FinancialJuice/151343",
@@ -7840,26 +7836,14 @@
   "tg:FinancialJuice/152234",
   "tg:FinancialJuice/152236",
   "tg:FinancialJuice/152235",
-  "tg:FinancialJuice/152237"
+  "tg:FinancialJuice/152237",
+  "tg:FinancialJuice/152241",
+  "tg:FinancialJuice/152240",
+  "tg:FinancialJuice/152239",
+  "tg:FinancialJuice/152238"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796382118.2964096,
-   "02|03|0停|10|12|20|26|2月|30|6年|7日|ET|F将|TF|于2|停牌|克E|将于|市起|年1|开市|当日|斯达|日1|日开|月7|纳斯|至当|起至|达克"
-  ],
-  [
-   1796383164.5827246,
-   "一份|一次|一空|一致|丁在|丁还|与协|与者|中表|为稳|主席|举可|了显|产管|人际|什或|什能|什试|他市|份报|会议|会试|但此|位固|供前|促进|信息|储主|储近|克道|免提|公司|共识|关系|其他|几次|到美|前更|前瞻|功同|加拿|势必|协调|参与|反应|发了|取得|可能|司的|同时|否在|告中|和的|固定|固的|图填|图避|在一|在促|场参|场反|场能|填补|大皇|官表|定收|家银|察道|对温|市场|希望|席投|席沃|应而|建立|引但|引发|待观|得成|必会|息真|成信|成功|或许|投资|报告|拿大|指引|提供|提到|收益|方面|时建|显著|更为|更希|有待|有相|望市|期的|次会|次沃|此举|比目|沃什|温和|湾资|理公|白这|的人|的几|的反|的市|的马|皇家|益首|目前|相对|真空|瞻指|示沃|示美|稳固|空白|空而|立起|管理|系还|美联|者势|而其|而这|联储|能否|能有|能造|致方|著的|蓝湾|行蓝|补这|表示|观察|议都|许更|识与|试图|调一|资产|资官|起比|近期|还提|还有|这一|这位|进共|造成|道丁|避免|都引|银行|际关|面取|首席|马克"
-  ],
-  [
-   1796383605.6086774,
-   "12|15|2月|5日|AO|LA|O的|SL|TS|上支|交通|会议|准特|动驾|国交|国将|在1|将在|批准|技术|拉T|持批|支持|斯拉|日的|月1|欧盟|法国|特斯|的欧|的自|盟会|自动|议上|通部|部长|长法|驶技|驾驶"
-  ],
-  [
-   1796383725.79444,
-   "AO|LA|O的|SL|TS|上使|交通|使用|准在|动驾|国交|国道|在法|如果|将获|技术|投票|拉T|斯拉|术将|果欧|欧盟|法国|特斯|的自|盟投|票通|自动|获准|路上|过特|通过|通部|道路|部长|长如|驶技|驾驶"
-  ],
   [
    1796383785.9102414,
    "丰控|人员|击防|加强|员加|国天|天空|强网|技术|据英|控股|攻击|新闻|术人|求技|汇丰|空新|络攻|网络|股要|英国|要求|闻汇|防御"
@@ -11043,14 +11027,25 @@
   [
    1796756817.1000934,
    "0亿|11|18|1月|40|84|BO|CB|O预|为1|亿美|会预|公室|办公|国1|国会|国国|字为|室C|月预|算办|算赤|美元|美国|计美|赤字|预算|预计"
+  ],
+  [
+   1796757959.2860405,
+   "Ch|St|en|eu|ev|g史|he|nC|ng|te|un|ve|专注|主任|任S|入私|公室|决定|初离|办公|史蒂|国白|外部|定新|室主|宫进|宫通|已决|年初|开白|张已|文张|新年|注外|白宫|离开|私营|络办|美国|联络|营部|蒂文|讯联|进入|通讯|部门|部项|门专|项目"
+  ],
+  [
+   1796758199.9063745,
+   "CN|N的|业务|令令|令其|其业|划受|务转|受挫|团C|国监|国金|型计|对花|报美|持对|据英|改令|整改|旗集|时报|机构|构维|的整|监管|管机|维持|美国|花旗|英国|融时|计划|转型|金融|集团"
+  ],
+  [
+   1796758319.857785,
+   "04|07|08|0美|1月|22|24|29|34|36|40|46|48|60|6报|6美|70|76|82|86|87|9美|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元涨|元百|加仑|单位|原油|取暖|天然|幅0|报2|报3|报8|收报|收涨|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|涨0|涨幅|热单|然气|百万|美元|英热|货收"
+  ],
+  [
+   1796758322.2763476,
+   "CN|N短|下挫|团C|大至|幅扩|扩大|挫跌|旗集|短线|线下|至3|花旗|跌幅|集团"
   ]
  ],
  "futu": [
-  "futu:1006669958",
-  "futu:1006669929",
-  "futu:1006669900",
-  "futu:1006669957",
-  "futu:1006669874",
   "futu:1006669822",
   "futu:1006669502",
   "futu:1006669434",
@@ -11845,21 +11840,14 @@
   "futu:1006823140",
   "futu:1006823123",
   "futu:1006822694",
-  "futu:1006822663"
+  "futu:1006822663",
+  "futu:1006823992",
+  "futu:1006823988",
+  "futu:1006823619",
+  "futu:1006823606",
+  "futu:1006823554"
  ],
  "news_recent": [
-  [
-   1795819678.5047562,
-   "alliance cryptostar forms holdings platform provider strategic"
-  ],
-  [
-   1795819680.7775733,
-   "consolidation corp cryptostar shareholders stock vote"
-  ],
-  [
-   1795873249.0055206,
-   "$wlfi com crashes cryptocurrency family financial https liberty minutes trump watcherguru world"
-  ],
   [
    1795873251.827827,
    "2024 april bank biggest billion com down failure federal fidelity https marking officially regulators shut since united watcherguru"
@@ -15047,6 +15035,18 @@
   [
    1796756844.9194317,
    "$184b budget cbo deficit estimate november"
+  ],
+  [
+   1796758325.195584,
+   "$82 barrel cents crude futures jan nymex settle wti"
+  ],
+  [
+   1796758327.3654563,
+   "4876 futures gallon gasoline jan nymex settle"
+  ],
+  [
+   1796758381.9813943,
+   "6070 futures gas jan mmbtu nat nymex settle"
   ]
  ],
  "opt_daily_embed": {
