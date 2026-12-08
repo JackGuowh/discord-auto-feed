@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209517",
-  "wscn:3209516",
-  "wscn:3209515",
   "wscn:3209529",
   "wscn:3209528",
   "wscn:3209527",
@@ -1709,7 +1706,10 @@
   "wscn:3212220",
   "wscn:3212215",
   "wscn:3212221",
-  "wscn:3212224"
+  "wscn:3212224",
+  "wscn:3212230",
+  "wscn:3212228",
+  "wscn:3212227"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3432,7 +3432,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796735039.9098926,
+ "congress_last_check": 1796736894.652695,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3520,9 +3520,10 @@
   "movers_post:2026-12-04",
   "weekly:2026-12-06",
   "market_fg:2026-12-07",
-  "movers_pre:2026-12-07"
+  "movers_pre:2026-12-07",
+  "market_fg:2026-12-08"
  ],
- "earnings_last_check": 1796736502.6833835,
+ "earnings_last_check": 1796737195.31461,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3921,7 +3922,7 @@
   "er:2026-12-08:OLLI",
   "er:2026-12-08:SAIL"
  ],
- "gas_last_check": 1796735397.6287627,
+ "gas_last_check": 1796736600.01436,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6082,10 +6083,10 @@
   "tg:disclosetv/22348",
   "tg:disclosetv/22347",
   "tg:disclosetv/22349",
-  "tg:disclosetv/22350"
+  "tg:disclosetv/22350",
+  "tg:disclosetv/22351"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45570",
   "tg:insiderpaper/45571",
   "tg:insiderpaper/45572",
   "tg:insiderpaper/45573",
@@ -6884,7 +6885,8 @@
   "tg:insiderpaper/46427",
   "tg:insiderpaper/46428",
   "tg:insiderpaper/46429",
-  "tg:insiderpaper/46430"
+  "tg:insiderpaper/46430",
+  "tg:insiderpaper/46431"
  ],
  "opt_daily": "2026-12-07",
  "opt_flow_last": 1793045302.4056692,
@@ -7019,11 +7021,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151236",
-  "tg:FinancialJuice/151238",
-  "tg:FinancialJuice/151237",
-  "tg:FinancialJuice/151240",
-  "tg:FinancialJuice/151239",
   "tg:FinancialJuice/151241",
   "tg:FinancialJuice/151242",
   "tg:FinancialJuice/151243",
@@ -7818,30 +7815,15 @@
   "tg:FinancialJuice/152138",
   "tg:FinancialJuice/152141",
   "tg:FinancialJuice/152143",
-  "tg:FinancialJuice/152142"
+  "tg:FinancialJuice/152142",
+  "tg:FinancialJuice/152148",
+  "tg:FinancialJuice/152147",
+  "tg:FinancialJuice/152146",
+  "tg:FinancialJuice/152145",
+  "tg:FinancialJuice/152144"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796326256.4969397,
-   "Sp|X之|ac|ce|eX|pa|下这|与S|两家|之间|交易|人士|体援|克旗|公司|判正|前宣|加紧|司正|合并|圣诞|在圣|士消|媒体|定合|宣布|家公|布交|并条|并谈|引知|息报|情人|报道|拉与|据媒|提速|援引|敲定|斯克|斯拉|旗下|是在|显著|条款|标是|款目|正加|正显|消息|特斯|的合|目标|知情|紧敲|节前|著提|诞节|谈判|这两|速据|道马|间的|马斯"
-  ],
-  [
-   1796326258.1227765,
-   "00|0亿|14|40|Wa|ay|mo|o洽|ym|亿美|估值|元估|大约|得大|洽谈|约1|美元|获得|谈获"
-  ],
-  [
-   1796326496.4532287,
-   "CP|I期|Ka|PI|al|hi|i推|ls|sh|交易|供C|推迟|提供|期货|货交|迟提"
-  ],
-  [
-   1796326557.3784192,
-   "AO|BC|CN|CX|C特|LA|NB|O与|O力|PC|SL|SP|Sp|TS|XO|XS|ac|ce|eX|pa|与S|争在|前宣|力争|合并|圣诞|在圣|宣布|布合|拉T|据C|斯拉|特斯|节前|诞节"
-  ],
-  [
-   1796326857.2800753,
-   "AM|AW|MZ|NO|OP|On|Pi|S作|WS|ZN|el|er|e的|ix|ks|lw|ne|rk|sO|s选|we|xe|为P|云基|亚马|作为|供商|基础|择A|提供|施提|的云|础设|设施|选择|逊A|马逊"
-  ],
   [
    1796326917.3587391,
    "AM|MZ|NO|O与|Pi|ZN|el|er|ix|ks|lw|rk|s合|we|xe|与P|个人|亚马|人出|作共|共同|出行|华个|合作|同打|品类|打造|行品|豪华|逊A|造豪|马逊"
@@ -11021,28 +11003,29 @@
   [
    1796736258.3106506,
    "02|0亿|0达|10|11|16|1吨|1月|20|21|25|41|42|44|4吨|50|54|6亿|6月|7至|ET|F流|TF|下降|与此|世界|个市|为6|交易|产管|亿美|仓减|以来|会报|元为|元当|元总|全球|减少|出1|出总|出现|到4|动均|动性|协会|各个|同时|吨与|吨至|告显|善日|回升|在1|场板|场流|均交|均出|块的|增长|少2|市场|度流|当月|性在|总持|总资|报告|持仓|改善|日均|时全|明显|易活|易额|显改|显示|显著|月以|月全|月各|月度|月明|来首|板块|模下|次月|此同|比增|活动|流出|流动|环比|现显|球黄|理规|界黄|的交|示1|管理|美元|至4|至5|著回|规模|资产|达到|金E|金协|金市|长2|降7|额环|首次|黄金"
+  ],
+  [
+   1796736649.4891272,
+   "03|05|0亿|0月|10|11|12|19|20|3亿|50|5亿|95|亿美|值1|元前|元预|前值|国1|帐1|易帐|月贸|期1|美元|美国|贸易|预期"
+  ],
+  [
+   1796736650.9567707,
+   "07|15|2预|5初|三季|位劳|值0|值2|农单|初值|力成|动力|劳动|单位|国三|季度|度非|成本|期1|本终|终值|美国|非农|预期"
+  ],
+  [
+   1796736652.3807528,
+   "36|45|49|5初|9预|三季|产力|值3|值4|农生|初值|力终|国三|季度|度非|期4|生产|终值|美国|非农|预期"
+  ],
+  [
+   1796737191.4446106,
+   "00|0美|11|12|16|20|60|CO|OS|O目|ST|TO|上调|从1|价从|元上|多C|奥本|好市|将好|市多|本海|标价|海默|目标|美元|至1|调至|默将"
+  ],
+  [
+   1796737369.5852516,
+   "AM|FT|MS|MZ|NO|O和|O的|SF|TO|ZN|为受|云服|亚马|会依|依据|务为|受监|员会|和微|场法|委员|字市|定亚|市场|微软|指定|据数|数字|服务|欧盟|法指|的云|监管|盟委|管服|软M|逊A|马逊"
   ]
  ],
  "futu": [
-  "futu:1006651467",
-  "futu:1006651397",
-  "futu:1006651312",
-  "futu:1006651288",
-  "futu:1006651250",
-  "futu:1006651197",
-  "futu:1006651126",
-  "futu:1006650940",
-  "futu:1006652475",
-  "futu:1006652400",
-  "futu:1006652249",
-  "futu:1006652198",
-  "futu:1006652199",
-  "futu:1006652191",
-  "futu:1006652172",
-  "futu:1006652099",
-  "futu:1006652100",
-  "futu:1006652096",
-  "futu:1006651886",
   "futu:1006651888",
   "futu:1006651814",
   "futu:1006651800",
@@ -11823,17 +11806,28 @@
   "futu:1006795766",
   "futu:1006795717",
   "futu:1006795662",
-  "futu:1006795655"
+  "futu:1006795655",
+  "futu:1006798407",
+  "futu:1006797918",
+  "futu:1006797804",
+  "futu:1006797770",
+  "futu:1006797556",
+  "futu:1006797534",
+  "futu:1006797514",
+  "futu:1006797454",
+  "futu:1006797367",
+  "futu:1006796946",
+  "futu:1006796883",
+  "futu:1006796797",
+  "futu:1006796796",
+  "futu:1006796798",
+  "futu:1006796803",
+  "futu:1006796801",
+  "futu:1006796800",
+  "futu:1006796799",
+  "futu:1006796759"
  ],
  "news_recent": [
-  [
-   1795642143.6928294,
-   "100 bear com enter highs https market nasdaq october out set since trillion value watcherguru wiped"
-  ],
-  [
-   1795642146.3194795,
-   "$nvda alice ceo china com directed evidence finds https huang intelligence jensen nvidia spy watcherguru"
-  ],
   [
    1795642148.5148385,
    "2027 com https jpmorgan predicts supercycle watcherguru"
@@ -15025,6 +15019,14 @@
   [
    1796735097.1367848,
    "$10 bull cio marked market mike morgan november stanley start trillion wilson"
+  ],
+  [
+   1796736711.5906806,
+   "$macro 105 119 120 actual balance forecast previous trade"
+  ],
+  [
+   1796736713.8541656,
+   "balance october trade"
   ]
  ],
  "opt_daily_embed": {
