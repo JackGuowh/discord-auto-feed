@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209521",
-  "wscn:3209520",
   "wscn:3209519",
   "wscn:3209518",
   "wscn:3209517",
@@ -1709,7 +1707,9 @@
   "wscn:3212171",
   "wscn:3212198",
   "wscn:3212202",
-  "wscn:3212201"
+  "wscn:3212201",
+  "wscn:3212220",
+  "wscn:3212215"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3521,7 +3521,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796734090.2918422,
+ "earnings_last_check": 1796734850.723691,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6084,7 +6084,6 @@
   "tg:disclosetv/22350"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45568",
   "tg:insiderpaper/45570",
   "tg:insiderpaper/45571",
   "tg:insiderpaper/45572",
@@ -6883,7 +6882,8 @@
   "tg:insiderpaper/46426",
   "tg:insiderpaper/46427",
   "tg:insiderpaper/46428",
-  "tg:insiderpaper/46429"
+  "tg:insiderpaper/46429",
+  "tg:insiderpaper/46430"
  ],
  "opt_daily": "2026-12-07",
  "opt_flow_last": 1793045302.4056692,
@@ -7018,9 +7018,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151231",
-  "tg:FinancialJuice/151230",
-  "tg:FinancialJuice/151229",
   "tg:FinancialJuice/151235",
   "tg:FinancialJuice/151234",
   "tg:FinancialJuice/151233",
@@ -7817,18 +7814,13 @@
   "tg:FinancialJuice/152135",
   "tg:FinancialJuice/152134",
   "tg:FinancialJuice/152137",
-  "tg:FinancialJuice/152136"
+  "tg:FinancialJuice/152136",
+  "tg:FinancialJuice/152140",
+  "tg:FinancialJuice/152139",
+  "tg:FinancialJuice/152138"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796323825.803769,
-   "BM|IB|MI|MN|N首|代安|促立|全问|动应|即采|取行|后量|子时|安全|官敦|对后|席执|应对|执行|敦促|时代|立即|行动|行官|采取|量子|问题|首席"
-  ],
-  [
-   1796324125.0188708,
-   "EX|ME|NY|X天|YM|天然|期货|气期|涨超|然气|货涨|超4"
-  ],
   [
    1796324762.1309443,
    "0报|30|38|43|84|8美|I原|TI|WT|元桶|内跌|原油|幅达|报8|日内|油日|美元|跌幅|达3"
@@ -11020,14 +11012,17 @@
   [
    1796734086.6746235,
    "BN|LB|N获|SL|业在|以支|企业|伦贝|佛龙|内瑞|合同|合资|同以|在委|委内|拉的|持雪|授合|探项|支持|斯伦|瑞拉|的钻|获授|谢S|贝谢|资企|钻探|雪佛|项目|龙合"
+  ],
+  [
+   1796734291.8831687,
+   "AI|AW|An|FT|I算|MS|O总|SF|S或|TO|WS|c这|hr|ic|nt|op|pi|ro|th|公司|力应|国家|在国|多放|实验|室而|家实|应更|微软|总裁|或A|放在|更多|未来|来A|样的|的公|算力|而非|裁未|软A|软M|这样|非微|验室"
+  ],
+  [
+   1796734707.86876,
+   "AI|I将|Mi|Op|en|il|iu|le|ll|m团|nA|ni|nn|pe|um|入驻|团队|将派|工程|师入|彭博|派驻|程师|队彭|驻M|驻工"
   ]
  ],
  "futu": [
-  "futu:1006648259",
-  "futu:1006648143",
-  "futu:1006647911",
-  "futu:1006647733",
-  "futu:1006647700",
   "futu:1006647420",
   "futu:1006647359",
   "futu:1006647333",
@@ -11822,17 +11817,14 @@
   "futu:1006792202",
   "futu:1006792102",
   "futu:1006791770",
-  "futu:1006791707"
+  "futu:1006791707",
+  "futu:1006794189",
+  "futu:1006793986",
+  "futu:1006793466",
+  "futu:1006793085",
+  "futu:1006793021"
  ],
  "news_recent": [
-  [
-   1795607256.2676382,
-   "$13 $aapl 365 agency airlines all america app apple asset bank banking banks charles chase cia com crimes cyberattack data equinor europe events experienced exposing faa fargo financial flights gas government ground hit https icloud including intelligence issues jpmorgan largest major manager microsoft nationwide natural nov online outage outages pay schwab service services stop store suffer suffered suffers supplier suspending system systems targeting temporary timeline treasury trillion unclassified united watcherguru website wells widespread"
-  ],
-  [
-   1795607258.546908,
-   "1wdfhm0yj5 access activity agency americans bank breach cia cyberattack data disclose fincen forcing gaining hackers here hit holds hours https odni offline read some suspicious systems transaction treasury www"
-  ],
   [
    1795607261.5497568,
    "announcement called china does exist foreign ministry not overcapacity planned really tariffs"
@@ -15024,6 +15016,14 @@
   [
    1796731529.9982386,
    "effective frontier microsoft model outpace oversight warns"
+  ],
+  [
+   1796734350.1461968,
+   "anthropic aws cnbc company compute future interview lab like microsoft national president should smith"
+  ],
+  [
+   1796734950.9749377,
+   "altman burnham discussed openai safety spoke"
   ]
  ],
  "opt_daily_embed": {
