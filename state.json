@@ -910,12 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209544",
-  "wscn:3209543",
-  "wscn:3209551",
-  "wscn:3209550",
-  "wscn:3209549",
-  "wscn:3209548",
   "wscn:3209547",
   "wscn:3209554",
   "wscn:3209552",
@@ -1709,7 +1703,13 @@
   "wscn:3212248",
   "wscn:3212262",
   "wscn:3212261",
-  "wscn:3212260"
+  "wscn:3212260",
+  "wscn:3212272",
+  "wscn:3212270",
+  "wscn:3212269",
+  "wscn:3212268",
+  "wscn:3212266",
+  "wscn:3212265"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3524,7 +3524,7 @@
   "market_fg:2026-12-08",
   "movers_pre:2026-12-08"
  ],
- "earnings_last_check": 1796741342.1017644,
+ "earnings_last_check": 1796742146.8578217,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3923,7 +3923,7 @@
   "er:2026-12-08:OLLI",
   "er:2026-12-08:SAIL"
  ],
- "gas_last_check": 1796740296.9944787,
+ "gas_last_check": 1796741551.8421764,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6090,11 +6090,10 @@
   "tg:disclosetv/22351",
   "tg:disclosetv/22353",
   "tg:disclosetv/22352",
-  "tg:disclosetv/22354"
+  "tg:disclosetv/22354",
+  "tg:disclosetv/22355"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45572",
-  "tg:insiderpaper/45573",
   "tg:insiderpaper/45574",
   "tg:insiderpaper/45575",
   "tg:insiderpaper/45576",
@@ -6892,7 +6891,9 @@
   "tg:insiderpaper/46429",
   "tg:insiderpaper/46430",
   "tg:insiderpaper/46431",
-  "tg:insiderpaper/46432"
+  "tg:insiderpaper/46432",
+  "tg:insiderpaper/46434",
+  "tg:insiderpaper/46433"
  ],
  "opt_daily": "2026-12-07",
  "opt_flow_last": 1793045302.4056692,
@@ -7027,17 +7028,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151251",
-  "tg:FinancialJuice/151252",
-  "tg:FinancialJuice/151253",
-  "tg:FinancialJuice/151254",
-  "tg:FinancialJuice/151266",
-  "tg:FinancialJuice/151265",
-  "tg:FinancialJuice/151264",
-  "tg:FinancialJuice/151263",
-  "tg:FinancialJuice/151262",
-  "tg:FinancialJuice/151261",
-  "tg:FinancialJuice/151260",
   "tg:FinancialJuice/151259",
   "tg:FinancialJuice/151258",
   "tg:FinancialJuice/151257",
@@ -7826,38 +7816,21 @@
   "tg:FinancialJuice/152153",
   "tg:FinancialJuice/152158",
   "tg:FinancialJuice/152157",
-  "tg:FinancialJuice/152156"
+  "tg:FinancialJuice/152156",
+  "tg:FinancialJuice/152169",
+  "tg:FinancialJuice/152168",
+  "tg:FinancialJuice/152167",
+  "tg:FinancialJuice/152166",
+  "tg:FinancialJuice/152165",
+  "tg:FinancialJuice/152164",
+  "tg:FinancialJuice/152163",
+  "tg:FinancialJuice/152162",
+  "tg:FinancialJuice/152161",
+  "tg:FinancialJuice/152160",
+  "tg:FinancialJuice/152159"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796332532.958583,
-   "02|20|25|5年|AO|LA|O股|SL|TS|一部|东投|为2|予马|作为|克作|划的|励授|将股|年高|成将|投票|拉T|授予|斯克|斯拉|激励|特斯|的一|票激|票赞|管薪|股东|股票|薪酬|计划|赞成|部分|酬计|马斯|高管"
-  ],
-  [
-   1796332534.5287879,
-   "AO|LA|O股|SL|TS|东投|举首|事会|克进|入董|埃隆|官埃|席执|成重|执行|投票|拉T|斯克|斯拉|新选|特斯|票赞|股东|董事|行官|赞成|进入|选举|重新|隆马|首席|马斯"
-  ],
-  [
-   1796332591.5216625,
-   "02|20|25|5年|B斯|JB|东在|东投|东重|中批|主席|举董|事会|于2|任董|会主|会特|克发|克和|克薪|入董|准马|划特|励属|励该|劳贝|发放|向埃|和J|咨询|在咨|埃隆|奖励|姆连|宾登|尔姆|尔进|属于|席罗|年高|性投|批准|投票|拉股|持向|支持|放股|斯克|斯拉|斯特|新选|方案|案特|特劳|特斯|登霍|票中|票奖|票支|管薪|罗宾|股东|股票|董事|薪酬|计划|询性|该奖|贝尔|进入|连任|选举|选埃|酬方|酬计|重新|重选|隆马|霍尔|马斯|高管"
-  ],
-  [
-   1796332800.1876328,
-   "与美|加拿|协议|卡尼|可能|国达|在与|地花|多地|大总|将在|尼必|尽可|必要|总理|成贸|拿大|方面|时将|时间|易协|理卡|美国|能多|花时|要时|议方|贸易|达成|面尽"
-  ],
-  [
-   1796332860.036668,
-   "AI|B货|CC|CF|C以|C联|DI|FD|FP|Ga|IC|I越|OC|PB|al|eg|go|le|ll|o发|o要|上保|业的|事鲍|以及|保护|保险|储理|公司|函给|参议|及美|发函|司F|各监|国参|国银|在A|存款|币监|护美|曼G|款保|求各|消费|狱问|理事|理署|的消|监理|监管|管部|给C|署O|美国|美联|联储|联邦|行业|要求|议院|货币|费者|越狱|邦存|部门|银行|门在|问题|院G|险公|题上|鲍曼"
-  ],
-  [
-   1796332980.9873688,
-   "4美|K海|SK|储股|光S|力士|后走|士涨|存储|强闪|海力|涨约|涨超|盘后|约1|美光|股盘|走强|超4|迪涨|闪迪"
-  ],
-  [
-   1796333040.1434414,
-   "02|04|09|12|18|19|20|26|2全|2月|30|3日|3科|4区|4网|6银|84|93|ET|F多|F涨|F跌|TF|业E|体E|全球|区域|半导|周四|四1|域银|多数|导体|技股|技行|指数|收涨|数E|数收|日美|月3|涨0|涨1|涨3|涨半|球科|科技|络股|网络|美股|股指|股行|行E|行业|跌2|银行"
-  ],
   [
    1796333160.1344821,
    "03|08|10|12|20|25|27|2Q|31|32|39|4I|5A|5Q|64|76|85|91|Ar|C涨|Io|La|NC|NT|QN|Qu|Q涨|T涨|XL|ab|an|bs|it|mX|m涨|nQ|nt|on|qi|rq|s收|tQ|tu|ua|um|子计|念股|收涨|概念|涨1|涨2|涨3|算概|股Q|计算|量子"
@@ -11029,20 +11002,37 @@
   [
    1796741097.3032637,
    "00|05|06|0报|10|23|27|32|38|3美|5报|63|7美|80|82|元盎|内涨|司现|幅达|报3|日内|涨幅|现货|盎司|约金|纽约|美元|货黄|达0|达1|金日|黄金"
+  ],
+  [
+   1796741539.462262,
+   "00|06|0指|10|12|2标|6纳|克1|大至|幅扩|扩大|指数|指涨|数涨|斯达|普涨|标普|涨0|涨幅|涨超|纳指|纳斯|至1|超1|达克"
+  ],
+  [
+   1796741542.03715,
+   "00|03|06|0指|1标|35|50|6道|三大|初走|大股|指数|指涨|指盘|数涨|普5|标普|涨0|涨超|盘初|纳指|美股|股三|股指|走高|超1|道指|高纳"
+  ],
+  [
+   1796741599.9242406,
+   "99|9期|AI|El|FA|FF|Fa|Fu|IU|In|I期|S盘|US|ad|ar|ay|cF|cI|ct|da|eI|ec|el|en|ge|ic|ig|le|li|ll|nc|nt|ra|re|ri|tE|te|tr|tu|ur|ut|yF|下跌|不合|中下|买入|价不|价格|低买|作出|克因|入价|出退|击查|动较|受纳|合规|响F|因最|大请|定影|市认|影响|意风|斯达|最低|期权|权价|权链|查看|格波|波动|注意|点击|盘中|看F|纳斯|规作|认定|请注|跌9|较大|达克|退市|险点|风险"
+  ],
+  [
+   1796741601.3585398,
+   "11|1月|产再|信理|再创|净新|创月|务官|嘉信|增资|官1|席财|度新|新增|新高|月净|月度|理财|财务|财首|资产|首席"
+  ],
+  [
+   1796741658.9749467,
+   "5F|6P|9S|AI|Ap|Cl|Da|Fi|I应|Lo|Pa|Sn|Zo|aA|ad|ak|al|an|ar|at|df|do|eC|e升|fl|gm|g升|ig|in|ir|ke|la|lo|ma|m通|no|nt|n升|og|om|oo|ou|ov|ow|pL|pp|rZ|re|ta|ti|ud|vi|wf|件股|全线|升逾|应用|用软|线走|股全|讯升|走高|软件|通讯|逾3|逾5|逾6|逾9|高D"
+  ],
+  [
+   1796741898.8615737,
+   "于破|产的|伊朗|加速|国财|在处|声称|处于|朗现|森特|特声|现在|的加|破产|称伊|美国|贝森|财长|速阶|长贝|阶段"
+  ],
+  [
+   1796742202.6467183,
+   "不姑|严肃|任绝|公开|内容|分尚|前泄|博发|发声|发布|声明|声针|头将|姑息|官方|定泄|容被|容遭|对未|对部|将严|尚未|已锁|布声|开内|开的|律责|微博|戏内|提前|方微|明称|未公|泄露|法律|游戏|源头|王者|的游|称已|究法|绝不|耀官|者荣|肃追|荣耀|被提|责任|追究|遭泄|部分|针对|锁定|露源|露王"
   ]
  ],
  "futu": [
-  "futu:1006655202",
-  "futu:1006655177",
-  "futu:1006655110",
-  "futu:1006655080",
-  "futu:1006656373",
-  "futu:1006656362",
-  "futu:1006656353",
-  "futu:1006656176",
-  "futu:1006656066",
-  "futu:1006656058",
-  "futu:1006656082",
   "futu:1006656013",
   "futu:1006655995",
   "futu:1006655959",
@@ -11831,53 +11821,20 @@
   "futu:1006804891",
   "futu:1006804852",
   "futu:1006804831",
-  "futu:1006804818"
+  "futu:1006804818",
+  "futu:1006806765",
+  "futu:1006806322",
+  "futu:1006806107",
+  "futu:1006806089",
+  "futu:1006806090",
+  "futu:1006806094",
+  "futu:1006806033",
+  "futu:1006805977",
+  "futu:1006805963",
+  "futu:1006805988",
+  "futu:1006805855"
  ],
  "news_recent": [
-  [
-   1795642170.959451,
-   "against china com https imposing insiderpaper read tariffs warns"
-  ],
-  [
-   1795642175.6032262,
-   "breaking follow gggurmej9x https insiderpaper news premise read rejects strongly tariffs"
-  ],
-  [
-   1795642179.250952,
-   "8nhwdv4ac1 breaking follow hot https inflation insiderpaper lower news open read sharply stocks weakness"
-  ],
-  [
-   1795642181.70414,
-   "$83 barrel crude futures nymex settle wti"
-  ],
-  [
-   1795642183.6852808,
-   "4423 dec futures gallon gasoline nymex settle"
-  ],
-  [
-   1795642185.8493917,
-   "2690 dec futures gas mmbtu natural nymex settle"
-  ],
-  [
-   1795642187.8008885,
-   "$94 bbl brent crude futures settle"
-  ],
-  [
-   1795642189.804411,
-   "$spcx accounts active donate each musk pledge share spacex trump"
-  ],
-  [
-   1795642191.8025544,
-   "$macro 100 1318 1762 2166 4330 500 dow imbalance mag mln moc nasdaq"
-  ],
-  [
-   1795642195.250823,
-   "buy dip investors led losses market recover return stocks wrap"
-  ],
-  [
-   1795642855.5287418,
-   "authorizes breaking centers data deploy elon fcc follow million musk satellites space spacex"
-  ],
   [
    1795664702.3585587,
    "$nvda administration ceo discussed down forcefully huang invoking jensen nvidia powers reinstate stepped trump wapo wartime"
@@ -15033,6 +14990,50 @@
   [
    1796741158.9573853,
    "bessent beyond iran much next phase public secretary treasury view"
+  ],
+  [
+   1796741422.306319,
+   "bessent getting info investment iranian properties secretary treasury"
+  ],
+  [
+   1796741481.861648,
+   "$nvda china contact megaspeed nyt workers"
+  ],
+  [
+   1796741544.8657155,
+   "$nvda agency chinese contact executives megaspeed nyt spy"
+  ],
+  [
+   1796741661.7503898,
+   "acceleration bankruptcy bessent iran now phase secretary treasury"
+  ],
+  [
+   1796741663.7885745,
+   "bessent economy iran march secretary shrink treasury year"
+  ],
+  [
+   1796741721.4965887,
+   "$79 $82 $schw bofa charles cuts global objective price research schwab"
+  ],
+  [
+   1796741723.4902558,
+   "bessent flowing iranian minus oil secretary supplies treasury"
+  ],
+  [
+   1796741902.0747838,
+   "bessent buy china iranian oil secretary there treasury water"
+  ],
+  [
+   1796741960.3943956,
+   "agreed bessent iran nuclear secretary shouldn treasury weapon"
+  ],
+  [
+   1796742039.6047785,
+   "banking bessent china iran partner secretary system treasury"
+  ],
+  [
+   1796742143.4928994,
+   "agreement aid between billion breaking com constitution court deal declares follow health https insiderpaper judgement kenya kenyan last news nullified published read ruling signed states tuesday unconstitutional united violated year"
   ]
  ],
  "opt_daily_embed": {
