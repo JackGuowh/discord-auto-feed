@@ -3431,7 +3431,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796705876.0264108,
+ "congress_last_check": 1796707722.8432994,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3521,7 +3521,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796707216.8240302,
+ "earnings_last_check": 1796708084.504409,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7013,8 +7013,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151196",
-  "tg:FinancialJuice/151202",
   "tg:FinancialJuice/151209",
   "tg:FinancialJuice/151208",
   "tg:FinancialJuice/151207",
@@ -7812,7 +7810,9 @@
   "tg:FinancialJuice/152090",
   "tg:FinancialJuice/152089",
   "tg:FinancialJuice/152088",
-  "tg:FinancialJuice/152108"
+  "tg:FinancialJuice/152108",
+  "tg:FinancialJuice/152110",
+  "tg:FinancialJuice/152109"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11018,11 +11018,6 @@
   ]
  ],
  "futu": [
-  "futu:1006612185",
-  "futu:1006612145",
-  "futu:1006613018",
-  "futu:1006612752",
-  "futu:1006612712",
   "futu:1006612559",
   "futu:1006613710",
   "futu:1006613624",
@@ -11817,17 +11812,14 @@
   "futu:1006739627",
   "futu:1006739395",
   "futu:1006739011",
-  "futu:1006738945"
+  "futu:1006738945",
+  "futu:1006741394",
+  "futu:1006741332",
+  "futu:1006740712",
+  "futu:1006740637",
+  "futu:1006740309"
  ],
  "news_recent": [
-  [
-   1795574148.7263262,
-   "$nvda ceo com https huang jensen necessary nvidia pardon president trump watcherguru willing"
-  ],
-  [
-   1795574151.2080483,
-   "before believes but ceo congress follow huang jensen necessary need next nvidia one pardon post should tell testifies trump truth week when willing won"
-  ],
   [
    1795574153.108636,
    "$macro 100 1371 1645 2761 4058 500 dow imbalance mag mln moc nasdaq"
@@ -15019,6 +15011,14 @@
   [
    1796706160.8891144,
    "alert feature fraud introduces meta potential scam warn whatsapp"
+  ],
+  [
+   1796707902.4676957,
+   "$macro actual cpi dutch forecast mom previous"
+  ],
+  [
+   1796707904.4750533,
+   "cbs cpi dutch nov oct rises"
   ]
  ],
  "opt_daily_embed": {
