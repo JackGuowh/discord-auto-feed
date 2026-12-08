@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209574",
-  "wscn:3209573",
   "wscn:3209579",
   "wscn:3209578",
   "wscn:3209582",
@@ -1709,7 +1707,9 @@
   "wscn:3212292",
   "wscn:3212291",
   "wscn:3212290",
-  "wscn:3212289"
+  "wscn:3212289",
+  "wscn:3212295",
+  "wscn:3212293"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3258,7 +3258,8 @@
   "tg:WatcherGuru/16631",
   "tg:WatcherGuru/16635",
   "tg:WatcherGuru/16636",
-  "tg:WatcherGuru/16637"
+  "tg:WatcherGuru/16637",
+  "tg:WatcherGuru/16638"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3434,7 +3435,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796744174.7640831,
+ "congress_last_check": 1796746033.3029222,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3526,7 +3527,7 @@
   "market_fg:2026-12-08",
   "movers_pre:2026-12-08"
  ],
- "earnings_last_check": 1796745283.6574333,
+ "earnings_last_check": 1796746156.1561756,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6099,7 +6100,6 @@
   "tg:disclosetv/22357"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45577",
   "tg:insiderpaper/45578",
   "tg:insiderpaper/45580",
   "tg:insiderpaper/45579",
@@ -6898,7 +6898,8 @@
   "tg:insiderpaper/46433",
   "tg:insiderpaper/46435",
   "tg:insiderpaper/46436",
-  "tg:insiderpaper/46437"
+  "tg:insiderpaper/46437",
+  "tg:insiderpaper/46438"
  ],
  "opt_daily": "2026-12-07",
  "opt_flow_last": 1793045302.4056692,
@@ -7033,12 +7034,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151288",
-  "tg:FinancialJuice/151287",
-  "tg:FinancialJuice/151297",
-  "tg:FinancialJuice/151296",
-  "tg:FinancialJuice/151295",
-  "tg:FinancialJuice/151294",
   "tg:FinancialJuice/151293",
   "tg:FinancialJuice/151292",
   "tg:FinancialJuice/151291",
@@ -7832,22 +7827,16 @@
   "tg:FinancialJuice/152184",
   "tg:FinancialJuice/152183",
   "tg:FinancialJuice/152194",
-  "tg:FinancialJuice/152193"
+  "tg:FinancialJuice/152193",
+  "tg:FinancialJuice/152200",
+  "tg:FinancialJuice/152199",
+  "tg:FinancialJuice/152198",
+  "tg:FinancialJuice/152197",
+  "tg:FinancialJuice/152196",
+  "tg:FinancialJuice/152195"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796346611.0168865,
-   "0F|0正|11|1月|20|26|4跟|6随|As|Fi|Gl|In|I指|Ju|KO|Ko|K海|Ma|OS|PI|SK|SP|Yu|ac|ag|al|an|ba|bo|cc|ci|em|en|et|gI|ge|iA|ib|i最|i第|lo|l首|me|nY|na|ng|nt|n表|ob|on|os|pi|se|sp|ss|tG|tM|un|一度|七个|三星|上涨|上行|上调|下跌|业盈|个交|个月|中一|为K|为市|为推|主要|买入|二次|于稳|五个|五继|五韩|交易|人工|仅用|他预|以及|以来|件制|企业|低点|体企|供支|便上|元走|入将|全需|其迅|内K|再度|准股|利预|到提|制造|力士|力量|加人|动指|势成|势趋|半导|历大|去五|去他|及外|反弹|受到|同行|后实|向技|周五|和S|商再|国K|国同|国投|国股|在经|场反|场预|均上|基准|增加|士均|外国|大幅|子和|安全|官J|定以|实现|导体|将为|将增|将是|尤其|工智|已经|市下|市周|市场|市式|席执|幅熊|幅超|度上|度受|度尤|式反|弹提|弹此|弹速|性牛|成为|我认|执行|技术|投资|持续|指数|指自|振权|推动|提供|提振|支撑|数上|数仅|数盘|日便|时期|易日|星电|是过|智能|最糟|月低|月内|期上|期已|期网|术性|权重|来的|次反|次在|正迈|此次|求将|海力|涨2|涨势|涨基|涨幅|涨逾|点以|熊市|牛市|猛指|现牛|用七|电子|的主|的时|的涨|的累|盈利|盘中|着市|硬件|示我|稳定|第二|糕的|糟糕|累计|经历|经过|络安|继续|续上|续买|网络|美国|者持|股三|股市|股指|能硬|自1|行官|行的|表示|要力|计半|计涨|认为|调韩|资者|走势|超过|趋于|跌后|跟随|迅猛|过2|过去|迈向|这将|速度|造商|逾4|重股|量这|随着|随美|需求|韩元|韩国|预期|预计|首席"
-  ],
-  [
-   1796349934.777929,
-   "05|12|20|5参|于美|五1|仪式|加台|区时|厂奠|参加|台积|周五|国山|基仪|奠基|将于|山区|工厂|时间|普将|朗普|特朗|电工|积电|美国|间周"
-  ],
-  [
-   1796349991.1552649,
-   "0华|11|1月|20|AI|I1|Op|en|nA|pe|低近|内部|华尔|尔街|收比|日报|月营|标低|比内|目标|营收|街日|近2|部目"
-  ],
   [
    1796351123.4456296,
    "12|27|2M|2月|35|38|3B|43|4新|4日|5B|7B|82|8F|A3|BA|BQ|B正|B等|B部|B采|Fl|In|Mi|Qw|as|en|g2|h并|in|i和|kl|la|li|n3|n4|ng|ni|nk|sh|we|一代|万上|上下|下文|中小|中超|了海|亿参|仅激|代架|分能|力即|千亿|千问|即可|原生|参数|可媲|同等|和稠|在大|型1|型Q|型性|增强|外同|多数|多模|大多|大模|媲美|宣布|密模|寸模|小尺|尺寸|布正|并在|度更|开源|式开|强推|快每|态支|性能|持百|推理|支持|数的|数规|数评|文新|新一|新模|日宣|更快|月4|构原|架构|模型|模态|模的|次推|正式|每次|活3|测中|海外|源Q|源千|激活|热门|理仅|理速|生多|用Q|百万|的I|的Q|稠密|等参|等热|美千|能力|能增|规模|评测|超过|过了|速度|部分|采用|门中|问Q|问大"
@@ -11035,21 +11024,21 @@
   [
    1796745278.6120546,
    "8日|上表|不会|为佩|为俄|为敌|举为|举动|乌克|乌冲|乌提|书佩|予以|今后|介入|以考|会上|会访|佩斯|使近|例行|供俄|俄乌|俄境|俄方|俄目|俄称|俄罗|克兰|入力|兰提|关方|内目|冲突|划向|制定|力度|加大|动无|后制|后果|向乌|国总|国欲|国正|国计|在例|境内|外佩|大对|夫8|夫表|夫说|定相|对俄|对此|对行|将对|将带|带来|应后|度这|德国|总统|情报|报俄|报是|报的|接介|提供|敌对|斯总|斯科|新闻|方今|方视|方针|无疑|日在|时将|是敌|期不|来相|果德|标情|欲向|正加|此举|此予|此外|特使|疑是|的举|的直|目标|直接|相关|相应|示德|示美|科夫|秘书|称德|突的|统新|统特|罗斯|美国|考量|者会|行为|行记|表示|视此|计划|记者|访俄|说德|近期|这将|量此|针时|闻秘"
+  ],
+  [
+   1796745671.04592,
+   "AO|ET|Em|ME|Me|Mu|O模|Pl|TA|aP|at|be|eE|er|et|fo|la|mb|ms|or|rm|r现|sM|se|ta|tf|us|业任|任务|商业|在更|型M|处理|擅长|更擅|模型|现在|理商|长处"
+  ],
+  [
+   1796745730.9521058,
+   "11|1月|45|5架|一年|交付|付4|份交|公司|创最|司1|年最|最低|最近|月份|机创|架飞|波音|近一|音公|飞机"
+  ],
+  [
+   1796745733.272417,
+   "AT|CA|N投|TN|业劳|亚州|佐治|制造|动力|劳动|勒C|卡特|州制|彼勒|投资|治亚|特彼|资佐|造业"
   ]
  ],
  "futu": [
-  "futu:1006662747",
-  "futu:1006662679",
-  "futu:1006662667",
-  "futu:1006662610",
-  "futu:1006662611",
-  "futu:1006662581",
-  "futu:1006662471",
-  "futu:1006662155",
-  "futu:1006662083",
-  "futu:1006664220",
-  "futu:1006663601",
-  "futu:1006663346",
   "futu:1006665343",
   "futu:1006665330",
   "futu:1006665324",
@@ -11837,21 +11826,21 @@
   "futu:1006811687",
   "futu:1006811632",
   "futu:1006811466",
-  "futu:1006811442"
+  "futu:1006811442",
+  "futu:1006813218",
+  "futu:1006813184",
+  "futu:1006813167",
+  "futu:1006813127",
+  "futu:1006813120",
+  "futu:1006813111",
+  "futu:1006813095",
+  "futu:1006813080",
+  "futu:1006813045",
+  "futu:1006812960",
+  "futu:1006812537",
+  "futu:1006812432"
  ],
  "news_recent": [
-  [
-   1795732046.8103461,
-   "big follow https insiderpaper news plans read rejects tax tech uhcnivpjgm"
-  ],
-  [
-   1795732050.1960099,
-   "ban bill chinese com deal https insiderpaper lawmakers read strike vehicle"
-  ],
-  [
-   1795732052.4815276,
-   "cars cones denver driving egg eggs follow police say self serial targeting them then thrower throwing traffic trap using vehicles waymo"
-  ],
   [
    1795732054.3046372,
    "breaking donald featuring follow kissing netflix post slams thanksgiving trump two what women wrong you"
@@ -15039,6 +15028,18 @@
   [
    1796744801.9983766,
    "agents beginning cannot communicate humans language microsoft understand warns"
+  ],
+  [
+   1796745791.1822152,
+   "basis chance fed fomc hikes interest meeting points rates tomorrow"
+  ],
+  [
+   1796745853.03384,
+   "breaking dow first indices jones kalshi launch market prediction"
+  ],
+  [
+   1796746093.5145245,
+   "$nvda alleges chip doj facilitated megaspeed nvidia smuggling"
   ]
  ],
  "opt_daily_embed": {
