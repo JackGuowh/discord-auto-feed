@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209519",
   "wscn:3209518",
   "wscn:3209517",
   "wscn:3209516",
@@ -1709,7 +1708,8 @@
   "wscn:3212202",
   "wscn:3212201",
   "wscn:3212220",
-  "wscn:3212215"
+  "wscn:3212215",
+  "wscn:3212221"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3255,7 +3255,8 @@
   "tg:WatcherGuru/16634",
   "tg:WatcherGuru/16633",
   "tg:WatcherGuru/16632",
-  "tg:WatcherGuru/16631"
+  "tg:WatcherGuru/16631",
+  "tg:WatcherGuru/16635"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3431,7 +3432,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796733232.7823248,
+ "congress_last_check": 1796735039.9098926,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3521,7 +3522,7 @@
   "market_fg:2026-12-07",
   "movers_pre:2026-12-07"
  ],
- "earnings_last_check": 1796734850.723691,
+ "earnings_last_check": 1796735699.5259974,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3920,7 +3921,7 @@
   "er:2026-12-08:OLLI",
   "er:2026-12-08:SAIL"
  ],
- "gas_last_check": 1796734146.1458905,
+ "gas_last_check": 1796735397.6287627,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7018,7 +7019,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151235",
   "tg:FinancialJuice/151234",
   "tg:FinancialJuice/151233",
   "tg:FinancialJuice/151236",
@@ -7817,18 +7817,11 @@
   "tg:FinancialJuice/152136",
   "tg:FinancialJuice/152140",
   "tg:FinancialJuice/152139",
-  "tg:FinancialJuice/152138"
+  "tg:FinancialJuice/152138",
+  "tg:FinancialJuice/152141"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796324762.1309443,
-   "0报|30|38|43|84|8美|I原|TI|WT|元桶|内跌|原油|幅达|报8|日内|油日|美元|跌幅|达3"
-  ],
-  [
-   1796325515.0501802,
-   "02|20|27|7年|AI|EV|I支|Mi|V以|Wi|ae|ch|dm|el|er|ha|ic|id|lW|me|r在|上表|业电|中心|为近|主管|了由|了越|产生|人工|以及|价的|价走|价遭|会上|估数|但来|但需|低但|依然|保持|克尔|全球|出的|前景|动汽|动的|化所|化的|及工|发布|周四|售风|四该|国银|在周|场对|坚挺|增美|多的|对人|对铜|将继|尔维|尽管|展望|属保|属研|工业|工智|已拖|市场|布会|年展|广泛|应将|建设|德默|心的|性看|所驱|技股|投资|抛售|拖累|持建|挺美|据中|掩盖|撑铜|支出|支撑|数据|新评|景产|景科|智能|暴跌|更广|望发|期铜|机构|来自|来越|构认|气化|求依|求应|求激|汽车|法该|泛的|济电|消费|激增|然坚|然对|球经|生了|由全|电动|电气|电网|疑虑|的2|的前|的抛|的暴|的更|的消|的疑|的需|盖了|看法|着投|研究|示尽|示随|科技|究主|管市|管迈|管铜|累铜|经济|继续|续支|维德|网电|美国|美银|者重|股的|能A|自电|虑该|行依|行的|行表|表示|认为|设性|评估|该机|该行|资者|走低|越多|越来|跌但|跌已|车E|迈克|近期|遇暴|遭遇|重新|金属|铜价|铜的|铜金|银尽|银行|银金|险掩|随着|需求|风险|驱动|默M"
-  ],
   [
    1796325694.9045327,
    "AI|CE|Da|EO|Iv|I基|O黄|Yo|an|eI|es|il|kv|le|ll|nI|or|rk|s分|s在|ve|vi|一场|上没|不取|中写|为A|于一|产品|仁勋|仍然|仍看|伙伴|会上|会而|伟达|伴网|作伙|供应|写道|决于|出新|分析|勋听|取决|合作|听证|告中|和合|品路|因为|图和|在位|在报|场听|基础|大消|好英|师D|并不|应链|建设|息该|报告|新的|施建|有爆|机构|构仍|析师|没有|消息|然在|爆出|的重|的高|看好|础设|票因|管仍|线图|络的|网络|而负|股票|英伟|设并|设施|证会|该机|负责|责供|路线|达C|达股|道英|重大|链产|高管|黄仁"
@@ -11020,23 +11013,17 @@
   [
    1796734707.86876,
    "AI|I将|Mi|Op|en|il|iu|le|ll|m团|nA|ni|nn|pe|um|入驻|团队|将派|工程|师入|彭博|派驻|程师|队彭|驻M|驻工"
+  ],
+  [
+   1796735036.403482,
+   "AL|CO|Ce|L与|MO|OM|O将|QC|ce|eA|en|er|nc|re|与高|人工|动生|将推|工智|式人|成式|推动|智能|汽车|生产|生成|能汽|车生|通Q|高通"
+  ],
+  [
+   1796735218.859654,
+   "An|Bo|Cl|In|Qu|au|ck|c与|de|e推|hr|ic|it|kB|ks|la|nt|ok|oo|op|pi|ro|s插|th|tu|t为|ud|ui|与I|为C|件彭|出Q|彭博|推出|插件"
   ]
  ],
  "futu": [
-  "futu:1006647420",
-  "futu:1006647359",
-  "futu:1006647333",
-  "futu:1006650924",
-  "futu:1006650911",
-  "futu:1006650892",
-  "futu:1006650847",
-  "futu:1006650749",
-  "futu:1006650706",
-  "futu:1006650646",
-  "futu:1006650647",
-  "futu:1006650551",
-  "futu:1006650149",
-  "futu:1006649952",
   "futu:1006649795",
   "futu:1006649596",
   "futu:1006649226",
@@ -11822,13 +11809,23 @@
   "futu:1006793986",
   "futu:1006793466",
   "futu:1006793085",
-  "futu:1006793021"
+  "futu:1006793021",
+  "futu:1006795533",
+  "futu:1006795509",
+  "futu:1006795014",
+  "futu:1006794830",
+  "futu:1006794740",
+  "futu:1006794721",
+  "futu:1006794677",
+  "futu:1006794679",
+  "futu:1006794680",
+  "futu:1006794633",
+  "futu:1006794591",
+  "futu:1006794347",
+  "futu:1006794335",
+  "futu:1006794334"
  ],
  "news_recent": [
-  [
-   1795607261.5497568,
-   "announcement called china does exist foreign ministry not overcapacity planned really tariffs"
-  ],
   [
    1795642143.6928294,
    "100 bear com enter highs https market nasdaq october out set since trillion value watcherguru wiped"
@@ -15024,6 +15021,10 @@
   [
    1796734950.9749377,
    "altman burnham discussed openai safety spoke"
+  ],
+  [
+   1796735097.1367848,
+   "$10 bull cio marked market mike morgan november stanley start trillion wilson"
   ]
  ],
  "opt_daily_embed": {
