@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209875",
   "wscn:3209870",
   "wscn:3209869",
   "wscn:3209896",
@@ -1709,7 +1708,8 @@
   "wscn:3212416",
   "wscn:3212423",
   "wscn:3212422",
-  "wscn:3212421"
+  "wscn:3212421",
+  "wscn:3212425"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3443,7 +3443,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796769851.40569,
+ "congress_last_check": 1796771690.2962847,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3537,7 +3537,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796771366.4565039,
+ "earnings_last_check": 1796771992.6760247,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3941,7 +3941,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796770952.5016415,
+ "gas_last_check": 1796772167.7827363,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4046,7 +4046,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMijgFBVV95cUxONFhjMjREMWlWOXA4ZWN0ZTNWaXd5c1k5WXB5U0NMZUF0M1RCOGxFNi1nQXZEdEpQOHFVSXNOMTF6VGt4Y2VFeGJPaEpiU1VQQXk4Z09Qb1ljbUdoTmdCRTYtX2FGS0RGS2VPaEsxSGRYZTdYY0NnWXpNLVdTeG42UWxQY2NhcXoyYzZOZV9R",
   "gas:CBMifEFVX3lxTE9OMGZQX3V3dVZLN0UtdjU5eGFSdjZfMDdMem9TbGk0cENVRXd3S2d6RVlRWElCSXhROERmTldvdW9tWnlKbkVpWFVEYWVWLTVCQjJ4V3NZWFdTc3lWZkFIZE5tQWRJZ3NyS1lqV1lhWnFmZXlReXJTM3lkZ1M",
   "gas:CBMi6gFBVV95cUxNWTJFanpqYXlYSE9wTFRHMDloaG1CQ21FejZlX1BKcUxRRmRmR0QxT21kVnZpRnZ3Zk5Ucmt2NU1aNXhwd3J2VkNaZV9IRFlZRk1IMlE3aUlndWJPT1M4WUY0emIwbDRzc1VkSlVIbS12VUlVV01nWjNBUzZjbjA4ZDZ2Tjd4X3BfRnhiR3I4eGZ0cVhmbV9xRUtyWHNaMzJkS0hFV0t6T3BJeFh6TWloZFVOT3Yxa1lrV0NCVzUyaGg4elBUXzAxRHV3X1o0aXpIMHNsUzhFRzA2OEZiaHBheGdNZXVxNVQyVmc",
   "gas:CBMiwgFBVV95cUxPb0Y4Rkg4NWhnbFU3LXhua1VIYVcya0JhZTFXNmw5Mk9VWjNJX1pTZmRUZ051NjdNQXlZaEM0QXlLVFlxRHVpakZDOWhXN1ZRV0JPX0Fwd05oSVVXZFYxRFBlTmlSVGRCUXc2cWJXLWV5cExRamxlTnhmR3ZubzRrQ3l5NHdDWjZFMDFPTkxoSG1Hbi1TLThmdEdOamVCbjNmQ3dKWFd1VXNnRW1wVEUxUU1KemMzSlEtVHh5eWstNnI2Zw",
@@ -4845,7 +4844,8 @@
   "gas:CBMiggFBVV95cUxOSDNpOXFiMzJuY1lLamo4SmtHREVYbjI0XzRkQ25Td280b3BIUUJjSHlHb3pFTzEtTWdUSnB3WkVzZUxoTVR5bHlFYVQ4T2dSa2xWckduZF9LNEQ3ckFFWkMyUHBwM18ydFhiVkxYcFo3aEM1T3IzTVo1LThqZkVaMkJB",
   "gas:CBMisgFBVV95cUxOdzBLV19Sb21YeXF2MkhuUW8yRHlmZy1IS3VoZ2JQanNPSnhqUDNsOUVveFRiN1lsWTF2ekNOajlUMGc2QmZmVkUtdlFjeWk2aExOWkVLX180OXhfemFLandpSlIwMlVGNVp0T2tZUDBVMTZpdlNPdzhqYzl4UlJ6azl2Q3d0SWFnenBNYm5KSEplRmViUFdHV3hNejVkYVNhWVRuOUFzcHVKdk9RQmJzYU5R",
   "gas:CBMiZEFVX3lxTE1aREEzUGtvRDktQjU4UUFJTG1wWGdOdGVZUkRiTzlEWU1acC16XzUxbGtSVWtxSXRWaWhxZ2szYXlrb2R1TWFHOEJ4NWZGaEZKN2dUcm13Z0ttQVI0Y3Vwc2dfeWbSAXhBVV95cUxNck9CVjZHY25USjdHYXkyNmpMLTZoek9NalNadDMxY1A3YTRqTnlmOFY1cm5ZR2pGRXk5UGo0ZW9fb3RnY29Ub0t2LVVMeDFrTDRoVnlmWnNHREpZOE9rY25jZkt6QXZSdV9MZHNSbU9wVGRtckowb00",
-  "gas:CBMibEFVX3lxTE9sWmhqLU05c1JxXzNNa3ZqSGNmZmZvY2EtN3NzeS0tbkFNRnY5TDN5V2NVVndDMmxLSmFpbmlDUzhlaTB2T01QbkUxbHBpWVVoN1lsYTA0NFJVR0xNZ3dGQlNKQVZPb3VwdENWdg"
+  "gas:CBMibEFVX3lxTE9sWmhqLU05c1JxXzNNa3ZqSGNmZmZvY2EtN3NzeS0tbkFNRnY5TDN5V2NVVndDMmxLSmFpbmlDUzhlaTB2T01QbkUxbHBpWVVoN1lsYTA0NFJVR0xNZ3dGQlNKQVZPb3VwdENWdg",
+  "gas:CBMiZEFVX3lxTE95MmNBUEJkLWQ3YlBwWTRCdWJEQkZmTWh1YUVUVXJfU0NrRHRXUFd6Z1dRS2NVSUdINmFZOC1yR2pTUzRCdVdwVlhkMW1LUUY2MmJ2TW1aZlJMYWZadzAwUU5GS2k"
  ],
  "shows_last_day": "2026-12-08",
  "shows_init": "2026-10-22",
@@ -7856,10 +7856,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796394632.5851707,
-   "00|02|03|07|0跌|11|15|1纳|23|25|3明|3百|3纳|50|51|58|59|5英|69|73|8理|99|9标|9美|中国|伟达|克中|公司|司跌|国超|国金|尔跌|度跌|开盘|微公|想汽|技股|指开|指数|指跌|数跌|斯达|明星|星科|普5|标普|汽车|特尔|理想|百度|盘跌|科技|纳指|纳斯|美国|股英|英伟|英特|超微|跌0|跌1|跌2|跌5|跌6|车跌|达克|达跌|道指|金龙|龙指"
-  ],
   [
    1796394670.7092037,
    "00|01|05|08|0Q|0亿|0指|10|11|15|19|1月|1标|22|2特|36|45|50|59|5Q|5英|6前|7据|8纳|8苹|9微|9报|AA|AN|AO|AP|An|DA|FT|HY|KH|K海|LA|LO|La|MS|NT|NV|O下|O大|O涨|O跌|PL|Qu|Q文|SF|SK|SL|TO|TS|VD|XL|YO|ab|an|bs|cA|hr|ic|mX|nt|op|pi|ro|s跌|th|tu|ua|um|一交|三大|下跌|交1|交易|亿美|件S|伟达|元建|其放|农意|分化|划A|前一|力士|势分|化道|厂计|增长|士S|外负|大涨|大股|大跌|将推|州4|建厂|开盘|弃纽|微软|悉将|意外|报道|拉T|指数|指涨|指走|指跌|据悉|推迟|提交|放弃|数跌|文件|斯拉|日大|易日|普5|月非|果A|标普|海力|涨0|涨1|特斯|盘三|称其|约州|纳指|纽约|美元|美股|股开|股指|英伟|苹果|计划|负增|走势|跌0|跌1|跌2|跌3|跌5|跌7|软M|达N|迟提|道指|道称|长美|非农"
@@ -11055,10 +11051,13 @@
   [
    1796770949.5345168,
    "BM|IB|M联|Po|Pr|co|gi|ic|is|it|li|lo|og|ol|o报|ro|s等|ti|一名|一步|万斯|三下|下午|与关|业代|两人|两名|个重|中一|为该|主席|主持|举行|之间|也将|事管|于当|人事|人和|人均|代表|以增|企业|会企|会的|会议|何改|作组|充称|克莱|全与|全防|共同|关键|其中|出席|别工|副主|副总|力该|加其|加强|包括|区银|午在|协会|协调|参会|参加|及美|各个|同主|名政|名美|员补|员表|员透|周三|和政|和美|国人|国关|国副|国国|国家|国政|国独|圆桌|在白|在进|地时|均为|域包|基础|增强|备数|外美|大通|如何|安全|官员|宫举|宫超|家协|家情|将于|将出|将参|将由|局局|局总|局长|工作|已筹|席参|席美|并探|府之|府官|强私|强美|当地|快递|总监|总统|情报|护能|报局|报道|括摩|持两|据P|探讨|措施|摩根|改进|政府|数周|斯也|斯科|施以|施圆|施的|施联|施负|旨在|时间|智能|有措|来自|根大|桌会|次会|此外|此次|步加|济领|特共|特别|独立|现有|理局|由美|白宫|的代|的协|的安|监克|盛I|盟及|础设|示此|社区|私营|科特|称会|立社|等此|筹备|管理|级智|组副|组将|经济|络安|统万|网络|美国|联盟|联邦|能力|能特|自各|莱顿|营部|行家|行网|补充|表也|表来|表示|要经|讨如|议会|议将|议已|议旨|设施|该官|该工|调并|负责|责人|超级|进一|进现|透露|递P|通高|道两|邦快|部门|重要|银行|键基|长斯|门关|间周|间的|防护|露白|顿和|领域|高盛"
+  ],
+  [
+   1796771749.872996,
+   "00|01|02|03|0Q|0万|10|11|12|18|1k|1个|1月|20|25|26|2月|2进|30|3三|3元|3实|40|41|45|4英|50|5基|5秒|6年|7微|8原|9日|AI|AP|AW|An|Az|BM|Ba|Cl|Ha|IB|I开|I成|I最|M涨|Na|PI|Q季|SA|WS|Wa|a3|an|ap|au|c收|de|e使|e等|hr|ic|k退|la|na|no|nt|n支|oB|op|pi|pp|py|re|ro|th|ud|ur|yW|zu|一度|一致|万吨|三代|三大|三将|与多|两年|个月|中国|云计|五年|五连|亚马|交1|产管|代图|价一|价美|休金|伟达|低0|作逻|使用|倍增|储本|像模|元秒|入数|全定|六个|内整|写A|准版|准编|出4|出口|分科|则禁|创作|创近|创逾|利用|制华|前1|力挺|加息|华尔|单次|原油|反弹|发密|发布|发现|口倍|口创|口同|口突|另类|同比|后该|吨铜|周三|周加|和微|国1|国政|图像|图创|场完|场法|型H|型N|基点|增3|增4|增报|多轮|大模|大美|大通|字市|季报|完全|定价|定问|实现|实谷|客户|宽4|密码|将补|尔街|属实|巴发|巴巴|市场|布第|布视|年1|年新|府放|度跌|开发|弹I|微软|性阿|息2|息属|成图|成大|成电|户利|户锁|所有|技股|把A|投资|报A|报道|持单|指反|指闪|挺三|据泄|据证|摩根|支持|收紧|改写|改客|放宽|政府|数字|数据|整改|新机|新高|方法|日部|早餐|明消|曝数|最低|月9|月内|月出|月集|有用|期美|未发|本周|机构|机遇|来新|构迎|标准|根大|模型|次把|次直|欧盟|歌改|止所|比增|求亚|油进|泄露|法摩|法要|消息|涨4|涨近|点预|版A|现精|现证|理机|生成|用A|用户|用规|电路|盟首|直出|码破|破5|破解|禁止|科技|秒视|称未|称英|突破|第三|等云|算纳|管理|类资|精准|紧C|纳入|编辑|美国|美联|美股|联储|股价|股力|股指|致性|英伟|行称|街另|街见|补交|被曝|要求|见闻|规则|视频|解方|计算|证据|证明|该行|谷歌|资产|资限|跌后|跌市|跌近|路出|轮一|软六|软涨|辑与|辑发|达五|达周|迎来|近3|近7|近两|进口|连跌|退休|逊和|通被|逻辑|逾五|遇欧|道称|部分|里巴|金投|铜进|锁定|闪跌|问题|闻早|阿里|限制|集成|露股|预期|频标|频生|题中|餐2|首次|马逊|高前|高同"
   ]
  ],
  "futu": [
-  "futu:1006681882",
   "futu:1006681869",
   "futu:1006681676",
   "futu:1006681658",
@@ -11857,7 +11856,8 @@
   "futu:1006836666",
   "futu:1006836257",
   "futu:1006836253",
-  "futu:1006836210"
+  "futu:1006836210",
+  "futu:1006837583"
  ],
  "news_recent": [
   [
