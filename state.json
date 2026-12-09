@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210098",
   "wscn:3210097",
   "wscn:3210095",
   "wscn:3210104",
@@ -1709,7 +1708,8 @@
   "wscn:3212665",
   "wscn:3212663",
   "wscn:3212708",
-  "wscn:3212705"
+  "wscn:3212705",
+  "wscn:3212726"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3541,7 +3541,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796811009.9790425,
+ "earnings_last_check": 1796811824.9622977,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3945,7 +3945,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796810259.4409742,
+ "gas_last_check": 1796811460.2416348,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4050,7 +4050,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi0wFBVV95cUxOc2xTWV9YaUxNQVNYdXdvYk8xNFdDOUwwdGxrcHRTVnRleU5Xd3ZId2cyQm95aUxKQm1DOXA2UU4tVU1xRjQxdUVvVU05V0REVWUwQ2pFbjQ4cldpUGtidk9lUDBvVVZ5QkFoaHdROVJCZTBwUlhFR3lmb3UtVUVEZjdya2xoWnYwVzQ2MnRxajFXeWhpZGpyd3hQWWVsdnBaUmtpZjF2QzRqWWZheEdMalgzYjRHeFFjZVE3RzhwS2pFaG92d2lYbHJEU2M3YTRtMVpZ",
   "gas:CBMi0wFBVV95cUxQYVd6dHV1OTlHR0ZuWV9OX1REM1pKTkN3T25UVkFlLWhmc2pZOTF0OVJNemNUZ0FxMVpIeXJPN1E5N2lQOExTUzJLUmpfMHdxU3ktMVgzNVRKNGhIbzBwT2ZhNXNtWmp1Ump2Yko2YVVGZm5wd3ExU0lDaTVXLVpsdGh3MlpMVDZyRlJFcDlXSVYtekEtUTZ4MEMwcmEtR3NhVUM5RWRiRXBUNUE5a3NQRlA0eWQ4bWxQMnp3cnZ0N2diakx5bGtIMTQxcGlzcnFvcDhB0gHYAUFVX3lxTE1JbExhRVFUT3ZNWV9vQ0diaTNuX0UydmIzWFNPbGthX01wRGdsMWtqRGpndVlfekhDZl8xc2U0bHUwMnJ4eDVWQy1UYm1RbUpFQzJJYmNEZzVVdktCakd4cW42QklRS0FKVkFiNmtSSGk3NWJNcmd1TDhzWThPaWN6VkVWbG5UaTVNaUpwMTA1NVZDT0tEUnkwNVNHZTh0aXNiclhoeHJXMXNTNkRxYXpfZFRfWFJrb0xXMVdMZkN0VDV3cmdBYTRoQmk2VVFYLVhtU1JDM1ZRRg",
   "gas:CBMiZEFVX3lxTE1PZXRkZkp2VUZVUVN2RGhkNUMxd0N0dmlYaWhvZkxCWlM5TmI1ODFSTFFzRTdSYzZFWktJTHlFX3lHTktvc2JQRlRiLTBwdGRmakhjNGJ0SGZsczNISXY1cjM2Mk0",
   "gas:CBMi0gFBVV95cUxPdEV5bzJOUHRjeVpKWlBwaUp3dU5QQ1lqcWR4dDhYcHBSYzB4Qmx5R3pLNlFlcHRUVWMybXNBdDFyR0NHYjJfdGtWSVJYdEJiU3JjRVJSSTM3OFppb2dWNXZvUzJZaVZLT0ktWUwxa3pJTGg2OGRuTEpNRm15b0Jac25nVTBXbTE1S2VYZDNHekNJVmVNRlBhNC1oV1ZfczY5RE9UWDZUQlJtSnRhREZObExwV2x3aUhiVTJDTXlndHZmaVhtLWt4bkU0SVpGWVg0dXc",
@@ -4849,7 +4848,8 @@
   "gas:CBMiVEFVX3lxTE9SUlhEU2k2Z1plUVBDWEZJLVVNR1JaSW05MGJfMFhwbWx0Tkc5ZHZXVjBqaTdHbHpRbEtvUjU2NE51aHZ6bVRiSEpmdHd3OHpYZkFBQw",
   "gas:CBMiY0FVX3lxTFBKY0l6VGdiRkt6SnNwcjl5NUgtY3ZxdHoxTGxQNzVfLWFrbVRvTVhmcGZuNGZTMzNaN2N6N1FGa0pPUDFGWlNLRUFVQm85T1oxR1M1c0Jzc09Pd0hwOVNMd21Pcw",
   "gas:CBMiekFVX3lxTE0ySXNFQU92b1VWcjVJNmVjM0w1N3NwUXNoeDdyMmpETlVraEhLOVN2akpDbFFUNHYteEFIRTBhYURZWXdFNDd1dEhlSFd2cmJfRHBkWXJvWWpFSTZxUkdIa0VJcFg5T1hTS0pZOU5BVzVWZ1g4bzJ1UkxB",
-  "gas:CBMi_wFBVV95cUxNWnhjbWhnOUlSTGRBS0pSenctRS1hZHNqOUZwM3JydG9DODNaRmRGNkVZVUtZalRKbnFRdmJpSS1IOFVkYTBFOXhxb2JQMlNCV1ZQcXdsckNWNlZvRWlTVndrNjNzd3NHUEgwc0FwNW91b2dUQ1dlZG5Fd0RwOVhoTzhtYkV4TWU1WEJ5ekhIT1lIZzQwM1hwTHpfVXVoWEE1bzBfNDhPR2lmZlgzRnoxaklsQlk1aG01ZHBuTFBmU0g1UzFuWjN0SDJWQU5FSG50cGhiN28td1JYU2tVSWxvcTBITDhtLVU2MTlmampHejhnTTIzbW1JcmRybi03SDg"
+  "gas:CBMi_wFBVV95cUxNWnhjbWhnOUlSTGRBS0pSenctRS1hZHNqOUZwM3JydG9DODNaRmRGNkVZVUtZalRKbnFRdmJpSS1IOFVkYTBFOXhxb2JQMlNCV1ZQcXdsckNWNlZvRWlTVndrNjNzd3NHUEgwc0FwNW91b2dUQ1dlZG5Fd0RwOVhoTzhtYkV4TWU1WEJ5ekhIT1lIZzQwM1hwTHpfVXVoWEE1bzBfNDhPR2lmZlgzRnoxaklsQlk1aG01ZHBuTFBmU0g1UzFuWjN0SDJWQU5FSG50cGhiN28td1JYU2tVSWxvcTBITDhtLVU2MTlmampHejhnTTIzbW1JcmRybi03SDg",
+  "gas:CBMisgFBVV95cUxOMkxoYVNta1VDR0t6QXhiVU5TaHdtVW9uZEw1M0RrUkxPdUNjeGpWeklyTjV2VHl2TTc2T1ozZXJqcnBoN21CQVFrSTMzWU5fLVc1QjZORnBUR003ZmFXXzBhcjh2U3NYMmdmZFZxVlV1bVlPRTZvSXZlVWF2dnFFMXZuVHhVSnZuVTNrZ2lFS3E4eWJFUUxWTWdjbEVoMmtDS0RIY0ZYdldjd1dqaHJ4c0NB"
  ],
  "shows_last_day": "2026-12-08",
  "shows_init": "2026-10-22",
@@ -7059,9 +7059,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151482",
-  "tg:FinancialJuice/151481",
-  "tg:FinancialJuice/151480",
   "tg:FinancialJuice/151479",
   "tg:FinancialJuice/151483",
   "tg:FinancialJuice/151484",
@@ -7858,18 +7855,13 @@
   "tg:FinancialJuice/152382",
   "tg:FinancialJuice/152384",
   "tg:FinancialJuice/152386",
-  "tg:FinancialJuice/152385"
+  "tg:FinancialJuice/152385",
+  "tg:FinancialJuice/152389",
+  "tg:FinancialJuice/152388",
+  "tg:FinancialJuice/152387"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796407269.8302844,
-   "07|60|7前|井数|值6|前值|国总|总钻|数6|美国|钻井"
-  ],
-  [
-   1796407272.2524111,
-   "AI|AN|An|I因|I智|NT|Op|O与|TO|cA|en|hr|ic|nA|nt|op|pe|pi|ro|th|与O|临欧|体逃|因A|场消|市场|式调|息A|智能|欧盟|正式|消息|盟正|能体|调查|逃逸|逸问|问题|面临|题面"
-  ],
   [
    1796407328.8991988,
    "12|27|7前|井数|值1|前值|国天|天然|数1|气钻|然气|美国|钻井"
@@ -11061,15 +11053,17 @@
   [
    1796810196.6317823,
    "Po|co|ic|it|li|ol|ti|件实|低进|关税|分加|加拿|协美|及零|口关|和加|国和|国或|大接|大汽|妥协|实施|对部|就汽|成妥|或对|拿大|接近|施较|汽车|税P|税达|美国|车关|车及|较低|达成|近就|进口|部件|部分|零部"
+  ],
+  [
+   1796811098.331474,
+   "AI|AX|IO|I保|OS|XI|人工|件工|保护|全软|关键|利用|够利|安全|寻求|工智|工程|师A|府关|府正|护联|招聘|政府|普政|智能|朗普|正寻|求招|特朗|用人|的网|程师|系统|络安|统的|网络|联邦|聘能|能A|能够|软件|邦政|键系"
+  ],
+  [
+   1796811399.3359647,
+   "13|14|2美|35|42|5美|CO|N目|OP|PN|下调|从1|价从|元下|大通|将康|康菲|摩根|标价|根大|油C|目标|石油|美元|至1|菲石|调至|通将"
   ]
  ],
  "futu": [
-  "futu:1006765912",
-  "futu:1006765395",
-  "futu:1006765179",
-  "futu:1006764966",
-  "futu:1006764522",
-  "futu:1006764488",
   "futu:1006764414",
   "futu:1006768693",
   "futu:1006767666",
@@ -11863,13 +11857,15 @@
   "futu:1006900176",
   "futu:1006899928",
   "futu:1006899765",
-  "futu:1006899739"
+  "futu:1006899739",
+  "futu:1006902461",
+  "futu:1006902161",
+  "futu:1006901597",
+  "futu:1006901490",
+  "futu:1006901472",
+  "futu:1006901187"
  ],
  "news_recent": [
-  [
-   1796066458.1765065,
-   "$wlfi crashed cryptocurrency democrats expected family financial investigate liberty trump week world"
-  ],
   [
    1796067081.9077487,
    "$82 barrel cents crude down futures jan nymex settle wti"
@@ -15065,6 +15061,10 @@
   [
    1796811074.1022747,
    "2036 388 austria average bond eu517 million sells"
+  ],
+  [
+   1796811160.9534547,
+   "2033 920 austria average bonds launches million"
   ]
  ],
  "opt_daily_embed": {
