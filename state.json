@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210110",
   "wscn:3210109",
   "wscn:3210108",
   "wscn:3210124",
@@ -1709,7 +1708,8 @@
   "wscn:3212762",
   "wscn:3212773",
   "wscn:3212784",
-  "wscn:3212792"
+  "wscn:3212792",
+  "wscn:3212793"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3542,7 +3542,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796819870.8748317,
+ "earnings_last_check": 1796820737.6649497,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3949,7 +3949,7 @@
   "er:2026-12-09:CHWY",
   "er:2026-12-09:CGNT"
  ],
- "gas_last_check": 1796818823.895398,
+ "gas_last_check": 1796820093.019354,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4054,7 +4054,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMimgFBVV95cUxPZG5GUExKS0pXSjM5QlRyc1RiMkJIM1JqbVB2MDdUTmFaRVpXcnBlMzNueG9QN2duUzJOODdXOGFBNWNQRE9DT2xtVUxQcUExVC1UYTJRYV95cGdrdTlUNmdyUHJiMmRoRV9feXVpVDRMT0tjX3lmd0FsUV9ybGpUTDJfU3pIWFBtek9ZVHhVdHRVdlJtTnFhbTlR",
   "gas:CBMi9wFBVV95cUxOTzhzVjk0ckFaU0VSeUFma3N5Y1hDR0dvQ0RLdjRwd2luRFJhYVBTVFUyZHVjUERHNFZhNENTMTA0LUhaR2llOGZFOGJPQjdKZ3VqRGJPNmg1VmVQQVBsR2RYc1ZGa1hHQjZ1X1NSQlNvMVlDZDM3amQzeDFlTXVpWTJ1WEV1ZW1POFhFcmJvWV9CdXM5MWlPTGtuSGtQVUxoT2JwdDg5TWdBWGRVdlVWcEdiTk4xYWdpb3RJaFdpT1hUV1dGX3EtZXNmVGJ1NW50LTlrN1dJcnpReGZDU1F4TWhwVGpnc2JfUF9vbENDQlNPNmxFN2xN0gH3AUFVX3lxTE5POHNWOTRyQVpTRVJ5QWZrc3ljWENHR29DREt2NHB3aW5EUmFhUFNUVTJkdWNQREc0VmE0Q1MxMDQtSFpHaWU4ZkU4Yk9CN0pndWpEYk82aDVWZVBBUGxHZFhzVkZrWEdCNnVfU1JCU28xWUNkMzdqZDN4MWVNdWlZMnVYRXVlbU84WEVyYm9ZX0J1czkxaU9Ma25Ia1BVTGhPYnB0ODlNZ0FYZFV2VVZwR2JOTjFhZ2lvdEloV2lPWFRXV0ZfcS1lc2ZUYnU1bnQtOWs3V0lyelF4ZkNTUXhNaHBUamdzYl9QX29sQ0NCU082bEU3bE0",
   "gas:CBMi2AFBVV95cUxPeG5lYUwwS2lockdod0lqTXpCcloxQldldDJ0ZGZvb0dGN1B1X2tDanQ4YXpmY3RuSld2Q0VsdHdfb29vbjVJVnFtcDdTbi02TFdpQ2d5UjczQkxFcExaNmJhSGNqemhmLWctbXBCcVRJTENScThIQjhOQmxWczNDWmlqdjBBZnJjUVA0Z3o5VmxsY29fd09LOVdaRnF5WUNmV1l0S2tOaWlrS04wS0NoVXBsTWRQbkttWndTN1ZEbmlqZmdqbk1PVVhiZURXVzJaSG8yRXBjX1k",
   "gas:CBMiugFBVV95cUxQWU93Snh4WlVkaTZKdmJvbG5udlVqZnpDMmJZcVJfTDlqRGFqQVN2aEtzbDdFRkxCc1dOZGFMaTFWNklhVTB0RWRVdVlvX2NZb0pjVFk5YUEybC1xeTU4S2NKVERkTHludV9zRzctNGFlZGVPSGIyVEhYR0RGRndfUTF2Z1QtWFB6dTZMQnpFMW9lbG1KUnBGLU1LX1h4REJMVnJfR081MXF0ZEsxZUhEQk00dmliRzRHeFE",
@@ -4853,7 +4852,8 @@
   "gas:CBMitgFBVV95cUxQdUluUlFGOWZLc25mOHdlVV93RHJBZTF0YXM4WHRaRGMyMVd1ZjBjYmpVT0IzZGpzZkRuR1ZIcC0wZ2tXOEN3WGFhM2g5WjdqYmtWWjk5ZGVyVWtkQ3ZRbVBLZE9yVzhfSWtZTmwxWU9ENUt3cTg5NlFBNnlUdHRPWkxDMUYyTkdVb2NWMy1SQXBucHlJOVFSY08wQkJwSk5RY0xKdDk2Q0dxVDlkMS1kT1BGT3F6QQ",
   "gas:CBMirwFBVV95cUxNWTI2M3JCQ0c0OTVCQjI3ZnRRNkt3V2c2bFI0TXBjRWNGdVFla0c5LUNfTHFxd0FlLXNhcUFaQmxPejEzT05NYWhLbU9wWGRUekFydXo0RTlTM2c0Tm5FYm9oZHpYcFo0QWQ4Szk2MnlHamU2eHV6WTEzMVdnTGoxc0JWVWR1R3lVcFNlS3lodEdJYlp0VTgySU12cDdrSHJlZkhYN2RpVTRacXJkeEF3",
   "gas:CBMiwgFBVV95cUxPNUExWU51akYxaVk2SDdCakY3bUMtNlB6WXRLSFV3VVJwUThDTk5lNVVQSE45VUpGelRKellRLTQ1RFZ6Wld4WXJVZVdMR013MGY0Q0VaamZpdzVZVEpkamRPOXpEZ1YtUnZSZGpSSjhiODdPWGpzVGJfb0cwZzRNdmNpR3E1S0tBRF9SNDk4eG9SNFN4MmlzQ3VqcjUzZXFrQ1NfdnE0bnJWTUEwVV8xVDFjSkNFVFhBUEhCVUVoQ1Y5UQ",
-  "gas:CBMiVEFVX3lxTE5KUnljZHBrQzlwSHg4MkJjWl9xMHFTV1RGN3Nvdy1BUEZJTHNZbGJ2d3ZRYTJiYUpqS05ZQWo0bl9vWlJFRmpQUWloa0pOd3h4Z1dKdw"
+  "gas:CBMiVEFVX3lxTE5KUnljZHBrQzlwSHg4MkJjWl9xMHFTV1RGN3Nvdy1BUEZJTHNZbGJ2d3ZRYTJiYUpqS05ZQWo0bl9vWlJFRmpQUWloa0pOd3h4Z1dKdw",
+  "gas:CBMingFBVV95cUxPUlVHOHpYUk9SRlJNTWVmckhOMGl6b0wzVzZyNlZBZ0ZGaFZWWlo1YzF0N1V4ZVF4NXpWZGxXbHh6MHFoQ0NsXzZhQWxoanBBaHhOdkFtOUdvZHRCNGFDeEJZSU0xczcwd3F2LTVzenJmcElFMUt0dkw2aTIwYko0VlJCc3Z5aDA5TDk2Q2VIUEpEek16bld1YlJ1LVVGQQ"
  ],
  "shows_last_day": "2026-12-08",
  "shows_init": "2026-10-22",
@@ -6130,10 +6130,10 @@
   "tg:disclosetv/22366",
   "tg:disclosetv/22367",
   "tg:disclosetv/22369",
-  "tg:disclosetv/22368"
+  "tg:disclosetv/22368",
+  "tg:disclosetv/22370"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45594",
   "tg:insiderpaper/45595",
   "tg:insiderpaper/45596",
   "tg:insiderpaper/45597",
@@ -6932,7 +6932,8 @@
   "tg:insiderpaper/46451",
   "tg:insiderpaper/46452",
   "tg:insiderpaper/46453",
-  "tg:insiderpaper/46454"
+  "tg:insiderpaper/46454",
+  "tg:insiderpaper/46455"
  ],
  "opt_daily": "2026-12-08",
  "opt_flow_last": 1793045302.4056692,
@@ -7067,7 +7068,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151489",
   "tg:FinancialJuice/151488",
   "tg:FinancialJuice/151487",
   "tg:FinancialJuice/151493",
@@ -7866,26 +7866,11 @@
   "tg:FinancialJuice/152393",
   "tg:FinancialJuice/152395",
   "tg:FinancialJuice/152397",
-  "tg:FinancialJuice/152396"
+  "tg:FinancialJuice/152396",
+  "tg:FinancialJuice/152398"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796414303.7832003,
-   "业务|交易|低迷|出食|划退|务彭|吉计|因市|场长|市场|彭博|易业|期低|糖交|计划|迷邦|退出|邦吉|长期|食糖"
-  ],
-  [
-   1796414485.505406,
-   "00|0万|30|FO|OF|O进|万美|与机|人市|人训|元的|具身|军具|协议|器人|场签|市场|据协|数据|智能|最高|机器|的机|签订|练数|美元|能与|订最|训练|身智|进军|高3"
-  ],
-  [
-   1796414545.4203691,
-   "00|0亿|10|MN|N首|SM|TS|亿美|台积|在美|大在|官扩|席执|执行|扩大|投资|电T|积电|美元|美投|行官|资1|首席"
-  ],
-  [
-   1796414927.7642472,
-   "00|03|06|07|08|0美|12|13|1本|25|27|29|2月|32|35|3报|3点|3美|46|4日|53|58|5报|60|65|73|75|77|7豆|81|83|8美|97|BO|CB|OT|T大|T小|T玉|下跌|五1|元蒲|分类|博谷|周C|周五|周累|大豆|小麦|尾盘|式耳|彭博|报1|报2|报4|报5|指数|数跌|日纽|月4|期货|本周|油期|点本|物分|玉米|盘彭|米期|类指|粕期|累计|累跌|约尾|纽约|美元|耳C|耳豆|蒲式|计下|谷物|豆期|豆油|豆粕|货累|跌0|跌1|跌3|麦期"
-  ],
   [
    1796415287.7163074,
    "I不|SI|不能|于超|国总|太超|小心|心不|必须|总统|惕超|普必|普表|智能|朗普|特朗|示必|级智|级美|统特|美国|能S|能太|能让|能过|表示|警惕|让超|超级|过于|须小|须警"
@@ -11069,21 +11054,25 @@
   [
    1796819867.4882524,
    "03|0年|13|1提|1私|1秒|20|21|25|30|3台|56|61|6k|6然|96|AI|Go|I团|Qu|an|cp|eQ|ec|gl|k1|le|mA|nt|og|oo|p2|se|tu|ua|um|一篇|不存|不面|专家|且量|临迫|之后|也尚|也要|互联|互连|交易|人工|从6|从而|以在|估算|内破|内还|决因|出s|出若|到2|前并|前无|前这|功率|升至|原出|可以|可能|台互|台容|台相|后才|因此|团队|在大|在眉|在约|在谷|在这|备专|大约|威胁|子人|子网|子计|存在|实现|实际|家预|容错|密钥|将拦|尚不|尚未|工智|币密|币目|币私|年之|并不|待确|成功|截待|才可|技术|拦截|指出|接1|接的|提升|文估|文指|文破|无实|早也|易的|智能|最早|未解|本身|术最|术本|机可|机尚|机目|机而|样的|歌的|歌论|歌量|此比|此类|比特|然而|特币|率从|现且|理论|的一|的成|的设|的量|的风|目前|相互|眉睫|睫的|破解|确认|私钥|秒内|算机|算通|篇理|篇论|类技|类计|约2|络技|络连|网络|而将|而目|联量|胁谷|能G|能实|至9|若要|要1|要到|要在|解决|解比|计此|计算|认交|论文|论论|设备|谷歌|身也|过量|还原|这样|这类|连接|迫在|通过|量子|钥从|钥需|错量|队的|际威|需1|需要|面临|预计|风险"
+  ],
+  [
+   1796820086.4003754,
+   "伟达|前拉|升现|拉升|涨超|现涨|盘前|美股|股盘|英伟|超1|达美"
+  ],
+  [
+   1796820088.9341831,
+   "15|AO|DA|NV|O盘|VD|伟达|前失|前收|地现|复此|失地|收复|此前|涨1|现涨|盘前|英伟|达N"
+  ],
+  [
+   1796820134.736587,
+   "00|03|05|0指|10|35|50|59|5和|克1|分别|别收|升跌|和0|幅分|拉升|指数|收窄|数期|斯达|普5|期货|标普|短线|窄至|纳斯|线拉|至0|货短|货纳|跌幅|达克"
+  ],
+  [
+   1796820377.916759,
+   "04|4英|三大|伟达|前抹|前跌|升1|去跌|大期|幅收|幅现|抹去|指期|指盘|收窄|期指|期货|现升|现跌|盘前|窄纳|纳指|美股|股三|英伟|货现|跌0|跌幅|达盘"
   ]
  ],
  "futu": [
-  "futu:1006786278",
-  "futu:1006786132",
-  "futu:1006786009",
-  "futu:1006785714",
-  "futu:1006788499",
-  "futu:1006788449",
-  "futu:1006788440",
-  "futu:1006788390",
-  "futu:1006788275",
-  "futu:1006788266",
-  "futu:1006788257",
-  "futu:1006788220",
   "futu:1006788144",
   "futu:1006788125",
   "futu:1006788113",
@@ -11871,21 +11860,21 @@
   "futu:1006915633",
   "futu:1006915594",
   "futu:1006915345",
-  "futu:1006915306"
+  "futu:1006915306",
+  "futu:1006917806",
+  "futu:1006917490",
+  "futu:1006917329",
+  "futu:1006917238",
+  "futu:1006917215",
+  "futu:1006917163",
+  "futu:1006917153",
+  "futu:1006917082",
+  "futu:1006916918",
+  "futu:1006916727",
+  "futu:1006916649",
+  "futu:1006916511"
  ],
  "news_recent": [
-  [
-   1796067142.1037364,
-   "4342 dec futures gallon gasoline nymex settle"
-  ],
-  [
-   1796067144.6849484,
-   "3830 futures gas january mmbtu natural nymex settle"
-  ],
-  [
-   1796067888.6594598,
-   "$spcx aerospace allen booz cut defense dome firefly firms golden hamilton missile other space spacex"
-  ],
   [
    1796068324.1601882,
    "$95 bbl brent cents crude futures settle"
@@ -15073,6 +15062,18 @@
   [
    1796816346.9472451,
    "american brink brought claim com conserve day declared east economic energy follow fuel government govt https insiderpaper iran middle officials one pressure prompting read shutdown shuts strains supplies tehran war wednesday"
+  ],
+  [
+   1796820015.3957553,
+   "authorities belgium breaking centre com data follow google https insiderpaper permit read rejected setback"
+  ],
+  [
+   1796820194.0508199,
+   "addresses amazon disclose google here hold https ipv4 microsoft military now read suifkmsi8q together www"
+  ],
+  [
+   1796820734.90931,
+   "$nvda chairman crawford hearing house huang intelligence outcome prejudge won"
   ]
  ],
  "opt_daily_embed": {
