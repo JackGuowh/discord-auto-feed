@@ -3269,7 +3269,8 @@
   "tg:WatcherGuru/16646",
   "tg:WatcherGuru/16647",
   "tg:WatcherGuru/16648",
-  "tg:WatcherGuru/16650"
+  "tg:WatcherGuru/16650",
+  "tg:WatcherGuru/16651"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3445,7 +3446,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796779042.934805,
+ "congress_last_check": 1796780905.4579802,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3539,7 +3540,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796780140.9352655,
+ "earnings_last_check": 1796780964.4437883,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3943,7 +3944,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796779604.8011477,
+ "gas_last_check": 1796780840.4824026,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6118,7 +6119,8 @@
   "tg:disclosetv/22360",
   "tg:disclosetv/22361",
   "tg:disclosetv/22362",
-  "tg:disclosetv/22363"
+  "tg:disclosetv/22363",
+  "tg:disclosetv/22364"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45588",
@@ -7055,8 +7057,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151427",
-  "tg:FinancialJuice/151428",
   "tg:FinancialJuice/151440",
   "tg:FinancialJuice/151439",
   "tg:FinancialJuice/151438",
@@ -7854,7 +7854,9 @@
   "tg:FinancialJuice/152323",
   "tg:FinancialJuice/152322",
   "tg:FinancialJuice/152321",
-  "tg:FinancialJuice/152320"
+  "tg:FinancialJuice/152320",
+  "tg:FinancialJuice/152336",
+  "tg:FinancialJuice/152335"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11060,10 +11062,6 @@
   ]
  ],
  "futu": [
-  "futu:1006725159",
-  "futu:1006725137",
-  "futu:1006724185",
-  "futu:1006724043",
   "futu:1006724014",
   "futu:1006723981",
   "futu:1006723966",
@@ -11859,17 +11857,13 @@
   "futu:1006846574",
   "futu:1006846472",
   "futu:1006846436",
-  "futu:1006846404"
+  "futu:1006846404",
+  "futu:1006847942",
+  "futu:1006847406",
+  "futu:1006847386",
+  "futu:1006847277"
  ],
  "news_recent": [
-  [
-   1796063439.7882288,
-   "$macro 180 actual bill forecast high month previous yield"
-  ],
-  [
-   1796063442.4340076,
-   "$95 220 auction awards bid bids bill bln cover high month sells yield"
-  ],
   [
    1796063445.2186842,
    "bring cnbc cohesiveness energy essential important market merit minister opec our saudi stability still together working"
@@ -15061,6 +15055,14 @@
   [
    1796779915.1803174,
    "china cpi declines line month november poll prior"
+  ],
+  [
+   1796780311.774367,
+   "america bless congress continue farewell gives god may much nancy now pelosi speech thank you"
+  ],
+  [
+   1796780958.2003415,
+   "$168 $248 000 address annual average congress delivers estimated farewell her increased nancy nearly net officially pelosi salary serving while worth years"
   ]
  ],
  "opt_daily_embed": {
