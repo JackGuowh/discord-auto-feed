@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210200",
-  "wscn:3210199",
-  "wscn:3210209",
-  "wscn:3210208",
-  "wscn:3210205",
   "wscn:3210214",
   "wscn:3210213",
   "wscn:3210212",
@@ -1709,7 +1704,12 @@
   "wscn:3212901",
   "wscn:3212900",
   "wscn:3212910",
-  "wscn:3212909"
+  "wscn:3212909",
+  "wscn:3212916",
+  "wscn:3212915",
+  "wscn:3212914",
+  "wscn:3212912",
+  "wscn:3212911"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3281,7 +3281,8 @@
   "tg:WatcherGuru/16659",
   "tg:WatcherGuru/16663",
   "tg:WatcherGuru/16665",
-  "tg:WatcherGuru/16664"
+  "tg:WatcherGuru/16664",
+  "tg:WatcherGuru/16667"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3457,7 +3458,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796833860.3576274,
+ "congress_last_check": 1796835718.6334956,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3553,7 +3554,7 @@
   "market_fg:2026-12-09",
   "movers_pre:2026-12-09"
  ],
- "earnings_last_check": 1796835327.5038304,
+ "earnings_last_check": 1796836137.317899,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3960,7 +3961,7 @@
   "er:2026-12-09:CHWY",
   "er:2026-12-09:CGNT"
  ],
- "gas_last_check": 1796834726.1930418,
+ "gas_last_check": 1796835957.1243901,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6146,10 +6147,10 @@
   "tg:disclosetv/22370",
   "tg:disclosetv/22371",
   "tg:disclosetv/22372",
-  "tg:disclosetv/22373"
+  "tg:disclosetv/22373",
+  "tg:disclosetv/22374"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45603",
   "tg:insiderpaper/45604",
   "tg:insiderpaper/45605",
   "tg:insiderpaper/45606",
@@ -6948,7 +6949,8 @@
   "tg:insiderpaper/46460",
   "tg:insiderpaper/46461",
   "tg:insiderpaper/46462",
-  "tg:insiderpaper/46463"
+  "tg:insiderpaper/46463",
+  "tg:insiderpaper/46464"
  ],
  "opt_daily": "2026-12-08",
  "opt_flow_last": 1793045302.4056692,
@@ -7083,7 +7085,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151571",
   "tg:FinancialJuice/151572",
   "tg:FinancialJuice/151573",
   "tg:FinancialJuice/151575",
@@ -7882,18 +7883,11 @@
   "tg:FinancialJuice/152473",
   "tg:FinancialJuice/152478",
   "tg:FinancialJuice/152477",
-  "tg:FinancialJuice/152476"
+  "tg:FinancialJuice/152476",
+  "tg:FinancialJuice/152479"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796562197.710165,
-   "0的|2在|50|上任|不到|中不|任时|使用|克表|到2|到满|制造|务部|卢特|商务|国5|国使|国制|国商|土得|在本|在美|将就|就在|尼克|得到|总统|时美|普上|朗普|本土|求将|满足|片中|特尼|特朗|现在|用的|的芯|的需|示总|统特|美国|芯片|表示|造现|部长|长卢|需求"
-  ],
-  [
-   1796564307.1059499,
-   "0万|20|Al|Sa|au|de|er|ex|le|nd|rs|s表|un|xS|一次|一步|万亿|三个|三持|个月|中国|中有|主管|举撤|之三|乎并|了坚|产管|产类|产规|亿美|他们|以及|以往|们选|会引|似乎|依然|倒绝|储进|元持|元的|元走|全球|公开|兴市|分之|分析|别发|加息|势吓|及市|发展|发投|发表|受访|合计|吓倒|四分|团对|国家|在以|在对|在消|地根|场对|场投|场然|坚守|多数|大举|大多|大的|守阵|家货|对管|对美|对该|展中|币花|市场|常会|并未|开发|引发|强以|往通|恐惧|息的|惧正|投资|择了|持看|持续|据花|撤离|数机|新兴|旗研|旗集|最大|月的|有四|期在|未被|机构|构中|构似|构依|析全|根据|模合|次他|正在|步加|法的|消退|涨势|涨立|点的|然而|然青|球最|理机|理资|的分|的受|的恐|的投|的涨|的资|的预|看法|看涨|睐发|研究|示在|离新|究主|立场|管A|管理|类别|绝大|续三|美元|美联|者公|者大|者对|而这|联储|花旗|表看|表示|表观|被美|观点|规模|计超|访机|该资|货币|资产|资者|走强|超过|过2|这一|进一|退美|选择|通常|阵地|集团|青睐|预期"
-  ],
   [
    1796564720.1869252,
    "02|0日|11|12|16|17|18|1亿|1月|20|22|25|26|27|2日|2月|30|36|3日|4日|53|5周|5年|5日|5月|61|6亿|6年|6日|6月|71|79|7日|85|8亿|9亿|BI|Bl|ET|Fa|F分|F单|F合|IB|IT|In|So|TF|Th|T基|Va|al|ar|ck|de|eB|eI|eT|es|he|id|k数|lo|lu|nv|oS|oV|oc|or|rs|sS|si|st|to|ue|ve|下I|下旬|与6|东时|个交|中有|中美|中贝|为2|于2|五个|交易|亿美|仍低|以来|但仍|低于|元1|元五|元和|元据|元的|元相|其中|净流|出其|出约|出规|分别|别净|单周|单日|合计|周净|周流|周约|周美|和5|四日|国现|基金|大但|币E|年2|年5|当低|当周|德旗|据1|据F|数据|旗下|日1|日中|日以|日净|日当|日流|日的|日约|日纪|日美|日至|旬单|时间|易日|最大|月2|月3|月4|月下|有四|来最|模与|模为|比特|流出|点其|特币|献约|现货|的单|的高|相当|约1|约2|约7|约8|纪录|美东|美元|美国|至1|至2|莱德|规模|计净|贝莱|贡献|货比|金贡|间1|高点"
@@ -11085,14 +11079,17 @@
   [
    1796835442.0112793,
    "02|12|20|26|2月|6年|GO|OG|OO|O广|他州|告政|在犹|场广|将自|州投|市场|年1|广告|投放|放预|政策|月起|歌G|止在|测市|犹他|禁止|策将|自2|谷歌|起禁|预测"
+  ],
+  [
+   1796836013.8305275,
+   "An|Cl|au|c旗|de|e安|hr|ic|la|nt|op|pi|ro|th|ud|下C|业版|中心|于企|企业|全中|在普|安全|心现|旗下|普遍|现在|用于|适用|遍适"
+  ],
+  [
+   1796836132.5565996,
+   "AI|Fr|I危|I板|I风|Je|Jo|Te|an|em|en|et|hn|in|kl|le|li|mp|nT|nk|nn|ns|ny|n认|n首|oh|on|pl|ra|so|to|yJ|一大|一直|三活|上表|不同|不在|不断|与机|与权|个尚|中网|为人|举办|于伦|产生|产类|人们|人工|从黑|令她|们不|们需|伟达|传统|伦敦|伸到|何在|克林|全威|全球|全面|兰克|其中|几无|击比|击的|别蔓|到市|到英|力活|办的|加一|务高|动上|动的|动荡|升级|博社|危机|反应|发的|发言|合间|同投|周三|和黑|回忆|围从|围绕|在不|在彭|在财|场动|场逆|块所|增加|处不|处早|大核|女性|她回|她担|如何|妮约|威胁|安全|官珍|客攻|富与|富兰|尚处|展开|工智|市场|席执|应的|延伸|延其|开讨|引发|彭博|心要|忆起|忧与|忧我|忧范|性财|惊醒|意识|我们|所引|执行|投资|担忧|攻击|敦举|断围|无处|无退|早期|是周|是如|普顿|智能|更令|曾突|期的|期间|机无|机期|机遇|权力|板块|林邓|核心|正跨|比传|活动|点发|然惊|珍妮|球金|理约|生连|的A|的一|的动|的增|的女|的市|的担|的这|直延|示她|社于|突然|管几|管理|类别|约翰|级风|组合|绕这|络安|统的|网络|翰逊|者曾|胁和|能A|英伟|范围|荡是|蔓延|融危|行官|表示|要全|要点|言人|认为|讨论|论担|识到|财务|财富|资产|资组|资者|起全|跨资|路富|达近|近期|这个|这是|连锁|退路|逆风|逊J|逊在|遇展|邓普|醒意|金融|锁反|间产|间投|险正|险管|需要|面升|顿F|风更|风险|首席|高管|黑客"
   ]
  ],
  "futu": [
-  "futu:1006818301",
-  "futu:1006818231",
-  "futu:1006819287",
-  "futu:1006819280",
-  "futu:1006819268",
   "futu:1006819267",
   "futu:1006819265",
   "futu:1006819076",
@@ -11887,13 +11884,14 @@
   "futu:1006938546",
   "futu:1006938514",
   "futu:1006938507",
-  "futu:1006938470"
+  "futu:1006938470",
+  "futu:1006939717",
+  "futu:1006939713",
+  "futu:1006939677",
+  "futu:1006939655",
+  "futu:1006939613"
  ],
  "news_recent": [
-  [
-   1796104869.6521912,
-   "global manufacturing november october pmi russia"
-  ],
   [
    1796112290.283576,
    "$10 aivres alibaba apex billion china company computer documents inspur involved links owned server show total"
@@ -15089,6 +15087,10 @@
   [
    1796834397.9211364,
    "$spcx approvals carr center coming data fcc space"
+  ],
+  [
+   1796835775.8562257,
+   "action actively asp attackers centre critical cyber disclose exploiting flaw hackers here https immediate letting logging microsoft national net read remotely running security servers take urges web without www yrgpm9h1nv"
   ]
  ],
  "opt_daily_embed": {
