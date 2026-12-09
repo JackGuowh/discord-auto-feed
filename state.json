@@ -3541,7 +3541,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796796395.77525,
+ "earnings_last_check": 1796797269.6842947,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3945,7 +3945,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796795586.6221979,
+ "gas_last_check": 1796796788.1752117,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6125,7 +6125,6 @@
   "tg:disclosetv/22365"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45588",
   "tg:insiderpaper/45590",
   "tg:insiderpaper/45592",
   "tg:insiderpaper/45591",
@@ -6924,7 +6923,8 @@
   "tg:insiderpaper/46446",
   "tg:insiderpaper/46447",
   "tg:insiderpaper/46448",
-  "tg:insiderpaper/46449"
+  "tg:insiderpaper/46449",
+  "tg:insiderpaper/46450"
  ],
  "opt_daily": "2026-12-08",
  "opt_flow_last": 1793045302.4056692,
@@ -7059,8 +7059,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151457",
-  "tg:FinancialJuice/151456",
   "tg:FinancialJuice/151467",
   "tg:FinancialJuice/151466",
   "tg:FinancialJuice/151465",
@@ -7858,7 +7856,9 @@
   "tg:FinancialJuice/152363",
   "tg:FinancialJuice/152362",
   "tg:FinancialJuice/152366",
-  "tg:FinancialJuice/152365"
+  "tg:FinancialJuice/152365",
+  "tg:FinancialJuice/152368",
+  "tg:FinancialJuice/152367"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11064,12 +11064,6 @@
   ]
  ],
  "futu": [
-  "futu:1006737626",
-  "futu:1006737600",
-  "futu:1006737512",
-  "futu:1006737364",
-  "futu:1006737354",
-  "futu:1006737317",
   "futu:1006737255",
   "futu:1006737235",
   "futu:1006737206",
@@ -11863,13 +11857,15 @@
   "futu:1006869593",
   "futu:1006870818",
   "futu:1006870414",
-  "futu:1006870264"
+  "futu:1006870264",
+  "futu:1006871838",
+  "futu:1006871770",
+  "futu:1006871635",
+  "futu:1006871536",
+  "futu:1006871500",
+  "futu:1006870986"
  ],
  "news_recent": [
-  [
-   1796064668.2049673,
-   "announce anthropic cracked encryption guardian major quantum resistant"
-  ],
   [
    1796064790.920577,
    "becomes evolving how including limits openai people principles proposes relative smart superintelligence"
@@ -15065,6 +15061,10 @@
   [
    1796795402.3210676,
    "allies aragchi blockade confident foreign iran iraqi minister permit sanctions snn won"
+  ],
+  [
+   1796797267.1251237,
+   "advance boj can governor payments say treasury ueda what"
   ]
  ],
  "opt_daily_embed": {
