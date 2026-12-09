@@ -3541,7 +3541,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796810201.1512291,
+ "earnings_last_check": 1796811009.9790425,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7059,8 +7059,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151476",
-  "tg:FinancialJuice/151478",
   "tg:FinancialJuice/151482",
   "tg:FinancialJuice/151481",
   "tg:FinancialJuice/151480",
@@ -7858,7 +7856,9 @@
   "tg:FinancialJuice/152381",
   "tg:FinancialJuice/152383",
   "tg:FinancialJuice/152382",
-  "tg:FinancialJuice/152384"
+  "tg:FinancialJuice/152384",
+  "tg:FinancialJuice/152386",
+  "tg:FinancialJuice/152385"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11064,14 +11064,6 @@
   ]
  ],
  "futu": [
-  "futu:1006762261",
-  "futu:1006766672",
-  "futu:1006766612",
-  "futu:1006766429",
-  "futu:1006766228",
-  "futu:1006766100",
-  "futu:1006766016",
-  "futu:1006765992",
   "futu:1006765912",
   "futu:1006765395",
   "futu:1006765179",
@@ -11863,17 +11855,17 @@
   "futu:1006899618",
   "futu:1006899351",
   "futu:1006898720",
-  "futu:1006898624"
+  "futu:1006898624",
+  "futu:1006900681",
+  "futu:1006900572",
+  "futu:1006900457",
+  "futu:1006900391",
+  "futu:1006900176",
+  "futu:1006899928",
+  "futu:1006899765",
+  "futu:1006899739"
  ],
  "news_recent": [
-  [
-   1796064796.0741107,
-   "beyond capability demonstrating openai place progress propose require safeguards should successive sufficient thresholds"
-  ],
-  [
-   1796065590.1562216,
-   "also altman become beyond breaking calls can ceo control follow how humans limits may much openai our sam smarter systems understanding warning"
-  ],
   [
    1796066458.1765065,
    "$wlfi crashed cryptocurrency democrats expected family financial investigate liberty trump week world"
@@ -15065,6 +15057,14 @@
   [
    1796807685.8328714,
    "5357 allocation auction bids bill day partial rbi treasury"
+  ],
+  [
+   1796811072.082515,
+   "aa3 bonds caa2 center county dallas downgrades mhmr moody negative outlook revenue"
+  ],
+  [
+   1796811074.1022747,
+   "2036 388 austria average bond eu517 million sells"
   ]
  ],
  "opt_daily_embed": {
