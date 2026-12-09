@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210089",
-  "wscn:3210044",
   "wscn:3210098",
   "wscn:3210097",
   "wscn:3210095",
@@ -1709,7 +1707,9 @@
   "wscn:3212660",
   "wscn:3212667",
   "wscn:3212665",
-  "wscn:3212663"
+  "wscn:3212663",
+  "wscn:3212708",
+  "wscn:3212705"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3447,7 +3447,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796808389.0732627,
+ "congress_last_check": 1796810200.8212674,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3541,7 +3541,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796809331.1811004,
+ "earnings_last_check": 1796810201.1512291,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3945,7 +3945,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796809031.492116,
+ "gas_last_check": 1796810259.4409742,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4050,7 +4050,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiuwFBVV95cUxOMjBTdzQ5aTBWT1ZjSGFUYVV1ZzV4N3FGMzNJYUNuNnJrYUF6dUlOZ3QydUxWbVU3TG5VTW5iS2kxM3hfUlh1d3FUeE15T1E3MXdEUExfUlVmNzJKem45QVRjTXItUjRXOS0tMDJuMHlaX0E3VUtmQ3NabnBuMnZyekphRExiTkQxMlVwZXlmc3llcDJwX3BHb2owLWRSUzZFV2JoNVFwelJ1dkZqNVJYNy1odmIwZ2hobnUw",
   "gas:CBMi0wFBVV95cUxOc2xTWV9YaUxNQVNYdXdvYk8xNFdDOUwwdGxrcHRTVnRleU5Xd3ZId2cyQm95aUxKQm1DOXA2UU4tVU1xRjQxdUVvVU05V0REVWUwQ2pFbjQ4cldpUGtidk9lUDBvVVZ5QkFoaHdROVJCZTBwUlhFR3lmb3UtVUVEZjdya2xoWnYwVzQ2MnRxajFXeWhpZGpyd3hQWWVsdnBaUmtpZjF2QzRqWWZheEdMalgzYjRHeFFjZVE3RzhwS2pFaG92d2lYbHJEU2M3YTRtMVpZ",
   "gas:CBMi0wFBVV95cUxQYVd6dHV1OTlHR0ZuWV9OX1REM1pKTkN3T25UVkFlLWhmc2pZOTF0OVJNemNUZ0FxMVpIeXJPN1E5N2lQOExTUzJLUmpfMHdxU3ktMVgzNVRKNGhIbzBwT2ZhNXNtWmp1Ump2Yko2YVVGZm5wd3ExU0lDaTVXLVpsdGh3MlpMVDZyRlJFcDlXSVYtekEtUTZ4MEMwcmEtR3NhVUM5RWRiRXBUNUE5a3NQRlA0eWQ4bWxQMnp3cnZ0N2diakx5bGtIMTQxcGlzcnFvcDhB0gHYAUFVX3lxTE1JbExhRVFUT3ZNWV9vQ0diaTNuX0UydmIzWFNPbGthX01wRGdsMWtqRGpndVlfekhDZl8xc2U0bHUwMnJ4eDVWQy1UYm1RbUpFQzJJYmNEZzVVdktCakd4cW42QklRS0FKVkFiNmtSSGk3NWJNcmd1TDhzWThPaWN6VkVWbG5UaTVNaUpwMTA1NVZDT0tEUnkwNVNHZTh0aXNiclhoeHJXMXNTNkRxYXpfZFRfWFJrb0xXMVdMZkN0VDV3cmdBYTRoQmk2VVFYLVhtU1JDM1ZRRg",
   "gas:CBMiZEFVX3lxTE1PZXRkZkp2VUZVUVN2RGhkNUMxd0N0dmlYaWhvZkxCWlM5TmI1ODFSTFFzRTdSYzZFWktJTHlFX3lHTktvc2JQRlRiLTBwdGRmakhjNGJ0SGZsczNISXY1cjM2Mk0",
@@ -4849,7 +4848,8 @@
   "gas:CBMiaEFVX3lxTFBIOVIyNDROTjBOSUlDZWIzR3Q0RHJCZDViclJUcjdKcy1HeGMwMWlGblFvQVk5aXpzSzV1X1UzYlIwR0tpNnpyYXF2Q3Y0M1BWMFBpSlRMaERQSUJ2c3FyVEFWVkswa2R1",
   "gas:CBMiVEFVX3lxTE9SUlhEU2k2Z1plUVBDWEZJLVVNR1JaSW05MGJfMFhwbWx0Tkc5ZHZXVjBqaTdHbHpRbEtvUjU2NE51aHZ6bVRiSEpmdHd3OHpYZkFBQw",
   "gas:CBMiY0FVX3lxTFBKY0l6VGdiRkt6SnNwcjl5NUgtY3ZxdHoxTGxQNzVfLWFrbVRvTVhmcGZuNGZTMzNaN2N6N1FGa0pPUDFGWlNLRUFVQm85T1oxR1M1c0Jzc09Pd0hwOVNMd21Pcw",
-  "gas:CBMiekFVX3lxTE0ySXNFQU92b1VWcjVJNmVjM0w1N3NwUXNoeDdyMmpETlVraEhLOVN2akpDbFFUNHYteEFIRTBhYURZWXdFNDd1dEhlSFd2cmJfRHBkWXJvWWpFSTZxUkdIa0VJcFg5T1hTS0pZOU5BVzVWZ1g4bzJ1UkxB"
+  "gas:CBMiekFVX3lxTE0ySXNFQU92b1VWcjVJNmVjM0w1N3NwUXNoeDdyMmpETlVraEhLOVN2akpDbFFUNHYteEFIRTBhYURZWXdFNDd1dEhlSFd2cmJfRHBkWXJvWWpFSTZxUkdIa0VJcFg5T1hTS0pZOU5BVzVWZ1g4bzJ1UkxB",
+  "gas:CBMi_wFBVV95cUxNWnhjbWhnOUlSTGRBS0pSenctRS1hZHNqOUZwM3JydG9DODNaRmRGNkVZVUtZalRKbnFRdmJpSS1IOFVkYTBFOXhxb2JQMlNCV1ZQcXdsckNWNlZvRWlTVndrNjNzd3NHUEgwc0FwNW91b2dUQ1dlZG5Fd0RwOVhoTzhtYkV4TWU1WEJ5ekhIT1lIZzQwM1hwTHpfVXVoWEE1bzBfNDhPR2lmZlgzRnoxaklsQlk1aG01ZHBuTFBmU0g1UzFuWjN0SDJWQU5FSG50cGhiN28td1JYU2tVSWxvcTBITDhtLVU2MTlmampHejhnTTIzbW1JcmRybi03SDg"
  ],
  "shows_last_day": "2026-12-08",
  "shows_init": "2026-10-22",
@@ -7059,7 +7059,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151477",
   "tg:FinancialJuice/151476",
   "tg:FinancialJuice/151478",
   "tg:FinancialJuice/151482",
@@ -7858,18 +7857,11 @@
   "tg:FinancialJuice/152380",
   "tg:FinancialJuice/152381",
   "tg:FinancialJuice/152383",
-  "tg:FinancialJuice/152382"
+  "tg:FinancialJuice/152382",
+  "tg:FinancialJuice/152384"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796406848.462613,
-   "0美|10|12|15|16|17|18|1美|22|23|28|2美|34|35|36|41|42|49|55|56|58|5美|62|6美|70|7美|82|83|84|85|87|88|8美|95|9美|E期|LM|ME|元吨|元报|吨L|平报|报1|报2|报3|报4|收平|收涨|收跌|期钴|期铅|期铜|期铝|期锌|期锡|期镍|涨1|美元|跌1|跌8|钴收|铅收|铜收|铝收|锌收|锡收|镍收"
-  ],
-  [
-   1796407028.8645759,
-   "AO|CE|DA|EO|Fa|Hu|NV|O的|O称|Se|VD|ac|af|ce|eC|em|fo|gF|gg|gi|in|ma|ng|or|rH|ug|不会|与英|交易|仁勋|会影|伟达|体S|勋风|响与|国财|媒体|影响|据美|波不|的交|称黄|经媒|美国|英伟|财经|达N|风波|黄仁"
-  ],
   [
    1796407269.8302844,
    "07|60|7前|井数|值6|前值|国总|总钻|数6|美国|钻井"
@@ -11061,13 +11053,17 @@
   [
    1796808729.1914394,
    "12|17|1亿|29|2亿|35|36|3亿|43|51|5亿|69|73|75|91|9亿|W分|为1|为5|买入|亿元|亿港|今日|元1|元4|元港|元百|元药|入2|入3|入9|净买|净卖|出额|分别|别获|华润|卖出|南向|向资|团W|地分|基金|富基|小米|居首|州净|方面|日净|明生|智谱|沪方|济神|润置|深方|港元|港股|物净|生物|百济|盈富|神州|米集|置地|股通|药明|获净|谱小|资金|通沪|通深|金今|金华|金额|集团|面智|面盈|额为|额居|首金"
+  ],
+  [
+   1796809897.7478647,
+   "AI|CE|EO|I工|O参|Po|co|ic|it|li|ol|ti|举行|于今|今日|会议|作组|全圆|加网|参加|召集|圆桌|在白|安全|宫举|将于|工作|日在|普A|朗普|桌会|特朗|白宫|组召|络安|网络|行P|议会|议将|集C"
+  ],
+  [
+   1796810196.6317823,
+   "Po|co|ic|it|li|ol|ti|件实|低进|关税|分加|加拿|协美|及零|口关|和加|国和|国或|大接|大汽|妥协|实施|对部|就汽|成妥|或对|拿大|接近|施较|汽车|税P|税达|美国|车关|车及|较低|达成|近就|进口|部件|部分|零部"
   ]
  ],
  "futu": [
-  "futu:1006762589",
-  "futu:1006762376",
-  "futu:1006762304",
-  "futu:1006762276",
   "futu:1006762261",
   "futu:1006766672",
   "futu:1006766612",
@@ -11863,7 +11859,11 @@
   "futu:1006897261",
   "futu:1006897222",
   "futu:1006897080",
-  "futu:1006897081"
+  "futu:1006897081",
+  "futu:1006899618",
+  "futu:1006899351",
+  "futu:1006898720",
+  "futu:1006898624"
  ],
  "news_recent": [
   [
