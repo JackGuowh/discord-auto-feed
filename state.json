@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210259",
-  "wscn:3210258",
-  "wscn:3210257",
-  "wscn:3210268",
-  "wscn:3210267",
   "wscn:3210266",
   "wscn:3210265",
   "wscn:3210264",
@@ -1709,7 +1704,12 @@
   "wscn:3212964",
   "wscn:3212965",
   "wscn:3212963",
-  "wscn:3212960"
+  "wscn:3212960",
+  "wscn:3212970",
+  "wscn:3212969",
+  "wscn:3212968",
+  "wscn:3212967",
+  "wscn:3212966"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3462,7 +3462,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796843045.876529,
+ "congress_last_check": 1796844901.6968307,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3558,7 +3558,7 @@
   "market_fg:2026-12-09",
   "movers_pre:2026-12-09"
  ],
- "earnings_last_check": 1796844334.7812872,
+ "earnings_last_check": 1796845205.2669606,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3965,7 +3965,7 @@
   "er:2026-12-09:CHWY",
   "er:2026-12-09:CGNT"
  ],
- "gas_last_check": 1796843326.0565414,
+ "gas_last_check": 1796844538.8843875,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4070,7 +4070,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMirgFBVV95cUxNby1fUW5UdjRRTVFnWFdRdU1XcUdreTkzVHFleFJnWklTWmVPbWh4S1cwelRWLW1JT25sRWxlZ2pSVVh3Vk9YRlRRa09wLXhTS0xZanU4c1RJQXRoMnVKLUM5WFZod3lJNFFVcUpMYXRhMW5ZcjZKRDdLc2I5OUtmSlp1dy1lTlBMcWk2MUl4a0RNZ01QWmUzNVJLN0p6QnA0azB2dkRhcVVHWGdQV0E",
   "gas:CBMizAFBVV95cUxNeV9LamM4VGg5LTZ1OVZOS0ZBLW41aTFOUkpUTWJyamx6d1FKZ181WXVRaXBpckRabV91aVhFeG96WXBDazE2bmpVcEk3UUxVdVdXclhWVjVLRGY4X3lqcVZleTJyLTY2dzZzb251VG9ZbmFmbExFNnZZTTlBUGF6b3BUME9JQzF2M3NRY3pBbU5sM3pQU3psOXVCVGxELW5ST2FUUnhXcGZhT3RSSjdsU2pydGJmMGF1MUNSenp5bFB5ZXJIbVoySjVIMjc",
   "gas:CBMi0gFBVV95cUxPUUZrQkJvMHJaa1V6V1pQQmZPc1dGb1J0WGdmdnhXWUZhb3JHRDZWTjltaGtBTWRHWmlmN0dQSjd3N1dOd25tU2U4eFhKWkluWHA5dGpoR2RXWEx2Z0FmVF8xNzVDMjg1V1VlSW1NaV9yY1dCRHMzM3RmeG9GOVN2SEVfQ1lfbUhyXzBYMm9qYzBUT3h1OXl6YjZIMGZGLS1KR3hncVRhYnpfWnZPd1JTcTRDNDVYUzdwNW4zN3FNSzBZZUd3c2lFb0FBS2lVSVdrU1HSAdIBQVVfeXFMT1FGa0JCbzByWmtVeldaUEJmT3NXRm9SdFhnZnZ4V1lGYW9yR0Q2Vk45bWhrQU1kR1ppZjdHUEo3dzdXTndubVNlOHhYSlpJblhwOXRqaEdkV1hMdmdBZlRfMTc1QzI4NVdVZUltTWlfcmNXQkRzMzN0ZnhvRjlTdkhFX0NZX21Icl8wWDJvamMwVE94dTl5emI2SDBmRi0tSkd4Z3FUYWJ6X1p2T3dSU3E0QzQ1WFM3cDVuMzdxTUswWWVHd3NpRW9BQUtpVUlXa1NR",
   "gas:CBMiXEFVX3lxTFB2UG9XODVlU01yTTY0RE9Eb0dIejNyTXhpTnZMUkNudmxoNDJsaUM0M2dMS1VSYjBEZ1ZlMVZHZWlISEpPekVFUXI2Q2QxcE5nZ1BVa3YweDd0UkE5",
@@ -4869,7 +4868,8 @@
   "gas:CBMikAFBVV95cUxNQkEtSjc0TzdRYmEtVmtKSmo4YXJnWWNWOC1XbkRQM3lXa0RnbnRKTlJSM3ItaHNBWldPX3Q2NlZhYm1XQzBQRFpTUEVMVmdfUDgwRmpRWXU3V0lLS1lOa3RYTGdIUXFDQVJTLWdlUC1MbDYtWVMxM1VNT0tXOGtkRlJDY1FzX3plUEVuZEJwX3g",
   "gas:CBMingFBVV95cUxPRk91bW9EaEt1N25oU3N1Y01UY0s5aHl3VzdlazRHVkRsMVh0bUgyb29BdFJkLWFNdWE5cVMtNm9nR2VKakhua1ZrOVJWNXVwWUpkZEVMeWJsUVljSFZNYks0OW53RFN6NmpvX1VQZHRjZzIzaTRIZXlMWTNQcHFXaHhFcUQxSzZBMnMwSmtET3JYUDh6aGFKUHZSZDJSZw",
   "gas:CBMiigFBVV95cUxQNTNLaVdGMGtTY1NQZUw2OUtSRm9ZN3g2WFNRbXpVeWc1Zlg3ZnVSSzRtN3FidWc2YVBMYkNybkxRNER6RXcxUjZSdnNReXR4YWtBUnRSU2RHbDNYbkdGZ2FVZkg4UE51bEpWb01jN1dGdTVCelhPRzNtLXdscnkzV3pqZlNhdXMwenc",
-  "gas:CBMikgFBVV95cUxPYjhCNFJROU1XazR3Yms3RmNkZjJESGVhLVpxWVFBMmNuNEFyVWZnRW1kUnVPV1hRaTl5b2pXN2FFLVR6TFBUSmVweXdQa2tKVzJhRjRvMjQyYzNUWjBGMFBiNmo3dHRWVEpNVlV1bkM1NDZHaEJCclJWaGdQQ2VQTkZIcHI4bzFDcWd0Qk5ETWFpUQ"
+  "gas:CBMikgFBVV95cUxPYjhCNFJROU1XazR3Yms3RmNkZjJESGVhLVpxWVFBMmNuNEFyVWZnRW1kUnVPV1hRaTl5b2pXN2FFLVR6TFBUSmVweXdQa2tKVzJhRjRvMjQyYzNUWjBGMFBiNmo3dHRWVEpNVlV1bkM1NDZHaEJCclJWaGdQQ2VQTkZIcHI4bzFDcWd0Qk5ETWFpUQ",
+  "gas:CBMipwFBVV95cUxQSGt3SG5xNGNnZ2hNQmYyMl91c19CTE84cE5fT0VWcjJidG1laVQzd1hVS2Q3TmloajFLUkVISlRpV3JITm41ZzlNWk9oQVN6UlhpUjhKUk1WUzk1OHJJd3htYnhuOVlNTjJuc0U0aHBzcllwT2hKTkxxODBjUi13YjM1YXZ0SnRsX1VRMVcyQ3lzZ2pMV0g0cTllUTFIMUwtYWN6UTQ5MA"
  ],
  "shows_last_day": "2026-12-09",
  "shows_init": "2026-10-22",
@@ -7095,23 +7095,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151639",
-  "tg:FinancialJuice/151638",
-  "tg:FinancialJuice/151637",
-  "tg:FinancialJuice/151636",
-  "tg:FinancialJuice/151635",
-  "tg:FinancialJuice/151634",
-  "tg:FinancialJuice/151633",
-  "tg:FinancialJuice/151632",
-  "tg:FinancialJuice/151642",
-  "tg:FinancialJuice/151641",
-  "tg:FinancialJuice/151640",
-  "tg:FinancialJuice/151647",
-  "tg:FinancialJuice/151646",
-  "tg:FinancialJuice/151645",
-  "tg:FinancialJuice/151644",
-  "tg:FinancialJuice/151643",
-  "tg:FinancialJuice/151648",
   "tg:FinancialJuice/151649",
   "tg:FinancialJuice/151655",
   "tg:FinancialJuice/151654",
@@ -7894,122 +7877,27 @@
   "tg:FinancialJuice/152528",
   "tg:FinancialJuice/152527",
   "tg:FinancialJuice/152526",
-  "tg:FinancialJuice/152525"
+  "tg:FinancialJuice/152525",
+  "tg:FinancialJuice/152556",
+  "tg:FinancialJuice/152555",
+  "tg:FinancialJuice/152554",
+  "tg:FinancialJuice/152553",
+  "tg:FinancialJuice/152552",
+  "tg:FinancialJuice/152551",
+  "tg:FinancialJuice/152550",
+  "tg:FinancialJuice/152549",
+  "tg:FinancialJuice/152548",
+  "tg:FinancialJuice/152547",
+  "tg:FinancialJuice/152546",
+  "tg:FinancialJuice/152545",
+  "tg:FinancialJuice/152544",
+  "tg:FinancialJuice/152543",
+  "tg:FinancialJuice/152542",
+  "tg:FinancialJuice/152541",
+  "tg:FinancialJuice/152540"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796634570.0282955,
-   "12|13|17|2月|3至|7岁|AO|ET|ME|Me|O已|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|一系|中旬|于1|信管|全措|公司|关键|出一|列关|列表|前实|友连|司将|国1|国推|国通|在英|好友|安全|实施|将隐|少年|局M|岁青|已承|年的|批措|承诺|接列|推出|措施|施于|施该|旬前|月中|理局|的好|管理|系列|至1|英国|藏英|表首|该公|诺在|连接|通信|键安|隐藏|青少|首批"
-  ],
-  [
-   1796634571.523208,
-   "00|0美|2量|48|4美|5C|5飞|7R|80|AN|An|BT|Ci|Co|GT|IO|IQ|K海|NQ|NW|ON|PA|QB|Q升|RG|SK|St|S升|TI|TS|W升|as|at|ba|cl|c迈|eC|eg|e升|gy|hr|ic|in|ir|le|nb|nt|oi|op|pi|ra|rc|ro|se|te|th|tr|y盘|上扬|上方|信息|元上|光闪|前升|力士|加密|升5|升至|升逾|回升|均跌|塔信|士均|威尔|子计|安股|密货|尔科|币回|币概|念股|息P|扬I|技S|方加|概念|比特|海力|特币|盘前|科技|算网|约3|网安|美元|美光|股S|股上|至4|计算|货币|跌约|迈威|迪A|逾2|逾4|逾5|逾7|量子|闪迪|飞塔"
-  ],
-  [
-   1796634690.9606292,
-   "13|17|2月|3至|7岁|AO|ET|Fa|In|ME|Me|O将|Pl|TA|aP|ac|ag|am|at|bo|ce|eb|et|fo|gr|k和|la|ms|m上|ns|ok|oo|or|ra|rm|sM|st|ta|tf|上针|中旬|信管|关闭|前完|和I|国通|国青|在2|完成|对英|将关|少年|局M|展提|岁的|年用|户1|扩展|提示|旬前|是在|月中|标是|理局|用户|的网|目标|示目|管理|络扩|网络|至1|英国|通信|针对|闭F|青少"
-  ],
-  [
-   1796634692.4468448,
-   "AO|ET|ME|Me|O的|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|些安|任确|保其|信管|全措|全面|其在|内完|围内|国通|在所|声明|安全|完成|将追|局将|成这|所声|措施|施的|时间|明的|理局|的全|的时|的责|确保|究M|管理|英国|范围|责任|这些|追究|通信|部署|间范|面部"
-  ],
-  [
-   1796636816.9886835,
-   "15|2美|37|5此|5点|7价|8美|Ch|an|ar|a表|ha|na|ru|uC|一度|下午|下跌|不意|与价|中最|中英|中该|为2|为8|之间|买卖|了正|于交|五正|亚洲|交价|交易|京时|仅为|以外|们获|价价|价差|价格|伟达|倍根|关键|凸显|出的|分在|分而|到3|到正|前盘|北京|午5|华尔|卖价|卖报|博汇|取舍|周五|味着|四倍|在于|在华|在截|在美|场交|均买|均价|外媒|外进|多市|夜盘|够获|大凸|大提|大跌|好的|媒报|宝银|尔街|差仅|差扩|差约|差达|市场|师C|席投|常交|幅一|平均|并不|度与|度达|彭博|得更|意味|成交|成本|我们|截至|扩大|投资|报价|报道|据外|据彭|据英|推出|提醒|数据|新推|时段|时间|易中|易时|易渠|易的|易速|显了|更多|更好|最大|本盛|权衡|根据|格之|格关|正常|此前|段中|段以|段的|汇编|洲交|渠道|点的|略师|的买|的亚|的取|的四|的夜|的平|的成|的数|的权|盘中|盘交|盘时|盛宝|着能|示英|票在|票的|策略|约1|约为|编的|美分|美股|而周|股下|股夜|股票|能够|至北|英伟|获得|行交|行首|街新|衡在|表示|该股|资策|跌幅|跌约|达买|达到|达股|进行|速度|道在|道并|醒我|银行|键的|间下|间的|首席"
-  ],
-  [
-   1796636935.824122,
-   "00|02|0个|11|12|1月|20|26|2月|60|6年|Mi|Wi|ae|ch|el|ha|ic|il|lW|ls|n及|n领|on|so|一个|一份|上几|上升|上周|下跌|不确|与投|业岗|业报|个就|个需|中写|丹利|为从|为会|为年|为近|为鹰|主1|举行|之后|乎没|买入|了6|事件|事预|交流|什在|仍是|从变|他们|以及|们将|们目|们认|件预|份报|会上|会会|会议|传递|位W|低买|供前|信息|信贷|值该|储会|储需|元走|入因|入新|公布|公开|其同|其团|其是|写道|减了|减少|几乎|分投|初承|利好|利差|利率|利策|到峰|到的|削减|前与|前瞻|力为|加温|动力|动已|势收|势来|势注|化趋|升美|压下|及信|及其|发展|发布|取的|变化|可能|同事|后一|后该|向发|告中|告之|告显|员会|周举|周公|味着|和尤|因为|团队|国雇|在一|在上|在新|场委|场已|场强|场最|场的|士丹|外削|外行|大意|好市|如果|委员|官扫|定性|察到|导的|导致|将扭|将朝|将比|将选|尤其|就业|展W|岗位|峰值|差扩|已经|市场|市涨|布会|布就|师表|年最|年末|开市|引导|强以|强势|性事|性指|息将|情绪|意味|意外|我们|扩大|扫清|扭转|承压|投资|报告|择逢|指引|提供|摩根|收官|新的|新闻|方向|时观|是2|是在|显示|更加|最初|最后|月会|月意|月联|有提|朝着|期利|期的|期股|末市|本周|来看|果将|果沃|根士|比部|沃什|没有|注入|派立|流时|消除|涨势|清道|温和|率上|由M|略师|的不|的信|的动|的团|的方|的更|的美|的负|的额|目前|看我|着利|着美|瞻性|确定|示本|示美|示长|立场|策略|经减|经达|结果|绪我|美元|美国|美联|者交|者预|联储|联邦|股市|能为|致市|行动|行的|表示|要消|要采|观察|计1|计将|认为|议仍|议传|议可|议结|该团|该报|负面|贷利|资者|走强|趋势|跌我|路由|转他|达到|近期|选择|递的|逢低|道1|道如|道路|邦公|部分|采取|长期|闻发|队写|队在|队表|除的|雇主|需要|面情|预期|预计|领导|额外|鹰派"
-  ],
-  [
-   1796637807.7697444,
-   "35|37|43|5美|75|AO|LA|O目|SL|TS|上调|从3|价从|元上|富瑞|将特|拉T|斯拉|杰富|标价|特斯|瑞将|目标|美元|至4|调至"
-  ],
-  [
-   1796638103.931477,
-   "37|下跌|伟达|前下|盘前|美股|股盘|英伟|跌3|达美"
-  ],
-  [
-   1796638434.385607,
-   "Ho|ch|hu|l提|oc|ul|业和|企业|入者|分企|和高|增税|对部|州州|州长|提议|收入|税纽|约州|约邮|纽约|者增|议对|邮报|部分|长H|高收"
-  ],
-  [
-   1796639478.2591734,
-   "0美|50|68|8美|BL|LX|N目|RB|Ro|XN|bl|lo|ob|ox|xR|上调|丹利|从5|价从|元上|利将|士丹|将R|摩根|标价|根士|目标|美元|至6|调至"
-  ],
-  [
-   1796639597.6051013,
-   "00|0亿|10|A轮|中筹|亿美|元彭|在A|彭博|源在|筹集|美元|色起|蓝色|融资|资中|起源|轮融|逾1|集逾"
-  ],
-  [
-   1796639599.6320946,
-   "0亿|20|AM|MZ|NO|O创|ZN|亚马|人贝|亿美|佐斯|出资|创始|动出|向蓝|国金|始人|报亚|据英|斯向|时报|活动|源的|的融|美元|色起|英国|蓝色|融时|融资|贝佐|资2|资活|起源|逊A|金融|马逊"
-  ],
-  [
-   1796639722.0574436,
-   "0亿|50|55|5亿|业务|于5|亿美|元此|全年|利润|前利|前预|务息|可预|后营|嘉能|年调|息税|整后|期高|此前|润高|税前|美元|能可|营销|计全|调整|销业|预期|预计|高于"
-  ],
-  [
-   1796639777.405501,
-   "AN|LA|N将|ST|TL|临时|兰蒂|厂临|合同|员工|奥里|将终|工厂|工合|拉菲|斯S|斯泰|时员|止米|泰兰|米拉|终止|菲奥|蒂斯|里工"
-  ],
-  [
-   1796639837.4264798,
-   "临时|兰蒂|厂的|员工|奥里|将裁|工厂|工彭|彭博|拉菲|斯将|斯特|时员|特兰|的临|米拉|菲奥|蒂斯|裁退|退米|里工"
-  ],
-  [
-   1796640405.2277057,
-   "02|20|27|7年|二季|于2|出口|刚果|制度|口配|可刚|嘉能|复实|季度|实施|将于|年第|度恢|度预|恢复|果金|第二|能可|计将|配额|金钴|钴出|预计|额制"
-  ],
-  [
-   1796641344.7446632,
-   "Al|Da|Do|GO|OG|OO|O旗|Wi|ab|as|be|et|g正|ha|h的|in|lp|ng|oo|or|ph|rD|sh|tG|下的|与外|人机|作关|公司|关系|华尔|卖平|台D|司W|合作|在扩|外卖|大与|尔街|平台|扩大|报A|据华|旗下|无人|日报|机配|正在|的合|的无|街日|送公|配送"
-  ],
-  [
-   1796641844.7964442,
-   "03|1万|20|35|5年|Ax|io|os|xi|一步|万次|减火|划采|到2|削减|发射|取措|国计|定目|实现|射A|射监|年1|年实|措施|施进|标到|次火|步削|每年|火箭|现每|监管|目标|管规|箭发|美国|规定|计划|进一|采取"
-  ],
-  [
-   1796643069.36616,
-   "0美|19|24|40|90|AO|DA|NV|O目|VD|下调|从2|价从|伟达|元下|将英|旗将|标价|目标|美元|至1|花旗|英伟|调至|达N"
-  ],
-  [
-   1796643070.9705987,
-   "0美|15|27|31|5美|70|AD|Ad|BE|DB|EO|O目|be|do|eA|ob|下调|从3|价从|元下|大通|将A|摩根|标价|根大|目标|美元|至2|调至|通将"
-  ],
-  [
-   1796643095.1970503,
-   "0美|35|37|3美|50|73|AA|AP|LO|O目|PL|上调|丹利|从3|价从|元上|利将|士丹|将苹|摩根|果A|标价|根士|目标|美元|至3|苹果|调至"
-  ],
-  [
-   1796643154.5717158,
-   "23|28|35|5使|89|9与|II|I期|Ze|at|bo|de|d减|d相|ep|et|e减|e头|e的|id|nd|ou|pb|re|ru|ta|ti|tr|un|ut|与Z|使用|公布|减重|受试|头I|头对|对头|布r|效果|更优|期试|来公|果更|果肥|比r|用Z|用r|症受|的减|相比|礼来|结果|者使|肥胖|胖症|试者|试验|重2|重效|验结"
-  ],
-  [
-   1796643157.4895787,
-   "08|35|40|43|5美|8美|DE|EL|LL|LN|N目|上调|丹利|从4|价从|元上|利将|士丹|将戴|尔D|戴尔|摩根|标价|根士|目标|美元|至4|调至"
-  ],
-  [
-   1796643158.9176245,
-   "0美|17|21|24|40|7美|BM|IB|MI|MN|N目|下调|丹利|从2|价从|元下|利将|士丹|将I|摩根|标价|根士|目标|美元|至2|调至"
-  ],
-  [
-   1796643160.495209,
-   "0美|20|62|66|68|8美|CO|DC|O目|WD|下调|丹利|从6|价从|元下|利将|士丹|将西|据W|摩根|数据|标价|根士|目标|美元|至6|西部|调至|部数"
-  ],
-  [
-   1796643455.3732018,
-   "00|02|0周|0的|1磅|20|22|27|2型|2磅|32|39|44|45|4磅|50|59|5头|5磅|62|74|77|79|7安|7年|80|91|9Z|9礼|A提|BM|DA|FD|H5|II|IU|I期|I标|LL|LY|MI|MP|N公|PH|RI|Re|TR|UM|YN|Ze|at|bo|de|d为|d替|d组|ep|et|e在|id|nd|ou|pb|ru|ta|ti|tr|un|ut|一季|不再|不良|与者|且伴|且无|中止|中瑞|为3|为4|为6|为7|事件|于Z|于治|交瑞|他鲁|件导|优于|伴有|全性|公布|其减|再符|准Z|减重|划在|制品|前向|参与|可申|合肥|向美|周时|品许|因不|国F|在2|在8|在患|均减|型糖|头I|头对|季度|安全|对头|导致|尔泊|尿病|布T|平均|年第|度前|性方|患有|提交|效果|方面|无2|时瑞|时的|替尔|有2|有5|有肥|期试|束时|来L|来计|果优|果其|标准|止率|治疗|泊肽|物制|物瑞|率瑞|瑞他|生物|用于|申请|疗中|疗肥|病的|症且|症的|的B|的减|的参|的治|的生|磅Z|磅在|磅试|礼来|符合|第一|糖尿|组为|组平|组有|结束|结果|美国|者不|者中|肥胖|肽R|肽为|肽在|肽用|肽组|胖症|致的|良事|药物|计划|许可|试验|重5|重7|重效|重药|面因|验结|鲁肽"
-  ],
-  [
-   1796643515.1695483,
-   "15|5此|LL|LY|N美|YN|一代|上涨|下一|中表|临床|于目|代肥|优于|公司|公布|其下|减肥|前上|前市|前该|司公|在头|场畅|头临|头对|对头|市场|布其|床试|来L|此前|治疗|涨1|物在|现优|畅销|疗药|症治|的减|盘前|目前|礼来|美股|股盘|肥胖|肥药|胖症|药物|表现|试验|该公|销的|验中"
-  ],
-  [
-   1796643574.133588,
-   "与员|人关|关系|区首|员工|哲美|因与|埃森|官因|工有|席执|彭博|执行|有私|森哲|洲区|私人|系遭|美洲|行官|解雇|遭解|雇彭|首席"
-  ],
   [
    1796643755.3666182,
    "12|14|27|2月|3艘|48|73|7日|8艘|A报|A网|A表|GS|IR|NA|PG|RN|SA|三个|上不|上的|不合|严重|个风|中1|中低|临的|为的|为高|事务|伊斯|伊朗|低三|依据|全后|兰共|共和|共有|其不|其中|其受|兹海|分为|分风|划分|列为|务和|务的|包括|半数|单上|单里|及其|受益|只进|合规|名单|后果|和国|和安|和次|因素|国通|型和|安全|定包|对2|对其|尔木|就越|局P|属高|峡管|峡通|已对|度确|律财|截至|所载|报道|括违|据伊|据违|数属|数所|斯兰|斯湾|方等|日P|月7|有2|朗伊|朗对|朗负|木兹|机构|构表|果就|次数|法律|波斯|海峡|湾海|物及|理局|的严|的法|的波|的船|益方|确定|示已|示风|社I|程度|站上|等因|等级|管理|类型|素截|级依|级其|级该|级越|级逾|网站|至1|舶分|舶划|舶名|舶面|船只|船舶|艘不|艘船|艘被|行为|行事|行风|表示|被列|规类|规船|规行|讯社|评级|该机|负责|财务|责霍|货物|越严|越高|载货|进行|违规|通行|通讯|逾半|道伊|里共|重程|重评|险据|险等|险评|霍尔|面临|风险|高中|高船|高风"
@@ -11097,42 +10985,121 @@
   [
    1796844330.6143968,
    "00|02|0指|20|27|50|7年|一步|上调|上进|两次|主席|什或|会上|储主|储公|储利|储如|公布|决定|决议|准利|出投|分析|利率|前景|加息|厄姆|及最|反应|反映|发布|可能|后标|在的|场的|基准|增长|大市|如期|姆评|定及|将加|将在|币政|市场|布会|布政|师杰|席沃|幅进|年经|年还|并预|应可|度美|德格|忧随|息两|或将|扩大|投资|担忧|指数|收紧|放缓|政策|数跌|新经|新闻|明年|明政|映出|普5|最新|期上|杰德|析师|标普|格雷|次美|步扩|步阐|沃什|测后|济增|济预|率决|率并|的反|的新|着明|策决|策前|策可|紧过|经济|缓货|美联|者担|联储|能反|能收|计2|议美|评美|调基|货币|资者|跌幅|过度|还将|进一|长放|闻发|阐明|随着|雷厄|预测|预计"
+  ],
+  [
+   1796844656.3416166,
+   "01|0美|1月|1美|20|24|33|36|48|64|68|6美|7美|80|82|87|89|96|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
+  ],
+  [
+   1796844717.804322,
+   "为了|主席|了支|什新|会美|储主|储投|加息|双重|发布|布会|席沃|息是|投票|持双|支持|新闻|是为|沃什|票加|美联|职责|联储|重职|闻发"
+  ],
+  [
+   1796844720.303006,
+   "02|12|20|26|2月|6年|C声|FO|MC|OM|储F|声明|对比|年1|明对|月美|美联|联储"
+  ],
+  [
+   1796844721.7090852,
+   "上升|不确|主席|于地|什不|储主|分源|升部|因素|地缘|定性|席沃|性上|政治|沃什|治因|源于|确定|缘政|美联|联储|部分"
+  ],
+  [
+   1796844773.2536259,
+   "主席|交点|什未|储主|席沃|提交|未提|沃什|点阵|美联|联储|阵图"
+  ],
+  [
+   1796844774.7562242,
+   "一点|主席|什委|价稳|会将|值得|储主|反复|员会|复强|委员|定这|实现|将实|席沃|强调|得反|沃什|点值|物价|现物|稳定|美联|联储|这一"
+  ],
+  [
+   1796844834.7692297,
+   "一年|主席|什预|们将|做法|储主|在新|定新|将在|席沃|年确|我们|新的|沃什|的一|的做|确定|美联|联储|计我|预计"
+  ],
+  [
+   1796844836.1875331,
+   "2的|主席|于支|什今|今日|会2|储主|动将|助于|及时|员会|回归|委员|将有|席沃|归委|持通|支持|政策|日的|时回|有助|沃什|的政|的目|目标|策行|美联|联储|胀及|行动|通胀"
+  ],
+  [
+   1796844893.9319117,
+   "DP|GD|P增|主席|乎相|什第|似乎|储主|四季|增长|季度|席沃|度G|强劲|当强|沃什|相当|第四|美联|联储|长似"
+  ],
+  [
+   1796844895.4486446,
+   "主席|什消|仍具|储主|具韧|出仍|席沃|支出|沃什|消费|美联|者支|联储|费者|韧性"
+  ],
+  [
+   1796844896.8306139,
+   "业固|主席|产投|人速|什企|以惊|企业|储主|固定|定资|席沃|度扩|惊人|扩张|投资|正以|沃什|美联|联储|资产|资正|速度"
+  ],
+  [
+   1796844898.2617264,
+   "主席|什科|仍是|储主|动力|块仍|大驱|席沃|技板|是最|最大|板块|沃什|科技|美联|联储|驱动"
+  ],
+  [
+   1796844957.861863,
+   "不无|为者|主席|人工|什人|但对|储主|前景|对恶|工智|席沃|广阔|忧不|恶意|意行|担忧|无道|景广|智能|沃什|的担|美联|者的|联储|能前|行为|道理|阔但"
+  ],
+  [
+   1796844959.2466536,
+   "上周|业率|主席|了经|五的|什上|储主|印证|告显|周五|失业|席沃|强劲|报告|显示|沃什|济强|率印|的报|示失|经济|美联|联储|证了"
+  ],
+  [
+   1796844960.635411,
+   "与人|与韧|主席|人工|什积|作与|储主|准备|参与|域的|备工|工作|工智|席沃|建设|性建|智能|极参|沃什|的准|积极|美联|联储|能领|韧性|领域"
+  ],
+  [
+   1796845016.1135054,
+   "与劳|主席|什薪|储主|力温|动力|劳动|和增|增长|席沃|沃什|温和|相符|美联|联储|薪资|资增|长与|长相"
+  ],
+  [
+   1796845019.7210999,
+   "主席|人工|什美|保持|储主|储对|关风|对人|工智|席沃|持警|智能|沃什|相关|美联|联储|能相|警惕|险保|风险"
+  ],
+  [
+   1796845075.3929484,
+   "上升|主席|什职|位空|储主|况比|势裁|升趋|员情|席沃|情况|数量|有上|比较|沃什|温和|略有|空缺|缺数|美联|职位|联储|裁员|趋势|较温|量略"
+  ],
+  [
+   1796845077.8647544,
+   "2的|52|CE|E各|PC|主席|于3|什观|储主|分可|分涨|可见|各组|察P|席沃|幅高|成部|沃什|涨幅|的组|组成|美联|联储|见5|观察|部分|高于"
+  ],
+  [
+   1796845079.44839,
+   "CE|E指|PC|个月|主席|些许|什六|储主|六个|出些|已显|席沃|指标|改善|显示|月P|标已|沃什|示出|美联|联储|许改"
+  ],
+  [
+   1796845080.941277,
+   "不应|个月|主席|什不|储主|六个|席沃|应过|度解|改善|月来|来的|沃什|的改|美联|联储|解读|读六|过度"
+  ],
+  [
+   1796845082.3778954,
+   "主席|产生|什超|储主|在产|大影|席沃|影响|智能|正在|步正|沃什|生重|的进|级智|美联|联储|能的|超级|进步|重大"
+  ],
+  [
+   1796845083.8037593,
+   "主席|什经|价格|储主|响价|失衡|已影|席沃|影响|格趋|沃什|济失|经济|美联|联储|衡已|趋势"
+  ],
+  [
+   1796845134.2286837,
+   "主席|什这|作用|储主|共同|冲击|决策|击和|去货|各种|同作|和过|币政|席沃|政策|是各|沃什|用的|的结|种冲|策共|策决|结果|美联|联储|货币|过去|这是"
+  ],
+  [
+   1796845135.6266382,
+   "主席|什收|会抑|偏好|储主|制风|币政|席沃|应会|抑制|收紧|政策|沃什|策应|紧货|美联|联储|货币|险偏|风险"
+  ],
+  [
+   1796845136.9619858,
+   "业和|主席|什部|企业|储主|况已|分企|和家|家庭|已经|席沃|庭的|收紧|沃什|状况|的金|经收|美联|联储|融状|部分|金融"
+  ],
+  [
+   1796845198.9323847,
+   "主席|什评|低的|债券|储主|公司|利差|券利|司债|差已|已扩|席沃|扩大|最低|沃什|的公|级最|美联|联储|评级"
+  ],
+  [
+   1796845200.3267488,
+   "9月|下行|主席|什自|以来|值对|储主|元升|加息|升值|压力|对通|席沃|息以|成下|月加|来美|构成|沃什|美元|美联|联储|胀构|自9|行压|通胀"
   ]
  ],
  "futu": [
-  "futu:1006845371",
-  "futu:1006845347",
-  "futu:1006845246",
-  "futu:1006845186",
-  "futu:1006847246",
-  "futu:1006847198",
-  "futu:1006847173",
-  "futu:1006847149",
-  "futu:1006847108",
-  "futu:1006847106",
-  "futu:1006847102",
-  "futu:1006847097",
-  "futu:1006847084",
-  "futu:1006847070",
-  "futu:1006847057",
-  "futu:1006846737",
-  "futu:1006846602",
-  "futu:1006846603",
-  "futu:1006846586",
-  "futu:1006846589",
-  "futu:1006846587",
-  "futu:1006846578",
-  "futu:1006846574",
-  "futu:1006846472",
-  "futu:1006846436",
-  "futu:1006846404",
-  "futu:1006847942",
-  "futu:1006847406",
-  "futu:1006847386",
-  "futu:1006847277",
-  "futu:1006850351",
-  "futu:1006849757",
-  "futu:1006849290",
   "futu:1006849253",
   "futu:1006849140",
   "futu:1006848956",
@@ -11899,69 +11866,42 @@
   "futu:1006946108",
   "futu:1006946110",
   "futu:1006946111",
-  "futu:1006946112"
+  "futu:1006946112",
+  "futu:1006947475",
+  "futu:1006947476",
+  "futu:1006947470",
+  "futu:1006947455",
+  "futu:1006947438",
+  "futu:1006947432",
+  "futu:1006947427",
+  "futu:1006947404",
+  "futu:1006947392",
+  "futu:1006947393",
+  "futu:1006947389",
+  "futu:1006947402",
+  "futu:1006947384",
+  "futu:1006947379",
+  "futu:1006947367",
+  "futu:1006947368",
+  "futu:1006947357",
+  "futu:1006947352",
+  "futu:1006947317",
+  "futu:1006947299",
+  "futu:1006947300",
+  "futu:1006947296",
+  "futu:1006947295",
+  "futu:1006947287",
+  "futu:1006947288",
+  "futu:1006947276",
+  "futu:1006947270",
+  "futu:1006947265",
+  "futu:1006947266",
+  "futu:1006947244",
+  "futu:1006947245",
+  "futu:1006947214",
+  "futu:1006946864"
  ],
  "news_recent": [
-  [
-   1796137345.479656,
-   "$macro actual forecast ism mfg paid previous prices"
-  ],
-  [
-   1796137464.7470078,
-   "$googl democrats google policies politico probe schools urge"
-  ],
-  [
-   1796137630.3820865,
-   "$nvda cfo commitment completely enterprises important models nvidia open reaffirms they"
-  ],
-  [
-   1796137690.5613382,
-   "extend follow gains insiderpaper jump news nvidia shares stocks"
-  ],
-  [
-   1796137749.8806446,
-   "according dollar expectations likely months poll strategists stronger three trade"
-  ],
-  [
-   1796139104.9540493,
-   "$trump cryptocurrency donald hours past president surges trump"
-  ],
-  [
-   1796139487.4008281,
-   "budget ceo defence does escalation lockheed meet not threat"
-  ],
-  [
-   1796139665.471588,
-   "bonds can capacities currency cycle dollar foreign ghalibaf iran issuing must one our parliament remove speaker trade utilize"
-  ],
-  [
-   1796140474.2305706,
-   "additional agreement allows authorization bcf countries department energy export exports free fta lng non trade"
-  ],
-  [
-   1796140595.7744489,
-   "bank basel before bowman capital chair end expect fed finalize rules vice year"
-  ],
-  [
-   1796140653.0950432,
-   "downgrades hsbc neutral overweight spain"
-  ],
-  [
-   1796140712.239369,
-   "downgrades hsbc italy overweight underweight"
-  ],
-  [
-   1796140774.1574845,
-   "$amd amd autonomous compute driving power scale selects waymo"
-  ],
-  [
-   1796140832.657511,
-   "$amd amd compute embedded multiyear pact waymo"
-  ],
-  [
-   1796141529.5486622,
-   "choosing consumers cost costs despite due economist energy federation higher inflation national rather retail save spend tariffs"
-  ],
   [
    1796141796.9085894,
    "big deal signing today trade trump"
@@ -15101,6 +15041,66 @@
   [
    1796844032.099857,
    "conference fomc live press watch"
+  ],
+  [
+   1796844724.3240535,
+   "$82 barrel cents crude down futures nymex settle wti"
+  ],
+  [
+   1796844777.108661,
+   "3687 diesel futures gallon jan nymex settle"
+  ],
+  [
+   1796844779.0416484,
+   "chair dual fed mandate raise rate support voted warsh"
+  ],
+  [
+   1796844838.5849543,
+   "chair due elevated fed geopolitics part uncertainty warsh"
+  ],
+  [
+   1796844840.8006616,
+   "chair did dot fed not submit warsh"
+  ],
+  [
+   1796844962.970322,
+   "appears chair fed fourth growth quarter quite strong warsh"
+  ],
+  [
+   1796844964.8689318,
+   "business chair expanding fed fixed investment pace remarkable warsh"
+  ],
+  [
+   1796845022.216096,
+   "chair consumer fed remains resilient spending warsh"
+  ],
+  [
+   1796845024.2972698,
+   "advances chair effect fed having intelligence significant super warsh"
+  ],
+  [
+   1796845026.2472796,
+   "actively actors against alert bad chair counterparts defend engaged fed government intelligence preparedness resiliency risks super warsh working"
+  ],
+  [
+   1796845086.103677,
+   "chair close employment fed full labor market observing warsh"
+  ],
+  [
+   1796845088.6368477,
+   "chair economic fed friday jobless rate shows strength testament warsh"
+  ],
+  [
+   1796845139.3665202,
+   "chair consistent fed force gains growth labor modest payroll warsh"
+  ],
+  [
+   1796845141.358329,
+   "chair fed high inflation too warsh"
+  ],
+  [
+   1796845202.7993515,
+   "above chair components fed increases pce price showed warsh"
   ]
  ],
  "opt_daily_embed": {
