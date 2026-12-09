@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209985",
   "wscn:3209984",
   "wscn:3210011",
   "wscn:3210005",
@@ -1709,7 +1708,8 @@
   "wscn:3212447",
   "wscn:3212456",
   "wscn:3212451",
-  "wscn:3212493"
+  "wscn:3212493",
+  "wscn:3212502"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3270,7 +3270,8 @@
   "tg:WatcherGuru/16647",
   "tg:WatcherGuru/16648",
   "tg:WatcherGuru/16650",
-  "tg:WatcherGuru/16651"
+  "tg:WatcherGuru/16651",
+  "tg:WatcherGuru/16652"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3446,7 +3447,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796780905.4579802,
+ "congress_last_check": 1796782706.4326367,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3540,7 +3541,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796781782.0168865,
+ "earnings_last_check": 1796782644.5247843,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3944,7 +3945,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796780840.4824026,
+ "gas_last_check": 1796782047.5126996,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7057,14 +7058,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151439",
-  "tg:FinancialJuice/151438",
-  "tg:FinancialJuice/151437",
-  "tg:FinancialJuice/151436",
-  "tg:FinancialJuice/151435",
-  "tg:FinancialJuice/151434",
-  "tg:FinancialJuice/151433",
-  "tg:FinancialJuice/151432",
   "tg:FinancialJuice/151431",
   "tg:FinancialJuice/151430",
   "tg:FinancialJuice/151429",
@@ -7856,26 +7849,18 @@
   "tg:FinancialJuice/152320",
   "tg:FinancialJuice/152336",
   "tg:FinancialJuice/152335",
-  "tg:FinancialJuice/152337"
+  "tg:FinancialJuice/152337",
+  "tg:FinancialJuice/152345",
+  "tg:FinancialJuice/152344",
+  "tg:FinancialJuice/152343",
+  "tg:FinancialJuice/152342",
+  "tg:FinancialJuice/152341",
+  "tg:FinancialJuice/152340",
+  "tg:FinancialJuice/152339",
+  "tg:FinancialJuice/152338"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796395533.3847208,
-   "02|中国|克金|再度|初再|国指|大至|将近|幅扩|度转|扩大|指数|数美|斯达|涨幅|涨涨|盘初|纳斯|美股|股盘|至将|转涨|达克|近0|金龙|龙中"
-  ],
-  [
-   1796395710.955063,
-   "57|AN|An|NT|O跌|TO|cA|hr|ic|nt|op|pi|ro|th|中低|低点|幅5|点跌|盘中|至盘|跌幅|跌至"
-  ],
-  [
-   1796395831.7063649,
-   "00|0指|10|1A|2标|An|c刷|hr|ic|nt|op|pi|ro|th|克1|刷新|大至|幅扩|扩大|指数|数跌|斯达|新日|日低|普跌|标普|纳斯|至2|跌1|跌幅|达克"
-  ],
-  [
-   1796396070.5737164,
-   "CF|C公|FT|TC|争博|事件|交易|他事|件的|会C|公共|公布|共利|其他|利益|博彩|及其|员会|品期|商品|国商|场公|委员|定针|对战|市场|布预|彩暗|战争|押注|易委|暗杀|期货|杀犯|注进|测市|犯罪|的押|益监|监管|管规|罪及|美国|行规|规定|规范|货交|进行|针对|预测"
-  ],
   [
    1796396072.1001332,
    "69|9个|个基|债收|国债|国国|基点|大至|幅扩|扩大|收益|率跌|益率|美国|至6|跌幅"
@@ -11059,27 +11044,25 @@
   [
    1796781662.627376,
    "00|02|0点|0近|10|20|26|27|2的|40|42|50|6年|6月|75|7年|AI|I指|I热|Ja|KO|Le|OS|Oh|PI|Pe|SP|ay|de|ee|en|er|et|e和|h等|nO|rL|te|yd|一直|上升|上涨|下历|下调|下跌|不确|业盈|中写|为1|主要|乐观|了2|了对|二收|于2|仍有|以后|以来|价仍|企业|位受|低了|全球|关投|写道|几周|分析|创下|利增|前景|前设|力韩|升至|升随|华尔|历史|压力|及以|受压|受对|史新|右徘|后企|告中|周一|周二|和J|响华|团下|国K|国股|在5|在报|场的|增长|多家|定性|定的|家银|对A|对该|将升|尔街|左右|已累|市场|市的|师在|师预|年及|年将|年目|年韩|影响|徘徊|性上|承受|技股|投资|报告|指数|收盘|数周|数明|数目|数自|新预|新高|旗集|明年|是由|景的|最新|月创|有4|期P|期纷|来已|析师|标为|标主|标位|此前|测较|涨空|潮相|点左|点最|点而|热潮|球科|由于|疑虑|的2|的上|的不|的乐|的疑|的目|盈利|盘价|目标|直在|相关|着全|确定|科技|空间|等分|累计|纷纷|纷调|而此|股市|股承|自6|至7|花旗|虑影|行近|街多|要是|观预|计下|计韩|设定|该市|该指|调K|调了|调低|资前|跌逾|较该|近几|近期|逾4|道下|银行|长的|间分|随着|集团|韩国|预期|预测|预计|高以"
+  ],
+  [
+   1796782284.9874148,
+   "Si|il|k纽|lk|与利|主席|了经|值反|储助|元贬|兰联|利率|前景|助理|反映|增长|席S|新西|映了|济增|率前|理主|纽元|经济|联储|西兰|贬值|长与"
+  ],
+  [
+   1796782404.6092744,
+   "37|7此|Cl|ET|NE|N在|TN|ar|df|eN|fl|la|lo|ou|re|ud|下跌|中下|交易|出现|前有|务问|告出|在夜|夜盘|户报|报告|易中|有用|服务|此前|现服|用户|盘交|跌3|问题"
+  ],
+  [
+   1796782583.9118893,
+   "02|11|13|14|1月|20|22|27|2s|2年|3周|4个|5s|7日|7月|s5|s收|三美|上升|下2|个基|中释|临的|主席|了结|了美|交易|什在|他们|以来|们正|信号|债2|债面|偏向|储主|储公|储政|储银|全国|公布|其指|决定|况指|凯文|出截|创下|利了|利率|前建|前美|加了|加哥|升1|升幅|可能|号的|向鸽|周三|周升|哥联|国债|国国|国金|在周|在讲|基点|境趋|增加|大1|大通|定前|对此|布利|师表|席凯|平交|年7|建议|性他|截至|指出|指数|摩根|收益|放鸽|政策|数上|文沃|日芝|易获|曲线|最大|月2|月以|来最|根大|正对|此前|沃什|派信|派摩|点创|状况|率决|率曲|环境|略师|的全|的可|的美|益率|示在|策略|策风|紧增|线趋|结其|美国|美联|联储|能性|至1|芝加|获利|融状|融环|行的|表示|议的|讲话|话中|趋平|趋紧|通策|通美|释放|金融|银行|险偏|面临|风险|鸽派"
+  ],
+  [
+   1796782703.129387,
+   "上涨|人欣|今日|令人|保罗|储首|元上|兰联|威今|学家|家保|席经|康威|新西|日纽|欣慰|济学|涨令|纽元|经济|罗康|联储|西兰|首席"
   ]
  ],
  "futu": [
-  "futu:1006723870",
-  "futu:1006723816",
-  "futu:1006723780",
-  "futu:1006723757",
-  "futu:1006723716",
-  "futu:1006723704",
-  "futu:1006723668",
-  "futu:1006723654",
-  "futu:1006723639",
-  "futu:1006723640",
-  "futu:1006723517",
-  "futu:1006723164",
-  "futu:1006723075",
-  "futu:1006722955",
-  "futu:1006722946",
-  "futu:1006722276",
-  "futu:1006722201",
-  "futu:1006722072",
   "futu:1006721647",
   "futu:1006721230",
   "futu:1006720951",
@@ -11861,13 +11844,27 @@
   "futu:1006849253",
   "futu:1006849140",
   "futu:1006848956",
-  "futu:1006848729"
+  "futu:1006848729",
+  "futu:1006852162",
+  "futu:1006852119",
+  "futu:1006851988",
+  "futu:1006851858",
+  "futu:1006851829",
+  "futu:1006851735",
+  "futu:1006851662",
+  "futu:1006851635",
+  "futu:1006851590",
+  "futu:1006851240",
+  "futu:1006851153",
+  "futu:1006851113",
+  "futu:1006851080",
+  "futu:1006851020",
+  "futu:1006850952",
+  "futu:1006850656",
+  "futu:1006850625",
+  "futu:1006850607"
  ],
  "news_recent": [
-  [
-   1796063445.2186842,
-   "bring cnbc cohesiveness energy essential important market merit minister opec our saudi stability still together working"
-  ],
   [
    1796063447.2873726,
    "$amzn add agentic amazon connect customer features service"
@@ -15063,6 +15060,10 @@
   [
    1796780958.2003415,
    "$168 $248 000 address annual average congress delivers estimated farewell her increased nancy nearly net officially pelosi salary serving while worth years"
+  ],
+  [
+   1796782406.4609075,
+   "elon his mamdani mayor musk nyc plans rich tax terrified warns zohran"
   ]
  ],
  "opt_daily_embed": {
