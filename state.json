@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210132",
-  "wscn:3210131",
   "wscn:3210130",
   "wscn:3210128",
   "wscn:3210127",
@@ -1709,7 +1707,9 @@
   "wscn:3212832",
   "wscn:3212831",
   "wscn:3212828",
-  "wscn:3212827"
+  "wscn:3212827",
+  "wscn:3212834",
+  "wscn:3212835"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3545,7 +3545,7 @@
   "market_fg:2026-12-09",
   "movers_pre:2026-12-09"
  ],
- "earnings_last_check": 1796825686.2126367,
+ "earnings_last_check": 1796826493.0639555,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3952,7 +3952,7 @@
   "er:2026-12-09:CHWY",
   "er:2026-12-09:CGNT"
  ],
- "gas_last_check": 1796824969.1504407,
+ "gas_last_check": 1796826194.5791647,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7072,7 +7072,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151516",
   "tg:FinancialJuice/151515",
   "tg:FinancialJuice/151514",
   "tg:FinancialJuice/151518",
@@ -7871,22 +7870,11 @@
   "tg:FinancialJuice/152418",
   "tg:FinancialJuice/152417",
   "tg:FinancialJuice/152421",
-  "tg:FinancialJuice/152420"
+  "tg:FinancialJuice/152420",
+  "tg:FinancialJuice/152422"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796420991.3944385,
-   "AO|CF|DA|FR|IC|NV|O发|R存|VD|伟达|内部|制I|务报|发现|告内|在重|大缺|存在|报告|控制|现财|缺陷|英伟|财务|达N|部控|重大"
-  ],
-  [
-   1796420992.8144224,
-   "AO|DA|NV|O高|VD|伟达|公司|内部|制环|司未|和维|基调|层未|层管|当的|持有|控制|效的|有效|未能|环境|理基|理层|的内|的高|确立|立适|管理|级管|维持|能确|能设|英伟|计和|设计|调公|达N|适当|部控|高层|高级"
-  ],
-  [
-   1796421051.9173806,
-   "AO|DA|NV|O上|VD|上述|伟达|公司|出现|前发|务报|历史|发布|史合|司此|合并|大缺|导致|布的|并未|并财|报表|未导|此前|现错|的历|缺陷|致公|英伟|表出|财务|达N|述重|重大|错报|陷并"
-  ],
   [
    1796421053.305346,
    "AO|DA|NV|O在|VD|会后|会听|会委|伟达|估和|信息|公司|内容|出席|司的|后正|听证|员会|和审|国会|国国|在近|在重|委员|审查|席美|息披|披露|新评|期出|查公|正在|的信|美国|英伟|证会|评估|达N|近期|重新|露内"
@@ -11074,13 +11062,21 @@
   [
    1796825623.03381,
    "12|1上|1之|2月|38|39|89|8日|91|9之|FR|OF|R报|SO|一天|上个|个交|之前|交易|会议|保隔|储政|储数|利率|前一|国纽|基金|夜融|天报|天担|幕当|开幕|当天|报3|担保|据上|据美|政策|效的|数据|日1|日有|日美|易日|月8|有效|率S|率报|的联|策会|约联|纽约|美国|美联|联储|联邦|融资|议开|资利|邦基|金利|隔夜"
+  ],
+  [
+   1796825772.434154,
+   "0亿|10|AS|Ef|Ho|Pa|SA|S法|ai|ar|di|er|fo|gS|iP|in|ld|ne|ng|ol|or|rH|rs|rt|s按|tn|亿美|估值|值持|元估|公司|国公|持股|按1|法国|美元|股E"
+  ],
+  [
+   1796826131.5514293,
+   "AO|LA|O自|SL|TS|为欧|交通|动驾|协议|可能|国交|审批|就特|很大|德国|性很|成协|批达|拉T|斯拉|欧洲|洲就|特斯|的可|能性|自动|认为|议的|达成|通部|部长|长认|驶审|驾驶"
+  ],
+  [
+   1796826269.4759595,
+   "AO|D名|FS|LA|OF|SD|SL|TS|交通|关切|出关|力提|名称|和速|国交|就特|已就|度能|德国|拉T|提出|斯拉|特斯|称和|能力|通部|速度|部长|长已"
   ]
  ],
  "futu": [
-  "futu:1006796803",
-  "futu:1006796801",
-  "futu:1006796800",
-  "futu:1006796799",
   "futu:1006796759",
   "futu:1006799673",
   "futu:1006799625",
@@ -11876,13 +11872,13 @@
   "futu:1006924575",
   "futu:1006924548",
   "futu:1006924471",
-  "futu:1006924400"
+  "futu:1006924400",
+  "futu:1006926583",
+  "futu:1006926503",
+  "futu:1006926504",
+  "futu:1006926317"
  ],
  "news_recent": [
-  [
-   1796070771.8261492,
-   "bessent chancellor discussed farmers healey opportunities secretary treasury workers"
-  ],
   [
    1796070773.5998538,
    "advancing bessent chancellor discussed economic healey priorities secretary shared treasury"
@@ -15078,6 +15074,10 @@
   [
    1796825033.0001774,
    "$ant agent anthropic axios gemini googl google models openai tap"
+  ],
+  [
+   1796826191.6556163,
+   "$tsla agreement approval chance driving european german good minister see self tesla transport"
   ]
  ],
  "opt_daily_embed": {
