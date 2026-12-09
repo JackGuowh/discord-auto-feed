@@ -3539,7 +3539,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796779265.087575,
+ "earnings_last_check": 1796780140.9352655,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3943,7 +3943,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796778345.7126014,
+ "gas_last_check": 1796779604.8011477,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7055,21 +7055,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151416",
-  "tg:FinancialJuice/151415",
-  "tg:FinancialJuice/151414",
-  "tg:FinancialJuice/151413",
-  "tg:FinancialJuice/151412",
-  "tg:FinancialJuice/151411",
-  "tg:FinancialJuice/151420",
-  "tg:FinancialJuice/151419",
-  "tg:FinancialJuice/151418",
-  "tg:FinancialJuice/151423",
-  "tg:FinancialJuice/151422",
-  "tg:FinancialJuice/151421",
-  "tg:FinancialJuice/151426",
-  "tg:FinancialJuice/151425",
-  "tg:FinancialJuice/151424",
   "tg:FinancialJuice/151427",
   "tg:FinancialJuice/151428",
   "tg:FinancialJuice/151440",
@@ -7854,7 +7839,22 @@
   "tg:FinancialJuice/152301",
   "tg:FinancialJuice/152300",
   "tg:FinancialJuice/152299",
-  "tg:FinancialJuice/152319"
+  "tg:FinancialJuice/152319",
+  "tg:FinancialJuice/152334",
+  "tg:FinancialJuice/152333",
+  "tg:FinancialJuice/152332",
+  "tg:FinancialJuice/152331",
+  "tg:FinancialJuice/152330",
+  "tg:FinancialJuice/152329",
+  "tg:FinancialJuice/152328",
+  "tg:FinancialJuice/152327",
+  "tg:FinancialJuice/152326",
+  "tg:FinancialJuice/152325",
+  "tg:FinancialJuice/152324",
+  "tg:FinancialJuice/152323",
+  "tg:FinancialJuice/152322",
+  "tg:FinancialJuice/152321",
+  "tg:FinancialJuice/152320"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11060,28 +11060,6 @@
   ]
  ],
  "futu": [
-  "futu:1006689867",
-  "futu:1006689689",
-  "futu:1006689428",
-  "futu:1006690779",
-  "futu:1006690534",
-  "futu:1006690468",
-  "futu:1006690399",
-  "futu:1006692035",
-  "futu:1006691702",
-  "futu:1006691607",
-  "futu:1006691556",
-  "futu:1006717621",
-  "futu:1006717980",
-  "futu:1006718087",
-  "futu:1006718183",
-  "futu:1006718786",
-  "futu:1006727529",
-  "futu:1006727414",
-  "futu:1006727378",
-  "futu:1006726428",
-  "futu:1006726320",
-  "futu:1006725900",
   "futu:1006725159",
   "futu:1006725137",
   "futu:1006724185",
@@ -11859,21 +11837,31 @@
   "futu:1006845371",
   "futu:1006845347",
   "futu:1006845246",
-  "futu:1006845186"
+  "futu:1006845186",
+  "futu:1006847246",
+  "futu:1006847198",
+  "futu:1006847173",
+  "futu:1006847149",
+  "futu:1006847108",
+  "futu:1006847106",
+  "futu:1006847102",
+  "futu:1006847097",
+  "futu:1006847084",
+  "futu:1006847070",
+  "futu:1006847057",
+  "futu:1006846737",
+  "futu:1006846602",
+  "futu:1006846603",
+  "futu:1006846586",
+  "futu:1006846589",
+  "futu:1006846587",
+  "futu:1006846578",
+  "futu:1006846574",
+  "futu:1006846472",
+  "futu:1006846436",
+  "futu:1006846404"
  ],
  "news_recent": [
-  [
-   1796063432.644146,
-   "ahead breaking congress controls export follow grilling https huang insiderpaper jtv2ga1oab news nvidia read tightens"
-  ],
-  [
-   1796063434.8459733,
-   "all asks ban breaking content country indian netflix pakistan"
-  ],
-  [
-   1796063436.9342847,
-   "also amodei anthropic art artificial chief com dario delays essay executive follow https industry insiderpaper intelligence lays least model news next out postponed proposals read regulating safety security shore six state tighten training weeks"
-  ],
   [
    1796063439.7882288,
    "$macro 180 actual bill forecast high month previous yield"
@@ -15061,6 +15049,18 @@
   [
    1796775046.8622153,
    "china cia companies dominance economic intelligence maintain secret sharing top wapo"
+  ],
+  [
+   1796779911.3560991,
+   "$macro actual breaking chinese cpi forecast previous yoy"
+  ],
+  [
+   1796779913.271113,
+   "china cpi down earlier food non november year"
+  ],
+  [
+   1796779915.1803174,
+   "china cpi declines line month november poll prior"
   ]
  ],
  "opt_daily_embed": {
