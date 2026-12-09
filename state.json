@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210708",
   "wscn:3210707",
   "wscn:3210706",
   "wscn:3210705",
@@ -1709,7 +1708,8 @@
   "wscn:3213044",
   "wscn:3213055",
   "wscn:3213053",
-  "wscn:3213049"
+  "wscn:3213049",
+  "wscn:3213057"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3293,7 +3293,8 @@
   "tg:WatcherGuru/16675",
   "tg:WatcherGuru/16676",
   "tg:WatcherGuru/16677",
-  "tg:WatcherGuru/16679"
+  "tg:WatcherGuru/16679",
+  "tg:WatcherGuru/16681"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3567,7 +3568,7 @@
   "market_close:2026-12-09",
   "movers_post:2026-12-09"
  ],
- "earnings_last_check": 1796856390.0918028,
+ "earnings_last_check": 1796857253.9908175,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3976,7 +3977,7 @@
   "er:2026-12-09:ADBE",
   "er:2026-12-09:AVGO"
  ],
- "gas_last_check": 1796855581.121134,
+ "gas_last_check": 1796856836.3332963,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6176,7 +6177,6 @@
   "tg:disclosetv/22383"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45606",
   "tg:insiderpaper/45607",
   "tg:insiderpaper/45608",
   "tg:insiderpaper/45609",
@@ -6975,7 +6975,8 @@
   "tg:insiderpaper/46463",
   "tg:insiderpaper/46464",
   "tg:insiderpaper/46465",
-  "tg:insiderpaper/46466"
+  "tg:insiderpaper/46466",
+  "tg:insiderpaper/46467"
  ],
  "opt_daily": "2026-12-09",
  "opt_flow_last": 1793045302.4056692,
@@ -7110,9 +7111,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151695",
-  "tg:FinancialJuice/151696",
-  "tg:FinancialJuice/151697",
   "tg:FinancialJuice/151700",
   "tg:FinancialJuice/151699",
   "tg:FinancialJuice/151698",
@@ -7909,14 +7907,13 @@
   "tg:FinancialJuice/152599",
   "tg:FinancialJuice/152600",
   "tg:FinancialJuice/152602",
-  "tg:FinancialJuice/152601"
+  "tg:FinancialJuice/152601",
+  "tg:FinancialJuice/152605",
+  "tg:FinancialJuice/152604",
+  "tg:FinancialJuice/152603"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796715355.357669,
-   "02|0附|10|28|6月|80|9联|一定|一步|三次|下跌|不容|业数|临一|为9|为美|于预|亚银|什的|仍偏|仍有|以及|以获|但马|信号|偏向|停滞|储政|储的|储要|元仍|元可|元指|元的|入停|关美|其是|决定|出市|出现|分析|则反|利率|前则|前正|力尽|加息|加鸽|加鹰|动的|动能|压以|压力|及沃|反映|取有|变动|可能|号可|后美|向看|向鸽|味着|回落|回调|因就|在等|场对|场目|场预|基金|声明|大幅|如果|定声|定的|容易|对美|将累|小幅|尤其|就业|尽管|市场|师表|师认|幅回|幅度|并不|度变|弱于|待美|态如|息约|意味|截至|指数|指标|据弱|撑位|支撑|放比|政策|数可|数据|数陷|施压|明以|易这|映出|是沃|显示|更加|更大|月将|有关|有进|期截|期更|期而|期货|期转|来亚|析师|果市|果比|标显|概率|次如|正在|步下|步线|比市|比预|沃什|派市|派的|派美|涨但|滞马|率期|率约|现更|的信|的决|的支|的施|的概|的空|的表|的走|的进|的预|目前|看涨|着美|示市|示美|空间|等待|策的|管动|索分|累计|约三|约为|线索|美元|美联|而小|联储|联邦|能回|能并|能指|能面|至1|至6|获取|落至|行分|行认|表态|表示|要释|计出|计加|认为|调后|货目|走软|跌的|转向|软压|近的|这意|进一|邦基|释放|金利|银行|间尤|附近|陷入|面临|预期|预计|马来|鸽派|鹰派"
-  ],
   [
    1796715494.8708248,
    "02|12|1日|20|26|2月|31|6年|C边|PC|VP|不影|为带|之日|买带|云宣|云将|云防|付费|价越|低此|准执|单价|响存|墙将|墙扩|墙预|大单|存量|宣布|宽的|宽计|宽越|宽阶|将调|展带|布自|带宽|年1|式更|式腾|影响|户新|户自|执行|扩展|按新|整V|整不|整之|新为|新计|新购|方式|日起|更新|月3|标准|梯计|次调|此次|火墙|用户|界防|的计|腾讯|自2|自调|计费|讯云|调整|购买|购用|费扩|费方|费标|费购|起按|起腾|越低|越大|边界|量用|防火|阶梯|预付"
@@ -11112,11 +11109,13 @@
   [
    1796856139.7454116,
    "AI|An|I开|c在|c建|c表|hr|ic|nt|op|pi|ro|th|一篇|不对|且它|中的|中移|中表|为并|为这|之外|人工|从预|以减|以改|以通|先验|公司|减少|出现|出过|前正|助对|助手|化A|博客|发性|发者|可以|可能|司目|善助|善预|因为|在一|在研|在预|地泛|型出|外的|它还|客文|对齐|导致|少自|工智|帮助|并且|广泛|建议|开发|性不|手先|指出|据A|据可|据因|掉高|改善|效果|数据|文章|方法|智能|更广|果更|模型|正在|段过|法以|泛化|泛地|滤之|滤可|滤掉|狭隘|现不|的对|的方|目前|研究|示公|示建|移除|究过|章中|章指|等狭|篇博|类数|练中|练阶|者在|能A|能导|自发|致模|行为|表示|训练|议人|议从|过改|过滤|还可|这类|通过|问题|阶段|除高|险数|隘行|预训|题文|风险|验帮|高风|齐效|齐等|齐问"
+  ],
+  [
+   1796856709.6710563,
+   "AI|An|I模|I获|Op|Th|Wa|al|aw|cO|en|ha|ho|hr|ic|in|ki|lk|mp|nA|nW|ns|nt|om|on|op|pe|pi|ps|ro|sh|so|th|w从|两家|介绍|从A|会议|做介|公司|加密|司围|员T|围绕|国会|国国|型对|家公|密方|对加|式构|得简|成的|报两|方式|构成|模型|的风|简报|绕A|美国|获得|议员|险做|风险"
   ]
  ],
  "futu": [
-  "futu:1006894151",
-  "futu:1006894122",
   "futu:1006893926",
   "futu:1006893842",
   "futu:1006893843",
@@ -11914,21 +11913,11 @@
   "futu:1006957866",
   "futu:1006958735",
   "futu:1006958573",
-  "futu:1006958560"
+  "futu:1006958560",
+  "futu:1006960064",
+  "futu:1006959711"
  ],
  "news_recent": [
-  [
-   1796166737.916244,
-   "bernard health issuance listing meta notice placement planned quotation receives share"
-  ],
-  [
-   1796167252.9012525,
-   "age breaking buffett dead follow warren"
-  ],
-  [
-   1796168758.5832872,
-   "accelerate amazon discovery innovation labs launches material"
-  ],
   [
    1796169378.6317937,
    "aged billionaire buffett died investor philanthropist warren"
@@ -15116,6 +15105,18 @@
   [
    1796854951.6003385,
    "$nvda ceo huang jensen lowers nvidia salary"
+  ],
+  [
+   1796856832.4353848,
+   "ban buying flash house lawmakers news officials passes stock top"
+  ],
+  [
+   1796857308.5587986,
+   "advance already approval banning become before bill buying can congress court existing holdings house individual justices law members needs not notice own passes president public required sell senate still stocks supreme they vice"
+  ],
+  [
+   1796857372.3411882,
+   "500 advance bell broadcom futures gain nasdaq nvidia rise"
   ]
  ],
  "opt_daily_embed": {
