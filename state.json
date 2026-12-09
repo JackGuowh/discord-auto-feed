@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210103",
   "wscn:3210102",
   "wscn:3210099",
   "wscn:3210111",
@@ -1709,7 +1708,8 @@
   "wscn:3212726",
   "wscn:3212740",
   "wscn:3212749",
-  "wscn:3212747"
+  "wscn:3212747",
+  "wscn:3212762"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3542,7 +3542,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796814154.8839328,
+ "earnings_last_check": 1796814973.901544,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3946,7 +3946,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796813908.0990925,
+ "gas_last_check": 1796815144.9673007,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4051,7 +4051,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi0gFBVV95cUxPdEV5bzJOUHRjeVpKWlBwaUp3dU5QQ1lqcWR4dDhYcHBSYzB4Qmx5R3pLNlFlcHRUVWMybXNBdDFyR0NHYjJfdGtWSVJYdEJiU3JjRVJSSTM3OFppb2dWNXZvUzJZaVZLT0ktWUwxa3pJTGg2OGRuTEpNRm15b0Jac25nVTBXbTE1S2VYZDNHekNJVmVNRlBhNC1oV1ZfczY5RE9UWDZUQlJtSnRhREZObExwV2x3aUhiVTJDTXlndHZmaVhtLWt4bkU0SVpGWVg0dXc",
   "gas:CBMi8gFBVV95cUxPaWY1YWdWSWVoM00xcFN6YmtiWV8yaHRwam0zaXhSaGZHQ2RrUEhxYWFQX19tVk9xY3ZkRTgwaWt3QmdwbW5qWWNzMUV4QVl2ZVRFdTg0U0V5Mi1Mb3Z6ZlBSb0dERjNlUTJGcXFDMml3eUtMT3B5d3Bmb29raXBoVmdDcS1FOTVjSVNZcVdmOFRrTHJIN3hjVm5sMjY4Y2xSY2RneXRVLWI3WlJtTmE1Y3dPNEtZaWV4WWtVaHlIYlpROFhOenhQQlFZWktGXzV3U0JKeWpXa0RDRXNvLXAzTnpwSk40clNFRUdmUXpObmNSQdIB9wFBVV95cUxOTzhzVjk0ckFaU0VSeUFma3N5Y1hDR0dvQ0RLdjRwd2luRFJhYVBTVFUyZHVjUERHNFZhNENTMTA0LUhaR2llOGZFOGJPQjdKZ3VqRGJPNmg1VmVQQVBsR2RYc1ZGa1hHQjZ1X1NSQlNvMVlDZDM3amQzeDFlTXVpWTJ1WEV1ZW1POFhFcmJvWV9CdXM5MWlPTGtuSGtQVUxoT2JwdDg5TWdBWGRVdlVWcEdiTk4xYWdpb3RJaFdpT1hUV1dGX3EtZXNmVGJ1NW50LTlrN1dJcnpReGZDU1F4TWhwVGpnc2JfUF9vbENDQlNPNmxFN2xN",
   "gas:CBMimgFBVV95cUxPZG5GUExKS0pXSjM5QlRyc1RiMkJIM1JqbVB2MDdUTmFaRVpXcnBlMzNueG9QN2duUzJOODdXOGFBNWNQRE9DT2xtVUxQcUExVC1UYTJRYV95cGdrdTlUNmdyUHJiMmRoRV9feXVpVDRMT0tjX3lmd0FsUV9ybGpUTDJfU3pIWFBtek9ZVHhVdHRVdlJtTnFhbTlR",
   "gas:CBMi9wFBVV95cUxOTzhzVjk0ckFaU0VSeUFma3N5Y1hDR0dvQ0RLdjRwd2luRFJhYVBTVFUyZHVjUERHNFZhNENTMTA0LUhaR2llOGZFOGJPQjdKZ3VqRGJPNmg1VmVQQVBsR2RYc1ZGa1hHQjZ1X1NSQlNvMVlDZDM3amQzeDFlTXVpWTJ1WEV1ZW1POFhFcmJvWV9CdXM5MWlPTGtuSGtQVUxoT2JwdDg5TWdBWGRVdlVWcEdiTk4xYWdpb3RJaFdpT1hUV1dGX3EtZXNmVGJ1NW50LTlrN1dJcnpReGZDU1F4TWhwVGpnc2JfUF9vbENDQlNPNmxFN2xN0gH3AUFVX3lxTE5POHNWOTRyQVpTRVJ5QWZrc3ljWENHR29DREt2NHB3aW5EUmFhUFNUVTJkdWNQREc0VmE0Q1MxMDQtSFpHaWU4ZkU4Yk9CN0pndWpEYk82aDVWZVBBUGxHZFhzVkZrWEdCNnVfU1JCU28xWUNkMzdqZDN4MWVNdWlZMnVYRXVlbU84WEVyYm9ZX0J1czkxaU9Ma25Ia1BVTGhPYnB0ODlNZ0FYZFV2VVZwR2JOTjFhZ2lvdEloV2lPWFRXV0ZfcS1lc2ZUYnU1bnQtOWs3V0lyelF4ZkNTUXhNaHBUamdzYl9QX29sQ0NCU082bEU3bE0",
@@ -4850,7 +4849,8 @@
   "gas:CBMi_wFBVV95cUxNWnhjbWhnOUlSTGRBS0pSenctRS1hZHNqOUZwM3JydG9DODNaRmRGNkVZVUtZalRKbnFRdmJpSS1IOFVkYTBFOXhxb2JQMlNCV1ZQcXdsckNWNlZvRWlTVndrNjNzd3NHUEgwc0FwNW91b2dUQ1dlZG5Fd0RwOVhoTzhtYkV4TWU1WEJ5ekhIT1lIZzQwM1hwTHpfVXVoWEE1bzBfNDhPR2lmZlgzRnoxaklsQlk1aG01ZHBuTFBmU0g1UzFuWjN0SDJWQU5FSG50cGhiN28td1JYU2tVSWxvcTBITDhtLVU2MTlmampHejhnTTIzbW1JcmRybi03SDg",
   "gas:CBMisgFBVV95cUxOMkxoYVNta1VDR0t6QXhiVU5TaHdtVW9uZEw1M0RrUkxPdUNjeGpWeklyTjV2VHl2TTc2T1ozZXJqcnBoN21CQVFrSTMzWU5fLVc1QjZORnBUR003ZmFXXzBhcjh2U3NYMmdmZFZxVlV1bVlPRTZvSXZlVWF2dnFFMXZuVHhVSnZuVTNrZ2lFS3E4eWJFUUxWTWdjbEVoMmtDS0RIY0ZYdldjd1dqaHJ4c0NB",
   "gas:CBMitgFBVV95cUxQdUluUlFGOWZLc25mOHdlVV93RHJBZTF0YXM4WHRaRGMyMVd1ZjBjYmpVT0IzZGpzZkRuR1ZIcC0wZ2tXOEN3WGFhM2g5WjdqYmtWWjk5ZGVyVWtkQ3ZRbVBLZE9yVzhfSWtZTmwxWU9ENUt3cTg5NlFBNnlUdHRPWkxDMUYyTkdVb2NWMy1SQXBucHlJOVFSY08wQkJwSk5RY0xKdDk2Q0dxVDlkMS1kT1BGT3F6QQ",
-  "gas:CBMirwFBVV95cUxNWTI2M3JCQ0c0OTVCQjI3ZnRRNkt3V2c2bFI0TXBjRWNGdVFla0c5LUNfTHFxd0FlLXNhcUFaQmxPejEzT05NYWhLbU9wWGRUekFydXo0RTlTM2c0Tm5FYm9oZHpYcFo0QWQ4Szk2MnlHamU2eHV6WTEzMVdnTGoxc0JWVWR1R3lVcFNlS3lodEdJYlp0VTgySU12cDdrSHJlZkhYN2RpVTRacXJkeEF3"
+  "gas:CBMirwFBVV95cUxNWTI2M3JCQ0c0OTVCQjI3ZnRRNkt3V2c2bFI0TXBjRWNGdVFla0c5LUNfTHFxd0FlLXNhcUFaQmxPejEzT05NYWhLbU9wWGRUekFydXo0RTlTM2c0Tm5FYm9oZHpYcFo0QWQ4Szk2MnlHamU2eHV6WTEzMVdnTGoxc0JWVWR1R3lVcFNlS3lodEdJYlp0VTgySU12cDdrSHJlZkhYN2RpVTRacXJkeEF3",
+  "gas:CBMiwgFBVV95cUxPNUExWU51akYxaVk2SDdCakY3bUMtNlB6WXRLSFV3VVJwUThDTk5lNVVQSE45VUpGelRKellRLTQ1RFZ6Wld4WXJVZVdMR013MGY0Q0VaamZpdzVZVEpkamRPOXpEZ1YtUnZSZGpSSjhiODdPWGpzVGJfb0cwZzRNdmNpR3E1S0tBRF9SNDk4eG9SNFN4MmlzQ3VqcjUzZXFrQ1NfdnE0bnJWTUEwVV8xVDFjSkNFVFhBUEhCVUVoQ1Y5UQ"
  ],
  "shows_last_day": "2026-12-08",
  "shows_init": "2026-10-22",
@@ -6123,7 +6123,8 @@
   "tg:disclosetv/22362",
   "tg:disclosetv/22363",
   "tg:disclosetv/22364",
-  "tg:disclosetv/22365"
+  "tg:disclosetv/22365",
+  "tg:disclosetv/22366"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45591",
@@ -7060,7 +7061,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151484",
   "tg:FinancialJuice/151486",
   "tg:FinancialJuice/151485",
   "tg:FinancialJuice/151492",
@@ -7859,14 +7859,11 @@
   "tg:FinancialJuice/152388",
   "tg:FinancialJuice/152387",
   "tg:FinancialJuice/152391",
-  "tg:FinancialJuice/152390"
+  "tg:FinancialJuice/152390",
+  "tg:FinancialJuice/152392"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796408644.5315437,
-   "0峰|14|15|20|2日|4日|5日|G2|不确|举行|书佩|二十|京委|京是|仍不|代表|会但|会塔|会美|但普|佩斯|俄外|俄总|俄方|俄罗|出席|十国|华社|受俄|否出|团G|团出|团峰|团迈|国总|国迈|国集|在美|塔斯|外长|夫将|夫的|夫罗|委托|定新|密举|密峰|将派|将率|峰会|席二|席仍|席在|席本|引俄|总统|托俄|报道|拉夫|援引|斯总|斯社|斯科|新华|新闻|方将|日在|日援|日至|日表|是否|普2|普京|月1|朗普|本月|派代|特朗|率代|率领|的二|的话|确定|示俄|社4|科夫|秘书|统新|统普|统特|罗夫|罗斯|美举|美国|至1|行的|表出|表团|表示|话报|说受|迈阿|道说|长将|长拉|闻秘|阿密|集团|领代"
-  ],
   [
    1796408646.8486311,
    "02|20|27|7年|CE|EO|O黄|于2|仁勋|众议|会还|伟达|传唤|作证|克斯|克美|公司|再次|凯斯|出席|务卿|务部|勋及|勒或|卢特|卿鲁|及公|司总|听证|员杰|员米|唤美|商务|国众|国务|国商|奥出|姆泰|官员|将于|尼克|希望|席作|席听|年再|弗里|律顾|总法|或国|斯勒|斯将|望传|杰弗|次要|比奥|求英|法律|泰特|特出|特尼|米克|美国|英伟|蒂姆|要求|议员|证会|达C|还希|部官|部长|里凯|长卢|问蒂|顾问|鲁比|黄仁"
@@ -11062,16 +11059,13 @@
   [
    1796814328.6374955,
    "N宣|OT|PO|SP|Sp|TN|fy|if|ot|po|ti|yS|宣布|布组|构调|架构|组织|织架|调整"
+  ],
+  [
+   1796814542.6150239,
+   "与石|业领|东问|中东|中央|举行|令部|会议|司令|国中|央司|实将|将就|就中|彭博|油行|石油|美国|行业|行会|袖举|议彭|证实|部证|问题|领袖|题与"
   ]
  ],
  "futu": [
-  "futu:1006777523",
-  "futu:1006777412",
-  "futu:1006777406",
-  "futu:1006777316",
-  "futu:1006777299",
-  "futu:1006777255",
-  "futu:1006777195",
   "futu:1006777013",
   "futu:1006779276",
   "futu:1006779142",
@@ -11864,7 +11858,14 @@
   "futu:1006905806",
   "futu:1006905790",
   "futu:1006905745",
-  "futu:1006905630"
+  "futu:1006905630",
+  "futu:1006908196",
+  "futu:1006908060",
+  "futu:1006908041",
+  "futu:1006907933",
+  "futu:1006907715",
+  "futu:1006907042",
+  "futu:1006906912"
  ],
  "news_recent": [
   [
