@@ -3541,7 +3541,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796786757.1236439,
+ "earnings_last_check": 1796787562.1427028,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3945,7 +3945,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796785712.8263357,
+ "gas_last_check": 1796786962.4887795,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7059,8 +7059,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151445",
-  "tg:FinancialJuice/151444",
   "tg:FinancialJuice/151443",
   "tg:FinancialJuice/151442",
   "tg:FinancialJuice/151441",
@@ -7858,7 +7856,9 @@
   "tg:FinancialJuice/152353",
   "tg:FinancialJuice/152356",
   "tg:FinancialJuice/152355",
-  "tg:FinancialJuice/152354"
+  "tg:FinancialJuice/152354",
+  "tg:FinancialJuice/152358",
+  "tg:FinancialJuice/152357"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11064,8 +11064,6 @@
   ]
  ],
  "futu": [
-  "futu:1006730826",
-  "futu:1006730789",
   "futu:1006730790",
   "futu:1006730730",
   "futu:1006730682",
@@ -11863,13 +11861,11 @@
   "futu:1006859396",
   "futu:1006859126",
   "futu:1006859093",
-  "futu:1006859055"
+  "futu:1006859055",
+  "futu:1006860908",
+  "futu:1006860743"
  ],
  "news_recent": [
-  [
-   1796063455.7556233,
-   "$nvda ceo committees house huang leaders nvidia politico still testify"
-  ],
   [
    1796063457.790075,
    "$nvda board changes familiar not nvidia person planning sweeping thinking time"
@@ -15065,6 +15061,10 @@
   [
    1796785177.1399748,
    "aide board cnbc demanding emailed fed harp interest members natalie rate reductions trump"
+  ],
+  [
+   1796787499.9967065,
+   "3281 bonds china finance ministry offers traders year yield"
   ]
  ],
  "opt_daily_embed": {
