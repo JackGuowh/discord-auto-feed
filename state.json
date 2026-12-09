@@ -3447,7 +3447,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796793760.4858708,
+ "congress_last_check": 1796795586.310421,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3541,7 +3541,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796794693.9229817,
+ "earnings_last_check": 1796795523.1557014,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3945,7 +3945,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796794333.3043702,
+ "gas_last_check": 1796795586.6221979,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7059,8 +7059,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151459",
-  "tg:FinancialJuice/151458",
   "tg:FinancialJuice/151457",
   "tg:FinancialJuice/151456",
   "tg:FinancialJuice/151467",
@@ -7858,7 +7856,9 @@
   "tg:FinancialJuice/152361",
   "tg:FinancialJuice/152364",
   "tg:FinancialJuice/152363",
-  "tg:FinancialJuice/152362"
+  "tg:FinancialJuice/152362",
+  "tg:FinancialJuice/152366",
+  "tg:FinancialJuice/152365"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11064,9 +11064,6 @@
   ]
  ],
  "futu": [
-  "futu:1006736192",
-  "futu:1006737948",
-  "futu:1006737924",
   "futu:1006737855",
   "futu:1006737746",
   "futu:1006737677",
@@ -11863,13 +11860,12 @@
   "futu:1006868812",
   "futu:1006868695",
   "futu:1006868303",
-  "futu:1006868213"
+  "futu:1006868213",
+  "futu:1006870002",
+  "futu:1006869623",
+  "futu:1006869593"
  ],
  "news_recent": [
-  [
-   1796064049.9734604,
-   "$ant against announce anthropic computers cracked designed encryption guardian protect quantum"
-  ],
   [
    1796064668.2049673,
    "announce anthropic cracked encryption guardian major quantum resistant"
@@ -15065,6 +15061,10 @@
   [
    1796790857.2592175,
    "100 acceptance bonds china extra finance hong issues kong minimum ministry price rmb statement tendered treasury year"
+  ],
+  [
+   1796795402.3210676,
+   "allies aragchi blockade confident foreign iran iraqi minister permit sanctions snn won"
   ]
  ],
  "opt_daily_embed": {
