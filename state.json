@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42898",
-  "truth:https://www.trumpstruth.org/statuses/42894",
   "truth:https://www.trumpstruth.org/statuses/42895",
   "truth:https://www.trumpstruth.org/statuses/42927",
   "truth:https://www.trumpstruth.org/statuses/42928",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/43910",
   "truth:https://www.trumpstruth.org/statuses/43911",
   "truth:https://www.trumpstruth.org/statuses/43912",
-  "truth:https://www.trumpstruth.org/statuses/43913"
+  "truth:https://www.trumpstruth.org/statuses/43913",
+  "truth:https://www.trumpstruth.org/statuses/43915",
+  "truth:https://www.trumpstruth.org/statuses/43914"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3209931",
-  "wscn:3209944",
   "wscn:3209940",
   "wscn:3209963",
   "wscn:3209959",
@@ -1709,7 +1707,9 @@
   "wscn:3212427",
   "wscn:3212443",
   "wscn:3212445",
-  "wscn:3212444"
+  "wscn:3212444",
+  "wscn:3212450",
+  "wscn:3212447"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3445,7 +3445,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796775333.253735,
+ "congress_last_check": 1796777188.9042947,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3539,7 +3539,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796776968.8357863,
+ "earnings_last_check": 1796777671.906691,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3943,7 +3943,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796775909.7863028,
+ "gas_last_check": 1796777115.311338,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7055,8 +7055,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151384",
-  "tg:FinancialJuice/151386",
   "tg:FinancialJuice/151387",
   "tg:FinancialJuice/151389",
   "tg:FinancialJuice/151388",
@@ -7854,14 +7852,12 @@
   "tg:FinancialJuice/152288",
   "tg:FinancialJuice/152291",
   "tg:FinancialJuice/152290",
-  "tg:FinancialJuice/152292"
+  "tg:FinancialJuice/152292",
+  "tg:FinancialJuice/152294",
+  "tg:FinancialJuice/152293"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796395087.4334133,
-   "Ke|So|de|ei|er|g赞|hS|in|it|li|nd|ng|on|rl|th|业扩|业报|中的|农就|制造|劳工|告中|国劳|就业|工部|张现|扩张|报告|现象|的制|美国|赏非|赞赏|造业|部长|长K|非农"
-  ],
   [
    1796395206.844653,
    "0I|10|8C|8甲|AI|Cl|Co|EN|Hu|IR|I云|Ne|N跌|RE|Sp|We|an|ar|av|bi|eN|eW|ea|eb|iu|k跌|le|nS|or|pa|re|rk|s集|t8|us|ut|ve|云计|初重|务商|商盘|团跌|挫C|文H|服务|甲骨|盘初|算服|美股|股A|计算|超1|超6|超8|跌超|重挫|集团|骨文"
@@ -11057,12 +11053,13 @@
   [
    1796776964.240793,
    "AI|CE|Da|EO|I带|O受|So|av|dS|id|lo|mo|n等|ol|om|on|vi|一位|三出|不断|与会|与政|与美|业领|为与|举行|之间|之际|人工|人计|以加|企业|会者|会讨|会议|位政|何改|作组|供机|全风|公司|关键|出席|划周|剧之|加剧|加强|协调|受邀|司C|员透|周三|周彭|和高|团的|国家|国总|圆桌|在A|在加|基础|备数|大通|如何|安全|官员|家关|导人|将为|将举|工作|工智|已筹|带来|席与|席在|府之|府官|强国|强私|彭博|忧不|总统|戴蒙|担忧|措施|提供|摩根|改进|政府|数周|断加|施以|施此|旨在|普人|普的|智能|朗普|机会|来网|杰米|根大|桌会|次会|此次|特朗|的D|的人|的协|的圆|的担|的杰|盛等|盛集|础设|私营|等企|等公|筹备|米戴|组将|组的|络安|统特|网络|美国|者提|能工|营部|蒙和|行会|计划|讨论|议将|议已|议摩|议旨|议此|论如|设施|调会|进措|透露|通和|通的|邀出|部门|键基|门与|间的|际一|险的|集团|露摩|领导|风险|高盛"
+  ],
+  [
+   1796777233.7753549,
+   "02|20|28|8年|Br|Jo|Sp|X将|X首|ac|ce|eX|en|et|hn|nS|ns|oh|pa|re|se|tJ|于2|使用|务官|发射|始使|安那|官B|将于|州进|席财|年开|开始|斯安|易斯|用路|行发|财务|路易|进行|那州|首席"
   ]
  ],
  "futu": [
-  "futu:1006684560",
-  "futu:1006684237",
-  "futu:1006683959",
   "futu:1006685914",
   "futu:1006685871",
   "futu:1006685639",
@@ -11859,7 +11856,10 @@
   "futu:1006840634",
   "futu:1006840175",
   "futu:1006840976",
-  "futu:1006841892"
+  "futu:1006841892",
+  "futu:1006843648",
+  "futu:1006843154",
+  "futu:1006843053"
  ],
  "news_recent": [
   [
