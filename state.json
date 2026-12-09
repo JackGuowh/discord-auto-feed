@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210005",
   "wscn:3210020",
   "wscn:3210019",
   "wscn:3210023",
@@ -1709,7 +1708,8 @@
   "wscn:3212493",
   "wscn:3212502",
   "wscn:3212521",
-  "wscn:3212515"
+  "wscn:3212515",
+  "wscn:3212529"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3541,7 +3541,7 @@
   "market_close:2026-12-08",
   "movers_post:2026-12-08"
  ],
- "earnings_last_check": 1796785148.3696668,
+ "earnings_last_check": 1796785953.7784429,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3945,7 +3945,7 @@
   "er:2026-12-08:CASY",
   "er:2026-12-08:GME"
  ],
- "gas_last_check": 1796784482.919992,
+ "gas_last_check": 1796785712.8263357,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7059,9 +7059,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151448",
-  "tg:FinancialJuice/151447",
-  "tg:FinancialJuice/151446",
   "tg:FinancialJuice/151445",
   "tg:FinancialJuice/151444",
   "tg:FinancialJuice/151443",
@@ -7858,18 +7855,13 @@
   "tg:FinancialJuice/152352",
   "tg:FinancialJuice/152351",
   "tg:FinancialJuice/152350",
-  "tg:FinancialJuice/152353"
+  "tg:FinancialJuice/152353",
+  "tg:FinancialJuice/152356",
+  "tg:FinancialJuice/152355",
+  "tg:FinancialJuice/152354"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796396461.111164,
-   "一家|儿子|克特|入一|公司|加入|司的|国总|埃里|子埃|家新|导层|将加|层纽|总统|成立|投资|新成|时报|普将|普的|朗普|特朗|的儿|的领|的风|立的|约时|纽约|统特|美国|资公|里克|险投|领导|风险"
-  ],
-  [
-   1796396519.4073815,
-   "00|0指|12|2月|50|信心|值数|公布|初值|后小|在密|大学|大跌|学公|密歇|小幅|布1|幅扩|心初|扩大|指数|据后|数在|数据|普5|月消|标普|根大|歇根|消费|者信|费者|跌幅"
-  ],
   [
    1796396758.3560002,
    "Hs|Jo|an|eH|ne|nn|oa|su|u在|u表|一份|不满|与此|个人|个月|中表|主任|买条|人财|仍在|件的|价和|价的|任J|份声|但整|低迷|体情|体的|依然|信心|借贷|入教|况的|几个|分析|分项|利率|前个|务状|压消|受访|各收|同时|告的|味美|和地|和高|品购|善但|善多|国密|国消|在一|在施|地域|均有|域群|声明|多数|大学|学消|密歇|富和|对耐|对股|对高|将走|尽管|市的|师美|带有|当前|微跌|心调|性表|情绪|意味|成本|所改|持续|指数|收入|改善|教育|数受|数微|整体|施压|时衡|明中|月的|有所|有警|未来|本将|条件|来几|来越|析师|查主|根大|歇根|此同|法均|法有|消费|满尽|然低|物价|状况|率仍|用品|的借|的分|的意|的持|的看|的评|看法|示受|示尽|管各|管高|继续|绪依|续对|续性|续预|美国|群体|者信|者对|者继|耐用|股市|育财|衡量|表示|表达|警告|计未|论越|访者|评论|调查|财务|财富|购买|贷成|费者|走高|越带|越来|跌H|达不|迷消|量当|项指|预计|高与|高利|高物"
@@ -11061,17 +11053,17 @@
   [
    1796785021.4427202,
    "DK|KO|ND|O在|SN|中跌|交易|在夜|夜盘|易中|盘交|约3|跌约|迪S|闪迪"
+  ],
+  [
+   1796785232.3902707,
+   "BC|CN|C美|NB|件要|会成|储委|助手|发送|向美|员会|员发|哈普|国总|塔莉|委员|娜塔|子邮|总统|成员|手娜|据C|普向|普的|朗普|求降|特朗|电子|的助|统特|美国|美联|联储|莉哈|要求|送电|邮件|降息"
+  ],
+  [
+   1796785352.5968707,
+   "00|0指|10|克1|大至|幅扩|扩大|指数|数期|斯达|期货|纳斯|至1|货跌|跌幅|达克"
   ]
  ],
  "futu": [
-  "futu:1006731229",
-  "futu:1006731230",
-  "futu:1006731207",
-  "futu:1006731177",
-  "futu:1006731126",
-  "futu:1006731119",
-  "futu:1006731106",
-  "futu:1006731094",
   "futu:1006731075",
   "futu:1006731076",
   "futu:1006731061",
@@ -11863,13 +11855,17 @@
   "futu:1006857297",
   "futu:1006857123",
   "futu:1006857110",
-  "futu:1006856836"
+  "futu:1006856836",
+  "futu:1006858260",
+  "futu:1006858195",
+  "futu:1006858117",
+  "futu:1006858118",
+  "futu:1006858060",
+  "futu:1006858019",
+  "futu:1006857800",
+  "futu:1006857345"
  ],
  "news_recent": [
-  [
-   1796063453.669833,
-   "$nvda committee dropped hearing house huang intel jensen politico"
-  ],
   [
    1796063455.7556233,
    "$nvda ceo committees house huang leaders nvidia politico still testify"
@@ -15065,6 +15061,10 @@
   [
    1796785082.1396253,
    "2022 agents analysts classified current department disclose documents fbi former grand here https investigation issued jury justice lago mar raid read rescinds subpoenas trump uxqmmqf3ez who worked www"
+  ],
+  [
+   1796785177.1399748,
+   "aide board cnbc demanding emailed fed harp interest members natalie rate reductions trump"
   ]
  ],
  "opt_daily_embed": {
