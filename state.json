@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42927",
   "truth:https://www.trumpstruth.org/statuses/42928",
   "truth:https://www.trumpstruth.org/statuses/42929",
   "truth:https://www.trumpstruth.org/statuses/42930",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43913",
   "truth:https://www.trumpstruth.org/statuses/43915",
   "truth:https://www.trumpstruth.org/statuses/43914",
-  "truth:https://www.trumpstruth.org/statuses/43916"
+  "truth:https://www.trumpstruth.org/statuses/43916",
+  "truth:https://www.trumpstruth.org/statuses/43917"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210122",
   "wscn:3210120",
   "wscn:3210118",
   "wscn:3210115",
@@ -1709,7 +1708,8 @@
   "wscn:3212808",
   "wscn:3212807",
   "wscn:3212813",
-  "wscn:3212810"
+  "wscn:3212810",
+  "wscn:3212821"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3449,7 +3449,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796822938.197571,
+ "congress_last_check": 1796824740.2057395,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3542,9 +3542,10 @@
   "movers_pre:2026-12-08",
   "market_close:2026-12-08",
   "movers_post:2026-12-08",
-  "market_fg:2026-12-09"
+  "market_fg:2026-12-09",
+  "movers_pre:2026-12-09"
  ],
- "earnings_last_check": 1796823865.9527109,
+ "earnings_last_check": 1796824799.434248,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4857,7 +4858,7 @@
   "gas:CBMi7AFBVV95cUxON21UZ1ctMnhkT2NxTDlHa2VKaVBUM3VNSVZKaEZZVm5wcGRWYjI0ZjJjc01Cb0NwbG5RSzc1bVpVcG9zV29fclJ1UnpQSm9sZmljcWhuVG92WE1lN3VzU1h5V0xaM0VVVkJhaEp4a0lRZlNxXzJTeUJnSEg5QVJob1dmUERoZ0VmdDJTRlQ2dmdxamJwMWZQekZZWG1OUG9uRDZYUUgzSGFucEFGdzhmVURaZVdsZVF6UkMxUVRYeFg5TDZwbE9XVllZWXpMRklNQm4zVkIxRjlMWG1GOVdJRXp2UXJLQXcxeVhtOQ",
   "gas:CBMif0FVX3lxTE13WjQxZnJxczZVelBOTUo3ZXc2OUQ2cnNkTHZ4c0tNNUtjd2JVelF5LWNOaXFSWUlWMENaeUkyU0ZSRGVYLWRpMEgtVHVTSFJ2d3hfV3hyT2dhWXprejVZMkJuVVF0QjMtMHJIRDJ4elNOTXdSUjZiUzVjNUpDMWc"
  ],
- "shows_last_day": "2026-12-08",
+ "shows_last_day": "2026-12-09",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -4888,7 +4889,8 @@
   "AIAA ASCEND 2027|180",
   "SPIE Advanced Lithography + Patterning 2027|90",
   "ASMS 2027（美国质谱学会年会）|180",
-  "SATELLITE 2027（SATSHOW Week）|90"
+  "SATELLITE 2027（SATSHOW Week）|90",
+  "IWDC Sales & Purchasing Convention 2027|180"
  ],
  "shows_v2": 1,
  "reset_id": "2026-10-22-1",
@@ -7070,9 +7072,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151507",
-  "tg:FinancialJuice/151506",
-  "tg:FinancialJuice/151505",
   "tg:FinancialJuice/151504",
   "tg:FinancialJuice/151513",
   "tg:FinancialJuice/151516",
@@ -7869,14 +7868,13 @@
   "tg:FinancialJuice/152413",
   "tg:FinancialJuice/152412",
   "tg:FinancialJuice/152411",
-  "tg:FinancialJuice/152410"
+  "tg:FinancialJuice/152410",
+  "tg:FinancialJuice/152419",
+  "tg:FinancialJuice/152418",
+  "tg:FinancialJuice/152417"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796418159.0907993,
-   "00|01|07|09|0指|10|14|15|18|1美|1英|21|23|37|44|46|47|48|4A|50|5A|64|68|78|7纳|7费|80|81|8标|8纳|8阿|9百|AB|AM|AN|AO|AR|Ar|BA|BI|DA|DO|DU|ID|MD|MO|MU|NV|N跌|O跌|RM|UO|VD|mA|rm|中国|五收|伟达|体指|光科|克中|初步|半导|周五|国金|城半|导体|巴B|巴巴|度B|技M|指初|指数|指跌|收盘|收跌|数跌|斯达|普5|标普|步收|百度|盘道|科技|纳指|纳斯|美光|美股|股周|英伟|费城|跌0|跌1|跌2|跌4|跌6|跌7|跌8|达N|达克|道指|里巴|金龙|阿里|龙指"
-  ],
   [
    1796418216.63828,
    "00|03|07|08|0指|10|12|14|18|23|24|29|2月|37|39|3点|41|47|4日|4点|50|58|5点|60|62|67|70|72|76|77|78|79|7报|86|89|8点|95|96|97|9点|下跌|五收|克综|合指|周五|幅0|幅1|幅2|报2|报5|报7|指数|收盘|数1|斯指|斯达|日周|普5|月4|标普|点标|点纳|点跌|琼斯|盘下|纳斯|综合|跌1|跌3|跌5|跌幅|达克|道琼"
@@ -11072,21 +11070,13 @@
   [
    1796823984.900136,
    "1月|不应|主席|今天|份的|作出|储主|储今|兰美|决策|出明|利率|前达|加息|卡普|天应|对明|席卡|年1|应作|应该|息对|承诺|拉斯|斯联|明年|明确|普兰|月份|率决|的利|确承|策不|美联|联储|该加|达拉"
+  ],
+  [
+   1796824376.314687,
+   "8仍|AI|Ch|I投|I板|I相|I股|Mo|Pn|Po|Wo|Ye|ee|en|er|ey|e在|e指|gC|hi|in|me|nM|nY|ne|ng|om|on|ow|r大|we|yP|上相|上表|不合|中A|中可|为8|为其|为加|为我|为近|主权|举行|也为|了增|了机|于较|五至|人工|仍处|仍存|仓日|仓良|他大|以外|们提|会A|会上|会尽|伦敦|估值|但未|低水|供了|值并|健康|关投|其他|其加|出淡|出色|利增|到抛|加A|加仓|加坡|加大|十年|博W|占比|口的|可能|合中|合理|否维|告科|售为|回调|国人|在伦|在新|在疑|场回|块的|坡主|坡以|坡总|型投|域投|增加|增长|处于|外的|大会|大型|大相|大该|存在|实际|尽管|工智|市场|带来|平彭|年能|并非|康也|当健|彭博|总裁|我们|扩大|技股|投资|抛售|拟扩|持仓|持出|指出|提供|敞口|敦举|新加|日益|智能|期美|未来|机会|机拟|机构|权投|来五|来风|板块|构淡|次市|比约|水平|淡马|理但|疑问|的估|的彭|的投|的机|的盈|盈利|益集|相关|相当|示这|票遭|科技|管其|约为|组合|维持|美国|者警|股抛|股持|股票|能否|能带|能股|至十|良机|色的|行的|表示|裁P|视A|警告|认为|该领|调实|资占|资提|资敞|资新|资机|资组|资者|较低|近期|这次|遭到|锡在|锡新|锡视|锡认|长仍|问P|际上|险淡|集中|非不|领域|风险|马锡"
   ]
  ],
  "futu": [
-  "futu:1006794721",
-  "futu:1006794677",
-  "futu:1006794679",
-  "futu:1006794680",
-  "futu:1006794633",
-  "futu:1006794591",
-  "futu:1006794347",
-  "futu:1006794335",
-  "futu:1006794334",
-  "futu:1006796698",
-  "futu:1006796388",
-  "futu:1006795824",
   "futu:1006795766",
   "futu:1006795717",
   "futu:1006795662",
@@ -11874,17 +11864,21 @@
   "futu:1006922182",
   "futu:1006922122",
   "futu:1006922076",
-  "futu:1006921827"
+  "futu:1006921827",
+  "futu:1006924026",
+  "futu:1006923882",
+  "futu:1006923739",
+  "futu:1006923734",
+  "futu:1006923723",
+  "futu:1006923712",
+  "futu:1006923700",
+  "futu:1006923663",
+  "futu:1006923624",
+  "futu:1006923237",
+  "futu:1006923163",
+  "futu:1006923034"
  ],
  "news_recent": [
-  [
-   1796069083.107067,
-   "advisory beijing climate decrees deterioration economic investment issued mark significant year"
-  ],
-  [
-   1796069084.776116,
-   "china complying cumulative decrees department executives face firms greater including official penalties risks sanctions senior state"
-  ],
   [
    1796070708.7835462,
    "bessent department healey met secretary today treasury"
@@ -15076,6 +15070,14 @@
   [
    1796823506.6342247,
    "against also china don explicitly mention proposals trade used wsj"
+  ],
+  [
+   1796824624.6374216,
+   "access asml china important leadership market reyn tech"
+  ],
+  [
+   1796824866.4484031,
+   "december effective fed funds rate"
   ]
  ],
  "opt_daily_embed": {
