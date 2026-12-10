@@ -3591,7 +3591,7 @@
   "market_close:2026-12-10",
   "movers_post:2026-12-10"
  ],
- "earnings_last_check": 1796940720.5396633,
+ "earnings_last_check": 1796941345.2508175,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4008,7 +4008,7 @@
   "er:2026-12-10:RH",
   "er:2026-12-10:SFIX"
  ],
- "gas_last_check": 1796939738.5145605,
+ "gas_last_check": 1796940982.449606,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6213,7 +6213,8 @@
   "tg:disclosetv/22389",
   "tg:disclosetv/22390",
   "tg:disclosetv/22391",
-  "tg:disclosetv/22392"
+  "tg:disclosetv/22392",
+  "tg:disclosetv/22393"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45635",
@@ -7150,7 +7151,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152029",
   "tg:FinancialJuice/152028",
   "tg:FinancialJuice/152046",
   "tg:FinancialJuice/152052",
@@ -7949,14 +7949,11 @@
   "tg:FinancialJuice/152840",
   "tg:FinancialJuice/152839",
   "tg:FinancialJuice/152843",
-  "tg:FinancialJuice/152842"
+  "tg:FinancialJuice/152842",
+  "tg:FinancialJuice/152844"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796806181.620162,
-   "AO|ET|ME|Me|O在|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|中败|为依|以履|使用|依据|其以|利益|合同|合法|同所|向广|告投|和使|在诉|定向|履行|广告|律诉|必需|或合|户数|所必|投放|据收|据进|收集|数据|欧盟|止其|法利|法律|用户|用用|的法|益为|盟的|盟禁|禁止|行合|行定|讼中|诉欧|诉讼|败诉|进行|集和|需或"
-  ],
   [
    1796806396.616622,
    "Fa|In|Me|ac|ag|am|a在|bo|ce|eb|et|gr|k和|m广|ns|ok|oo|ra|st|ta|中败|及F|告数|和I|在涉|广告|彭博|据的|数据|欧盟|法院|涉及|的欧|盟法|讼中|诉彭|诉讼|败诉|院诉"
@@ -11152,12 +11149,13 @@
   [
    1796940654.940114,
    "00|09|0日|0股|10|12|18|20|27|2月|2罗|30|31|32|35|50|52|7纳|9道|克1|周四|四1|尾盘|指期|斯达|日纽|普5|最终|月1|期货|标普|盘标|素2|约尾|纳斯|纽约|终跌|罗素|股指|货最|货跌|跌3|达克|道指"
+  ],
+  [
+   1796941044.9698744,
+   "后跌|尔科|戴尔|技盘|盘后|科技|超4|跌超"
   ]
  ],
  "futu": [
-  "futu:1006981393",
-  "futu:1006981298",
-  "futu:1006981299",
   "futu:1006981184",
   "futu:1006983314",
   "futu:1006985439",
@@ -11954,17 +11952,12 @@
   "futu:1007083764",
   "futu:1007083649",
   "futu:1007083247",
-  "futu:1007083159"
+  "futu:1007083159",
+  "futu:1007084457",
+  "futu:1007084410",
+  "futu:1007084387"
  ],
  "news_recent": [
-  [
-   1796227365.281387,
-   "$nvda ceo industrial nvidia opportunity space"
-  ],
-  [
-   1796227451.6323528,
-   "$nvda ceo government keep mind nvidia partner safety"
-  ],
   [
    1796227513.7233906,
    "$nvda ceo ends event gtc leaves nvidia presentation stage"
@@ -15156,6 +15149,14 @@
   [
    1796939798.750252,
    "ability can chains chips committee democrat especially get himes house intel leaky negligence one protect ranking retrospective supply view"
+  ],
+  [
+   1796941224.7537785,
+   "7wcj4c0eek autonomous developing disclose engineer google here https quits read senior warns weapons www"
+  ],
+  [
+   1796941462.1891277,
+   "answer ceo chairman committee crawford disappointed failure house huang intelligence jensen nvidia questions some"
   ]
  ],
  "opt_daily_embed": {
