@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210912",
-  "wscn:3210911",
   "wscn:3210915",
   "wscn:3210914",
   "wscn:3210919",
@@ -1709,7 +1707,9 @@
   "wscn:3213619",
   "wscn:3213625",
   "wscn:3213624",
-  "wscn:3213623"
+  "wscn:3213623",
+  "wscn:3213627",
+  "wscn:3213626"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796929265.4462056,
+ "congress_last_check": 1796931077.3387804,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3589,7 +3589,7 @@
   "market_fg:2026-12-10",
   "movers_pre:2026-12-10"
  ],
- "earnings_last_check": 1796930995.1885476,
+ "earnings_last_check": 1796931675.8259318,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4001,7 +4001,7 @@
   "er:2026-12-10:CIEN",
   "er:2026-12-10:VRA"
  ],
- "gas_last_check": 1796929935.7794228,
+ "gas_last_check": 1796931140.4511745,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7142,13 +7142,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152026",
-  "tg:FinancialJuice/152025",
-  "tg:FinancialJuice/152024",
-  "tg:FinancialJuice/152023",
-  "tg:FinancialJuice/152022",
-  "tg:FinancialJuice/152021",
-  "tg:FinancialJuice/152020",
   "tg:FinancialJuice/152019",
   "tg:FinancialJuice/152018",
   "tg:FinancialJuice/152017",
@@ -7941,22 +7934,17 @@
   "tg:FinancialJuice/152808",
   "tg:FinancialJuice/152807",
   "tg:FinancialJuice/152806",
-  "tg:FinancialJuice/152805"
+  "tg:FinancialJuice/152805",
+  "tg:FinancialJuice/152815",
+  "tg:FinancialJuice/152814",
+  "tg:FinancialJuice/152813",
+  "tg:FinancialJuice/152812",
+  "tg:FinancialJuice/152811",
+  "tg:FinancialJuice/152810",
+  "tg:FinancialJuice/152809"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796782583.9118893,
-   "02|11|13|14|1月|20|22|27|2s|2年|3周|4个|5s|7日|7月|s5|s收|三美|上升|下2|个基|中释|临的|主席|了结|了美|交易|什在|他们|以来|们正|信号|债2|债面|偏向|储主|储公|储政|储银|全国|公布|其指|决定|况指|凯文|出截|创下|利了|利率|前建|前美|加了|加哥|升1|升幅|可能|号的|向鸽|周三|周升|哥联|国债|国国|国金|在周|在讲|基点|境趋|增加|大1|大通|定前|对此|布利|师表|席凯|平交|年7|建议|性他|截至|指出|指数|摩根|收益|放鸽|政策|数上|文沃|日芝|易获|曲线|最大|月2|月以|来最|根大|正对|此前|沃什|派信|派摩|点创|状况|率决|率曲|环境|略师|的全|的可|的美|益率|示在|策略|策风|紧增|线趋|结其|美国|美联|联储|能性|至1|芝加|获利|融状|融环|行的|表示|议的|讲话|话中|趋平|趋紧|通策|通美|释放|金融|银行|险偏|面临|风险|鸽派"
-  ],
-  [
-   1796782703.129387,
-   "上涨|人欣|今日|令人|保罗|储首|元上|兰联|威今|学家|家保|席经|康威|新西|日纽|欣慰|济学|涨令|纽元|经济|罗康|联储|西兰|首席"
-  ],
-  [
-   1796783508.6126328,
-   "05|0个|37|43|44|45|54|5附|7附|80|9月|Si|il|k的|k表|lk|一度|上行|个基|临双|为判|了新|交易|产能|今早|仍存|从而|令交|信号|储今|储加|储助|元一|元兑|元前|元及|元和|元走|兑美|全球|公布|兰经|兰联|关注|其背|减此|出全|出新|切关|判断|利率|制纽|削减|削弱|前回|前对|前景|力这|加息|动力|助理|势的|势面|升至|及其|双向|只是|号这|后的|向风|员有|味着|和短|响纽|回落|因素|在大|基点|大量|她指|存在|官方|密切|对截|将成|布的|年9|并正|并非|度升|弱了|弱的|影响|径只|径所|心因|息预|意味|成为|截至|所释|承诺|押注|指出|收益|收紧|放的|断纽|新西|方现|早公|明年|易员|是影|是预|景的|月累|有理|期将|期收|未来|来利|核心|正密|此前|注从|注纽|派信|测并|测路|济仍|点的|率的|率走|率路|现金|球因|理由|理行|由削|的上|的利|的影|的押|的核|的美|的讲|的较|的重|的鹰|益率|目前|着美|短期|示官|空间|素是|紧约|累计|约8|纽元|经济|置产|美元|美联|而限|联储|背后|能并|至0|至明|落至|行空|行长|表示|西兰|要驱|计收|讲话|话削|诺未|走势|走弱|路径|较高|近S|近目|这令|这意|释放|重要|量闲|金利|长S|闲置|间她|附近|限制|险她|非承|面临|预期|预测|风险|驱动|高预|鹰派"
-  ],
   [
    1796783605.013267,
    "临时|以避|停摆|免政|公布|出法|参议|国参|布临|府停|支出|政府|文本|时支|本以|案文|法案|美国|议院|避免|院公"
@@ -11144,17 +11132,21 @@
   [
    1796930810.2890437,
    "Ba|FT|II|IS|MS|Ou|O发|SF|Se|S的|TO|Up|an|at|cu|dS|da|ec|fB|it|nd|of|pd|ri|te|to|ty|ur|ut|yU|互联|信息|全更|务I|发布|外安|安全|对互|布针|带外|微软|息服|新O|更新|服务|的带|网信|联网|软M|针对"
+  ],
+  [
+   1796931133.7492092,
+   "01|0美|10|12|19|1月|1美|24|2报|33|35|39|40|47|50|5美|74|78|81|85|91|97|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|元跌|加仑|单位|原油|取暖|天然|幅0|报2|报3|报8|收报|收跌|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收|跌0|跌幅"
+  ],
+  [
+   1796931372.9458444,
+   "Ns|al|ca|e董|le|sc|事会|于美|亚的|会考|位于|出售|吉尼|售位|国西|国金|地址|址英|尼亚|弗吉|时报|的项|目地|美国|考虑|英国|董事|虑出|融时|西弗|金融|项目"
+  ],
+  [
+   1796931434.9191673,
+   "AO|DA|NV|Ns|O进|VD|al|ca|e还|le|sc|与英|伟达|信用|和信|国金|在考|报N|担保|据英|时报|桥融|用担|考虑|英伟|英国|虑与|融时|融资|行过|资和|达N|过桥|还在|进行|金融"
   ]
  ],
  "futu": [
-  "futu:1006969537",
-  "futu:1006971045",
-  "futu:1006971817",
-  "futu:1006971714",
-  "futu:1006971643",
-  "futu:1006971340",
-  "futu:1006971264",
-  "futu:1006971102",
   "futu:1006970773",
   "futu:1006970747",
   "futu:1006973174",
@@ -11946,25 +11938,17 @@
   "futu:1007074271",
   "futu:1007074243",
   "futu:1007074171",
-  "futu:1007073743"
+  "futu:1007073743",
+  "futu:1007075149",
+  "futu:1007074914",
+  "futu:1007074735",
+  "futu:1007074731",
+  "futu:1007074678",
+  "futu:1007074661",
+  "futu:1007074642",
+  "futu:1007074599"
  ],
  "news_recent": [
-  [
-   1796223026.7187757,
-   "$150 000 buffett charity children com donated fortune his https inherit less warren watcherguru"
-  ],
-  [
-   1796224344.2721713,
-   "$nvda appear gtc huang jensen now semafor set"
-  ],
-  [
-   1796224642.6013494,
-   "$nvda bipartisan force founder future includes issues malachowsky nvidia senators task work"
-  ],
-  [
-   1796225461.2842877,
-   "deal g20 hope mexico politico summit trade unveil"
-  ],
   [
    1796225566.6845758,
    "assets crane data first fund market money surpass time"
@@ -15148,6 +15132,22 @@
   [
    1796930754.9074264,
    "$msft band iis microsoft out releases security update"
+  ],
+  [
+   1796931137.441276,
+   "$81 barrel cents crude down futures nymex settle wti"
+  ],
+  [
+   1796931198.1550117,
+   "3501 diesel futures gallon january nymex settle"
+  ],
+  [
+   1796931200.2189558,
+   "9740 futures gas january mmbtu nat nymex settle"
+  ],
+  [
+   1796931378.0465145,
+   "also backstop bridge credit financing mulls nscale nvidia"
   ]
  ],
  "opt_daily_embed": {
