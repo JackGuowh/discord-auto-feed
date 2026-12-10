@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210915",
   "wscn:3210914",
   "wscn:3210919",
   "wscn:3210918",
@@ -1709,7 +1708,8 @@
   "wscn:3213624",
   "wscn:3213623",
   "wscn:3213627",
-  "wscn:3213626"
+  "wscn:3213626",
+  "wscn:3213628"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796931077.3387804,
+ "congress_last_check": 1796932919.06867,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3589,7 +3589,7 @@
   "market_fg:2026-12-10",
   "movers_pre:2026-12-10"
  ],
- "earnings_last_check": 1796932537.6335306,
+ "earnings_last_check": 1796933398.4765854,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7946,10 +7946,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1796783605.013267,
-   "临时|以避|停摆|免政|公布|出法|参议|国参|布临|府停|支出|政府|文本|时支|本以|案文|法案|美国|议院|避免|院公"
-  ],
-  [
    1796785021.4427202,
    "DK|KO|ND|O在|SN|中跌|交易|在夜|夜盘|易中|盘交|约3|跌约|迪S|闪迪"
   ],
@@ -11144,11 +11140,13 @@
   [
    1796931434.9191673,
    "AO|DA|NV|Ns|O进|VD|al|ca|e还|le|sc|与英|伟达|信用|和信|国金|在考|报N|担保|据英|时报|桥融|用担|考虑|英伟|英国|虑与|融时|融资|行过|资和|达N|过桥|还在|进行|金融"
+  ],
+  [
+   1796933158.691066,
+   "02|20|27|68|76|7年|8亿|亿美|内瑞|加2|增加|委内|将2|年预|府提|拉政|提议|政府|瑞拉|算增|美元|议将|预算"
   ]
  ],
  "futu": [
-  "futu:1006973040",
-  "futu:1006972908",
   "futu:1006972703",
   "futu:1006972437",
   "futu:1006972239",
@@ -11946,7 +11944,9 @@
   "futu:1007075738",
   "futu:1007075655",
   "futu:1007075283",
-  "futu:1007075253"
+  "futu:1007075253",
+  "futu:1007076149",
+  "futu:1007075755"
  ],
  "news_recent": [
   [
