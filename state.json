@@ -86,11 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42935",
-  "truth:https://www.trumpstruth.org/statuses/42936",
-  "truth:https://www.trumpstruth.org/statuses/42937",
-  "truth:https://www.trumpstruth.org/statuses/42938",
-  "truth:https://www.trumpstruth.org/statuses/42939",
   "truth:https://www.trumpstruth.org/statuses/42940",
   "truth:https://www.trumpstruth.org/statuses/42941",
   "truth:https://www.trumpstruth.org/statuses/42923",
@@ -885,7 +880,12 @@
   "truth:https://www.trumpstruth.org/statuses/43921",
   "truth:https://www.trumpstruth.org/statuses/43922",
   "truth:https://www.trumpstruth.org/statuses/43923",
-  "truth:https://www.trumpstruth.org/statuses/43924"
+  "truth:https://www.trumpstruth.org/statuses/43924",
+  "truth:https://www.trumpstruth.org/statuses/43928",
+  "truth:https://www.trumpstruth.org/statuses/43929",
+  "truth:https://www.trumpstruth.org/statuses/43925",
+  "truth:https://www.trumpstruth.org/statuses/43926",
+  "truth:https://www.trumpstruth.org/statuses/43927"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210758",
-  "wscn:3210756",
   "wscn:3210757",
   "wscn:3210755",
   "wscn:3210771",
@@ -1709,7 +1707,9 @@
   "wscn:3213379",
   "wscn:3213377",
   "wscn:3213406",
-  "wscn:3213418"
+  "wscn:3213418",
+  "wscn:3213433",
+  "wscn:3213432"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3473,7 +3473,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796899849.9556344,
+ "congress_last_check": 1796901703.2693362,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3571,7 +3571,7 @@
   "market_close:2026-12-09",
   "movers_post:2026-12-09"
  ],
- "earnings_last_check": 1796900967.693406,
+ "earnings_last_check": 1796901771.083976,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3978,9 +3978,10 @@
   "er:2026-12-09:CHWY",
   "er:2026-12-09:CGNT",
   "er:2026-12-09:ADBE",
-  "er:2026-12-09:AVGO"
+  "er:2026-12-09:AVGO",
+  "er:2026-12-10:BIRK"
  ],
- "gas_last_check": 1796900412.1732686,
+ "gas_last_check": 1796901641.7500658,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6183,7 +6184,6 @@
   "tg:disclosetv/22387"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45610",
   "tg:insiderpaper/45611",
   "tg:insiderpaper/45612",
   "tg:insiderpaper/45613",
@@ -6982,7 +6982,8 @@
   "tg:insiderpaper/46467",
   "tg:insiderpaper/46468",
   "tg:insiderpaper/46469",
-  "tg:insiderpaper/46470"
+  "tg:insiderpaper/46470",
+  "tg:insiderpaper/46471"
  ],
  "opt_daily": "2026-12-09",
  "opt_flow_last": 1793045302.4056692,
@@ -7117,8 +7118,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151756",
-  "tg:FinancialJuice/151755",
   "tg:FinancialJuice/151776",
   "tg:FinancialJuice/151775",
   "tg:FinancialJuice/151774",
@@ -7916,22 +7915,12 @@
   "tg:FinancialJuice/152664",
   "tg:FinancialJuice/152669",
   "tg:FinancialJuice/152668",
-  "tg:FinancialJuice/152667"
+  "tg:FinancialJuice/152667",
+  "tg:FinancialJuice/152671",
+  "tg:FinancialJuice/152670"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796740479.5824764,
-   "15|31|5此|A安|Bi|Co|DA|FD|ce|ci|en|es|ge|ie|io|nc|nt|og|os|sc|s股|tB|下跌|价下|全项|公司|决定|前美|可能|司血|品监|品药|国食|安全|局F|推迟|此前|液病|物的|理局|病药|的决|监督|目可|督管|管理|美国|股价|能推|药品|药物|血液|该公|跌3|迟该|项目|食品"
-  ],
-  [
-   1796740480.9903276,
-   "16|6公|Br|De|an|ds|er|es|gn|ig|nd|ne|rB|ra|si|s股|三季|上涨|价上|公司|利润|司第|季度|度利|润超|涨约|第三|约1|股价|超预|预期"
-  ],
-  [
-   1796740482.3836107,
-   "FI|GF|IN|N撤|北极|回收|撤回|收购|改进|方案|星资|极星|源的|田G|的改|购北|资源|进方|金田"
-  ],
   [
    1796740534.7532477,
    "2阶|L2|一财|不对|不能|付费|以在|们不|件额|会导|便利|充分|分付|分感|利所|到智|助驾|化带|受到|回应|在L|外收|对高|导致|带来|应称|想方|想汽|感受|成部|我们|所以|收费|方面|是智|智能|来的|段不|段我|汽车|消费|理想|用车|的用|的重|称高|第一|组成|者不|能充|能化|能汽|致消|要组|财经|费会|费理|费第|费者|车L|车便|车的|软件|辅助|部分|重要|阶段|阶辅|面回|额外|驶是|驶软|驾驶|高阶"
@@ -11119,21 +11108,21 @@
   [
    1796900767.5498931,
    "11|19|1月|35|43|5辆|94|FS|Fa|O1|SO|VF|Vi|as|in|nF|st|tV|为1|交付|付量|内电|初步|动汽|南国|国内|月越|步交|汽车|电动|越南|车初|量为"
+  ],
+  [
+   1796901462.9272513,
+   "00|02|04|05|0日|0美|10|12|15|20|26|2月|40|44|55|5亿|5美|6年|BI|DU|ID|O百|UO|事会|于2|亿美|会于|元每|准派|发首|团董|国存|存托|宣布|布批|年1|度B|度集|总额|息总|托股|批准|日宣|普通|月1|次现|每股|派发|现金|百度|约1|美元|美国|股0|股息|股普|股美|董事|通股|金股|集团|额约|首次"
+  ],
+  [
+   1796901821.3196425,
+   "00|05|0指|10|克1|幅收|指数|收窄|数期|斯达|期货|窄至|纳斯|至0|货跌|跌幅|达克"
+  ],
+  [
+   1796901823.586153,
+   "02|20|27|7年|AV|GO|OO|O被|VG|为2|体股|列为|半导|博通|导体|年首|旗博|算半|花旗|被列|计算|选计|通A|首选"
   ]
  ],
  "futu": [
-  "futu:1006943154",
-  "futu:1006944470",
-  "futu:1006944464",
-  "futu:1006944446",
-  "futu:1006944440",
-  "futu:1006944435",
-  "futu:1006944342",
-  "futu:1006944166",
-  "futu:1006944110",
-  "futu:1006944099",
-  "futu:1006944093",
-  "futu:1006944082",
   "futu:1006944070",
   "futu:1006944044",
   "futu:1006944036",
@@ -11921,7 +11910,19 @@
   "futu:1007032586",
   "futu:1007032587",
   "futu:1007032588",
-  "futu:1007032437"
+  "futu:1007032437",
+  "futu:1007035210",
+  "futu:1007035206",
+  "futu:1007035118",
+  "futu:1007034850",
+  "futu:1007034676",
+  "futu:1007034627",
+  "futu:1007034535",
+  "futu:1007034366",
+  "futu:1007034316",
+  "futu:1007034336",
+  "futu:1007034029",
+  "futu:1007033882"
  ],
  "news_recent": [
   [
