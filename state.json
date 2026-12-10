@@ -3473,7 +3473,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796901703.2693362,
+ "congress_last_check": 1796903553.231932,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3571,7 +3571,7 @@
   "market_close:2026-12-09",
   "movers_post:2026-12-09"
  ],
- "earnings_last_check": 1796902624.577766,
+ "earnings_last_check": 1796903494.1412256,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3981,7 +3981,7 @@
   "er:2026-12-09:AVGO",
   "er:2026-12-10:BIRK"
  ],
- "gas_last_check": 1796901641.7500658,
+ "gas_last_check": 1796902841.8558123,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7118,8 +7118,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151776",
-  "tg:FinancialJuice/151775",
   "tg:FinancialJuice/151774",
   "tg:FinancialJuice/151773",
   "tg:FinancialJuice/151772",
@@ -7917,14 +7915,12 @@
   "tg:FinancialJuice/152668",
   "tg:FinancialJuice/152667",
   "tg:FinancialJuice/152671",
-  "tg:FinancialJuice/152670"
+  "tg:FinancialJuice/152670",
+  "tg:FinancialJuice/152673",
+  "tg:FinancialJuice/152672"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796740534.7532477,
-   "2阶|L2|一财|不对|不能|付费|以在|们不|件额|会导|便利|充分|分付|分感|利所|到智|助驾|化带|受到|回应|在L|外收|对高|导致|带来|应称|想方|想汽|感受|成部|我们|所以|收费|方面|是智|智能|来的|段不|段我|汽车|消费|理想|用车|的用|的重|称高|第一|组成|者不|能充|能化|能汽|致消|要组|财经|费会|费理|费第|费者|车L|车便|车的|软件|辅助|部分|重要|阶段|阶辅|面回|额外|驶是|驶软|驾驶|高阶"
-  ],
   [
    1796740536.6586823,
    "FI|GF|IN|N在|下金|与公|与北|事会|会拒|会接|公司|况下|到失|北极|司接|后的|在未|失望|对北|情况|感到|拒绝|接触|推进|提案|改进|无法|星董|未与|极星|案对|法推|田G|田无|的情|的提|绝与|董事|触感|触的|进后|进改|金田"
@@ -11120,16 +11116,13 @@
   [
    1796901823.586153,
    "02|20|27|7年|AV|GO|OO|O被|VG|为2|体股|列为|半导|博通|导体|年首|旗博|算半|花旗|被列|计算|选计|通A|首选"
+  ],
+  [
+   1796902835.7911046,
+   "00|0美|10|90|CO|IN|NT|O目|TC|下调|从1|价从|元下|将英|尔I|旗将|标价|特尔|目标|美元|至9|花旗|英特|调至"
   ]
  ],
  "futu": [
-  "futu:1006943962",
-  "futu:1006943956",
-  "futu:1006943954",
-  "futu:1006944968",
-  "futu:1006944911",
-  "futu:1006944901",
-  "futu:1006944902",
   "futu:1006944885",
   "futu:1006944886",
   "futu:1006944777",
@@ -11922,13 +11915,16 @@
   "futu:1007035959",
   "futu:1007035910",
   "futu:1007035636",
-  "futu:1007035310"
+  "futu:1007035310",
+  "futu:1007037284",
+  "futu:1007037092",
+  "futu:1007037067",
+  "futu:1007037055",
+  "futu:1007036781",
+  "futu:1007036699",
+  "futu:1007036534"
  ],
  "news_recent": [
-  [
-   1796174470.902411,
-   "buffett ceo death dimon extraordinary following his jamie jpmorgan much news respect taught warren"
-  ],
   [
    1796175168.545866,
    "before commerce congress course directive dispute house lutnick nvidia reverses secretary semafor testify white"
@@ -15124,6 +15120,10 @@
   [
    1796893499.565883,
    "2027 additional deliver expects fed forecast hike january march prior rate single ubs"
+  ],
+  [
+   1796903014.7245772,
+   "$100 $90 citigroup cuts intel price target"
   ]
  ],
  "opt_daily_embed": {
