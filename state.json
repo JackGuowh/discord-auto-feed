@@ -86,10 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42931",
-  "truth:https://www.trumpstruth.org/statuses/42932",
-  "truth:https://www.trumpstruth.org/statuses/42933",
-  "truth:https://www.trumpstruth.org/statuses/42934",
   "truth:https://www.trumpstruth.org/statuses/42935",
   "truth:https://www.trumpstruth.org/statuses/42936",
   "truth:https://www.trumpstruth.org/statuses/42937",
@@ -885,7 +881,11 @@
   "truth:https://www.trumpstruth.org/statuses/43917",
   "truth:https://www.trumpstruth.org/statuses/43918",
   "truth:https://www.trumpstruth.org/statuses/43919",
-  "truth:https://www.trumpstruth.org/statuses/43920"
+  "truth:https://www.trumpstruth.org/statuses/43920",
+  "truth:https://www.trumpstruth.org/statuses/43921",
+  "truth:https://www.trumpstruth.org/statuses/43922",
+  "truth:https://www.trumpstruth.org/statuses/43923",
+  "truth:https://www.trumpstruth.org/statuses/43924"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210759",
   "wscn:3210758",
   "wscn:3210756",
   "wscn:3210757",
@@ -1709,7 +1708,8 @@
   "wscn:3213380",
   "wscn:3213379",
   "wscn:3213377",
-  "wscn:3213406"
+  "wscn:3213406",
+  "wscn:3213418"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3571,7 +3571,7 @@
   "market_close:2026-12-09",
   "movers_post:2026-12-09"
  ],
- "earnings_last_check": 1796900327.2547798,
+ "earnings_last_check": 1796900967.693406,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3980,7 +3980,7 @@
   "er:2026-12-09:ADBE",
   "er:2026-12-09:AVGO"
  ],
- "gas_last_check": 1796899159.9131463,
+ "gas_last_check": 1796900412.1732686,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4085,7 +4085,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMieEFVX3lxTE8tR19RTS1RRHJ2cGdPcjR0akc5RHZOUEZXV1NrRFp6VkFpdXdrT29sclFnWDhjaWdnRHNfc0lfX2NMRDRfdDVSOFJTbkRzQm93OVU1bUpmQmJxdjZfdEhCQzNJQUdqRUxtczdjQ2FTQ0Q2b2pqWndEbQ",
   "gas:CBMiU0FVX3lxTE83MFpoSE0xMmZVcWhPeEdxUTRkS0xESjFkb1BaTnMzempsWWxzNHZWMHp0b2dsN0JxSXE4b3NfRUYySkx0bndUTVFXdnM3SlMzbnlv",
   "gas:CBMimgFBVV95cUxPMW5CNXYwZFRIQUYtTHdrM3U3X2RJWTNvYmlaM1NHemhKazdZLVRRdVZCVWpMSUZoYklZT3o0eTdpcEczU3R4RUdfdkt5aEQ3dkwyMjd0cHJQYU90SV9fMjdsaFlxTlFpMFp3WERFSGtNZF9BdEpBMjdsa3lSbGpLYjg1aDBDVVNYZFUwYlphaGNMY3dPVDM0SGtB",
   "gas:CBMiwAFBVV95cUxPQm9pMl9yU3BjTk14bXdZbzJRZDRZbXVPN1NjVkM5REI2YzZ5NHhUTTdmS3BuREFJNVZTdmlvdzcxUjJaOEtvUk1XWDBmVUx6Vld6NGdHN3lmczFmUGpRMUtWLU8xaXJ0eHBTT0c4WTd0Z0tWWUVSWE42ZkhoR2JsSW8zX19XYUF5U2JPbnVkdVBrTkhzMnhsZ0RWM0Z1UVpJRFVLakxxN25DMkNGOVRVQWl4WEFKVS1PWl91U1FfUWvSAcYBQVVfeXFMTlc4cUhaTmxHVFFpUHlELTJfYmtuT2NiXzFxX0xLR1hELUY4YmRYM1BjYUV0LTlVMW9wWm12R08tc2FlSm9KTjgxT19mVkJZSzNEemc4d2JEZnNLREFFN25tQmN6a3ItRjhxUVpSY3RISTlZcmI4SzFNVk1JQml6aTIyOVltbW9NaWVBMVVjOG1ISnVTNHp3emw5dGZGaWV0N2FHVksxbjIyMjlDWFF4VDQtR29meTZsaHAwTmI3X2QwMkE2cEZB",
@@ -4884,7 +4883,8 @@
   "gas:CBMitwFBVV95cUxOTzVwbHNwUjJKLVdyTE5oTTJtUUppNEVoSlV1VHE5OXVWdTBZM2J6eUhsRUlDYi1sdUxnVGpKR29WaG1fczUwMGxxNk5QaEU2b0tJb3VZNDgzblE5UE1NOVdrV0YtNnozcmhMYzAzN0U1SUFzSUZLc1V0OEdtX25QRXcyaC1RTXBia2NWdEhiQjVZdFgzV3F6dzZlME5GX2ZKUERpRUJOQzNvQVBjTTlEdmxvRUlyRXc",
   "gas:CBMixAFBVV95cUxPSTAtV1BwLWZ0bEpzVlUyUE9PclZZN2o0TEJXTk5YSVRzZEVQV2NiVHJETkt2NjdvQjJLenRSN2hLWEo3QWV0eXJ4Vnl1R3pESFRsTVZQbTlKN2FqREZlMlJ4a3dEVU9ia09ndEVqZnZzNVdLTnRtTklHSlJRRUlfSkdTd1pWeDZDTUFPUS1sZmxER2szSjg3SjBOcDhaNktjSFp6YWt2TkpGdk1tVUlBNTkxUklNaWZyV05SWmFLU05NSjlK",
   "gas:CBMirgFBVV95cUxQMmN6MVJRcVVIQl9VMGhRSWk1UEk1WVpfdG1lMVNqZ0FOTTdJRkJQTUl2dlZhcTdIRUZyNm1ZazBmRDZLZzAzYmhVci12LVZKMktIOWE0d0dmTExXdk1LT3ZXeXZKNTBrRGxNdUU1OXR0c1ZITjZ2WWJpa3RqUnFoMkVYbnFJcXpxRFRrTmFyMFhubjN3WGRvWk16NTZwaURsdWowRUY1M01qZFlnNmc",
-  "gas:CBMiqAFBVV95cUxOX0w0NmxSSWJDRGVYX3lWcmh5MlB6TDNuZHNlc1dqa1hzaDFGTFJfNEVBOThqTndrd2NEVDZvV21BbFQ3UmFzazFSTm9PaVdTbHpjS2FOaHJJZjZleXRjdG5PcUNnOUtKTmZ1MnpjODZCWG53YjNqZEZibndER0phVXFtSmZ3Z3l6QXV5YkpKa3RHYUNFMTA4dzRSdEhyNDd6SjJxZXNSYm8"
+  "gas:CBMiqAFBVV95cUxOX0w0NmxSSWJDRGVYX3lWcmh5MlB6TDNuZHNlc1dqa1hzaDFGTFJfNEVBOThqTndrd2NEVDZvV21BbFQ3UmFzazFSTm9PaVdTbHpjS2FOaHJJZjZleXRjdG5PcUNnOUtKTmZ1MnpjODZCWG53YjNqZEZibndER0phVXFtSmZ3Z3l6QXV5YkpKa3RHYUNFMTA4dzRSdEhyNDd6SjJxZXNSYm8",
+  "gas:CBMiugFBVV95cUxPLU5SYlVENWpaT1lRSTc0cGs4dmoxbEdXMks5R2stT3JUUVpHZ2pNcG5SdElDWUhLcXRnUkdmXzVLMUFuNjc0Nl9fUGhSNHMyNWR1aExlSHE3V2pWMnRHZXc0WjdmZWpRamIyMmdyb05nWWlFMi1pWWRNNHp4WUxrQ3dXVC1jWEltNVp2RFVDYXlSM0JMeDJZcUZKRzJjbFlpTlIzUjBad2k3TkFnMnJBV1p4OTdYWlNVNmc"
  ],
  "shows_last_day": "2026-12-09",
  "shows_init": "2026-10-22",
@@ -7117,9 +7117,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151759",
-  "tg:FinancialJuice/151758",
-  "tg:FinancialJuice/151757",
   "tg:FinancialJuice/151756",
   "tg:FinancialJuice/151755",
   "tg:FinancialJuice/151776",
@@ -7916,18 +7913,13 @@
   "tg:FinancialJuice/152662",
   "tg:FinancialJuice/152666",
   "tg:FinancialJuice/152665",
-  "tg:FinancialJuice/152664"
+  "tg:FinancialJuice/152664",
+  "tg:FinancialJuice/152669",
+  "tg:FinancialJuice/152668",
+  "tg:FinancialJuice/152667"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796740476.4286237,
-   "中国|克金|国指|指数|数转|斯达|纳斯|转涨|达克|金龙|龙中"
-  ],
-  [
-   1796740478.1785796,
-   "02|1此|20|27|7财|JN|NJ|N开|于预|低于|公司|前该|司预|后每|年调|开跌|强生|收益|整后|此前|每股|测2|生J|略低|益略|股收|该公|调整|财年|跌1|预期|预测"
-  ],
   [
    1796740479.5824764,
    "15|31|5此|A安|Bi|Co|DA|FD|ce|ci|en|es|ge|ie|io|nc|nt|og|os|sc|s股|tB|下跌|价下|全项|公司|决定|前美|可能|司血|品监|品药|国食|安全|局F|推迟|此前|液病|物的|理局|病药|的决|监督|目可|督管|管理|美国|股价|能推|药品|药物|血液|该公|跌3|迟该|项目|食品"
@@ -11119,30 +11111,17 @@
   [
    1796900146.2833905,
    "00|0美|10|13|30|MU|O目|UO|下调|从1|价从|元下|光科|将美|技M|旗将|标价|目标|科技|美元|美光|至1|花旗|调至"
+  ],
+  [
+   1796900526.7576869,
+   "02|20|27|7年|AI|Al|I设|aA|ex|le|xa|一系|亚马|从2|出一|划从|列移|动A|备彭|始推|年开|开始|彭博|推出|移动|系列|计划|设备|逊计|马逊"
+  ],
+  [
+   1796900767.5498931,
+   "11|19|1月|35|43|5辆|94|FS|Fa|O1|SO|VF|Vi|as|in|nF|st|tV|为1|交付|付量|内电|初步|动汽|南国|国内|月越|步交|汽车|电动|越南|车初|量为"
   ]
  ],
  "futu": [
-  "futu:1006943080",
-  "futu:1006943006",
-  "futu:1006942707",
-  "futu:1006942691",
-  "futu:1006942679",
-  "futu:1006942663",
-  "futu:1006942650",
-  "futu:1006942640",
-  "futu:1006942629",
-  "futu:1006943940",
-  "futu:1006943629",
-  "futu:1006943615",
-  "futu:1006943598",
-  "futu:1006943597",
-  "futu:1006943589",
-  "futu:1006943585",
-  "futu:1006943579",
-  "futu:1006943514",
-  "futu:1006943506",
-  "futu:1006943217",
-  "futu:1006943178",
   "futu:1006943154",
   "futu:1006944470",
   "futu:1006944464",
@@ -11921,7 +11900,28 @@
   "futu:1007031241",
   "futu:1007031232",
   "futu:1007031226",
-  "futu:1007031219"
+  "futu:1007031219",
+  "futu:1007033779",
+  "futu:1007033731",
+  "futu:1007033654",
+  "futu:1007033620",
+  "futu:1007033226",
+  "futu:1007033227",
+  "futu:1007033204",
+  "futu:1007033179",
+  "futu:1007033115",
+  "futu:1007033038",
+  "futu:1007032990",
+  "futu:1007032955",
+  "futu:1007032937",
+  "futu:1007032864",
+  "futu:1007032840",
+  "futu:1007032822",
+  "futu:1007032720",
+  "futu:1007032586",
+  "futu:1007032587",
+  "futu:1007032588",
+  "futu:1007032437"
  ],
  "news_recent": [
   [
