@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210798",
-  "wscn:3210797",
-  "wscn:3210796",
-  "wscn:3210804",
   "wscn:3210803",
   "wscn:3210810",
   "wscn:3210809",
@@ -1709,7 +1705,11 @@
   "wscn:3213510",
   "wscn:3213508",
   "wscn:3213507",
-  "wscn:3213505"
+  "wscn:3213505",
+  "wscn:3213529",
+  "wscn:3213528",
+  "wscn:3213527",
+  "wscn:3213526"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3301,7 +3301,8 @@
   "tg:WatcherGuru/16686",
   "tg:WatcherGuru/16687",
   "tg:WatcherGuru/16688",
-  "tg:WatcherGuru/16689"
+  "tg:WatcherGuru/16689",
+  "tg:WatcherGuru/16691"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3577,7 +3578,7 @@
   "market_fg:2026-12-10",
   "movers_pre:2026-12-10"
  ],
- "earnings_last_check": 1796914821.5448515,
+ "earnings_last_check": 1796915677.517587,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3989,7 +3990,7 @@
   "er:2026-12-10:CIEN",
   "er:2026-12-10:VRA"
  ],
- "gas_last_check": 1796913931.1583285,
+ "gas_last_check": 1796915135.8726163,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4094,7 +4095,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMipAFBVV95cUxNdEdNUzNkdEkxT04wLUpWRFRWZ3JacG1EbDNSbXl6OGVIeVFJUWhDeEN0Y2dUYl8ybWxKVDBwRUdOT1lpWG42Rld4NkNfa3RXVlN2QXhiTnVFUXBmOUF0RGlic1p5UWVzaU1hYjZURVdVWFlkLUJSY2tJUHk5LVl6WGVvaGxBMDVaWW5oeHJObG5XYldYMDlHaE92cndySmJvdEZIZA",
   "gas:CBMi1gFBVV95cUxQQ0JUeEJKOHZjcm9oNm9iVTNWbUUxd1dQNkhQUWlpQ1pwRGZnVjhweUc4UWZQZDBhNWxocDBNWVQ2Vzk0cHF1QTV6aVNNYURYeUFhNlZlVWVEZmh3YUhIRFRnU01QWVJSRjEwd1ZLbnZJVjJ1TzB5VzdZNGtaelprMDZvMUwyTTRfUHUzOE1haDE1LXYxRl91c3NSTDJjTURuOU1JMmFUVjZ6dXlDTDNPTDJPNHdiTXRDd2g4QVRLM2VmeldMd2JHT2MyLXBWUFpHYmw2b1Nn",
   "gas:CBMiZEFVX3lxTE90eDhublB6dTNBR2RxaHVTbEo4bE5EY3V5OVlUTHBMM0llODFIT2ZWeGRRT2NwaFRfTklZRXVkZEhoMU11SHM5eTdxOHlTS0J1U25CQWE2NXNWTHpwaVNBa1lkeGY",
   "gas:CBMiakFVX3lxTE9KUFMwSFRXWVMwdDdMVTRSaDBqMWJ6Y3pvbVQ4TE5tbFc4aVRhRlNyUDZ0dGhGcFp0ZFBFTEN0b05KMkhDa2pINTRxUTBrVjFBZWxKWndNTWxzR19MM2VMUDBHajJQeEZQR0E",
@@ -4893,7 +4893,8 @@
   "gas:CBMiugFBVV95cUxPLU5SYlVENWpaT1lRSTc0cGs4dmoxbEdXMks5R2stT3JUUVpHZ2pNcG5SdElDWUhLcXRnUkdmXzVLMUFuNjc0Nl9fUGhSNHMyNWR1aExlSHE3V2pWMnRHZXc0WjdmZWpRamIyMmdyb05nWWlFMi1pWWRNNHp4WUxrQ3dXVC1jWEltNVp2RFVDYXlSM0JMeDJZcUZKRzJjbFlpTlIzUjBad2k3TkFnMnJBV1p4OTdYWlNVNmc",
   "gas:CBMirgFBVV95cUxQLVRzOVZqVFBmMXBCWDVJanV6dWhQTUpOU2tKYWdzRFdKQ2J4b29EODdoaHlTYkdPVHJCNVR6bGgxOGlZcGcycnA5SnBacnNVQ2RMbTBYUzVFUnJmR1IzcHJDMzRaVzlaQzVkdzZwb3Z1X0Y1YlBGVEhrakdMdXBtUkFFZXplbktLbHBNdlE1MkpZdTI5ZWtiRnBVZGVianVZNzdNcXNybmpuNENFV2c",
   "gas:CBMi0gFBVV95cUxNUUxXNF9iU2VmQk5XVkctdUlMaUJkdTV2Uy1ncl85X25YcUF5Z0otcGc3YllVZHJWOWNURVRrejhaYWxQLTNDeDFiblA4MlBmNHFheGR4dThOMUtVTmVRWUlIckplczNKN2JzTUtodXFqOTU1ekh2S1RoQWo5djZjZWlZUUJjVTZpVHVtR2oxdkl3dzNNeGZkTmlaTWpadlhENEdpMG52Qjg3SUt6WVBsT2xHS0djNWJEZ3JGRExMS25rYWRDbEhHUmRHbkJWZ0ZBWWfSAdcBQVVfeXFMTk1uak50WkF3dF9FVTQ5ZFRLM2FOeFlsdXc1c3hNVkZlU1hzelBlZWgwRG4tS1NqWmVheW95b0tkWkxvQjlvSlV5VERpblFkSXB4Nm9PSS01MnBld09yMHNDTjg2VFRiSkVrT2lBeFlXRVlHNkFaSmZXN3pCSzNGTU9uSVM3MzBMc093VUZTanZLZk9LSDE1c1JDaHJ2VnQwRVROWXh6MVRlWVAtbTFWNWpadHNvaUxMcnRYc3pHVnJxSF82aXNwTEpRcEVKeGU0eWdSRzlhZGc",
-  "gas:CBMizwFBVV95cUxOYWtwQi1BQkhPcmV2dGF3U1ZKNDNKSlZscUFqS0dDXzI5QzlhaDRGalhrTUhVeFZHb2Izc3I1Ql8xZ0gtR3g3OGo4Vk5jNTg0TnJ1VFY3TXU3dmtVUHh4QU5fOW5qZE9jbzVGTERwSnIyT0VJc0FERjlyRThpN3RPWVAtSkktSkV4ektoY0hacWR3Nmw2UF9zbEc3TzN2cDUtT2czV0FCM1kyeVFmRWd0MG1mbHpXZnVoREJxZXVBUXQtOHd2eGFRc0tCRlBVd0U"
+  "gas:CBMizwFBVV95cUxOYWtwQi1BQkhPcmV2dGF3U1ZKNDNKSlZscUFqS0dDXzI5QzlhaDRGalhrTUhVeFZHb2Izc3I1Ql8xZ0gtR3g3OGo4Vk5jNTg0TnJ1VFY3TXU3dmtVUHh4QU5fOW5qZE9jbzVGTERwSnIyT0VJc0FERjlyRThpN3RPWVAtSkktSkV4ektoY0hacWR3Nmw2UF9zbEc3TzN2cDUtT2czV0FCM1kyeVFmRWd0MG1mbHpXZnVoREJxZXVBUXQtOHd2eGFRc0tCRlBVd0U",
+  "gas:CBMiYEFVX3lxTE1RLWtVdkZsMjYzTXRBb0cyR19OTkFESE1GMklYdmJrSk9CTFRLZkZfTHk5UXpGb0IteThVQ0RCYUxZMDgtRUM2c2lJVUgzaVJmNVZhbm42M0FKeW1yT0JaSQ"
  ],
  "shows_last_day": "2026-12-10",
  "shows_init": "2026-10-22",
@@ -7127,13 +7128,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151819",
-  "tg:FinancialJuice/151828",
-  "tg:FinancialJuice/151827",
-  "tg:FinancialJuice/151826",
-  "tg:FinancialJuice/151825",
-  "tg:FinancialJuice/151824",
-  "tg:FinancialJuice/151823",
   "tg:FinancialJuice/151822",
   "tg:FinancialJuice/151821",
   "tg:FinancialJuice/151820",
@@ -7926,38 +7920,17 @@
   "tg:FinancialJuice/152725",
   "tg:FinancialJuice/152724",
   "tg:FinancialJuice/152723",
-  "tg:FinancialJuice/152726"
+  "tg:FinancialJuice/152726",
+  "tg:FinancialJuice/152733",
+  "tg:FinancialJuice/152732",
+  "tg:FinancialJuice/152731",
+  "tg:FinancialJuice/152730",
+  "tg:FinancialJuice/152729",
+  "tg:FinancialJuice/152728",
+  "tg:FinancialJuice/152727"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796753830.0853932,
-   "业务|业团|中退|公司|出鞋|务该|司将|员工|团队|在战|型中|将在|将裁|战略|所有|掉鞋|有员|柠檬|檬将|略转|的所|类业|裁掉|该公|转型|退出|队的|露柠|露露|鞋业|鞋类"
-  ],
-  [
-   1796753832.542648,
-   "1x|48|81|8个|x4|x亿|个对|中总|了8|亿美|作中|储在|利率|回购|固定|在固|定利|对手|总计|手方|接纳|操作|方的|率逆|的x|纳了|美元|美联|联储|计接|购操|逆回"
-  ],
-  [
-   1796754129.3973901,
-   "02|0亿|14|20|27|40|7年|AI|AM|At|DA|DO|D共|I生|La|MD|O旗|Wo|ab|as|bs|dL|la|ld|or|rl|s发|s在|s的|s表|tl|一代|一致|三维|下一|下人|不同|与A|世界|中的|中超|也能|于2|人工|亿参|从不|代世|代码|优并|体一|公司|公开|共同|划于|初公|制及|制场|前的|动开|动相|原物|参数|及权|及长|发布|司W|同构|同角|告并|和重|图片|在场|在多|场景|型A|型W|型代|型拥|型的|多项|够根|头控|字图|定性|实场|宣布|察场|将与|少量|工智|布下|布计|年初|并在|并宣|广泛|应用|度观|建开|建测|建现|开放|开模|态系|性等|性镜|成三|成和|或视|户从|技术|报告|拥有|据少|据文|控制|推动|放模|放的|数能|文字|方面|旗下|时间|景中|景甚|景生|景让|景还|智能|更优|有1|有模|术报|权重|构建|根据|模型|此前|比此|泛应|流动|测试|片或|片重|物体|现实|现更|现有|甚至|生态|生成|用户|画面|界也|界模|的A|的广|的技|的时|的模|相比|码及|示将|稳定|等方|系统|统推|维世|维场|能公|能够|能根|至控|致性|表现|表示|观察|视频|角度|计划|让用|试中|该模|超越|越现|还原|重建|重该|量图|镜头|长时|间流|间画|面稳|面表|项三|频生"
-  ],
-  [
-   1796754397.588168,
-   "AI|Ch|GP|I开|I提|I早|I模|Je|Op|PT|Ri|Ro|Tu|T撰|T曾|T甚|Va|aa|an|ar|at|bl|dg|eV|el|en|er|es|e校|ge|ha|id|la|le|mb|nA|nR|oo|ot|pe|rR|r曾|se|ss|tG|ts|um|不列|不报|且未|世人|个月|义务|了她|了暴|亚省|人J|人崇|件披|伦比|但内|你将|八个|其未|其表|内容|内部|写大|决定|凶手|击案|列颠|利用|前八|前受|剧本|力内|力行|加拿|务并|助长|勒岭|及不|发前|发的|受害|号但|号继|后决|告诉|哥伦|因暴|园枪|在案|坦布|型C|大坦|大校|大规|她用|她的|嫌加|嫌疑|定不|害者|家属|容封|对O|对其|封禁|将被|就因|属及|屠杀|履行|岭T|崇拜|已对|布勒|并助|府已|庭文|开发|手你|报警|披露|拜O|拜最|拿大|指控|控其|提起|撰写|政府|文件|新法|新账|早在|暴力|曾利|曾告|最新|月就|未能|本C|杀的|枪击|校园|案凶|案发|案嫌|模型|模屠|止她|比亚|法庭|涉嫌|甚至|用O|用新|疑人|的A|的剧|的账|目前|省政|示你|禁了|继续|续访|者家|能履|能阻|至对|行为|行预|表示|被世|规模|警且|警义|讨论|论后|讼指|访问|诉涉|诉讼|账号|起诉|部讨|长了|问目|阻止|露加|预警|颠哥"
-  ],
-  [
-   1796754474.7280104,
-   "AP|Ap|Cu|Lo|PO|PP|Re|ar|ch|ea|er|es|h我|in|lp|nA|ov|pL|pe|pp|rR|rc|se|ul|vi|们已|做空|已做|我们|机构|构C|空A|空机"
-  ],
-  [
-   1796754574.5284066,
-   "Ka|Ti|ai|e表|im|in|mK|ne|一个|一些|一项|上午|不清|不过|与白|东时|个关|临时|为执|主党|争施|争限|事行|二上|于限|些重|些限|人公|人已|人是|仍在|他们|他目|以避|们迫|伊军|伊朗|众议|会支|会禁|但方|假日|停摆|免在|免迫|党人|党公|党参|党要|党议|入民|公布|共和|关于|关键|其他|军事|出口|出方|击船|切希|判讨|制一|制对|制是|制美|前尚|加限|动的|午民|参议|及其|发生|口封|只及|否会|员T|员仍|员关|周二|和党|国为|国众|在假|在直|在眉|季节|宫谈|对伊|封锁|尚不|已表|布一|布临|希望|府停|战争|截至|执行|拨款|持这|接与|摆但|摆民|支出|支持|政府|方案|施加|日季|时拨|时间|是否|是这|朗战|朗石|望避|未纳|条款|案不|案以|案未|楚参|款方|款目|止美|民主|求的|油出|清楚|生政|白宫|的伊|的政|的条|目前|目标|直接|眉睫|睫的|石油|示他|示截|禁止|纳入|美东|美国|而袭|至美|船只|节发|行伊|行动|表示|袭击|要民|要求|讨论|议员|议院|论对|谈判|过一|这些|这项|迫切|迫在|避免|重要|锁而|键问|问题|间周|限制|院共|院民|项临|项支|题是"
-  ],
-  [
-   1796755000.8655226,
-   "Al|CR|Cr|DO|Ne|O的|Pa|RW|St|WD|al|dS|eC|et|ik|ke|ks|lo|lt|oA|oN|or|ow|ri|rk|ro|s和|to|tr|tw|wd|wo|伯里|做空|克尔|和C|大空|头迈|尔伯|的股|空P|空头|股票|迈克|里做"
-  ],
   [
    1796755500.0091672,
    "00|02|09|0手|0日|0看|10|12|14|20|25|27|2手|2月|37|3之|45|46|47|50|58|59|5万|5个|5左|5至|65|6左|75|76|7年|82|87|88|8手|94|96|97|FR|OF|R9|R期|SO|一个|一位|一笔|万美|三次|上加|上行|上述|下行|个基|个纯|为1|为3|之间|买入|买单|二迄|于在|于明|互换|些2|交易|交水|人注|今最|仓合|付的|价差|价显|价的|位美|保护|保隔|储利|储在|储多|元这|入2|入5|共买|其目|内共|出2|分别|利率|利金|别为|到4|到期|前利|前将|前有|前美|加息|单该|卖出|可能|右一|右这|合约|同时|后可|员表|周二|味着|和8|国交|在2|在头|在当|在担|在明|场周|场定|基点|基础|基金|多利|多次|夜融|大额|头寸|存在|定价|寸押|寸支|寸调|将于|将利|将在|左右|差同|差成|差来|市场|平仓|平在|年1|年年|年底|底前|底达|引人|当于|当前|当日|彭博|息在|息约|意味|成交|或者|手2|手和|手这|护其|押注|担保|换市|支付|效联|整或|日内|日到|时卖|明年|易员|易是|易通|是一|是美|显示|最引|月1|月9|月到|月的|有效|期权|期的|期目|未平|权价|权利|权头|权将|权市|权行|来押|标是|次2|次每|次降|每次|水平|注2|注上|注目|流背|涨期|点彭|率S|率下|率互|率将|率的|率降|的S|的交|的基|的期|的未|的权|的看|目前|目标|目的|相当|看多|看涨|看跌|着该|础上|示当|示美|笔大|粹的|约三|约为|约分|纯粹|美元|美国|美联|者是|联储|联邦|背后|能存|至2|至3|融资|行保|行头|行权|表示|该交|该资|调整|资利|资金|跌期|达到|迄今|过买|这些|这意|这相|述看|通过|邦基|金利|金流|金约|间上|降息|降至|隔夜|额买"
@@ -11129,24 +11102,37 @@
   [
    1796914862.6795123,
    "00|0万|30|53|N完|RT|TX|XN|万美|元扩|厂5|塞州|完成|州工|工厂|建项|成马|扩建|技术|术R|神技|美元|萨诸|诸塞|雷神|项目|马萨"
+  ],
+  [
+   1796914952.809328,
+   "01|02|0亿|0指|0的|15|1跨|20|25|26|27|50|57|5年|6年|70|79|7年|90|AB|BB|B诺|Eu|Me|St|ac|ap|ca|eg|ga|oS|ox|p企|ro|to|ur|x5|xx|业储|为1|了交|了更|于私|交易|亿美|今年|今瑞|仍是|以及|企业|但私|低迷|依然|保持|停市|储备|元区|元同|元而|克5|公司|关键|到2|前景|剧以|加剧|动依|动加|动将|动暂|动率|动的|募股|区斯|华罗|及瑞|司支|同时|同期|告称|团警|土超|场波|均达|型M|境并|士交|士本|士的|备有|大型|家对|对瑞|将持|已降|市场|平均|年今|年同|年欧|年迄|并购|广泛|总额|慎高|托克|拖累|持续|持谨|指数|撑了|支撑|支柱|数E|斯托|时2|易前|易总|易活|易量|是瑞|景保|暂停|更广|有限|期为|本土|权活|柱A|欧元|氏等|泛的|波动|活动|然低|率平|瑞士|由于|的交|的关|的并|的波|盛银|盛集|私募|称由|等公|累了|续低|罗氏|美元|而2|股权|至2|至7|行家|警告|诺华|谨慎|购交|购仍|购市|超大|跨境|达到|迄今|迷拖|迷至|量但|银行|键支|降至|限瑞|集团|额已|高盛"
+  ],
+  [
+   1796915011.4311569,
+   "BC|CN|Er|In|NB|Re|Sc|Sp|ac|at|cC|cS|ce|ch|dt|eI|el|hm|ic|id|it|iv|la|mi|nc|pa|ri|ti|ty|t旗|vi|yS|下R|互联|亚马|卫星|发射|射互|就发|接触|旗下|星接|网卫|联网|触E|逊就|马逊"
+  ],
+  [
+   1796915013.9606197,
+   "AM|BC|CN|C亚|MZ|NB|NO|O选|Re|Sp|ZN|ac|at|ce|el|e合|it|iv|la|pa|ti|ty|vi|yS|下太|与埃|中与|亚马|克施|公司|司R|合作|埃里|太空|密特|据C|施密|旗下|特旗|空公|选中|逊A|里克|马逊"
+  ],
+  [
+   1796915195.75885,
+   "02|0多|20|28|70|8年|AM|Le|MZ|NO|O亚|Re|R将|R确|Sp|Te|ZN|ac|an|at|ce|el|eo|er|e签|it|iv|la|nR|o已|pa|ra|rr|ti|ty|vi|yS|与R|亚马|从2|代低|低轨|使用|保获|其可|几代|前及|务T|助部|协助|协议|卫星|及未|发射|可重|型运|复使|多次|射服|将从|将通|已与|年起|当前|得7|新协|服务|未来|来几|次发|火箭|用的|的重|确保|签署|箭T|署当|署新|获得|议将|起协|轨卫|载火|过其|运载|逊A|逊L|通过|部署|重型|重复|马逊"
+  ],
+  [
+   1796915252.7161007,
+   "13|36|68|8亿|AE|BA|E系|亿美|元装|公司|军1|司赢|合同|国陆|得美|援车|救援|甲救|系统|统公|美元|美国|装甲|赢得|车合|陆军"
+  ],
+  [
+   1796915495.679693,
+   "00|06|07|0指|10|13|17|1刷|3银|50|6纳|77|7半|7小|7点|7生|7纳|87|低道|体指|克1|刷新|半导|导体|小盘|幅超|技指|指数|指跌|数跌|斯达|新日|日低|普5|标普|点跌|物科|生物|盘股|科技|纳指|纳斯|股指|行指|超1|超过|跌0|跌1|跌8|跌幅|跌超|达克|过1|道指|银行"
+  ],
+  [
+   1796915612.9704661,
+   "00|0美|50|56|60|AV|GO|OO|O目|VG|下调|丰控|从5|价从|元下|博通|将博|控股|标价|汇丰|目标|美元|股将|至5|调至|通A"
   ]
  ],
  "futu": [
-  "futu:1006950538",
-  "futu:1006950515",
-  "futu:1006950490",
-  "futu:1006950417",
-  "futu:1006950405",
-  "futu:1006950400",
-  "futu:1006951540",
-  "futu:1006951437",
-  "futu:1006951367",
-  "futu:1006950934",
-  "futu:1006952780",
-  "futu:1006952658",
-  "futu:1006952375",
-  "futu:1006952263",
-  "futu:1006952249",
   "futu:1006952200",
   "futu:1006952133",
   "futu:1006952113",
@@ -11931,29 +11917,24 @@
   "futu:1007056263",
   "futu:1007056227",
   "futu:1007055776",
-  "futu:1007055639"
+  "futu:1007055639",
+  "futu:1007058662",
+  "futu:1007058649",
+  "futu:1007058565",
+  "futu:1007058269",
+  "futu:1007057827",
+  "futu:1007057775",
+  "futu:1007057751",
+  "futu:1007057725",
+  "futu:1007057643",
+  "futu:1007057615",
+  "futu:1007057607",
+  "futu:1007057575",
+  "futu:1007057517",
+  "futu:1007057468",
+  "futu:1007057455"
  ],
  "news_recent": [
-  [
-   1796213833.2396364,
-   "$220 $285 $wfc cuts fargo marvell price target technology wells"
-  ],
-  [
-   1796214015.5689085,
-   "2027 bps citigroup deliver expects fed forecast hike hikes january prior rate"
-  ],
-  [
-   1796214193.5231264,
-   "campaign current economists fed funds hiking november peak poll rate versus"
-  ],
-  [
-   1796214252.2910674,
-   "economists expected fed forecast funds higher poll rate risk terminal"
-  ],
-  [
-   1796214254.2065895,
-   "all december economists fed funds hike rate"
-  ],
   [
    1796216507.0697334,
    "ahead bessent pulling rest secretary treasury world"
@@ -15133,6 +15114,26 @@
   [
    1796914324.5521784,
    "ahead beijing breaking china chinese com days donald expected expects extend extended follow g20 his https insiderpaper jinping leader leaders meeting news president read speaking summit thursday trade truce trump washington"
+  ],
+  [
+   1796915199.2332296,
+   "$amzn agreement amazon heavy launches leo lift relativity reusable rocket secure signed space terran"
+  ],
+  [
+   1796915316.188281,
+   "$ant actively amodei anthropic ceo china companies countries dario doubt inside major other plant russia spies trying"
+  ],
+  [
+   1796915556.1196918,
+   "$googl cloud face google hugging next olmo tpus training"
+  ],
+  [
+   1796915558.2130563,
+   "2027 bps change deliver expects fed forecast hike hsbc march prior rate"
+  ],
+  [
+   1796915674.8276114,
+   "$500 $560 $avgo broadcom cuts hsbc price target"
   ]
  ],
  "opt_daily_embed": {
