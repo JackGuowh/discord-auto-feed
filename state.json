@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210836",
-  "wscn:3210835",
-  "wscn:3210847",
   "wscn:3210845",
   "wscn:3210844",
   "wscn:3210848",
@@ -1709,7 +1706,10 @@
   "wscn:3213557",
   "wscn:3213556",
   "wscn:3213555",
-  "wscn:3213554"
+  "wscn:3213554",
+  "wscn:3213563",
+  "wscn:3213562",
+  "wscn:3213561"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3305,7 +3305,8 @@
   "tg:WatcherGuru/16691",
   "tg:WatcherGuru/16694",
   "tg:WatcherGuru/16695",
-  "tg:WatcherGuru/16697"
+  "tg:WatcherGuru/16697",
+  "tg:WatcherGuru/16698"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3581,7 +3582,7 @@
   "market_fg:2026-12-10",
   "movers_pre:2026-12-10"
  ],
- "earnings_last_check": 1796920529.8302681,
+ "earnings_last_check": 1796921156.9677007,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -3993,7 +3994,7 @@
   "er:2026-12-10:CIEN",
   "er:2026-12-10:VRA"
  ],
- "gas_last_check": 1796920046.9151478,
+ "gas_last_check": 1796921278.1640968,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6195,11 +6196,10 @@
   "tg:disclosetv/22386",
   "tg:disclosetv/22387",
   "tg:disclosetv/22388",
-  "tg:disclosetv/22389"
+  "tg:disclosetv/22389",
+  "tg:disclosetv/22390"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45627",
-  "tg:insiderpaper/45628",
   "tg:insiderpaper/45629",
   "tg:insiderpaper/45630",
   "tg:insiderpaper/45631",
@@ -6997,7 +6997,9 @@
   "tg:insiderpaper/46484",
   "tg:insiderpaper/46485",
   "tg:insiderpaper/46487",
-  "tg:insiderpaper/46486"
+  "tg:insiderpaper/46486",
+  "tg:insiderpaper/46489",
+  "tg:insiderpaper/46488"
  ],
  "opt_daily": "2026-12-09",
  "opt_flow_last": 1793045302.4056692,
@@ -7132,11 +7134,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151855",
-  "tg:FinancialJuice/151863",
-  "tg:FinancialJuice/151862",
-  "tg:FinancialJuice/151861",
-  "tg:FinancialJuice/151860",
   "tg:FinancialJuice/151874",
   "tg:FinancialJuice/151873",
   "tg:FinancialJuice/151872",
@@ -7931,18 +7928,15 @@
   "tg:FinancialJuice/152762",
   "tg:FinancialJuice/152766",
   "tg:FinancialJuice/152765",
-  "tg:FinancialJuice/152764"
+  "tg:FinancialJuice/152764",
+  "tg:FinancialJuice/152771",
+  "tg:FinancialJuice/152770",
+  "tg:FinancialJuice/152769",
+  "tg:FinancialJuice/152768",
+  "tg:FinancialJuice/152767"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796762481.465948,
-   "8日|三艘|东部|伊斯|伊朗|兰革|兹海|军8|军和|分别|别发|华社|卫队|发表|命卫|和伊|在霍|域触|声明|尔木|峡东|峡触|斯兰|新华|日分|明说|有三|朗伊|朗海|朗称|木兹|油轮|海军|海域|海峡|火伊|火新|称三|艘油|艘违|表声|规油|触雷|说有|起火|轮在|违规|部海|队海|雷起|霍尔|革命"
-  ],
-  [
-   1796762749.2686808,
-   "00|01|03|06|07|09|0年|10|12|15|16|18|1个|21|24|25|27|28|2个|2月|30|32|37|3个|47|48|49|50|53|54|56|58|5个|61|63|66|6两|6个|6整|75|7个|81|82|86|8个|8日|93|96|IP|N形|PS|S收|TI|两年|个基|二1|体呈|保值|债T|债收|值国|出N|利差|刷新|势两|呈现|周二|国1|国债|基点|尾盘|差跌|年期|形走|报1|报5|收益|整体|新日|日纽|日高|月8|期T|期国|期美|期通|涨0|涨1|涨2|涨约|点1|点刷|点周|点报|点至|率利|率涨|率跌|现出|益率|盘美|约3|约尾|纽约|美债|美国|胀保|至2|至3|至4|走势|跌0|跌1|通胀|高至"
-  ],
   [
    1796763047.191016,
    "06|12|14|15|19|1美|21|26|27|2月|31|41|42|49|4禾|4表|51|58|64|6报|77|7小|7浙|8日|8点|97|AD|At|DR|En|H股|IT|Lt|M能|R目|TM|d收|er|gy|he|ne|rE|rg|td|th|yL|上涨|二1|亚太|价收|价格|伦敦|位窄|分股|初回|前涨|前跌|动汽|博电|吐涨|周二|四I|回吐|回报|团H|国雅|太早|宝目|小米|尾盘|幅成|幅震|开盘|彭博|成分|技A|技H|报2|报指|持续|指数|收涨|收跌|敦股|数涨|日纽|早盘|时间|月8|格回|段时|江零|汽车|浙江|涨0|涨2|涨3|涨4|涨幅|涨至|源伦|点亚|现第|电动|盘初|盘彭|盘持|盘这|目前|禾赛|科技|窄幅|第四|米集|约尾|纽约|续上|美国|美股|股A|股价|股开|股收|股涨|股盘|能源|至美|荡美|表现|赛科|跌4|跌5|跑科|车价|这段|间高|雅宝|集团|零跑|震荡|高位"
@@ -11134,14 +11128,17 @@
   [
    1796920344.0774932,
    "25|2投|42|53|倍数|债得|八周|利率|卖八|周期|国债|国财|得标|投标|拍卖|政部|数2|期国|标倍|标利|率4|美国|财政|部拍"
+  ],
+  [
+   1796920855.5310998,
+   "BM|IB|MI|MN|N首|候对|全感|到担|在是|安全|官现|对网|席执|忧了|感到|执行|担忧|时候|是时|现在|络安|网络|行官|首席"
+  ],
+  [
+   1796921212.5500078,
+   "19|3月|9日|一套|一项|下周|业及|临时|为五|为在|为大|主党|争等|争议|于民|五就|五角|人将|人该|仍有|他法|他计|以避|伊朗|众议|优先|但这|供拨|停摆|充资|先通|免政|党人|党领|入停|六陷|共和|其他|农业|决下|决于|划优|划改|力转|加快|努力|参议|及其|及国|取决|可能|同时|周五|周仍|周六|和党|国参|国防|图恩|在周|多数|大多|大楼|套涉|将为|将取|将搁|就众|已经|府停|府周|府机|开伊|快为|急拨|性问|恩表|战争|拟搁|拨款|措施|提供|搁置|摆参|摆的|改为|政府|数政|方案|施将|日同|时拨|时避|月1|有可|朗战|机构|构提|案以|案但|案的|案美|案进|楼紧|楼补|款方|款法|款至|款计|民主|法案|涉及|版临|的临|的努|的方|的法|示他|等争|简版|精简|紧急|约翰|经通|置五|置加|美国|翰图|而迅|能通|至3|行表|补充|表决|表示|袖约|角大|计划|议性|议院|该措|资金|转而|迅速|过一|过的|过避|这将|进行|通过|速通|避免|避开|金的|问题|防农|院共|院已|院拟|陷入|项精|领袖"
   ]
  ],
  "futu": [
-  "futu:1006956672",
-  "futu:1006956669",
-  "futu:1006956640",
-  "futu:1006956539",
-  "futu:1006956522",
   "futu:1006956488",
   "futu:1006956477",
   "futu:1006956478",
@@ -11936,13 +11933,14 @@
   "futu:1007064863",
   "futu:1007064496",
   "futu:1007064464",
-  "futu:1007064441"
+  "futu:1007064441",
+  "futu:1007065523",
+  "futu:1007065230",
+  "futu:1007065198",
+  "futu:1007065093",
+  "futu:1007065047"
  ],
  "news_recent": [
-  [
-   1796220371.8443766,
-   "$tsla chips deadlines foundry held information intel making slip talks terafab tesla"
-  ],
   [
    1796220423.5869956,
    "$nvda business capitol ceo fox hill huang leaves nvidia surprise visit"
@@ -15138,6 +15136,10 @@
   [
    1796920526.0388467,
    "$100 105 auction awards bid bids bill bln cover high sells week yield"
+  ],
+  [
+   1796920858.058642,
+   "$ibm arvind ceo cnbc cybersecurity ibm interview krishna time worried"
   ]
  ],
  "opt_daily_embed": {
