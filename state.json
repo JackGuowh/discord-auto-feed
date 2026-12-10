@@ -910,13 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3210770",
-  "wscn:3210769",
-  "wscn:3210768",
-  "wscn:3210767",
-  "wscn:3210766",
-  "wscn:3210765",
-  "wscn:3210764",
   "wscn:3210776",
   "wscn:3210775",
   "wscn:3210774",
@@ -1709,7 +1702,14 @@
   "wscn:3213432",
   "wscn:3213456",
   "wscn:3213463",
-  "wscn:3213467"
+  "wscn:3213467",
+  "wscn:3213475",
+  "wscn:3213474",
+  "wscn:3213473",
+  "wscn:3213472",
+  "wscn:3213471",
+  "wscn:3213470",
+  "wscn:3213469"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3298,7 +3298,8 @@
   "tg:WatcherGuru/16682",
   "tg:WatcherGuru/16684",
   "tg:WatcherGuru/16685",
-  "tg:WatcherGuru/16686"
+  "tg:WatcherGuru/16686",
+  "tg:WatcherGuru/16687"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3570,9 +3571,10 @@
   "market_fg:2026-12-09",
   "movers_pre:2026-12-09",
   "market_close:2026-12-09",
-  "movers_post:2026-12-09"
+  "movers_post:2026-12-09",
+  "market_fg:2026-12-10"
  ],
- "earnings_last_check": 1796909140.3128536,
+ "earnings_last_check": 1796909999.7969568,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7121,16 +7123,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/151784",
-  "tg:FinancialJuice/151783",
-  "tg:FinancialJuice/151782",
-  "tg:FinancialJuice/151781",
-  "tg:FinancialJuice/151780",
-  "tg:FinancialJuice/151779",
-  "tg:FinancialJuice/151778",
-  "tg:FinancialJuice/151777",
-  "tg:FinancialJuice/151790",
-  "tg:FinancialJuice/151793",
   "tg:FinancialJuice/151792",
   "tg:FinancialJuice/151791",
   "tg:FinancialJuice/151800",
@@ -7920,26 +7912,20 @@
   "tg:FinancialJuice/152689",
   "tg:FinancialJuice/152688",
   "tg:FinancialJuice/152687",
-  "tg:FinancialJuice/152686"
+  "tg:FinancialJuice/152686",
+  "tg:FinancialJuice/152699",
+  "tg:FinancialJuice/152698",
+  "tg:FinancialJuice/152697",
+  "tg:FinancialJuice/152696",
+  "tg:FinancialJuice/152695",
+  "tg:FinancialJuice/152694",
+  "tg:FinancialJuice/152693",
+  "tg:FinancialJuice/152692",
+  "tg:FinancialJuice/152691",
+  "tg:FinancialJuice/152690"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796742844.3552067,
-   "22|AN|MA|NU|N恢|UN|一度|上涨|交易|后一|复交|度上|恢复|易后|曼联|涨2|联M"
-  ],
-  [
-   1796742904.3874493,
-   "GS|N首|SN|业务|仍然|务官|务积|单仍|压订|官科|尔曼|席财|常强|强劲|投资|曼投|然非|盛G|科尔|积压|行业|订单|财务|资银|银行|非常|首席|高盛"
-  ],
-  [
-   1796742906.0152423,
-   "GS|N首|SN|仍保|保持|债务|务官|务资|场仍|场已|官科|尔曼|已开|市场|席财|度运|开放|持高|放债|曼股|本市|盛G|票资|科尔|股票|财务|资本|运转|首席|高度|高盛"
-  ],
-  [
-   1796742967.1935556,
-   "23|2亿|3小|8亿|A股|一国|一场|一无|一环|万户|不稳|不能|与发|中赢|主动|之国|乎千|乎社|二市|交易|亦是|产定|人这|亿多|价权|会大|会预|作的|信心|做好|健康|克等|全年|全球|关乎|关注|关键|其能|内功|内经|决定|切身|利益|刻变|前A|剧外|功提|加之|加剧|务国|动变|动增|动更|千家|升韧|发展|发生|变强|变革|启每|围绕|国内|国情|国际|在全|在加|场围|场平|场有|场正|场稳|场能|基金|塑中|境联|增多|外部|多基|多股|多跨|大局|好全|好内|好服|定价|定其|家万|小时|局的|局重|展信|工作|市场|市情|平稳|年经|康运|延长|开启|强资|当前|得主|心加|性是|情在|情市|户的|所开|扰动|投资|报关|报文|持有|接关|提升|文章|斯达|无二|日2|日报|时交|时间|易一|易所|易时|是做|是决|更好|有2|有人|服务|期与|本市|权的|权金|格局|正发|正在|每日|注美|济工|济日|济社|深刻|源配|独一|环当|环经|球独|球资|球金|生深|的关|的切|的角|的重|益关|直接|示资|社会|票投|称资|稳不|稳健|稳直|章表|等美|纳斯|练好|经济|绕全|置权|美股|者8|联动|股交|股市|股延|股票|能不|能在|能练|融市|融格|融资|行亦|表示|要一|角逐|资产|资本|资源|资者|赢得|跨境|身利|达克|运行|这一|逐正|部扰|配置|重塑|重要|金持|金融|长交|间称|际金|革纳|韧性|预期"
-  ],
   [
    1796743369.386948,
    "GS|N首|SN|务官|动水|各项|四季|季度|官科|尔曼|席财|平强|度各|强劲|曼第|水平|活动|盛G|科尔|第四|财务|项活|首席|高盛"
@@ -11123,36 +11109,25 @@
   [
    1796909017.9283102,
    "0将|11|12|13|1月|21|2月|30|5日|CP|I美|PI|业救|京时|人数|公布|北京|周首|国1|失业|将公|布美|当周|提醒|救济|日当|时间|月5|月C|次申|济人|申请|美国|请失|醒北|间2|首次"
+  ],
+  [
+   1796909224.1138437,
+   "02|0的|10|11|12|20|23|28|2美|3年|8年|Br|Os|PS|S即|S股|UP|an|be|ck|ec|en|ia|k在|k将|nO|nb|ri|se|ss|一样|三收|下调|下跌|与2|中写|中性|临艰|为联|争对|争议|仍有|从1|从中|从目|价仍|价从|价大|会谈|信号|元下|元意|充满|公司|写道|减持|分客|分析|判可|判并|判释|前围|务公|劳资|包裹|卡车|即将|可能|号来|司U|司机|合包|向竞|告中|周三|味着|因此|围绕|在致|大幅|大通|客户|对手|导致|将U|将目|将面|工会|师B|幅下|年一|年卡|年的|并可|并将|当时|性下|意味|户因|户的|手分|报告|持并|摩根|收盘|放的|早期|时的|时部|曾导|有约|服务|期信|机工|来看|析师|标价|样充|根大|此转|此轮|满争|演2|的下|的劳|的工|的报|的早|盘价|目前|目标|看此|着较|票评|空间|竞争|纠纷|约1|级从|纷当|纷曾|绕2|美元|联合|股价|股票|能与|能重|至1|至减|致U|致客|艰难|裹服|认为|议当|评级|调至|谈判|资纠|跌O|跌空|车司|转向|轮谈|较周|通认|道从|部分|释放|重演|难的|面临"
+  ],
+  [
+   1796909464.5868022,
+   "11|16|17|1万|1月|28|3万|61|66|71|73|8日|万人|业救|人前|人数|人预|值1|前值|周续|国1|失业|当周|救济|数1|日当|月2|期1|济人|续请|美国|请失|预期"
+  ],
+  [
+   1796909466.4045296,
+   "01|04|11|1前|1月|1预|CP|I环|PI|值0|前值|国1|月C|期0|比0|环比|美国|预期"
+  ],
+  [
+   1796909467.8988461,
+   "11|1月|37|7预|CP|I同|PI|同比|国1|月C|期3|比3|美国|预期"
   ]
  ],
  "futu": [
-  "futu:1006947368",
-  "futu:1006947357",
-  "futu:1006947352",
-  "futu:1006947317",
-  "futu:1006947299",
-  "futu:1006947300",
-  "futu:1006947296",
-  "futu:1006947295",
-  "futu:1006947287",
-  "futu:1006947288",
-  "futu:1006947276",
-  "futu:1006947270",
-  "futu:1006947265",
-  "futu:1006947266",
-  "futu:1006947244",
-  "futu:1006947245",
-  "futu:1006947214",
-  "futu:1006946864",
-  "futu:1006948389",
-  "futu:1006948283",
-  "futu:1006948227",
-  "futu:1006948151",
-  "futu:1006948076",
-  "futu:1006948059",
-  "futu:1006948060",
-  "futu:1006948058",
-  "futu:1006948045",
   "futu:1006948042",
   "futu:1006948026",
   "futu:1006948019",
@@ -11925,41 +11900,36 @@
   "futu:1007046888",
   "futu:1007046816",
   "futu:1007046895",
-  "futu:1007046037"
+  "futu:1007046037",
+  "futu:1007048541",
+  "futu:1007048502",
+  "futu:1007048437",
+  "futu:1007048255",
+  "futu:1007048162",
+  "futu:1007048092",
+  "futu:1007048055",
+  "futu:1007047805",
+  "futu:1007047681",
+  "futu:1007047716",
+  "futu:1007047601",
+  "futu:1007047605",
+  "futu:1007047557",
+  "futu:1007047558",
+  "futu:1007047511",
+  "futu:1007047512",
+  "futu:1007047467",
+  "futu:1007047418",
+  "futu:1007047367",
+  "futu:1007047368",
+  "futu:1007047371",
+  "futu:1007047369",
+  "futu:1007047376",
+  "futu:1007047338",
+  "futu:1007047377",
+  "futu:1007047306",
+  "futu:1007047166"
  ],
  "news_recent": [
-  [
-   1796177049.459859,
-   "affairs chairman claimed counsel decision foreign general house huang ignorance issues maker many mast nvidia teter tim"
-  ],
-  [
-   1796178250.899619,
-   "acknowledged awareness china chip diversions huang meeks nvidia"
-  ],
-  [
-   1796178490.0370986,
-   "assistance chip doj investigations issues nvidia smuggling subpoenas"
-  ],
-  [
-   1796178731.571612,
-   "alice ceo devices huang left meeks near nvidia"
-  ],
-  [
-   1796179001.7293682,
-   "china chips did meeks not nvidia rerouted say"
-  ],
-  [
-   1796179241.714423,
-   "board certain may meeks members nvidia question seek"
-  ],
-  [
-   1796179299.8016942,
-   "canada deal g20 globe mail opportunity potential sees tariffs"
-  ],
-  [
-   1796179663.0388954,
-   "huang meeks nvidia places responsibility significant teter"
-  ],
   [
    1796182780.8632731,
    "$13 2030 amazon billion convertible due notes prices senior"
@@ -15127,6 +15097,38 @@
   [
    1796907980.3606615,
    "100 19th btc coinbase expects january quantum resistant"
+  ],
+  [
+   1796909471.6953573,
+   "$macro 661m 71m 730m actual claims continued forecast jobless previous"
+  ],
+  [
+   1796909473.8657851,
+   "$macro 181k 193 193k actual claims forecast initial jobless previous"
+  ],
+  [
+   1796909478.8441503,
+   "$macro actual cpi forecast previous yoy"
+  ],
+  [
+   1796909525.6762621,
+   "breaking inflation remains"
+  ],
+  [
+   1796909529.0974052,
+   "data drop futures inflation interest rate short term"
+  ],
+  [
+   1796909531.420253,
+   "2026 cpi november"
+  ],
+  [
+   1796909819.840566,
+   "cpi mom previous supercore"
+  ],
+  [
+   1796909821.8370073,
+   "cpi supercore yoy"
   ]
  ],
  "opt_daily_embed": {
