@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42923",
   "truth:https://www.trumpstruth.org/statuses/42924",
   "truth:https://www.trumpstruth.org/statuses/42925",
   "truth:https://www.trumpstruth.org/statuses/42926",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43926",
   "truth:https://www.trumpstruth.org/statuses/43927",
   "truth:https://www.trumpstruth.org/statuses/43930",
-  "truth:https://www.trumpstruth.org/statuses/43931"
+  "truth:https://www.trumpstruth.org/statuses/43931",
+  "truth:https://www.trumpstruth.org/statuses/43932"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211599",
-  "wscn:3211598",
-  "wscn:3211597",
   "wscn:3211596",
   "wscn:3211594",
   "wscn:3211593",
@@ -1709,7 +1706,10 @@
   "wscn:3214233",
   "wscn:3214232",
   "wscn:3214239",
-  "wscn:3214238"
+  "wscn:3214238",
+  "wscn:3214245",
+  "wscn:3214241",
+  "wscn:3214240"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15574",
   "tg:WatcherGuru/15572",
   "tg:WatcherGuru/15570",
   "tg:WatcherGuru/15590",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16719",
   "tg:WatcherGuru/16717",
   "tg:WatcherGuru/16720",
-  "tg:WatcherGuru/16721"
+  "tg:WatcherGuru/16721",
+  "tg:WatcherGuru/16723"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3593,7 +3593,7 @@
   "market_fg:2026-12-11",
   "movers_pre:2026-12-11"
  ],
- "earnings_last_check": 1797007838.0616834,
+ "earnings_last_check": 1797008712.797134,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4011,7 +4011,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797007298.248651,
+ "gas_last_check": 1797008532.7739315,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7156,8 +7156,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152147",
-  "tg:FinancialJuice/152146",
   "tg:FinancialJuice/152145",
   "tg:FinancialJuice/152144",
   "tg:FinancialJuice/152150",
@@ -7955,22 +7953,12 @@
   "tg:FinancialJuice/152933",
   "tg:FinancialJuice/152942",
   "tg:FinancialJuice/152944",
-  "tg:FinancialJuice/152943"
+  "tg:FinancialJuice/152943",
+  "tg:FinancialJuice/152946",
+  "tg:FinancialJuice/152945"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796843146.4751694,
-   "02|20|22|23|25|27|28|29|2前|2预|3前|5预|79|7年|8年|9年|9月|CE|EP|E通|PC|P预|SE|为2|份预|储经|前次|国核|年为|年美|心P|月份|期概|核心|概要|次预|济预|率为|经济|美国|美联|联储|胀率|要S|计2|计为|通胀|预期|预计"
-  ],
-  [
-   1796843149.2122653,
-   "02|18|1位|20|27|7年|8位|8名|9位|三次|两次|中有|为到|为基|以本|会议|位认|储官|储点|准1|利率|到2|加息|名美|后的|员中|图显|基准|官员|少加|少降|平为|年底|应至|底应|息三|息两|显示|有1|有8|有9|本次|次会|次有|水平|点阵|率水|的利|示以|美联|联储|至少|认为|议后|阵图|降息"
-  ],
-  [
-   1796843150.7150133,
-   "02|20|27|7年|两次|储2|再加|加息|场维|对美|市场|年再|息两|押注|持对|次的|的押|维持|美联|联储"
-  ],
   [
    1796843265.9533968,
    "主席|会在|低通|储前|克拉|前副|副主|员会|团结|在降|委员|席克|当团|拉里|方面|相当|美联|联储|胀方|达委|通胀|里达|降低|面相"
@@ -11158,17 +11146,21 @@
   [
    1797007655.7888045,
    "NV|St|V与|an|el|is|la|ll|nt|sN|te|ti|一个|一份|一家|与加|个工|份协|公司|兰蒂|制造|前该|加拿|协议|厂此|厂转|司打|周边|大政|大略|安大|家装|将继|将那|工厂|府签|打算|投资|拿大|政府|斯S|斯泰|此前|泰兰|甲车|略省|的一|省周|签署|算将|给一|继续|续投|署一|蒂斯|装甲|让给|议将|该公|资安|车制|转让|边的|造商|那个"
+  ],
+  [
+   1797008108.3580801,
+   "一举|一事|一方|上作|与但|为刑|丽莎|举行|义务|之一|事丽|事库|事起|于周|五致|会上|会可|会是|但库|但目|体角|作陈|信特|储理|克一|克免|克否|克愿|克的|免职|公平|公正|关指|其律|其涉|具体|出席|出白|刑事|前未|前没|前透|务出|动之|参与|可能|司法|否公|否认|听证|告知|员哈|员质|周一|周五|哈塞|图将|在听|塞特|嫌抵|官员|定于|客观|宫官|宫定|将在|将库|师周|师指|师表|席此|平律|序客|库克|府官|律师|心听|意参|愿意|抵押|押贷|担心|持续|指出|指控|控其|政府|方此|是为|是否|是特|普政|普试|有义|朗普|未获|查其|次听|欺诈|款欺|正库|此前|此次|没有|法部|涉嫌|特朗|特此|理事|疑白|白宫|的具|的听|的律|的持|目前|相关|知司|示若|程序|续行|美联|而非|职的|联储|能是|致信|色担|若程|莎库|获告|行动|行的|表示|观公|观调|角色|认相|证会|诈一|诉铺|试图|调查|质疑|贷款|起诉|路而|述但|透露|部将|部的|铺路|陈述|露司|非客"
+  ],
+  [
+   1797008226.2141397,
+   "13|1月|2S|3日|Ce|In|La|Ma|Sm|Sy|Th|ab|ac|al|as|br|b的|ch|eb|em|er|es|g2|gM|hi|in|ki|kl|li|ll|l以|ma|ms|ne|ng|nk|ra|re|sL|sS|st|s云|s今|te|ys|云平|今天|以有|们将|入C|台预|天我|将T|平台|式引|引入|形式|我们|持续|月1|有限|期持|的I|续至|至1|览形|览期|限预|预览"
+  ],
+  [
+   1797008826.77895,
+   "12|1日|1月|2日|2月|31|京同|俄罗|假期|停火|同意|国总|总统|意1|斯总|日假|日至|普京|普俄|月2|月3|朗普|期停|特朗|统普|统特|罗斯|美国|至1"
   ]
  ],
  "futu": [
-  "futu:1007072213",
-  "futu:1007072182",
-  "futu:1007072183",
-  "futu:1007072176",
-  "futu:1007072209",
-  "futu:1007072090",
-  "futu:1007072070",
-  "futu:1007072030",
   "futu:1007071603",
   "futu:1007071599",
   "futu:1007073108",
@@ -11960,13 +11952,17 @@
   "futu:1007187411",
   "futu:1007187128",
   "futu:1007187019",
-  "futu:1007186993"
+  "futu:1007186993",
+  "futu:1007188007",
+  "futu:1007187999",
+  "futu:1007187997",
+  "futu:1007187966",
+  "futu:1007187846",
+  "futu:1007187558",
+  "futu:1007187539",
+  "futu:1007187458"
  ],
  "news_recent": [
-  [
-   1796274132.2474804,
-   "final flash global hsbc india november pmi services"
-  ],
   [
    1796274247.8900979,
    "approaches arm ceo compensation dollars hundreds millions nvidia package secures worth"
@@ -15162,6 +15158,10 @@
   [
    1797006726.2767851,
    "bill billionaire elon evil gates liar musk such"
+  ],
+  [
+   1797008050.282615,
+   "$500 000 anyone buys comptroller currency dollar don else emergency fiat fund gold help huffines loses neither protect reserve should texans texas trust using value worth"
   ]
  ],
  "opt_daily_embed": {
