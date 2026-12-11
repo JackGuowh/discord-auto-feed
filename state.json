@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42941",
   "truth:https://www.trumpstruth.org/statuses/42923",
   "truth:https://www.trumpstruth.org/statuses/42924",
   "truth:https://www.trumpstruth.org/statuses/42925",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43925",
   "truth:https://www.trumpstruth.org/statuses/43926",
   "truth:https://www.trumpstruth.org/statuses/43927",
-  "truth:https://www.trumpstruth.org/statuses/43930"
+  "truth:https://www.trumpstruth.org/statuses/43930",
+  "truth:https://www.trumpstruth.org/statuses/43931"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211117",
-  "wscn:3211119",
-  "wscn:3211127",
   "wscn:3211124",
   "wscn:3211130",
   "wscn:3211129",
@@ -1709,7 +1706,10 @@
   "wscn:3213688",
   "wscn:3213693",
   "wscn:3213697",
-  "wscn:3213710"
+  "wscn:3213710",
+  "wscn:3213720",
+  "wscn:3213719",
+  "wscn:3213718"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15586",
   "tg:WatcherGuru/15585",
   "tg:WatcherGuru/15584",
   "tg:WatcherGuru/15583",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16704",
   "tg:WatcherGuru/16707",
   "tg:WatcherGuru/16709",
-  "tg:WatcherGuru/16710"
+  "tg:WatcherGuru/16710",
+  "tg:WatcherGuru/16711"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796947633.7228167,
+ "congress_last_check": 1796949442.830679,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3591,7 +3591,7 @@
   "market_close:2026-12-10",
   "movers_post:2026-12-10"
  ],
- "earnings_last_check": 1796948690.649903,
+ "earnings_last_check": 1796949510.4803677,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4008,7 +4008,7 @@
   "er:2026-12-10:RH",
   "er:2026-12-10:SFIX"
  ],
- "gas_last_check": 1796948331.116795,
+ "gas_last_check": 1796949564.3430002,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7955,18 +7955,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1796814151.7195914,
-   "CE|DJ|EO|JT|OC|O麦|TO|以来|任美|体科|公司|决策|司重|团D|国总|大决|媒体|就任|征询|总统|恩自|意见|技集|普媒|普就|朗普|未征|来公|格恩|特朗|科技|策未|统以|统意|美国|自特|询总|重大|集团|麦格"
-  ],
-  [
-   1796814206.5227282,
-   "丽莎|人员|人工|伊丽|伦就|伦表|公司|华尔|危险|参议|司自|员伊|员应|国参|型实|实验|尔街|就科|展开|工智|应进|府检|开论|性展|我监|技公|报美|据华|政府|日报|智能|查人|检查|模型|沃伦|白沃|的危|监管|示政|科技|管的|美国|能模|自我|莎白|街日|表示|议员|论述|进驻|述沃|险性|驻人|验室"
-  ],
-  [
-   1796814266.5221717,
-   "中主|主党|主张|人工|伦在|倡议|党参|华尔|参议|发稿|员沃|国民|在消|够自|尔街|工具|工智|应禁|府应|张政|我改|报美|据华|改进|政府|日报|智能|止能|民主|沃伦|消费|的人|的预|研究|禁止|稿中|究倡|组织|织讲|美国|者金|能够|能工|自我|融研|街日|议员|议组|讲话|话的|费者|进的|金融|预发"
-  ],
-  [
    1796814328.6374955,
    "N宣|OT|PO|SP|Sp|TN|fy|if|ot|po|ti|yS|宣布|布组|构调|架构|组织|织架|调整"
   ],
@@ -11153,10 +11141,21 @@
   [
    1796948327.1669512,
    "00|0倍|0月|10|11|1月|7月|AI|Ax|Cr|I辅|St|dS|e表|ik|io|ke|os|ow|ri|ro|s分|tr|wd|xi|一倍|上美|不可|专家|个月|乎不|了一|了实|事件|人员|人士|以上|以来|们即|件数|件目|估了|估算|低估|供商|侵事|保险|倍以|倍思|克里|克雷|入侵|全公|全和|全局|公司|公开|准确|几个|几乎|击已|击目|击规|分析|前几|前局|力的|加了|加近|务提|助入|助网|千起|即将|及A|发现|发生|受攻|可能|司C|司保|司发|司网|同比|告现|员处|和1|和基|商等|团队|国网|均显|基础|增加|士透|处理|威胁|安全|实际|家警|将发|局前|局长|已增|已达|布斯|开披|很可|忧的|思科|情人|情报|我们|我担|报团|披露|担忧|据均|据知|提供|攻击|数千|数据|数量|斯克|斯表|施安|是我|显示|最让|月以|月发|月和|月处|有人|有估|服务|机构|来该|构的|析网|标专|案件|比增|现有|现的|现远|理的|理能|生的|的A|的数|的是|的案|的网|目前|目标|知情|础设|确统|示最|示自|示近|科威|等机|算很|络入|络安|络攻|络服|统计|网络|美国|胁情|能低|能准|能力|自7|表示|规模|警告|计受|让我|设施|该公|起远|超公|超现|辅助|达数|近1|近几|远超|透露|里斯|量同|量已|量网|长克|队1|际受|险公|雷布|露及|露的"
+  ],
+  [
+   1796949141.658836,
+   "储正|国总|在扼|市场|总统|扼杀|普美|朗普|杀市|正在|特朗|统特|美国|美联|联储"
+  ],
+  [
+   1796949506.15326,
+   "02|20|26|6年|8月|An|c发|hr|ic|nt|op|pi|ro|th|两项|发布|告的|对2|布对|年8|报告|更新|月风|的两|险报|项更|风险"
+  ],
+  [
+   1796949560.853803,
+   "14|4天|AI|An|I研|c将|c测|hr|ic|nt|op|pi|ro|th|上调|不确|从低|低A|低上|使用|准风|前设|发风|在使|型前|天等|失准|定将|对齐|将A|将对|待期|新模|模型|测试|用新|研发|确定|等待|级上|级从|置1|至不|至低|设置|评级|试在|调至|险评|风险|齐失"
   ]
  ],
  "futu": [
-  "futu:1006989660",
   "futu:1006989222",
   "futu:1006989116",
   "futu:1006990776",
@@ -11955,13 +11954,10 @@
   "futu:1007091115",
   "futu:1007091080",
   "futu:1007090911",
-  "futu:1007090372"
+  "futu:1007090372",
+  "futu:1007092234"
  ],
  "news_recent": [
-  [
-   1796229038.3560727,
-   "done incredible market trump what"
-  ],
   [
    1796229251.1709704,
    "5500 becoming china designed desktops fallback information nvidia option pro rtx training"
@@ -15157,6 +15153,10 @@
   [
    1796944075.2538474,
    "accusing advancing also autonomous can creation develop development enable engineer engineered faster google handle humans pace pandemics reckless resigns senior using warned warning weapons years"
+  ],
+  [
+   1796949202.6095223,
+   "fed killing market president trump"
   ]
  ],
  "opt_daily_embed": {
