@@ -3593,7 +3593,7 @@
   "market_fg:2026-12-11",
   "movers_pre:2026-12-11"
  ],
- "earnings_last_check": 1797014417.7823687,
+ "earnings_last_check": 1797015286.965736,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4011,7 +4011,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797013376.10829,
+ "gas_last_check": 1797014635.1819785,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7157,8 +7157,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152163",
-  "tg:FinancialJuice/152162",
   "tg:FinancialJuice/152161",
   "tg:FinancialJuice/152160",
   "tg:FinancialJuice/152159",
@@ -7956,14 +7954,12 @@
   "tg:FinancialJuice/152960",
   "tg:FinancialJuice/152959",
   "tg:FinancialJuice/152964",
-  "tg:FinancialJuice/152963"
+  "tg:FinancialJuice/152963",
+  "tg:FinancialJuice/152966",
+  "tg:FinancialJuice/152965"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796844834.7692297,
-   "一年|主席|什预|们将|做法|储主|在新|定新|将在|席沃|年确|我们|新的|沃什|的一|的做|确定|美联|联储|计我|预计"
-  ],
   [
    1796844836.1875331,
    "2的|主席|于支|什今|今日|会2|储主|动将|助于|及时|员会|回归|委员|将有|席沃|归委|持通|支持|政策|日的|时回|有助|沃什|的政|的目|目标|策行|美联|联储|胀及|行动|通胀"
@@ -11159,12 +11155,13 @@
   [
    1797014473.386403,
    "00|0个|14|15|4亿|50|Ro|SU|UV|Vs|e产|gu|og|s卡|ue|一代|三个|下一|与混|个工|个美|于提|产汽|产量|亿美|代S|作岗|元用|创造|力车|动力|卡车|厂投|合动|国汽|在三|型的|将创|将在|岗位|工作|工厂|投资|持下|提高|支持|日产|汽车|混合|用于|的装|美元|美国|装配|计这|资1|车与|车型|车将|车工|这将|造1|配预|量支|预计|高R"
+  ],
+  [
+   1797014803.3551168,
+   "12|18|2月|8日|AO|DA|NV|O在|VD|令作|伟达|作出|保全|全令|出回|前就|参议|员要|回应|国参|在1|就证|据保|日前|月1|求英|美国|英伟|要求|议员|证据|达N"
   ]
  ],
  "futu": [
-  "futu:1007076636",
-  "futu:1007077647",
-  "futu:1007077615",
   "futu:1007077616",
   "futu:1007077303",
   "futu:1007077215",
@@ -11961,17 +11958,12 @@
   "futu:1007191192",
   "futu:1007190935",
   "futu:1007190916",
-  "futu:1007190897"
+  "futu:1007190897",
+  "futu:1007191878",
+  "futu:1007191677",
+  "futu:1007191570"
  ],
  "news_recent": [
-  [
-   1796304829.5572522,
-   "1969 claims fall initial jobless lowest since"
-  ],
-  [
-   1796305455.3002415,
-   "$nvda access advanced china chips doesn ensure need rounds senator"
-  ],
   [
    1796305756.5943131,
    "any china chips loopholes seek senator tighten warren"
@@ -15163,6 +15155,14 @@
   [
    1797013755.274048,
    "asked energy meeting oil secretary ships traders wright"
+  ],
+  [
+   1797014623.916381,
+   "$nvda answer dec hold nvidia preservation seeks senator"
+  ],
+  [
+   1797015177.3363452,
+   "fed live speaks waller watch"
   ]
  ],
  "opt_daily_embed": {
