@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211644",
-  "wscn:3211643",
-  "wscn:3211642",
   "wscn:3211641",
   "wscn:3211651",
   "wscn:3211650",
@@ -1709,7 +1706,10 @@
   "wscn:3214275",
   "wscn:3214283",
   "wscn:3214280",
-  "wscn:3214277"
+  "wscn:3214277",
+  "wscn:3214287",
+  "wscn:3214286",
+  "wscn:3214285"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3593,7 +3593,7 @@
   "market_fg:2026-12-11",
   "movers_pre:2026-12-11"
  ],
- "earnings_last_check": 1797016091.3183703,
+ "earnings_last_check": 1797016715.5873332,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7157,19 +7157,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152159",
-  "tg:FinancialJuice/152177",
-  "tg:FinancialJuice/152176",
-  "tg:FinancialJuice/152175",
-  "tg:FinancialJuice/152174",
-  "tg:FinancialJuice/152173",
-  "tg:FinancialJuice/152172",
-  "tg:FinancialJuice/152171",
-  "tg:FinancialJuice/152170",
-  "tg:FinancialJuice/152182",
-  "tg:FinancialJuice/152181",
-  "tg:FinancialJuice/152180",
-  "tg:FinancialJuice/152179",
   "tg:FinancialJuice/152178",
   "tg:FinancialJuice/152192",
   "tg:FinancialJuice/152191",
@@ -7956,78 +7943,23 @@
   "tg:FinancialJuice/152966",
   "tg:FinancialJuice/152965",
   "tg:FinancialJuice/152968",
-  "tg:FinancialJuice/152967"
+  "tg:FinancialJuice/152967",
+  "tg:FinancialJuice/152981",
+  "tg:FinancialJuice/152980",
+  "tg:FinancialJuice/152979",
+  "tg:FinancialJuice/152978",
+  "tg:FinancialJuice/152977",
+  "tg:FinancialJuice/152976",
+  "tg:FinancialJuice/152975",
+  "tg:FinancialJuice/152974",
+  "tg:FinancialJuice/152973",
+  "tg:FinancialJuice/152972",
+  "tg:FinancialJuice/152971",
+  "tg:FinancialJuice/152970",
+  "tg:FinancialJuice/152969"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796844896.8306139,
-   "业固|主席|产投|人速|什企|以惊|企业|储主|固定|定资|席沃|度扩|惊人|扩张|投资|正以|沃什|美联|联储|资产|资正|速度"
-  ],
-  [
-   1796844898.2617264,
-   "主席|什科|仍是|储主|动力|块仍|大驱|席沃|技板|是最|最大|板块|沃什|科技|美联|联储|驱动"
-  ],
-  [
-   1796844957.861863,
-   "不无|为者|主席|人工|什人|但对|储主|前景|对恶|工智|席沃|广阔|忧不|恶意|意行|担忧|无道|景广|智能|沃什|的担|美联|者的|联储|能前|行为|道理|阔但"
-  ],
-  [
-   1796844959.2466536,
-   "上周|业率|主席|了经|五的|什上|储主|印证|告显|周五|失业|席沃|强劲|报告|显示|沃什|济强|率印|的报|示失|经济|美联|联储|证了"
-  ],
-  [
-   1796844960.635411,
-   "与人|与韧|主席|人工|什积|作与|储主|准备|参与|域的|备工|工作|工智|席沃|建设|性建|智能|极参|沃什|的准|积极|美联|联储|能领|韧性|领域"
-  ],
-  [
-   1796845016.1135054,
-   "与劳|主席|什薪|储主|力温|动力|劳动|和增|增长|席沃|沃什|温和|相符|美联|联储|薪资|资增|长与|长相"
-  ],
-  [
-   1796845019.7210999,
-   "主席|人工|什美|保持|储主|储对|关风|对人|工智|席沃|持警|智能|沃什|相关|美联|联储|能相|警惕|险保|风险"
-  ],
-  [
-   1796845075.3929484,
-   "上升|主席|什职|位空|储主|况比|势裁|升趋|员情|席沃|情况|数量|有上|比较|沃什|温和|略有|空缺|缺数|美联|职位|联储|裁员|趋势|较温|量略"
-  ],
-  [
-   1796845077.8647544,
-   "2的|52|CE|E各|PC|主席|于3|什观|储主|分可|分涨|可见|各组|察P|席沃|幅高|成部|沃什|涨幅|的组|组成|美联|联储|见5|观察|部分|高于"
-  ],
-  [
-   1796845079.44839,
-   "CE|E指|PC|个月|主席|些许|什六|储主|六个|出些|已显|席沃|指标|改善|显示|月P|标已|沃什|示出|美联|联储|许改"
-  ],
-  [
-   1796845080.941277,
-   "不应|个月|主席|什不|储主|六个|席沃|应过|度解|改善|月来|来的|沃什|的改|美联|联储|解读|读六|过度"
-  ],
-  [
-   1796845082.3778954,
-   "主席|产生|什超|储主|在产|大影|席沃|影响|智能|正在|步正|沃什|生重|的进|级智|美联|联储|能的|超级|进步|重大"
-  ],
-  [
-   1796845083.8037593,
-   "主席|什经|价格|储主|响价|失衡|已影|席沃|影响|格趋|沃什|济失|经济|美联|联储|衡已|趋势"
-  ],
-  [
-   1796845134.2286837,
-   "主席|什这|作用|储主|共同|冲击|决策|击和|去货|各种|同作|和过|币政|席沃|政策|是各|沃什|用的|的结|种冲|策共|策决|结果|美联|联储|货币|过去|这是"
-  ],
-  [
-   1796845135.6266382,
-   "主席|什收|会抑|偏好|储主|制风|币政|席沃|应会|抑制|收紧|政策|沃什|策应|紧货|美联|联储|货币|险偏|风险"
-  ],
-  [
-   1796845136.9619858,
-   "业和|主席|什部|企业|储主|况已|分企|和家|家庭|已经|席沃|庭的|收紧|沃什|状况|的金|经收|美联|联储|融状|部分|金融"
-  ],
-  [
-   1796845198.9323847,
-   "主席|什评|低的|债券|储主|公司|利差|券利|司债|差已|已扩|席沃|扩大|最低|沃什|的公|级最|美联|联储|评级"
-  ],
   [
    1796845200.3267488,
    "9月|下行|主席|什自|以来|值对|储主|元升|加息|升值|压力|对通|席沃|息以|成下|月加|来美|构成|沃什|美元|美联|联储|胀构|自9|行压|通胀"
@@ -11159,30 +11091,77 @@
   [
    1797016087.3879306,
    "业安|众意|体许|全局|公众|则征|务部|半导|可规|商务|国商|子技|安全|导体|就量|局就|工业|征求|意见|技术|术半|求公|美国|规则|许可|部工|量子"
+  ],
+  [
+   1797016408.8760657,
+   "12|1月|25|2月|5个|一次|个基|事沃|于1|储理|加息|勒1|和1|基点|大幅|幅度|度的|当于|息2|更大|月一|月加|次更|沃勒|点和|点相|理事|的加|相当|美联|联储"
+  ],
+  [
+   1797016468.4909282,
+   "25|5个|且没|个基|了适|事沃|于点|信号|储理|出异|加息|勒由|号因|因此|图释|基点|异议|当的|息2|持加|提出|支持|放了|有提|此支|沃勒|没有|派信|点且|点阵|理事|由于|的鹰|美联|联储|适当|释放|阵图|鹰派"
+  ],
+  [
+   1797016469.9271128,
+   "02|20|27|7年|三次|不会|两次|事沃|会有|会透|储理|加息|勒不|否预|年会|或三|是否|有两|次加|次或|沃勒|理事|美联|联储|计2|透露|露是|预计"
+  ],
+  [
+   1797016471.3495622,
+   "一直|事沃|仍存|价格|但美|保其|储多|储理|储需|其能|冲击|击消|勒美|可能|在但|在等|多年|够持|存在|年来|待价|性仍|持续|来一|格冲|沃勒|消退|理事|直在|确保|种可|等待|美联|联储|能够|能性|要确|这种|退这|需要"
+  ],
+  [
+   1797016529.9560893,
+   "事库|储理|克情|分析|对理|库克|情景|日益|景分|析对|理事|理解|益重|美联|联储|融风|解金|重要|金融|险日|风险"
+  ],
+  [
+   1797016531.5000026,
+   "事库|储理|克未|前景|就货|币政|库克|政策|景置|未就|理事|策前|置评|美联|联储|货币"
+  ],
+  [
+   1797016587.0458443,
+   "1日|21|5月|AI|I稳|与强|业资|中保|举办|事库|于5|产负|人工|企业|会议|体系|保持|债表|储将|储理|克人|全风|办金|动中|劲的|包括|及网|和企|因素|在市|场波|基础|安全|定会|定性|家庭|将于|工智|市场|库克|庭和|建设|强劲|性与|性考|性金|括基|持韧|挂钩|施建|日举|智能|月2|波动|理事|的家|础设|稳定|系在|素包|络安|网络|美联|考量|联储|能A|融体|融稳|融韧|表挂|设及|设施|负债|资产|量因|金融|钩美|险金|韧性|风险"
+  ],
+  [
+   1797016589.2966022,
+   "也增|了韧|事库|储理|克高|增强|平也|库克|强了|本水|水平|理事|美联|联储|资本|韧性|高资"
+  ],
+  [
+   1797016590.6645875,
+   "事库|于更|储理|克情|分析|助于|地理|库克|弱性|情景|景分|更详|有助|析有|理事|理解|细地|美联|联储|脆弱|解脆|详细"
+  ],
+  [
+   1797016592.2083802,
+   "不会|个别|临风|事沃|会再|使通|供给|储理|再有|冲击|击到|击的|别供|到来|前提|勒看|可能|提是|新的|是不|有新|期面|来这|沃勒|理事|的冲|的前|看穿|穿个|给冲|美联|联储|胀预|能使|这可|通胀|面临|预期|风险"
+  ],
+  [
+   1797016648.4175775,
+   "之后|了之|了美|事沃|件读|储理|删掉|到了|勒确|后删|国总|子邮|实收|总统|掉了|收到|普的|朗普|沃勒|特朗|理事|电子|的电|确实|统特|美国|美联|联储|读了|邮件"
+  ],
+  [
+   1797016650.6191828,
+   "不同|中没|事沃|人的|件中|任何|何不|何人|储理|内容|勒美|同或|响任|因此|国总|容因|影响|总统|想法|或新|新内|普的|有任|朗普|未影|此未|沃勒|没有|特朗|理事|的想|的邮|统特|美国|美联|联储|邮件"
+  ],
+  [
+   1797016708.9156253,
+   "了总|事会|事沃|会的|储理|删除|勒已|发送|已经|并删|总统|普发|朗普|沃勒|特朗|理事|的邮|经阅|给美|统特|美联|联储|读并|送给|邮件|阅读|除了"
+  ],
+  [
+   1797016711.499994,
+   "一场|举生|举行|了一|事沃|于核|会让|位置|储理|况更|刚举|刚刚|勒刚|只会|在降|场选|处于|心位|息只|情况|成本|更糟|本问|核心|沃勒|活成|现在|理事|生活|置现|美联|联储|行了|让情|选举|问题|降息|题处"
+  ],
+  [
+   1797016767.3046186,
+   "不大|事沃|仍未|储所|储理|到美|勒核|化不|变化|大仍|心通|所需|未达|核心|水平|沃勒|理事|美联|联储|胀变|达到|通胀|需水"
+  ],
+  [
+   1797016827.6650016,
+   "下降|不得|不采|不降|事沃|以进|会下|储可|储理|几次|加息|勒美|取更|可以|可能|否会|多行|如果|得不|息看|是否|更多|果通|次加|沃勒|理事|看看|看通|美联|联储|胀不|胀是|能不|行几|行动|进行|通胀|采取|降如|降美"
+  ],
+  [
+   1797016829.0527287,
+   "事沃|产生|信号|偏向|储向|储所|储理|加息|助的|勒只|只要|号就|向加|向市|响这|场释|就能|市场|帮助|影响|息的|所需|放偏|明沟|是有|有帮|沃勒|沟通|理事|生美|的信|的影|美联|联储|能产|表明|要美|这表|通是|释放|需的"
   ]
  ],
  "futu": [
-  "futu:1007078122",
-  "futu:1007078101",
-  "futu:1007077904",
-  "futu:1007079104",
-  "futu:1007079084",
-  "futu:1007079068",
-  "futu:1007078609",
-  "futu:1007078580",
-  "futu:1007078573",
-  "futu:1007078395",
-  "futu:1007079368",
-  "futu:1007079304",
-  "futu:1007079126",
-  "futu:1007081020",
-  "futu:1007080990",
-  "futu:1007080963",
-  "futu:1007080964",
-  "futu:1007080884",
-  "futu:1007080881",
-  "futu:1007082395",
-  "futu:1007082393",
   "futu:1007081848",
   "futu:1007081849",
   "futu:1007083124",
@@ -11961,61 +11940,30 @@
   "futu:1007192244",
   "futu:1007192206",
   "futu:1007192197",
-  "futu:1007192059"
+  "futu:1007192059",
+  "futu:1007192701",
+  "futu:1007192695",
+  "futu:1007192682",
+  "futu:1007192681",
+  "futu:1007192668",
+  "futu:1007192661",
+  "futu:1007192657",
+  "futu:1007192648",
+  "futu:1007192649",
+  "futu:1007192641",
+  "futu:1007192642",
+  "futu:1007192640",
+  "futu:1007192639",
+  "futu:1007192636",
+  "futu:1007192615",
+  "futu:1007192613",
+  "futu:1007192604",
+  "futu:1007192592",
+  "futu:1007192562",
+  "futu:1007192323",
+  "futu:1007192293"
  ],
  "news_recent": [
-  [
-   1796306574.861228,
-   "$299 $meta available charm device lab muse now stores"
-  ],
-  [
-   1796306845.8779542,
-   "changes dems eye huang jensen politico testimony"
-  ],
-  [
-   1796307716.6803925,
-   "aluminum asking autos lower mexican president sheinbaum steel tariffs"
-  ],
-  [
-   1796308141.3716886,
-   "$meta findings flat meta out reject spokesperson"
-  ],
-  [
-   1796308597.5365984,
-   "bessent finance held japan katayama meeting minister online secretary treasury"
-  ],
-  [
-   1796308836.576964,
-   "bessent criticized fin fiscal hasn issues japan katayama min"
-  ],
-  [
-   1796309017.9821324,
-   "bessent defence discussion fin japan katayama min spending there"
-  ],
-  [
-   1796309167.8437395,
-   "$macro actual final forecast pmi previous services"
-  ],
-  [
-   1796309224.4346707,
-   "final novbember pmi services"
-  ],
-  [
-   1796309584.363461,
-   "$nvda before ceo live nvidia senate testifies watch"
-  ],
-  [
-   1796309825.449159,
-   "alliance bessent confidence fin his japan katayama min reaffirmed secretary spoke statement strong treasury"
-  ],
-  [
-   1796309886.4219582,
-   "bessent currency discuss japan katayama markets outlook secretary treasury yen"
-  ],
-  [
-   1796309888.461715,
-   "bessent chain engagement japan minerals secretary supply treasury welcomed"
-  ],
   [
    1796309946.770526,
    "$nvda arrives ceo hearing huang nvidia panel room senate testimony"
@@ -15163,6 +15111,58 @@
   [
    1797015853.2704248,
    "certain commodities critical essential federal implementing licensing national quantum register requirement security semiconductor software technologies"
+  ],
+  [
+   1797016412.7738695,
+   "appropriately because bps dissent dot fed hawkish hike plot showed signal supported waller without"
+  ],
+  [
+   1797016473.9189377,
+   "december equivalent fed hike january larger point quarter waller"
+  ],
+  [
+   1797016475.8474293,
+   "2027 expect fed hikes say three two waller whether won"
+  ],
+  [
+   1797016477.7717507,
+   "but fed happen make needs price several shocks stick still subside sure waiting waller years"
+  ],
+  [
+   1797016594.7142823,
+   "before cuts declines fed inflation need see sticking waller"
+  ],
+  [
+   1797016596.7700155,
+   "buildout considerations cook cyber fed include risks stability"
+  ],
+  [
+   1797016598.8051336,
+   "comment cook does fed monetary not outlook policy"
+  ],
+  [
+   1797016653.108055,
+   "balance business but cook fed financial household markets remains resilience resilient sheets strong system tied volatile"
+  ],
+  [
+   1797016655.3581169,
+   "arrive assume assumes can emerge expectations fed further individual inflation looking put risk shocks supply through waller won"
+  ],
+  [
+   1797016831.7369146,
+   "changed core fed getting inflation much needs not still waller where"
+  ],
+  [
+   1797016833.690557,
+   "can does falls fed few hikes inflation may not rate see waller"
+  ],
+  [
+   1797016888.8895292,
+   "communications fed helps higher impact leaning long markets needs rates shows signalling towards waller"
+  ],
+  [
+   1797016891.6738832,
+   "but cpi fed needs not softer waller where"
   ]
  ],
  "opt_daily_embed": {
