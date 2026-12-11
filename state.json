@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15585",
   "tg:WatcherGuru/15584",
   "tg:WatcherGuru/15583",
   "tg:WatcherGuru/15582",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16707",
   "tg:WatcherGuru/16709",
   "tg:WatcherGuru/16710",
-  "tg:WatcherGuru/16711"
+  "tg:WatcherGuru/16711",
+  "tg:WatcherGuru/16712"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3591,7 +3591,7 @@
   "market_close:2026-12-10",
   "movers_post:2026-12-10"
  ],
- "earnings_last_check": 1796951245.7081175,
+ "earnings_last_check": 1796952106.570146,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4008,7 +4008,7 @@
   "er:2026-12-10:RH",
   "er:2026-12-10:SFIX"
  ],
- "gas_last_check": 1796950840.3347573,
+ "gas_last_check": 1796952044.9472725,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11156,15 +11156,6 @@
   ]
  ],
  "futu": [
-  "futu:1006992204",
-  "futu:1006991735",
-  "futu:1006991733",
-  "futu:1006991716",
-  "futu:1006993441",
-  "futu:1006993117",
-  "futu:1006992851",
-  "futu:1006992838",
-  "futu:1006992396",
   "futu:1006994038",
   "futu:1006993898",
   "futu:1006993682",
@@ -11955,13 +11946,18 @@
   "futu:1007095666",
   "futu:1007095657",
   "futu:1007094923",
-  "futu:1007094640"
+  "futu:1007094640",
+  "futu:1007096990",
+  "futu:1007096963",
+  "futu:1007096964",
+  "futu:1007096904",
+  "futu:1007096850",
+  "futu:1007096767",
+  "futu:1007096716",
+  "futu:1007096566",
+  "futu:1007096474"
  ],
  "news_recent": [
-  [
-   1796229251.1709704,
-   "5500 becoming china designed desktops fallback information nvidia option pro rtx training"
-  ],
   [
    1796229552.5543828,
    "alert com crack cybersecurity follow hardest https insiderpaper models news openai read test"
@@ -15157,6 +15153,10 @@
   [
    1796949202.6095223,
    "fed killing market president trump"
+  ],
+  [
+   1796952102.866582,
+   "$ant activity anthropic changes claude during edit file gaslighting human internal labeled livid memory model neural researcher reveals scans secretly showed thinking undid wtf"
   ]
  ],
  "opt_daily_embed": {
