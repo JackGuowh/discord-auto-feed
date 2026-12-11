@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211268",
   "wscn:3211269",
   "wscn:3211280",
   "wscn:3211285",
@@ -1709,7 +1708,8 @@
   "wscn:3214072",
   "wscn:3214102",
   "wscn:3214142",
-  "wscn:3214144"
+  "wscn:3214144",
+  "wscn:3214156"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3591,7 +3591,7 @@
   "market_close:2026-12-10",
   "movers_post:2026-12-10"
  ],
- "earnings_last_check": 1796994243.6830552,
+ "earnings_last_check": 1796995048.6947873,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4009,7 +4009,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1796993827.117537,
+ "gas_last_check": 1796995049.0861886,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7154,7 +7154,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152084",
   "tg:FinancialJuice/152083",
   "tg:FinancialJuice/152086",
   "tg:FinancialJuice/152087",
@@ -7953,14 +7952,11 @@
   "tg:FinancialJuice/152882",
   "tg:FinancialJuice/152881",
   "tg:FinancialJuice/152880",
-  "tg:FinancialJuice/152883"
+  "tg:FinancialJuice/152883",
+  "tg:FinancialJuice/152884"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796828453.1080177,
-   "08|0月|10|11|1预|28|8前|值2|前值|发销|售环|国1|批发|月批|期0|比1|环比|美国|销售|预期"
-  ],
   [
    1796828455.3118575,
    "GO|Ge|OG|OO|O面|em|in|i智|mi|ni|体的|全球|关功|出G|功能|各种|向各|展相|并扩|扩展|推出|智能|机构|权限|构推|模的|歌G|球访|的全|的组|相关|种规|组织|织机|能体|规模|访问|谷歌|问权|限并|面向"
@@ -11156,20 +11152,13 @@
   [
    1796993708.602442,
    "AO|DA|NV|O有|VD|么做|众议|会成|伟达|但没|力追|员会|员戈|国众|委员|情报|戈特|成员|报委|有能|有这|没有|海默|片但|特海|美国|能力|芯片|英伟|议院|踪芯|达N|这么|追踪|院情|默英"
+  ],
+  [
+   1796994811.5140455,
+   "35|Co|ce|ep|or|pt|rc|t美|前涨|大至|幅扩|扩大|涨幅|盘前|美股|股盘|至3"
   ]
  ],
  "futu": [
-  "futu:1007052300",
-  "futu:1007052294",
-  "futu:1007052047",
-  "futu:1007052039",
-  "futu:1007051962",
-  "futu:1007051916",
-  "futu:1007051809",
-  "futu:1007051317",
-  "futu:1007051292",
-  "futu:1007053025",
-  "futu:1007054088",
   "futu:1007054075",
   "futu:1007054056",
   "futu:1007053860",
@@ -11958,7 +11947,18 @@
   "futu:1007167974",
   "futu:1007167935",
   "futu:1007167880",
-  "futu:1007167617"
+  "futu:1007167617",
+  "futu:1007170020",
+  "futu:1007169792",
+  "futu:1007169445",
+  "futu:1007169201",
+  "futu:1007169203",
+  "futu:1007169149",
+  "futu:1007169105",
+  "futu:1007169061",
+  "futu:1007169016",
+  "futu:1007168944",
+  "futu:1007168920"
  ],
  "news_recent": [
   [
