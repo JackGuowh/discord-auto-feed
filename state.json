@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211568",
-  "wscn:3211578",
-  "wscn:3211577",
-  "wscn:3211576",
-  "wscn:3211571",
   "wscn:3211584",
   "wscn:3211583",
   "wscn:3211582",
@@ -1709,7 +1704,12 @@
   "wscn:3214225",
   "wscn:3214223",
   "wscn:3214222",
-  "wscn:3214221"
+  "wscn:3214221",
+  "wscn:3214231",
+  "wscn:3214230",
+  "wscn:3214229",
+  "wscn:3214228",
+  "wscn:3214227"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797004352.3123052,
+ "congress_last_check": 1797006152.553386,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3593,7 +3593,7 @@
   "market_fg:2026-12-11",
   "movers_pre:2026-12-11"
  ],
- "earnings_last_check": 1797005524.125459,
+ "earnings_last_check": 1797006392.2486596,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4011,7 +4011,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797004890.715456,
+ "gas_last_check": 1797006090.8832548,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4116,7 +4116,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi2wFBVV95cUxOdlJvNGFBaGhZaXJRdTVVS19LUkItakJLSnY1ZXVOUXVUZVJNcWFUel94a2ZTRTFJWm1EdjJYNWJ5ZDJBWWFWWXlGT0tLNUZxQ3ktMjltWUFtYS1JNnY5LXhfdDNja1NvNlNyVW1Edzh2YUx3UGN1dXc2RTIxT3JPeGZiZERnUHJoNEYzN2RyQmRsQUt6OTM1RVpFSTkxWGZTMTNwLTl4UnExdmhTU19CcjBKRVJVeUluVlU4aEpEQlpkVGdJTkRxNE1ELWJVQ3hQWERSaWxKeXNYYjA",
   "gas:CBMigAFBVV95cUxNRDU2TGl1OWFtejBFOXRGRDQ0cmY1VFpFcHFlT0RzT2hkYmM4OG4yTU9MZkpmcGJaQ2t6MXcwMWJrd0dZY2libDg2clV2RHNoVUE4Q3pEME5MbEc5VkJaX0tJb18xaXhlSXA5aldHb0ZaNUJmV3NhRlJEY281bXhuUg",
   "gas:CBMifEFVX3lxTE1paHJ3M0c5WUFWOW9Wc3ZSRFo5ZnBHdVlXWGVDcXRLNl9JNmNGWnRHQmlXZmZMWnlUZGZ6Qm5oV0I5NWRSbGJLc0VYOG01RF9vYkEtaGdwOXpBYldpeVBoOVF6ZEdZUDJZWEVjcXltRnRoTFFnTmZQUWFYemM",
   "gas:CBMixAFBVV95cUxNMjdEV1hJbjVQSGFfSG1wekY5eDNYbm1VdlNBTXlOUGdkT1pTRlFnc21KbU4tLVZ1UnFOaXJBN3kyTS1hdWFRV1oyMkY0dFVjUVNualpsNTFnVE9FbmhySlE3TWhiZmt2dVFCSjFLYjl1cnpSM2xaUUhXOUE3SDdjX2RIT2ZUdnNVaG9saFFQQUlBOGxoLUoyRGFjam51Wm43NEJtMFNvMjFRNXVITUpneW00bFNtWnV3UHA0aFZJeXozQmVB",
@@ -4915,7 +4914,8 @@
   "gas:CBMixAFBVV95cUxOcDFNTWt2V1hWWm1HcTc5OVJpNjAwcHY1a1p6aW1VZnFXOEFqZWJXRW5sa241dEJ6LWRJeHNCMWNUcGk0ZlREVEZTb0R4Q2ZTd3BLLXNSTUI5OWFLM2c3NDd1TVNVVlJFeFFyUGc1T2RkVEVMWFFNdlZGUVlSb2ZqQ18zQUxYQ2paM2pJNVlMX2tuLWRXTWRPSnM5THRZSnR6VXNEUmFnTVFiYjlmTFplMHhyaFVQT0NPR0pjdVRCSVR3Mm00",
   "gas:CBMiqwFBVV95cUxQa2lBaXJUZnJvZFlMeFZNY1F6TEZ2SGkwZV9yNTA1MmVlUkdjSVVfR2NFaVIwaHFuZmphZzFsRm9HcVF3M0djZV8waGJpU0JFb0w5SlIxZ3FLVDUybDZlRmlkWjE5VzZQdEk0ejFJT0JuOHcwZnRGdldaQ3d3TEtQUHBOdXRoWDBpaWRXdXlwdzViQ21BbU5EM3k3OVo1SVhjRVpDMC1mcndXNFE",
   "gas:CBMivgFBVV95cUxQcGJMSTYtYURuS2twYVZtVU4zYjB3Y1NKQm02T1NCa1ZjWTlKTm8wbW8yNTlkN3VsSGpGTTRwbzJUWTNReUp4djJMbXV4MTN5TFVYUFpCRDhDbGh3Z0owQWpQc2sxN0J1RHhxTEVPdlFmTU5GbkN6MjhUVHRPbzc5WVlzc3RxS0VBTEN1a19sNXhSTG5Wc2EyNGY4dklWY1NfLV94cW81WjVpWU1RQ3hVUnZZUVBJcXZnQzFzbFl3",
-  "gas:CBMiswFBVV95cUxPWFBNU1MyT1kwQnBaeGlTZ0xxZU40bTgwSmpzemlUTmdILXg5U2liTkxoSmt2bGF3Z0hXTTh1RHRzdko0cnFWdTZOcW03eTJ6aGZ6WWVUa29BbUU5alpyQXR1cEJtVGlCVmlPQVlpVXVMSDhyalNFYnVjeUlsWG9vYzJCa3FqaEtWRFBjU3R6WlRUbDZITVJndmNBTUdsVERnVjM2bV9sTjNuNmhJSldJWEdGdw"
+  "gas:CBMiswFBVV95cUxPWFBNU1MyT1kwQnBaeGlTZ0xxZU40bTgwSmpzemlUTmdILXg5U2liTkxoSmt2bGF3Z0hXTTh1RHRzdko0cnFWdTZOcW03eTJ6aGZ6WWVUa29BbUU5alpyQXR1cEJtVGlCVmlPQVlpVXVMSDhyalNFYnVjeUlsWG9vYzJCa3FqaEtWRFBjU3R6WlRUbDZITVJndmNBTUdsVERnVjM2bV9sTjNuNmhJSldJWEdGdw",
+  "gas:CBMi6gFBVV95cUxONXhxeERtYWtRV193UWwxTWc5RGxpNDFaMjItWnFob3NOdURGN0RIYjdFZTZTUlV3aWNxWXV6NVFrc1piZEpERDdaNWNyYVo4ZVJpX05KVlJzd3JnbGVodDlpRnF3eE9jS210MktWVWlIekFLNDFSUExocGY5Qmo1T3ZueGZkSTZ0VTdmMzlYT1VVRXV3ZV85a2dudWdiSENRSm5DN3oyVm0tUUxNZ25RekJiTnI5clJIeWFVTkJ4dEl3bUwwVXJxQ21IbzZvZnNZT3haWUFqSEFPYkZnSnp3QmZFLUVJbEI4U3c"
  ],
  "shows_last_day": "2026-12-11",
  "shows_init": "2026-10-22",
@@ -7156,7 +7156,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152143",
   "tg:FinancialJuice/152142",
   "tg:FinancialJuice/152148",
   "tg:FinancialJuice/152147",
@@ -7955,42 +7954,11 @@
   "tg:FinancialJuice/152936",
   "tg:FinancialJuice/152935",
   "tg:FinancialJuice/152934",
-  "tg:FinancialJuice/152933"
+  "tg:FinancialJuice/152933",
+  "tg:FinancialJuice/152942"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796842630.9871953,
-   "上涨|下且|不下|不在|不得|且顽|业银|主管|于美|保持|储将|兴业|内维|利率|前端|可能|固前|国兴|国研|国通|在于|在更|场可|场有|定而|对稳|将不|居高|市场|广泛|得不|忧在|担忧|持相|持高|时间|更广|更长|有望|望上|法国|泛的|涨美|的担|相对|研究|稳定|究主|端市|管更|维持|美国|美联|而长|联储|胀居|能保|行美|通胀|银行|长时|长端|间内|顽固|高不|高利"
-  ],
-  [
-   1796842862.640869,
-   "00|0前|12|2月|37|40|4预|75|9日|下限|值3|储利|决定|利率|前值|国至|定下|日美|月9|期4|率决|美国|美联|联储|至1|限4|预期"
-  ],
-  [
-   1796842864.4266539,
-   "00|04|25|40|42|5个|5区|上调|个基|为该|二次|储加|内第|准利|利率|加息|区间|合市|场预|基准|基点|将基|市场|年内|息2|息符|次加|点将|率上|符合|第二|美联|联储|至4|行年|该行|调至|间为|预期"
-  ],
-  [
-   1796842865.9475806,
-   "0的|12|25|2比|42|44|5个|5区|上调|个基|以1|储以|决定|准利|利率|区间|基准|基点|定将|将基|投票|果决|比0|点至|率上|的投|票结|结果|美联|联储|至4|调2"
-  ],
-  [
-   1796842867.4270818,
-   "C声|FO|MC|OM|于支|今日|储F|加息|助于|及时|回归|声明|将有|归2|息将|持通|支持|日加|时回|明今|有助|美联|联储|胀及|通胀"
-  ],
-  [
-   1796842903.1018078,
-   "25|42|5前|5预|C利|FO|MC|OM|上限|值4|决策|利率|前值|国F|期4|率决|策上|美国|限4|预期"
-  ],
-  [
-   1796842906.5770333,
-   "0点|20|35|5美|DX|XY|Y短|下挫|储公|元指|元美|公布|决议|利率|升近|后现|布利|拉升|指数|挫3|数D|率决|现货|短线|线下|线拉|美元|美联|联储|议后|货黄|近2|金短|黄金"
-  ],
-  [
-   1796842908.059477,
-   "02|0个|20|27|50|7年|个基|中值|值显|储预|加息|基点|将加|年将|息5|显示|测中|示2|美联|联储|预测"
-  ],
   [
    1796842982.2119305,
    "22|27|7美|82|89|99|9美|不大|两油|储公|元桶|公布|决议|分别|利率|别报|动暂|后美|和8|大现|布两|布利|报8|暂不|桶和|油短|波动|率决|现分|短线|线波|美元|美布|美联|联储|议后"
@@ -11158,16 +11126,41 @@
   [
    1797005580.2848473,
    "34|45|5美|Ga|Ke|aw|el|en|i首|ki|ls|nG|re|sk|wr|业务|业化|两大|中富|中性|为特|予中|人增|人形|价中|价该|优势|但其|元目|充分|兴业|其两|具备|具身|分反|分析|前景|力已|务的|势但|化优|化前|及3|反映|商业|器人|国银|在具|在明|在股|域具|增长|备规|大新|存在|富国|差异|已较|师K|形机|性评|拉人|拉在|拉给|斯拉|新兴|明显|映在|显差|景存|智能|机器|析师|标价|模化|次覆|潜力|特斯|的商|盖特|目标|级及|给予|美元|股价|能领|行分|行认|行首|覆盖|规模|认为|评级|该行|身智|较充|银行|长潜|领域|首次"
+  ],
+  [
+   1797005730.9365551,
+   "02|20|27|7年|两次|储2|减对|削减|加息|场大|大幅|对美|市场|幅削|年加|息超|押注|次的|的押|美联|联储|超两"
+  ],
+  [
+   1797005789.849063,
+   "事库|供证|储理|克律|宫尚|尚未|师白|库克|律师|提供|未提|理事|白宫|美联|联储|证据"
+  ],
+  [
+   1797005850.0421631,
+   "事库|会参|储理|克会|克律|公平|参加|听证|如果|师如|平库|序公|库克|律师|果听|理事|程序|美联|联储|证程"
+  ],
+  [
+   1797005967.8861074,
+   "02|20|27|7年|两次|了有|交易|储2|关美|加息|取消|员基|基本|将加|年将|息超|押注|易员|有关|本取|次的|消了|的押|美联|联储|超过|过两"
+  ],
+  [
+   1797006087.5018268,
+   "Bl|C教|DO|FT|J联|OJ|TC|al|en|ha|lu|l围|me|nt|th|um|会F|会议|公司|函司|司法|司的|员B|员会|围绕|国会|国国|垄断|委员|学校|技的|教育|断纽|时报|易委|查学|校科|歌公|歌调|求谷|法部|的垄|的问|科技|约时|纽约|绕谷|美国|联邦|育部|致函|要求|议员|调查|谷歌|贸易|邦贸|部D|部要|问题|题致"
+  ],
+  [
+   1797006267.7543604,
+   "Jo|Th|e我|hn|hu|nT|ne|oh|un|一项|上对|业法|两党|两院|了一|于我|们准|们应|众议|会议|体会|党两|党领|全体|其进|农业|决通|准备|动众|参议|员们|国参|图恩|在参|备好|多数|好了|好在|审议|对其|尽我|应该|得通|恩J|我们|我所|我打|所能|打算|持的|推动|支持|数党|案参|案在|法案|的农|的法|算尽|约翰|终于|美国|翰图|能推|获得|行审|表决|袖约|议上|议员|议院|该准|过的|过终|进行|通过|院全|院多|院支|院获|院表|项两|领袖"
+  ],
+  [
+   1797006269.2259018,
+   "00|05|09|0指|10|13|15|3半|5标|5纳|9道|体指|克1|半导|大至|导体|幅扩|扩大|指数|指涨|数涨|斯达|普涨|标普|涨0|涨1|涨幅|涨约|约4|纳指|纳斯|至1|达克|道指"
+  ],
+  [
+   1797006328.1786082,
+   "一步|一项|了一|人工|令以|以及|以进|停机|全措|关停|刚刚|刚签|制递|制限|加密|加州|加强|包括|及加|命令|国加|安全|州州|州长|工智|式自|强加|归式|急关|我改|括紧|推进|措施|改进|政命|施包|智能|机制|森刚|步推|签署|紧急|纽森|署了|美国|能安|自我|行政|进一|进人|进以|递归|长纽|限制|项行"
   ]
  ],
  "futu": [
-  "futu:1007070550",
-  "futu:1007070360",
-  "futu:1007070237",
-  "futu:1007070226",
-  "futu:1007070125",
-  "futu:1007071548",
-  "futu:1007071542",
   "futu:1007071510",
   "futu:1007071499",
   "futu:1007071184",
@@ -11960,13 +11953,16 @@
   "futu:1007185199",
   "futu:1007185200",
   "futu:1007185190",
-  "futu:1007185191"
+  "futu:1007185191",
+  "futu:1007186298",
+  "futu:1007186272",
+  "futu:1007185914",
+  "futu:1007185885",
+  "futu:1007185862",
+  "futu:1007185815",
+  "futu:1007185799"
  ],
  "news_recent": [
-  [
-   1796269633.334461,
-   "bank florida fund group heads international inviting monetary not south summit upcoming world"
-  ],
   [
    1796271363.1815383,
    "arabia composite global november october pmi saudi versus"
@@ -15162,6 +15158,10 @@
   [
    1797004987.5923545,
    "barkin big changes conditions day fed focus market must not picture take view"
+  ],
+  [
+   1797005733.4180439,
+   "2027 erase fed hikes mostly traders two wagers"
   ]
  ],
  "opt_daily_embed": {
