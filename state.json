@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211594",
-  "wscn:3211593",
-  "wscn:3211612",
   "wscn:3211609",
   "wscn:3211621",
   "wscn:3211619",
@@ -1709,7 +1706,10 @@
   "wscn:3214245",
   "wscn:3214241",
   "wscn:3214240",
-  "wscn:3214246"
+  "wscn:3214246",
+  "wscn:3214251",
+  "wscn:3214249",
+  "wscn:3214248"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15572",
   "tg:WatcherGuru/15570",
   "tg:WatcherGuru/15590",
   "tg:WatcherGuru/15592",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16717",
   "tg:WatcherGuru/16720",
   "tg:WatcherGuru/16721",
-  "tg:WatcherGuru/16723"
+  "tg:WatcherGuru/16723",
+  "tg:WatcherGuru/16725"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797007958.6999962,
+ "congress_last_check": 1797009794.5484347,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3593,7 +3593,7 @@
   "market_fg:2026-12-11",
   "movers_pre:2026-12-11"
  ],
- "earnings_last_check": 1797009593.4028225,
+ "earnings_last_check": 1797010452.200152,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4011,7 +4011,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797008532.7739315,
+ "gas_last_check": 1797009734.7110167,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7157,8 +7157,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152150",
-  "tg:FinancialJuice/152149",
   "tg:FinancialJuice/152152",
   "tg:FinancialJuice/152151",
   "tg:FinancialJuice/152155",
@@ -7956,18 +7954,12 @@
   "tg:FinancialJuice/152946",
   "tg:FinancialJuice/152945",
   "tg:FinancialJuice/152948",
-  "tg:FinancialJuice/152947"
+  "tg:FinancialJuice/152947",
+  "tg:FinancialJuice/152950",
+  "tg:FinancialJuice/152949"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796843443.1782887,
-   "00|03|06|07|0个|0美|13|14|36|37|3标|3银|3黄|47|48|50|63|66|6半|6道|75|78|79|7纳|83|8下|90|下方|两年|个基|之后|从3|从4|会加|体指|债收|储宣|元下|元指|元附|加息|半导|反应|反抽|后美|国两|国债|图暗|场反|基点|宣布|导体|市场|布加|年会|年期|应美|息5|息点|抽至|指数|指跌|收益|数涨|数跌|方反|方美|明年|普跌|暗示|期国|标普|水至|涨0|涨1|点之|点阵|率从|益率|示明|纳指|美元|美国|美联|联储|至3|至4|行指|跌0|跌1|跳水|近跳|道指|金从|银行|阵图|附近|黄金"
-  ],
-  [
-   1796843446.474218,
-   "02|20|25|27|2至|3次|42|4至|5个|5的|7年|C全|FO|MC|Ni|OM|Ti|ao|ck|ic|im|ir|kT|mi|os|ra|s美|一决|一场|一步|三个|三加|上调|下向|个基|个月|久抗|之战|了这|事施|二次|传声|低利|信号|偏鹰|储三|储传|储官|储理|全票|内第|决定|决议|准备|几天|出准|利率|前特|加息|区间|压要|可能|号就|向美|员周|员预|周三|图比|在几|场更|场预|基点|声筒|备打|多数|天前|官员|定点|将利|将进|就在|市场|年可|年还|并暗|息2|息F|息并|息释|战的|打一|抗通|持久|放出|数官|施压|明年|是美|普曾|暗示|更偏|更持|曾私|月内|朗普|期更|次决|次加|此次|步加|比市|求降|派多|点至|点阵|特朗|率上|率此|理事|的信|的区|示明|票通|私下|第二|筒N|美联|联储|胀之|能进|至3|至4|要求|计2|议将|调2|过了|还将|这一|这是|进一|通胀|通过|释放|间这|阵图|降低|预期|预计|鹰派"
-  ],
   [
    1796843562.1503391,
    "27|7的|三次|两到|主管|价格|全球|内存|到三|加息|压力|固收|在价|大通|存在|将加|年2|年还|当糟|息两|摩根|收主|明年|期相|根大|格压|次明|球固|的通|相当|管道|管预|糕管|糟糕|胀预|计明|还将|通全|通胀|道内|预期|预计"
@@ -11159,12 +11151,17 @@
   [
    1797009284.9172401,
    "临时|举行|参议|围绕|国参|序性|开支|性投|投票|提醒|支立|时开|案举|法草|程序|立法|绕临|美国|草案|行程|议院|醒美|院围"
+  ],
+  [
+   1797009909.6306403,
+   "06|0万|11|15|17|1月|5年|60|67|70|77|7录|一年|一度|一数|一步|七个|七日|万包|三个|上涨|下调|下逾|业部|个交|个月|中一|中分|也低|了全|于1|于彭|五纽|交投|交易|价格|份预|低于|低水|作物|供应|全球|农业|分析|创下|前美|剧了|剧录|加剧|动价|包也|包这|升至|博社|发布|合约|后棉|告大|告进|周五|周四|四发|因短|国农|国政|国棉|在美|场交|大幅|字低|存将|季末|将是|将滑|市场|布的|师的|幅下|平这|年来|库存|应短|应预|府报|度上|录周|录得|彭博|得七|得连|忧加|忧后|投最|报告|担忧|据显|推动|政府|数字|数据|日上|日连|易日|是1|显示|最低|最活|最长|月份|月高|有望|望创|期美|期货|末的|本作|来的|析师|查中|格升|棉花|此前|步加|水平|活跃|测的|涨1|涨在|涨推|涨纪|滑落|点此|物季|球供|球库|球纤|的7|的全|的合|的报|的担|的最|的预|盘中|短缺|示预|社调|第七|纤维|约市|约盘|纪录|纽约|续第|维供|缺担|缺的|美国|至6|至三|花因|花期|落至|计本|调了|调查|货有|跃的|这一|这将|进一|连涨|连续|逾一|部周|部数|长连|预期|预测|预计|高点"
+  ],
+  [
+   1797010446.213966,
+   "AI|I顾|cl|ds|eo|lo|ne|oc|ou|s之|ud|之外|云n|人查|博电|外彭|将蔓|延至|彭博|投资|斯A|新云|查诺|电视|至新|蔓延|虑将|诺斯|资人|顾虑"
   ]
  ],
  "futu": [
-  "futu:1007073663",
-  "futu:1007073652",
-  "futu:1007073645",
   "futu:1007073618",
   "futu:1007073283",
   "futu:1007073256",
@@ -11961,17 +11958,12 @@
   "futu:1007188475",
   "futu:1007188428",
   "futu:1007188393",
-  "futu:1007188333"
+  "futu:1007188333",
+  "futu:1007189103",
+  "futu:1007189092",
+  "futu:1007189083"
  ],
  "news_recent": [
-  [
-   1796274247.8900979,
-   "approaches arm ceo compensation dollars hundreds millions nvidia package secures worth"
-  ],
-  [
-   1796275977.5994883,
-   "2048 anything asked assume ceo cloudflare cracked cryptography curve elliptic encryption internet rsa secure there things used uses when which worse"
-  ],
   [
    1796278011.929644,
    "cryptographic elon encryption everyone longer musk older protocols secure their upgrade urges warns"
@@ -15163,6 +15155,14 @@
   [
    1797008050.282615,
    "$500 000 anyone buys comptroller currency dollar don else emergency fiat fund gold help huffines loses neither protect reserve should texans texas trust using value worth"
+  ],
+  [
+   1797009967.954512,
+   "anthropic catastrophic causing harm increased risk"
+  ],
+  [
+   1797010331.1026826,
+   "advances avert bill expected friday funding later passage senate shutdown"
   ]
  ],
  "opt_daily_embed": {
