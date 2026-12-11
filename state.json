@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211635",
-  "wscn:3211647",
-  "wscn:3211646",
   "wscn:3211644",
   "wscn:3211643",
   "wscn:3211642",
@@ -1709,7 +1706,10 @@
   "wscn:3214270",
   "wscn:3214269",
   "wscn:3214268",
-  "wscn:3214275"
+  "wscn:3214275",
+  "wscn:3214283",
+  "wscn:3214280",
+  "wscn:3214277"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15570",
   "tg:WatcherGuru/15590",
   "tg:WatcherGuru/15592",
   "tg:WatcherGuru/15594",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16720",
   "tg:WatcherGuru/16721",
   "tg:WatcherGuru/16723",
-  "tg:WatcherGuru/16725"
+  "tg:WatcherGuru/16725",
+  "tg:WatcherGuru/16726"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797013494.707476,
+ "congress_last_check": 1797015310.5845027,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3593,7 +3593,7 @@
   "market_fg:2026-12-11",
   "movers_pre:2026-12-11"
  ],
- "earnings_last_check": 1797015286.965736,
+ "earnings_last_check": 1797016091.3183703,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4011,7 +4011,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797014635.1819785,
+ "gas_last_check": 1797015857.4695535,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4116,7 +4116,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMifEFVX3lxTE1paHJ3M0c5WUFWOW9Wc3ZSRFo5ZnBHdVlXWGVDcXRLNl9JNmNGWnRHQmlXZmZMWnlUZGZ6Qm5oV0I5NWRSbGJLc0VYOG01RF9vYkEtaGdwOXpBYldpeVBoOVF6ZEdZUDJZWEVjcXltRnRoTFFnTmZQUWFYemM",
   "gas:CBMixAFBVV95cUxNMjdEV1hJbjVQSGFfSG1wekY5eDNYbm1VdlNBTXlOUGdkT1pTRlFnc21KbU4tLVZ1UnFOaXJBN3kyTS1hdWFRV1oyMkY0dFVjUVNualpsNTFnVE9FbmhySlE3TWhiZmt2dVFCSjFLYjl1cnpSM2xaUUhXOUE3SDdjX2RIT2ZUdnNVaG9saFFQQUlBOGxoLUoyRGFjam51Wm43NEJtMFNvMjFRNXVITUpneW00bFNtWnV3UHA0aFZJeXozQmVB",
   "gas:CBMi_gFBVV95cUxPdUp5X2c0aXdpZmxiNy1aN1FveHljT3lvQTZHODYtd0hUX2ZoeTVSZXZRVDFGaDU0QTQ2NDNwNjEwdldPWmk2VG1IaVlNRHJWRDFBQndja3Vfb3VvYTdhVkRjYUJTNHAwOER5NzRST2JOeC1HQ0UwNlc5UVlIeWdVb0lxeVJQbzJiaFZTdzhMRTFoYldnNHdYU3VNaHRXdFlFX3c2cEJDVVc5MXdJQTI4TnQtZHBxcGtZeFBPSXJZSDd5aU1VLWN2b0lvLTJ0aGFBQ0pLV0pfTklCLWRCZFdHLVB1VGdaY3RzOU94dkhzMFlpMWRNZlppU3puSWxvdw",
   "gas:CBMi0gFBVV95cUxPTUVGNFdkNHktZG56ZzcxUmVfOUlSMTVhRkJibTBfYTJVS2RWQ21uLXh2SFNQa3FOX2Z3LS16OHZEbGNhb1g5WlF1YjM1M2VXSU5hYUJ4SnMxT0U0ZWFIUHQxQW5uS1o4ajdEN2hkUUtmdWRkN2plak96MFZLVUZuUnMyWkZfRjYwMmNwd25lWXZ2eUNyZDZUV09BTGh3bzNyQVRvbHlfVWYzWnNCLW5UZEg1V0xsWktiY0NENlVGT2p5c2xrX0s4aER2Nzc5MVdIQUE",
@@ -4915,7 +4914,8 @@
   "gas:CBMivgFBVV95cUxQcGJMSTYtYURuS2twYVZtVU4zYjB3Y1NKQm02T1NCa1ZjWTlKTm8wbW8yNTlkN3VsSGpGTTRwbzJUWTNReUp4djJMbXV4MTN5TFVYUFpCRDhDbGh3Z0owQWpQc2sxN0J1RHhxTEVPdlFmTU5GbkN6MjhUVHRPbzc5WVlzc3RxS0VBTEN1a19sNXhSTG5Wc2EyNGY4dklWY1NfLV94cW81WjVpWU1RQ3hVUnZZUVBJcXZnQzFzbFl3",
   "gas:CBMiswFBVV95cUxPWFBNU1MyT1kwQnBaeGlTZ0xxZU40bTgwSmpzemlUTmdILXg5U2liTkxoSmt2bGF3Z0hXTTh1RHRzdko0cnFWdTZOcW03eTJ6aGZ6WWVUa29BbUU5alpyQXR1cEJtVGlCVmlPQVlpVXVMSDhyalNFYnVjeUlsWG9vYzJCa3FqaEtWRFBjU3R6WlRUbDZITVJndmNBTUdsVERnVjM2bV9sTjNuNmhJSldJWEdGdw",
   "gas:CBMi6gFBVV95cUxONXhxeERtYWtRV193UWwxTWc5RGxpNDFaMjItWnFob3NOdURGN0RIYjdFZTZTUlV3aWNxWXV6NVFrc1piZEpERDdaNWNyYVo4ZVJpX05KVlJzd3JnbGVodDlpRnF3eE9jS210MktWVWlIekFLNDFSUExocGY5Qmo1T3ZueGZkSTZ0VTdmMzlYT1VVRXV3ZV85a2dudWdiSENRSm5DN3oyVm0tUUxNZ25RekJiTnI5clJIeWFVTkJ4dEl3bUwwVXJxQ21IbzZvZnNZT3haWUFqSEFPYkZnSnp3QmZFLUVJbEI4U3c",
-  "gas:CBMiwgFBVV95cUxQOUNOcmI3aTFUVHhzVFJVd0phcUZ3a25fTU1DMnJHSG8xeGE3WkpocTktcE94Tzlsbi1wSHdXZTQ1TWxlR21XWjBNelZjT0VSUkdlRG5haDV2OVJkUVlxVXZjWEF0R29YSmlnZUFnTEs3dF9OWEpGU1ZfUjUxakJ3ZWdJUy1DSnk2bjV2UXF5S2puS1hOeUNKT2dIbTZhcjhPdHB4V0loS19ZRThGUjU0LUNnSmh6TnRsTE9QYlNyZktxQQ"
+  "gas:CBMiwgFBVV95cUxQOUNOcmI3aTFUVHhzVFJVd0phcUZ3a25fTU1DMnJHSG8xeGE3WkpocTktcE94Tzlsbi1wSHdXZTQ1TWxlR21XWjBNelZjT0VSUkdlRG5haDV2OVJkUVlxVXZjWEF0R29YSmlnZUFnTEs3dF9OWEpGU1ZfUjUxakJ3ZWdJUy1DSnk2bjV2UXF5S2puS1hOeUNKT2dIbTZhcjhPdHB4V0loS19ZRThGUjU0LUNnSmh6TnRsTE9QYlNyZktxQQ",
+  "gas:CBMiowFBVV95cUxNWmNZdDNYdjkwSmJtNU9nV0w4aEROZ25CeG9pa043Z1k1SEp4UGkzTGFzMFFwQ0dfYU5NVWU5SzV2eGQ0alQ1RUtNSzdBVTdvWC1tT09tWG1Da2lUdkFNcm1pQU4zbWlXUUVfNm81bThLMG4zMkhqanFsNEsxekhfeWdJbklmYlhoMjZrUkNYTUQ2OWlsME5PV0wzRHNjUDFvSFdR0gG8AUFVX3lxTE5GVW1MMFJPVk9hX3k2R01maW9CRV9pdVFEMFRFc19VSWJfTlI3OGRVQ1dMUUNaSE1VVktfRmVENkxtUVdyd1VRRS1ScHY1TDA0eS1hNU90M0tMWVpWNEhXSTUwRFpaeE5uZ0RpLVhQd2s2NWZNNWZyeGM2dkItTW8yMFFSbnQ2c1poQVJmaU1fSC1pelVUcGdidHRDc1dNazdDblB3d2U4d2loemJlT2NZYnVPbnpxelhyZ052"
  ],
  "shows_last_day": "2026-12-11",
  "shows_init": "2026-10-22",
@@ -7157,8 +7157,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152161",
-  "tg:FinancialJuice/152160",
   "tg:FinancialJuice/152159",
   "tg:FinancialJuice/152177",
   "tg:FinancialJuice/152176",
@@ -7956,22 +7954,12 @@
   "tg:FinancialJuice/152964",
   "tg:FinancialJuice/152963",
   "tg:FinancialJuice/152966",
-  "tg:FinancialJuice/152965"
+  "tg:FinancialJuice/152965",
+  "tg:FinancialJuice/152968",
+  "tg:FinancialJuice/152967"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796844836.1875331,
-   "2的|主席|于支|什今|今日|会2|储主|动将|助于|及时|员会|回归|委员|将有|席沃|归委|持通|支持|政策|日的|时回|有助|沃什|的政|的目|目标|策行|美联|联储|胀及|行动|通胀"
-  ],
-  [
-   1796844893.9319117,
-   "DP|GD|P增|主席|乎相|什第|似乎|储主|四季|增长|季度|席沃|度G|强劲|当强|沃什|相当|第四|美联|联储|长似"
-  ],
-  [
-   1796844895.4486446,
-   "主席|什消|仍具|储主|具韧|出仍|席沃|支出|沃什|消费|美联|者支|联储|费者|韧性"
-  ],
   [
    1796844896.8306139,
    "业固|主席|产投|人速|什企|以惊|企业|储主|固定|定资|席沃|度扩|惊人|扩张|投资|正以|沃什|美联|联储|资产|资正|速度"
@@ -11159,13 +11147,21 @@
   [
    1797014803.3551168,
    "12|18|2月|8日|AO|DA|NV|O在|VD|令作|伟达|作出|保全|全令|出回|前就|参议|员要|回应|国参|在1|就证|据保|日前|月1|求英|美国|英伟|要求|议员|证据|达N"
+  ],
+  [
+   1797015606.5011094,
+   "00|02|0万|13|20|24|25|26|30|32|3亿|45|5万|5年|6年|80|Le|Un|ar|dL|ea|ed|eg|gw|it|ni|r于|r彪|te|we|一位|一家|一笔|万欧|万美|万至|下一|与U|业亏|业公|业利|业绩|两家|中称|为8|为授|为联|义务|之间|了两|于2|于对|于旗|于此|亏损|人将|亿欧|付款|伙伴|伴减|伴应|伴指|伴未|伴目|位发|作伙|使2|值而|值该|值费|元此|元约|元预|公司|关的|关系|其付|减值|减少|出现|击彪|利润|制造|前公|前无|前的|力带|加地|务公|动服|努力|区授|协议|发言|口源|司2|司U|司之|司在|司的|司预|合3|合作|合袜|合资|告称|告营|商彪|因美|国授|国运|在声|在美|地区|声明|复苏|大于|大德|家公|家授|对彪|将使|将大|将扩|将该|少3|履行|带来|年底|年的|应收|底转|彪马|德国|打击|扩大|指认|损为|损将|授权|收账|旗下|无法|明中|服饰|期减|未能|权协|权合|束了|来沉|构结|欧元|款义|款的|此前|沉重|法履|测这|润减|源于|现的|用将|由于|的业|的减|的合|的缺|的营|的预|目前|相关|示一|称彪|称由|笔相|约合|结束|结构|给公|绩复|缺口|美元|美加|美国|而警|联合|能履|至1|苏努|营业|行付|行其|表示|袜业|言人|警告|计出|计营|认为|议结|该合|该授|账款|费用|资关|转为|运动|这给|造商|重打|间的|预期|预测|预计|饰制|马一|马与|马因|马在|马表|马警"
+  ],
+  [
+   1797015919.2327378,
+   "3A|63|AI|Al|As|GP|I在|I模|I正|I首|Op|PT|Sa|So|T6|Th|aA|am|an|au|a人|a就|a旨|ba|en|hi|ia|ib|lt|mA|ma|nA|n在|n说|ot|pe|ra|st|tS|ti|tm|tr|tt|ul|ux|x表|一个|一版|一的|一颗|上一|上表|不一|不同|专业|业工|个能|也是|也更|产品|人T|人工|代码|们未|价数|任务|会上|作它|使用|像一|先进|全新|公司|其最|写视|出上|制后|加注|务的|及专|发展|发布|司产|同任|后O|后发|向该|吹风|周后|和音|品负|在上|在发|在推|在更|在记|地处|型A|型在|型的|处理|多种|够生|好地|它的|完成|官S|将重|就像|展的|工作|工智|布全|布其|席执|并能|并获|得褒|性并|成多|成视|我们|打磨|执行|抵制|推出|数周|新A|新并|新版|新遭|方向|旨在|是一|是我|智能|更加|更好|更新|最先|未来|本O|本的|来将|模型|正在|注重|济性|点发|版更|版本|理代|生成|用经|的A|的新|的方|的模|的粗|的设|的评|目及|码编|磨的|示G|示上|种不|粗糙|糙钻|经济|编写|者吹|能够|能完|能模|获得|行官|表示|褒贬|要打|视觉|视频|觉设|计也|计项|记者|设计|评价|该公|说这|负责|责人|贬不|这也|这是|进的|遇抵|遭遇|重使|重点|钻石|需要|音频|项目|频和|频这|颗需|风会|首席"
+  ],
+  [
+   1797016087.3879306,
+   "业安|众意|体许|全局|公众|则征|务部|半导|可规|商务|国商|子技|安全|导体|就量|局就|工业|征求|意见|技术|术半|求公|美国|规则|许可|部工|量子"
   ]
  ],
  "futu": [
-  "futu:1007077616",
-  "futu:1007077303",
-  "futu:1007077215",
-  "futu:1007077147",
   "futu:1007078122",
   "futu:1007078101",
   "futu:1007077904",
@@ -11961,17 +11957,13 @@
   "futu:1007190897",
   "futu:1007191878",
   "futu:1007191677",
-  "futu:1007191570"
+  "futu:1007191570",
+  "futu:1007192244",
+  "futu:1007192206",
+  "futu:1007192197",
+  "futu:1007192059"
  ],
  "news_recent": [
-  [
-   1796305756.5943131,
-   "any china chips loopholes seek senator tighten warren"
-  ],
-  [
-   1796306461.4578094,
-   "december effective fed funds rate"
-  ],
   [
    1796306574.861228,
    "$299 $meta available charm device lab muse now stores"
@@ -15163,6 +15155,14 @@
   [
    1797015177.3363452,
    "fed live speaks waller watch"
+  ],
+  [
+   1797015791.472258,
+   "astra gpt launches model newest officially openai powerful"
+  ],
+  [
+   1797015853.2704248,
+   "certain commodities critical essential federal implementing licensing national quantum register requirement security semiconductor software technologies"
   ]
  ],
  "opt_daily_embed": {
