@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211698",
   "wscn:3211697",
   "wscn:3211705",
   "wscn:3211701",
@@ -1709,7 +1708,8 @@
   "wscn:3214341",
   "wscn:3214340",
   "wscn:3214336",
-  "wscn:3214335"
+  "wscn:3214335",
+  "wscn:3214342"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797026424.5672002,
+ "congress_last_check": 1797028227.6980343,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797027287.9120502,
+ "earnings_last_check": 1797028156.6658423,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7027,7 +7027,7 @@
   "tg:insiderpaper/46502",
   "tg:insiderpaper/46503"
  ],
- "opt_daily": "2026-12-10",
+ "opt_daily": "2026-12-11",
  "opt_flow_last": 1793045302.4056692,
  "opt_flow": [
   "2026-10-23:META:2026-10-26:C:647.5",
@@ -7963,10 +7963,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796846977.7324715,
-   "一系|主席|举行|什可|会就|会议|作组|储主|公开|列公|可能|就工|工作|席沃|开会|沃什|系列|组举|美联|联储|能会|行一"
-  ],
   [
    1796847031.5187392,
    "主席|什特|作组|储主|公开|别工|告最|外公|对外|将对|工作|席沃|报告|最终|沃什|特别|组报|终将|美联|联储"
@@ -11162,6 +11158,10 @@
   [
    1797027395.937447,
    "Jo|Me|NV|St|V恢|an|eJ|el|ie|is|la|ll|ly|ni|nt|ol|sN|te|ti|y斯|业部|为加|伦多|兰蒂|制造|加拿|动汽|协议|厂的|周边|复多|多伦|多周|大制|大工|工业|工厂|平道|恢复|拿大|斯S|斯泰|汽车|泰兰|电动|的协|置工|蒂斯|议为|车铺|边闲|造电|道路|部长|铺平|长M|闲置"
+  ],
+  [
+   1797027553.5189965,
+   "00|0指|12|16|2月|60|6日|Co|Gr|Or|Pe|an|er|et|ga|im|me|nC|no|on|ou|o纳|p将|rG|rg|ri|ro|te|up|代O|入标|取代|将取|小盘|指数|数1|数P|斯指|日起|普小|普道|月1|标普|琼斯|生效|盘6|纳入|起生|道琼"
   ]
  ],
  "futu": [
@@ -15170,8 +15170,8 @@
  ],
  "opt_daily_embed": {
   "color": 8141549,
-  "title": "📊 昨日期权情绪（12月10日收盘）",
-  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.62** → 中性\n全市场 0.99 · 指数期权 1.11\n\n**VIX 恐慌指数** 26.23（+26.5%）\n期限结构：9 天 28.34 → 30 天 26.23 → 3 个月 25.83\n⚠️ 倒挂（短期恐慌高于长期，市场紧张）",
+  "title": "📊 昨日期权情绪（12月11日收盘）",
+  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.63** → 中性\n全市场 0.83 · 指数期权 0.95\n\n**VIX 恐慌指数** 23.25（-11.4%）\n期限结构：9 天 23.29 → 30 天 23.25 → 3 个月 24.22\n正常（远期高于近期，市场平稳）",
   "footer": {
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
