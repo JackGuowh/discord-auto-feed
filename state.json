@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211654",
   "wscn:3211653",
   "wscn:3211662",
   "wscn:3211661",
@@ -1709,7 +1708,8 @@
   "wscn:3214291",
   "wscn:3214290",
   "wscn:3214289",
-  "wscn:3214288"
+  "wscn:3214288",
+  "wscn:3214294"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3593,7 +3593,7 @@
   "market_fg:2026-12-11",
   "movers_pre:2026-12-11"
  ],
- "earnings_last_check": 1797017578.4978626,
+ "earnings_last_check": 1797018502.3266602,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4011,7 +4011,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797017098.8835158,
+ "gas_last_check": 1797018325.0654116,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4116,8 +4116,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMixAFBVV95cUxNMjdEV1hJbjVQSGFfSG1wekY5eDNYbm1VdlNBTXlOUGdkT1pTRlFnc21KbU4tLVZ1UnFOaXJBN3kyTS1hdWFRV1oyMkY0dFVjUVNualpsNTFnVE9FbmhySlE3TWhiZmt2dVFCSjFLYjl1cnpSM2xaUUhXOUE3SDdjX2RIT2ZUdnNVaG9saFFQQUlBOGxoLUoyRGFjam51Wm43NEJtMFNvMjFRNXVITUpneW00bFNtWnV3UHA0aFZJeXozQmVB",
-  "gas:CBMi_gFBVV95cUxPdUp5X2c0aXdpZmxiNy1aN1FveHljT3lvQTZHODYtd0hUX2ZoeTVSZXZRVDFGaDU0QTQ2NDNwNjEwdldPWmk2VG1IaVlNRHJWRDFBQndja3Vfb3VvYTdhVkRjYUJTNHAwOER5NzRST2JOeC1HQ0UwNlc5UVlIeWdVb0lxeVJQbzJiaFZTdzhMRTFoYldnNHdYU3VNaHRXdFlFX3c2cEJDVVc5MXdJQTI4TnQtZHBxcGtZeFBPSXJZSDd5aU1VLWN2b0lvLTJ0aGFBQ0pLV0pfTklCLWRCZFdHLVB1VGdaY3RzOU94dkhzMFlpMWRNZlppU3puSWxvdw",
   "gas:CBMi0gFBVV95cUxPTUVGNFdkNHktZG56ZzcxUmVfOUlSMTVhRkJibTBfYTJVS2RWQ21uLXh2SFNQa3FOX2Z3LS16OHZEbGNhb1g5WlF1YjM1M2VXSU5hYUJ4SnMxT0U0ZWFIUHQxQW5uS1o4ajdEN2hkUUtmdWRkN2plak96MFZLVUZuUnMyWkZfRjYwMmNwd25lWXZ2eUNyZDZUV09BTGh3bzNyQVRvbHlfVWYzWnNCLW5UZEg1V0xsWktiY0NENlVGT2p5c2xrX0s4aER2Nzc5MVdIQUE",
   "gas:CBMibkFVX3lxTFAzcDBSbW9BZEhwYmJPcFBBN1RESHZRUHNXaS1jbWZTT3JsYnZ1WF80NWhDaG5yZlZZNDVtVk0yT055VWNfRGlBTkNOYU1LamlyNWtlOEE2SWMwVlJSdm9vWGtoZkEyTnFMZHNvV1BB",
   "gas:CBMiqwFBVV95cUxQcHZtVzZ1YldYYTdKckM2ME1NaG8zUkpYRzd6U2J1NllkU1l3cVNXWHo2Q1pyNGo0bkVyWER4ZW05a3NNci01eFhQcjZUTXFHM2d4MXRMbDFpaUJiSERiUHJfbUszaHR0QkIwMDVlcTNDaWxMV2NsbW43ZEQ5REFxTDhEajF0VnBUY21hYTA5OWRFRWQ0N0t6WjBOV2s4QmItTGtuSmpyNno4REU",
@@ -4915,7 +4913,9 @@
   "gas:CBMiswFBVV95cUxPWFBNU1MyT1kwQnBaeGlTZ0xxZU40bTgwSmpzemlUTmdILXg5U2liTkxoSmt2bGF3Z0hXTTh1RHRzdko0cnFWdTZOcW03eTJ6aGZ6WWVUa29BbUU5alpyQXR1cEJtVGlCVmlPQVlpVXVMSDhyalNFYnVjeUlsWG9vYzJCa3FqaEtWRFBjU3R6WlRUbDZITVJndmNBTUdsVERnVjM2bV9sTjNuNmhJSldJWEdGdw",
   "gas:CBMi6gFBVV95cUxONXhxeERtYWtRV193UWwxTWc5RGxpNDFaMjItWnFob3NOdURGN0RIYjdFZTZTUlV3aWNxWXV6NVFrc1piZEpERDdaNWNyYVo4ZVJpX05KVlJzd3JnbGVodDlpRnF3eE9jS210MktWVWlIekFLNDFSUExocGY5Qmo1T3ZueGZkSTZ0VTdmMzlYT1VVRXV3ZV85a2dudWdiSENRSm5DN3oyVm0tUUxNZ25RekJiTnI5clJIeWFVTkJ4dEl3bUwwVXJxQ21IbzZvZnNZT3haWUFqSEFPYkZnSnp3QmZFLUVJbEI4U3c",
   "gas:CBMiwgFBVV95cUxQOUNOcmI3aTFUVHhzVFJVd0phcUZ3a25fTU1DMnJHSG8xeGE3WkpocTktcE94Tzlsbi1wSHdXZTQ1TWxlR21XWjBNelZjT0VSUkdlRG5haDV2OVJkUVlxVXZjWEF0R29YSmlnZUFnTEs3dF9OWEpGU1ZfUjUxakJ3ZWdJUy1DSnk2bjV2UXF5S2puS1hOeUNKT2dIbTZhcjhPdHB4V0loS19ZRThGUjU0LUNnSmh6TnRsTE9QYlNyZktxQQ",
-  "gas:CBMiowFBVV95cUxNWmNZdDNYdjkwSmJtNU9nV0w4aEROZ25CeG9pa043Z1k1SEp4UGkzTGFzMFFwQ0dfYU5NVWU5SzV2eGQ0alQ1RUtNSzdBVTdvWC1tT09tWG1Da2lUdkFNcm1pQU4zbWlXUUVfNm81bThLMG4zMkhqanFsNEsxekhfeWdJbklmYlhoMjZrUkNYTUQ2OWlsME5PV0wzRHNjUDFvSFdR0gG8AUFVX3lxTE5GVW1MMFJPVk9hX3k2R01maW9CRV9pdVFEMFRFc19VSWJfTlI3OGRVQ1dMUUNaSE1VVktfRmVENkxtUVdyd1VRRS1ScHY1TDA0eS1hNU90M0tMWVpWNEhXSTUwRFpaeE5uZ0RpLVhQd2s2NWZNNWZyeGM2dkItTW8yMFFSbnQ2c1poQVJmaU1fSC1pelVUcGdidHRDc1dNazdDblB3d2U4d2loemJlT2NZYnVPbnpxelhyZ052"
+  "gas:CBMiowFBVV95cUxNWmNZdDNYdjkwSmJtNU9nV0w4aEROZ25CeG9pa043Z1k1SEp4UGkzTGFzMFFwQ0dfYU5NVWU5SzV2eGQ0alQ1RUtNSzdBVTdvWC1tT09tWG1Da2lUdkFNcm1pQU4zbWlXUUVfNm81bThLMG4zMkhqanFsNEsxekhfeWdJbklmYlhoMjZrUkNYTUQ2OWlsME5PV0wzRHNjUDFvSFdR0gG8AUFVX3lxTE5GVW1MMFJPVk9hX3k2R01maW9CRV9pdVFEMFRFc19VSWJfTlI3OGRVQ1dMUUNaSE1VVktfRmVENkxtUVdyd1VRRS1ScHY1TDA0eS1hNU90M0tMWVpWNEhXSTUwRFpaeE5uZ0RpLVhQd2s2NWZNNWZyeGM2dkItTW8yMFFSbnQ2c1poQVJmaU1fSC1pelVUcGdidHRDc1dNazdDblB3d2U4d2loemJlT2NZYnVPbnpxelhyZ052",
+  "gas:CBMi3AFBVV95cUxQeV9OSUZBbEl5dW1YelhBMDkyRmdFNEowTGVJdC0xRGlxajVVbzBBZFRBTXNCcVhYal9KZGxXUFJtb1g5S1ZkcUFmRXVmQWZveFJ0cmhlVVI5V2I2aDJ3cnlITDl2WWdIWmZpbDhrYkhNR2JiY3pUbjh3dmNFOUFyWFliRGVjVHd6N3pFOFE1cTJ5S3JKd0JhYkRPOUY5LWlYcFdtcHMyTkVWSHgzM0dKQUctVlpiREp0Q2xxaEd3dHNMNU9vYTZkMTd2bENheWRRNEJwU29PcTQ2TGN4",
+  "gas:CBMi4AFBVV95cUxQdnIyZWpPWVMtS1JUQWNEc3ZjaVlXd0puLWtNSDRheVRoVXR1ZzhuVlctQk5JSzNKcFBveEtfakt2eHoyMF9qdC0wQXR4V3A5cmRodThJczJ1MmVhaTE3ekU4ZFBLc1RQSll3ak1ocC1MclpaRnNEa0xVbnpFRWxwVGVIeEsyTV9zQ2pnRnFCZVYyMFlEWnhqSHNzQS00WmlpZnRUeVBvajBjYVByMEd1ZHNrdmtGcDQxYnhmcVdnX1owWW1fS3dIWjE3NWN1WmhXd2tCd1dlVHRtRTk5ekxjTA"
  ],
  "shows_last_day": "2026-12-11",
  "shows_init": "2026-10-22",
@@ -7157,17 +7157,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152183",
-  "tg:FinancialJuice/152194",
-  "tg:FinancialJuice/152193",
-  "tg:FinancialJuice/152200",
-  "tg:FinancialJuice/152199",
-  "tg:FinancialJuice/152198",
-  "tg:FinancialJuice/152197",
-  "tg:FinancialJuice/152196",
-  "tg:FinancialJuice/152195",
-  "tg:FinancialJuice/152202",
-  "tg:FinancialJuice/152201",
   "tg:FinancialJuice/152206",
   "tg:FinancialJuice/152205",
   "tg:FinancialJuice/152204",
@@ -7956,82 +7945,21 @@
   "tg:FinancialJuice/152985",
   "tg:FinancialJuice/152984",
   "tg:FinancialJuice/152983",
-  "tg:FinancialJuice/152982"
+  "tg:FinancialJuice/152982",
+  "tg:FinancialJuice/153002",
+  "tg:FinancialJuice/153001",
+  "tg:FinancialJuice/153000",
+  "tg:FinancialJuice/152999",
+  "tg:FinancialJuice/152998",
+  "tg:FinancialJuice/152997",
+  "tg:FinancialJuice/152996",
+  "tg:FinancialJuice/152995",
+  "tg:FinancialJuice/152994",
+  "tg:FinancialJuice/152993",
+  "tg:FinancialJuice/152992"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796845424.023239,
-   "主席|什我|们的|使其|储主|其更|具持|及更|周期|席沃|广泛|延长|张周|性惠|惠及|我们|扩张|持续|是延|更具|更广|期使|标是|沃什|泛的|济扩|的目|的领|目标|经济|续性|美联|联储|长经|领域"
-  ],
-  [
-   1796845425.5141633,
-   "主席|也在|什其|他央|似判|做出|储主|其他|出类|判断|在做|央行|席沃|沃什|类似|美联|联储|行也"
-  ],
-  [
-   1796845427.0343268,
-   "主席|了第|二剂|什今|今日|们撤|储主|剂宽|回了|宽松|席沃|我们|措施|撤回|日我|松措|沃什|第二|美联|联储"
-  ],
-  [
-   1796845471.39588,
-   "02|20|25|5年|7月|两年|为2|主席|五年|什正|以来|份以|债收|储主|元指|博美|吐涨|回吐|国两|国债|在讲|席沃|幅美|年7|年期|彭博|指数|收益|数回|月份|期国|期收|来首|正在|沃什|涨幅|率为|率突|益率|破五|突破|美元|美国|美联|联储|讲话|话美|首次"
-  ],
-  [
-   1796845472.8336575,
-   "主席|什尚|储主|力市|动力|劳动|场数|尚未|市场|席沃|度解|数据|期的|未过|沃什|的劳|美联|联储|解读|读近|过度|近期"
-  ],
-  [
-   1796845475.1578057,
-   "主席|什将|作组|储主|几周|到工|周开|在未|始收|将在|工作|席沃|开始|收到|未来|来几|查结|沃什|的调|组的|结果|美联|联储|调查"
-  ],
-  [
-   1796845476.6392448,
-   "主席|于美|什通|仅限|储主|出现|同步|因此|国因|将出|席沃|并非|收紧|此预|步收|沃什|现同|美国|美联|联储|胀问|计将|通胀|问题|限于|非仅|预计|题并"
-  ],
-  [
-   1796845478.340308,
-   "主席|什将|以改|作组|储主|善货|在新|多调|将在|工作|币政|席沃|年根|执行|据工|改善|政策|整以|新年|更多|果考|根据|沃什|的执|策的|组结|结果|美联|考虑|联储|虑进|行更|调整|货币|进行"
-  ],
-  [
-   1796845479.8591943,
-   "主席|于形|什美|储主|储并|后于|席沃|并未|形势|未落|沃什|美联|联储|落后"
-  ],
-  [
-   1796845533.042969,
-   "主席|什经|储主|力市|动力|劲劳|劳动|场基|基本|市场|席沃|平衡|强劲|本平|沃什|济强|经济|美联|联储"
-  ],
-  [
-   1796845534.5116394,
-   "主席|什已|们已|储主|准备|取我|取的|备好|好就|就通|已准|已采|席沃|我们|措施|沃什|的措|美联|联储|胀问|通胀|采取|问题|题采"
-  ],
-  [
-   1796845590.6557643,
-   "一封|中一|主席|什我|储主|其中|到来|宫的|封邮|席沃|我没|收到|有收|来自|沃什|没有|白宫|的其|美联|联储|自白|邮件"
-  ],
-  [
-   1796845592.3311176,
-   "与总|主席|什我|储主|定期|席沃|总统|我定|期与|沃什|统进|美联|联储|行讨|讨论|进行"
-  ],
-  [
-   1796845593.7879097,
-   "一直|与他|主席|什一|他沟|储主|关注|国总|席沃|当有|总统|把握|普的|有把|朗普|沃什|沟通|注美|点与|特朗|的观|直关|相当|统特|美国|美联|联储|观点|通相"
-  ],
-  [
-   1796845648.0097334,
-   "不曾|主席|什我|储主|到美|国白|子邮|宫的|封电|席沃|我不|收到|曾收|沃什|电子|白宫|的那|美国|美联|联储|那封|邮件"
-  ],
-  [
-   1796845650.54254,
-   "为那|主席|事的|于发|人认|什至|从他|他们|他美|们没|们那|件如|件我|储主|储理|其他|发给|如此|子邮|封电|席沃|得知|我是|是从|有人|此事|此重|沃什|没有|理事|电子|的他|的电|知此|给其|美联|联储|至于|认为|那封|那里|邮件|里得|重要"
-  ],
-  [
-   1796845707.4006045,
-   "不想|主席|什不|储主|市无|席沃|想说|无关|沃什|美联|联储|股市|说股"
-  ],
-  [
-   1796845709.705593,
-   "主席|什美|以就|储主|兴趣|可以|各种|国总|对各|就货|币政|席沃|总统|感兴|我对|政策|普可|朗普|沃什|法我|点都|特朗|看法|种观|策表|统特|美国|美联|联储|表达|观点|货币|达看|都感"
-  ],
   [
    1796845711.3403106,
    "主席|什货|作是|储主|币政|席沃|操作|政策|是独|沃什|独立|立的|策操|美联|联储|货币"
@@ -11159,30 +11087,81 @@
   [
    1797017696.7456598,
    "2亿|2小|3亿|5倍|72|Ax|io|os|s援|xi|一名|上涨|两名|主义|义援|义物|乱伊|了提|了解|争及|争展|产药|人士|人道|亿美|亿至|价值|价格|任并|伊斯|伊朗|但伊|供价|供应|侮辱|信任|借此|值2|停袭|元的|入伊|兰革|关讨|其具|具有|兹海|出人|出战|出资|击霍|分国|则简|判但|制造|动双|动已|助方|包括|化人|区消|卫队|压行|原来|及一|及美|双方|口期|口的|只美|名了|名美|向伊|员及|命卫|品价|品供|品并|品方|国产|国则|国制|国官|国家|国施|地区|士报|外运|够自|官员|宫希|家出|小时|尔木|就结|展开|峡过|已扰|希望|并推|并表|并额|广泛|序报|应链|府近|建立|开更|引两|往船|性并|息人|战争|扰乱|报道|拒绝|拟由|括设|指出|据A|推动|提供|提出|提议|援助|援引|政府|斯兰|方就|方案|施压|日通|时窗|普政|暂停|更广|有侮|朗伊|朗提|朗普|朗暂|朗港|朗能|朗药|望借|期间|木兹|束战|来的|格上|案拟|案还|此建|汽油|油白|泛谈|海峡|海湾|消息|涨至|港口|湾国|物资|特朗|生产|由海|白宫|的5|的地|的程|的美|相关|示伊|称其|程序|窗口|立7|立信|简化|结束|绝了|美元|美国|联酋|能够|自行|至3|至原|舶进|船只|船舶|药品|行动|行生|表示|袭击|解相|讨论|议称|论的|设立|谈判|资提|资船|辱性|过往|过阿|运送|近日|还包|进入|送汽|通过|造药|道主|道指|道特|部分|酋向|链部|间伊|队拒|阿联|霍尔|革命|额外"
+  ],
+  [
+   1797017719.5227768,
+   "II|I资|一个|个关|了常|事沃|体现|储理|关键|则体|则是|勒通|塞尔|尔I|巴塞|常识|性方|折点|新资|方法|是一|本规|沃勒|点新|现了|理事|美联|联储|规则|识性|资本|转折|过巴|通过|键转"
+  ],
+  [
+   1797017780.7142267,
+   "不相|与我|举结|事任|事沃|产生|人事|任命|会对|储未|储理|勒此|可能|同这|命产|大不|对美|影响|我的|期大|未来|来的|果与|次选|此次|沃勒|理事|生影|的人|的预|相同|结果|美联|联储|能会|这可|选举|预期"
+  ],
+  [
+   1797017839.4358113,
+   "不同|中间|事任|事沃|人事|任何|任命|位置|何能|储理|光谱|分掌|力量|勒政|同政|味着|命都|场光|够获|府由|得通|必须|意味|掌意|政府|政治|来自|沃勒|治力|治立|理事|由不|的中|的人|着任|立场|美联|联储|能够|自政|获得|谱的|过的|通过|都必|量分|间位|须来"
+  ],
+  [
+   1797017840.8392138,
+   "02|20|27|7年|业务|事沃|储理|分改|利希|到2|务改|勒地|区银|地区|够完|大部|完成|展顺|希望|年底|底大|改革|望到|沃勒|理事|美联|联储|能够|行业|进展|部分|银行|革能|革进|顺利"
+  ],
+  [
+   1797017900.6136281,
+   "中化|事沃|作进|储内|储理|内部|勒美|化工|展顺|工作|沃勒|理事|美联|职能|联储|能集|进展|部职|集中|顺利"
+  ],
+  [
+   1797017959.539765,
+   "一定|一直|不一|业率|事沃|人地|但这|健康|储理|勒失|味着|地稳|失业|它是|定但|定意|并不|康的|惊人|意味|是健|沃勒|率一|理事|直惊|着它|稳定|美联|联储|这并"
+  ],
+  [
+   1797018020.2495632,
+   "02|1日|20|21|27|5月|7年|AI|I基|与金|丽莎|事丽|于2|人工|仍具|以及|以支|会议|估现|但美|体系|储将|储理|储需|克称|克表|全问|其是|具韧|决策|分析|加以|化风|华尔|参与|及人|及网|及金|发展|变化|召开|否足|国金|场的|基础|增加|安全|定会|定风|家庭|将于|尔街|尤其|展带|工智|市场|带来|年5|库克|应用|庭参|开金|性但|性变|承担|投资|担增|持政|持续|支持|政策|施投|日召|是A|是否|智能|月2|有经|来的|构性|析框|架是|框架|济及|点讨|现有|理事|用及|的结|的金|础设|示美|称美|稳定|策决|系仍|系分|经济|结构|络安|续评|网络|美国|美联|联储|能发|莎库|融体|融市|融稳|街应|表示|要持|讨论|议重|论家|设施|评估|资华|足以|重点|金融|问题|险尤|险承|需要|韧性|题库|风险"
+  ],
+  [
+   1797018021.6705348,
+   "不是|乏足|事沃|但这|储理|决的|力市|动但|动力|劳动|勒担|场缺|够的|够解|币政|市场|心劳|担心|政策|是货|沃勒|流动|理事|的流|的问|策能|缺乏|美联|联储|能够|解决|货币|足够|这不|问题"
+  ],
+  [
+   1797018023.0945733,
+   "0至|5万|万人|业增|之间|事沃|人之|储理|勒每|在0|增长|就业|就是|常态|或许|新常|是新|月就|每月|沃勒|理事|美联|联储|至5|许就|这或|长在|间这"
+  ],
+  [
+   1797018024.5291479,
+   "25|5左|事沃|储理|勒第|可能|四季|在2|增长|季度|左右|度增|沃勒|理事|第四|美联|联储|能在|长可"
+  ],
+  [
+   1797018080.0939274,
+   "事库|住通|储必|储理|克美|制住|库克|必须|控制|理事|美联|联储|通胀|须控"
+  ],
+  [
+   1797018081.5598598,
+   "事库|储理|克通|加广|变得|围已|已变|广泛|库克|得更|更加|理事|美联|联储|胀范|范围|通胀"
+  ],
+  [
+   1797018083.065603,
+   "业市|事库|体平|储理|克就|场总|就业|市场|平衡|库克|总体|理事|美联|联储"
+  ],
+  [
+   1797018140.5256243,
+   "主要|了利|事库|储理|储的|克美|关注|决策|利率|动了|库克|推动|是通|注点|点是|率决|理事|的主|美联|联储|胀这|要关|这推|通胀"
+  ],
+  [
+   1797018259.7349312,
+   "业数|业率|主要|事库|以解|信号|储理|克就|关注|前主|号难|失业|就业|库克|据信|数据|注失|理事|目前|美联|联储|要关|解读|读目|难以"
+  ],
+  [
+   1797018321.846075,
+   "乎相|事库|似乎|储理|克劳|力市|动力|劳动|场似|市场|库克|当稳|理事|相当|稳定|美联|联储"
+  ],
+  [
+   1797018380.2222722,
+   "事库|于广|储理|克市|场正|基于|市场|常运|广泛|库克|指标|标正|正基|正常|泛指|理事|美联|联储|运行"
+  ],
+  [
+   1797018499.5121787,
+   "事库|何影|储理|克非|化如|变化|响金|如何|币政|常清|库克|影响|政策|楚货|清楚|状况|理事|策变|美联|联储|融状|货币|金融|非常"
   ]
  ],
  "futu": [
-  "futu:1007083897",
-  "futu:1007083764",
-  "futu:1007083649",
-  "futu:1007083247",
-  "futu:1007083159",
-  "futu:1007084457",
-  "futu:1007084410",
-  "futu:1007084387",
-  "futu:1007085177",
-  "futu:1007084904",
-  "futu:1007086430",
-  "futu:1007086004",
-  "futu:1007085566",
-  "futu:1007087132",
-  "futu:1007087015",
-  "futu:1007086813",
-  "futu:1007086624",
-  "futu:1007087801",
-  "futu:1007087784",
-  "futu:1007087782",
-  "futu:1007088754",
   "futu:1007088393",
   "futu:1007088247",
   "futu:1007088240",
@@ -11961,53 +11940,30 @@
   "futu:1007192968",
   "futu:1007192932",
   "futu:1007192893",
-  "futu:1007192890"
+  "futu:1007192890",
+  "futu:1007193704",
+  "futu:1007193693",
+  "futu:1007193668",
+  "futu:1007193666",
+  "futu:1007193667",
+  "futu:1007193649",
+  "futu:1007193626",
+  "futu:1007193627",
+  "futu:1007193628",
+  "futu:1007193427",
+  "futu:1007193421",
+  "futu:1007193415",
+  "futu:1007193410",
+  "futu:1007193402",
+  "futu:1007193389",
+  "futu:1007193384",
+  "futu:1007193377",
+  "futu:1007193370",
+  "futu:1007193366",
+  "futu:1007193361",
+  "futu:1007193350"
  ],
  "news_recent": [
-  [
-   1796311208.167032,
-   "believe ceo china didn diverting huang megaspeed nvidia"
-  ],
-  [
-   1796311210.1825392,
-   "bank bifurcated china conference controls deutsche earths export market materials prove rare"
-  ],
-  [
-   1796311267.7310336,
-   "$nvda ceo cooperate huang megaspeed nvidia probes"
-  ],
-  [
-   1796311504.313833,
-   "any belief believe believed ceo china chips customer did divert diverting huang jensen megaspeed not now nvidia restricted senate sold testifies"
-  ],
-  [
-   1796311567.9137592,
-   "$nvda being believe ceo chips computers huang nvidia our smuggled"
-  ],
-  [
-   1796311611.4818232,
-   "blames ceo chains complex huang leaks nvidia supply"
-  ],
-  [
-   1796311670.4498322,
-   "accounting asks malaysia nvidia scott sen singapore"
-  ],
-  [
-   1796311672.530285,
-   "ceo chips huang info nvidia provide shipped"
-  ],
-  [
-   1796311730.8480957,
-   "advanced against american between boss breaking chief china chips choose com cover crew follow helping hindering https huang insiderpaper jensen joining news nvidia probe read republican senator senior smuggling suspected thursday warned warns wisely"
-  ],
-  [
-   1796311733.4133503,
-   "ceo change helpful huang nvidia reporting revenue shareholders"
-  ],
-  [
-   1796311851.1059694,
-   "bottom ceo chip get huang nvidia potential smuggling"
-  ],
   [
    1796312090.7647614,
    "$meta considers device driven hardware like meta muse phone revamp"
@@ -15163,6 +15119,50 @@
   [
    1797017637.762546,
    "9710 futures gas jan mmbtu nat nymex settle"
+  ],
+  [
+   1797018027.1533604,
+   "around fed growth may range waller"
+  ],
+  [
+   1797018029.173546,
+   "address but can churn concerned enough fed labor market monetary not policy problem there waller"
+  ],
+  [
+   1797018031.1062477,
+   "50k fed growth job may monthly normal waller zero"
+  ],
+  [
+   1797018085.440087,
+   "control cook fed get inflation under"
+  ],
+  [
+   1797018142.8206284,
+   "fed gains growth must productivity rely waller"
+  ],
+  [
+   1797018144.9249685,
+   "based become broad cook fed inflation"
+  ],
+  [
+   1797018147.2881408,
+   "balanced broadly cook fed job market"
+  ],
+  [
+   1797018149.3995419,
+   "cook decision drove fed focus inflation main rates"
+  ],
+  [
+   1797018262.0989923,
+   "cook fed hard jobless mainly now payroll rate read right signal watching"
+  ],
+  [
+   1797018264.0696616,
+   "cook fairly fed labor market seems stable"
+  ],
+  [
+   1797018382.9231415,
+   "based broad cook fed functioning indicators markets range"
   ]
  ],
  "opt_daily_embed": {
