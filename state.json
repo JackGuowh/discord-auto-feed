@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15583",
   "tg:WatcherGuru/15582",
   "tg:WatcherGuru/15581",
   "tg:WatcherGuru/15580",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16710",
   "tg:WatcherGuru/16711",
   "tg:WatcherGuru/16712",
-  "tg:WatcherGuru/16713"
+  "tg:WatcherGuru/16713",
+  "tg:WatcherGuru/16714"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1796965899.7633498,
+ "congress_last_check": 1796967727.586131,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3591,7 +3591,7 @@
   "market_close:2026-12-10",
   "movers_post:2026-12-10"
  ],
- "earnings_last_check": 1796967404.6996827,
+ "earnings_last_check": 1796968277.349334,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4008,7 +4008,7 @@
   "er:2026-12-10:RH",
   "er:2026-12-10:SFIX"
  ],
- "gas_last_check": 1796966748.6035306,
+ "gas_last_check": 1796967969.0606863,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11156,12 +11156,6 @@
   ]
  ],
  "futu": [
-  "futu:1007014208",
-  "futu:1007014209",
-  "futu:1007014186",
-  "futu:1007014187",
-  "futu:1007014167",
-  "futu:1007014151",
   "futu:1007014152",
   "futu:1007014127",
   "futu:1007014109",
@@ -11955,7 +11949,13 @@
   "futu:1007119233",
   "futu:1007118788",
   "futu:1007118741",
-  "futu:1007118661"
+  "futu:1007118661",
+  "futu:1007120018",
+  "futu:1007119986",
+  "futu:1007119880",
+  "futu:1007119865",
+  "futu:1007119826",
+  "futu:1007119383"
  ],
  "news_recent": [
   [
