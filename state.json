@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15594",
   "tg:WatcherGuru/15595",
   "tg:WatcherGuru/15596",
   "tg:WatcherGuru/15597",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16725",
   "tg:WatcherGuru/16726",
   "tg:WatcherGuru/16727",
-  "tg:WatcherGuru/16728"
+  "tg:WatcherGuru/16728",
+  "tg:WatcherGuru/16730"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797033672.9582143,
+ "congress_last_check": 1797035531.5306735,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797034538.7515247,
+ "earnings_last_check": 1797035413.2441394,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7162,9 +7162,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152233",
-  "tg:FinancialJuice/152234",
-  "tg:FinancialJuice/152236",
   "tg:FinancialJuice/152235",
   "tg:FinancialJuice/152237",
   "tg:FinancialJuice/152241",
@@ -7961,7 +7958,10 @@
   "tg:FinancialJuice/153030",
   "tg:FinancialJuice/153029",
   "tg:FinancialJuice/153032",
-  "tg:FinancialJuice/153031"
+  "tg:FinancialJuice/153031",
+  "tg:FinancialJuice/153035",
+  "tg:FinancialJuice/153034",
+  "tg:FinancialJuice/153033"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11167,10 +11167,6 @@
   ]
  ],
  "futu": [
-  "futu:1007107405",
-  "futu:1007106946",
-  "futu:1007106769",
-  "futu:1007106305",
   "futu:1007108603",
   "futu:1007109780",
   "futu:1007109763",
@@ -11966,13 +11962,13 @@
   "futu:1007204819",
   "futu:1007204817",
   "futu:1007204812",
-  "futu:1007204806"
+  "futu:1007204806",
+  "futu:1007205762",
+  "futu:1007205739",
+  "futu:1007205645",
+  "futu:1007205594"
  ],
  "news_recent": [
-  [
-   1796314523.7367914,
-   "$nvda alice always ceo chips get huang not nvidia supplies true"
-  ],
   [
    1796314584.105002,
    "$10 bids bills bln fed total week"
@@ -15168,6 +15164,10 @@
   [
    1797034303.923963,
    "business goal openai product revenue trails wsj"
+  ],
+  [
+   1797035526.6804552,
+   "100 2028 achieving agi chance elon musk there"
   ]
  ],
  "opt_daily_embed": {
