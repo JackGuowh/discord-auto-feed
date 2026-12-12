@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797096330.0103106,
+ "congress_last_check": 1797098190.7229645,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797097553.6192975,
+ "earnings_last_check": 1797098310.0467787,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6230,7 +6230,8 @@
   "tg:disclosetv/22401",
   "tg:disclosetv/22402",
   "tg:disclosetv/22403",
-  "tg:disclosetv/22404"
+  "tg:disclosetv/22404",
+  "tg:disclosetv/22405"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45646",
@@ -11172,8 +11173,6 @@
   ]
  ],
  "futu": [
-  "futu:1007137846",
-  "futu:1007137727",
   "futu:1007137703",
   "futu:1007137388",
   "futu:1007092713",
@@ -11971,13 +11970,11 @@
   "futu:1007235564",
   "futu:1007235558",
   "futu:1007235557",
-  "futu:1007235554"
+  "futu:1007235554",
+  "futu:1007235574",
+  "futu:1007235567"
  ],
  "news_recent": [
-  [
-   1796315630.5593243,
-   "$100 100 auction awards bid bids bill bln cover high sells week yield"
-  ],
   [
    1796315844.3589492,
    "$amzn 2026 800 attempts aws exploit rose"
@@ -15173,6 +15170,10 @@
   [
    1797096641.4283595,
    "365 clients desktop errors implemented microsoft recovery remediation shows sign steps telemetry users"
+  ],
+  [
+   1797098306.1433299,
+   "abc conjecture famous hypothesis including manuscripts mathematical mathematics openai presenting problems proofs published purported riemann schanuel some unsolved"
   ]
  ],
  "opt_daily_embed": {
