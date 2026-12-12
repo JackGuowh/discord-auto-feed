@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797094477.4775045,
+ "congress_last_check": 1797096330.0103106,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797096016.6044152,
+ "earnings_last_check": 1797096867.9939313,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4013,7 +4013,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797094985.4378214,
+ "gas_last_check": 1797096209.6985452,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6229,7 +6229,8 @@
   "tg:disclosetv/22400",
   "tg:disclosetv/22401",
   "tg:disclosetv/22402",
-  "tg:disclosetv/22403"
+  "tg:disclosetv/22403",
+  "tg:disclosetv/22404"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45646",
@@ -7166,7 +7167,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152280",
   "tg:FinancialJuice/152279",
   "tg:FinancialJuice/152278",
   "tg:FinancialJuice/152277",
@@ -7965,7 +7965,8 @@
   "tg:FinancialJuice/153079",
   "tg:FinancialJuice/153080",
   "tg:FinancialJuice/153082",
-  "tg:FinancialJuice/153081"
+  "tg:FinancialJuice/153081",
+  "tg:FinancialJuice/153083"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11171,7 +11172,6 @@
   ]
  ],
  "futu": [
-  "futu:1007134359",
   "futu:1007137852",
   "futu:1007138720",
   "futu:1007138656",
@@ -11970,13 +11970,10 @@
   "futu:1007235487",
   "futu:1007235485",
   "futu:1007235478",
-  "futu:1007235456"
+  "futu:1007235456",
+  "futu:1007235540"
  ],
  "news_recent": [
-  [
-   1796315628.494723,
-   "$macro 115 actual bill forecast high previous week yield"
-  ],
   [
    1796315630.5593243,
    "$100 100 auction awards bid bids bill bln cover high sells week yield"
@@ -15172,6 +15169,10 @@
   [
    1797090437.8711603,
    "assessment deal expected meeting official progress senior trade trump"
+  ],
+  [
+   1797096641.4283595,
+   "365 clients desktop errors implemented microsoft recovery remediation shows sign steps telemetry users"
   ]
  ],
  "opt_daily_embed": {
