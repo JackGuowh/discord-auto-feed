@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797039206.011886,
+ "congress_last_check": 1797041067.245044,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797040308.1612546,
+ "earnings_last_check": 1797041171.557308,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4013,7 +4013,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797039206.6696382,
+ "gas_last_check": 1797040457.4336429,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7162,7 +7162,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152239",
   "tg:FinancialJuice/152238",
   "tg:FinancialJuice/152243",
   "tg:FinancialJuice/152242",
@@ -7961,7 +7960,8 @@
   "tg:FinancialJuice/153037",
   "tg:FinancialJuice/153036",
   "tg:FinancialJuice/153038",
-  "tg:FinancialJuice/153039"
+  "tg:FinancialJuice/153039",
+  "tg:FinancialJuice/153040"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11167,9 +11167,6 @@
   ]
  ],
  "futu": [
-  "futu:1007111983",
-  "futu:1007111872",
-  "futu:1007111858",
   "futu:1007111565",
   "futu:1007111298",
   "futu:1007112675",
@@ -11966,13 +11963,12 @@
   "futu:1007208955",
   "futu:1007208751",
   "futu:1007208723",
-  "futu:1007208719"
+  "futu:1007208719",
+  "futu:1007209836",
+  "futu:1007209499",
+  "futu:1007209446"
  ],
  "news_recent": [
-  [
-   1796315151.3079846,
-   "$nvda alice flags huang nvidia raised red"
-  ],
   [
    1796315153.2115355,
    "$nvda investigation leadership nvidia should strong trump"
@@ -15168,6 +15164,10 @@
   [
    1797040249.2005348,
    "avoid continues enough government legislation passage saturday secures senate shutdown votes voting"
+  ],
+  [
+   1797040689.4003875,
+   "approves avoiding bill finance government law march senate sends shutdown sign through trump"
   ]
  ],
  "opt_daily_embed": {
