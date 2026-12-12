@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797039389.7884638,
+ "earnings_last_check": 1797040308.1612546,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7162,7 +7162,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152240",
   "tg:FinancialJuice/152239",
   "tg:FinancialJuice/152238",
   "tg:FinancialJuice/152243",
@@ -7961,7 +7960,8 @@
   "tg:FinancialJuice/153033",
   "tg:FinancialJuice/153037",
   "tg:FinancialJuice/153036",
-  "tg:FinancialJuice/153038"
+  "tg:FinancialJuice/153038",
+  "tg:FinancialJuice/153039"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11167,11 +11167,6 @@
   ]
  ],
  "futu": [
-  "futu:1007111078",
-  "futu:1007110973",
-  "futu:1007110515",
-  "futu:1007110488",
-  "futu:1007110005",
   "futu:1007111983",
   "futu:1007111872",
   "futu:1007111858",
@@ -11966,13 +11961,14 @@
   "futu:1007208645",
   "futu:1007208616",
   "futu:1007208608",
-  "futu:1007208588"
+  "futu:1007208588",
+  "futu:1007209161",
+  "futu:1007208955",
+  "futu:1007208751",
+  "futu:1007208723",
+  "futu:1007208719"
  ],
  "news_recent": [
-  [
-   1796314970.492993,
-   "$nvda code conduct huang nvidia violated"
-  ],
   [
    1796315151.3079846,
    "$nvda alice flags huang nvidia raised red"
@@ -15168,6 +15164,10 @@
   [
    1797035618.0406616,
    "2026 device disclose fortune hardware openai planned won"
+  ],
+  [
+   1797040249.2005348,
+   "avoid continues enough government legislation passage saturday secures senate shutdown votes voting"
   ]
  ],
  "opt_daily_embed": {
