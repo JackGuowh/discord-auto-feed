@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797083992.6972985,
+ "earnings_last_check": 1797084796.0476155,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4919,7 +4919,7 @@
   "gas:CBMitwFBVV95cUxOalJ0UFMwYXp5QmpQMFRnWC1ZVndMOG1ZMFZOcEpYWEhxZmxDYnVkdXpKMlhQRTdvbTBKenEtVlQ4M0xGZ19zUVF0U3N6YXNCaEhocmw0VmlocS16Y0pwZVp1YTJXWk1zTno1WEVfMU91ZzlTRjFZcUVQNVk5WDVWV0szRFduWGU1X0FuTUhHbm5ZdDVrWUhGcXAwRGVBVjdKamF1d2Z2bEhHTGlqZHJYUnNCWjktME3SAbwBQVVfeXFMUDNPWXFLUUdpUXBuOERtOFM4RjhRQVNNX0JyOHRKS0lwbUEwMXFzT3c3SGMyaWtPTS1RS0pybWsyampFTXRyLTVuQzU5aTVaQmRTTG1lZTdiUlFTa2V6WXN2NmFHV3JpeWpQV3NpMUViVzd2cUpWOVdZempLdExlZVllVk9EQTVYR1lfM215YTIwT0JzUEVpbjdKczJLQW1hUnFLUzF5UkJRMTFFRk4xMU9wamNOckcyZjJJMXE",
   "gas:CBMi9AFBVV95cUxPc29LOVRHWHl5VGFVMjVLSDBIeWJGcnJSeVZKNjBKMXZMbnIyczRNM1ZRRUN3MGdqa3VRRWVMZEY2Z1RVMmxmclFsT2xxU1hKY1FDRGI1VmxIdjhJampWX2hMbmxqa1FRRzJDcnZrZmRVLXJNVnREelQ0NDV5MnZ3VE5JeHlLdVJabHNKRlowSkwxRUNrR1V2dnlxWkNLdFZ6Um9TM0RYRzRYNXFwWWpPRy10MzQtZFhVVWR1QVU3OUdMc1pnZV9OUHZfRmVmWHFFM2ppY0d4VDVFMVRKaFNIM1lfSmQ5cjhjOGRZc2Q0Q2U0WkFj0gH6AUFVX3lxTE40Sk40eFdXUE9QVlVzNnMzWFhfRDVoSmJTSFdMck1QeXk3RWZZRGo4eHE3MmsxUTl5eUIyZ2l5MEVIbUxiQ0xUdUJZZjdUUjJiVE4wR0RmZXVqWW85eDNZQnFNeEZzZjZsZzVWVlhLWk0xRUpRbjRqNUVveHoxTmNwRXlfOGRNY3ZLNlRyOS1ybkhEanFsM3o5M0tzVkUzeDcwM2NMNG1PcXBpMnI2dHpSZ1o0dTdGX0ZBa2daU05PUjRaUnJzbG5QRHdTdm84SUdZa2RwWU91MXdDNUFOTnB4TlNacWdOcWp5UTNWZ1IwLVRRaW5fZnhIbXc"
  ],
- "shows_last_day": "2026-12-11",
+ "shows_last_day": "2026-12-12",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -7165,7 +7165,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152258",
   "tg:FinancialJuice/152263",
   "tg:FinancialJuice/152262",
   "tg:FinancialJuice/152261",
@@ -7964,7 +7963,8 @@
   "tg:FinancialJuice/153054",
   "tg:FinancialJuice/153055",
   "tg:FinancialJuice/153057",
-  "tg:FinancialJuice/153056"
+  "tg:FinancialJuice/153056",
+  "tg:FinancialJuice/153058"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11170,11 +11170,6 @@
   ]
  ],
  "futu": [
-  "futu:1007128079",
-  "futu:1007128188",
-  "futu:1007128014",
-  "futu:1007130834",
-  "futu:1007130379",
   "futu:1007130169",
   "futu:1007130168",
   "futu:1007130032",
@@ -11969,7 +11964,12 @@
   "futu:1007232475",
   "futu:1007232455",
   "futu:1007233019",
-  "futu:1007232764"
+  "futu:1007232764",
+  "futu:1007233269",
+  "futu:1007233241",
+  "futu:1007233239",
+  "futu:1007233238",
+  "futu:1007233108"
  ],
  "news_recent": [
   [
