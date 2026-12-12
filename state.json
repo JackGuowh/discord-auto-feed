@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211855",
   "wscn:3211850",
   "wscn:3211816",
   "wscn:3211807",
@@ -1709,7 +1708,8 @@
   "wscn:3214346",
   "wscn:3214345",
   "wscn:3214339",
-  "wscn:3214349"
+  "wscn:3214349",
+  "wscn:3214358"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797043466.2110415,
+ "earnings_last_check": 1797044338.772341,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4013,7 +4013,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797042928.1759458,
+ "gas_last_check": 1797044157.32863,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11167,7 +11167,6 @@
   ]
  ],
  "futu": [
-  "futu:1007112058",
   "futu:1007113409",
   "futu:1007113336",
   "futu:1007113192",
@@ -11966,7 +11965,8 @@
   "futu:1007210040",
   "futu:1007209992",
   "futu:1007209901",
-  "futu:1007211415"
+  "futu:1007211415",
+  "futu:1007211616"
  ],
  "news_recent": [
   [
