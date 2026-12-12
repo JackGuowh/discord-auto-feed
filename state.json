@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15598",
   "tg:WatcherGuru/15600",
   "tg:WatcherGuru/15604",
   "tg:WatcherGuru/15606",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16730",
   "tg:WatcherGuru/16731",
   "tg:WatcherGuru/16733",
-  "tg:WatcherGuru/16734"
+  "tg:WatcherGuru/16734",
+  "tg:WatcherGuru/16735"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797087141.79684,
+ "earnings_last_check": 1797088015.0059607,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4013,7 +4013,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797086278.7188404,
+ "gas_last_check": 1797087531.4219594,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7165,8 +7165,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152262",
-  "tg:FinancialJuice/152261",
   "tg:FinancialJuice/152260",
   "tg:FinancialJuice/152259",
   "tg:FinancialJuice/152266",
@@ -7964,14 +7962,12 @@
   "tg:FinancialJuice/153057",
   "tg:FinancialJuice/153056",
   "tg:FinancialJuice/153058",
-  "tg:FinancialJuice/153059"
+  "tg:FinancialJuice/153059",
+  "tg:FinancialJuice/153061",
+  "tg:FinancialJuice/153060"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796849135.221225,
-   "Ac|An|an|ck|dr|er|ew|ke|ma|nd|n周|re|rm|wA|一次|一步|三的|不少|业市|业救|中透|为止|乎是|了不|了解|于形|人工|人数|人没|什否|什迄|今为|他在|他最|他本|以及|们还|件而|会似|似乎|体系|保持|信息|值得|储在|储将|关注|内容|冗长|况的|分析|到他|到白|势还|包括|及美|发展|发布|发来|后于|否认|周三|和分|喜欢|在冗|在应|场状|场陈|外沃|多细|失业|子邮|完美|实质|宫发|容最|对通|对金|将对|少值|就业|展以|工智|已经|市场|布会|师A|应对|开场|弱性|形势|很多|得关|得进|性保|息包|惕我|我们|括人|持警|指标|收到|救济|数此|新闻|方面|是沃|是首|智能|最喜|最完|最有|有实|有很|有收|本人|来的|来衡|析师|标是|梳理|次演|次申|欢用|止最|此外|步梳|沃什|没有|注的|济人|演讲|状况|理和|用来|申请|电子|白宫|的一|的信|的发|的开|的指|的新|的电|的脆|系的|细节|经落|美的|美联|而他|联储|胀方|能的|脆弱|节值|落后|融体|衡量|解到|警惕|认美|讲他|请失|质内|迄今|还了|还有|进一|述中|透露|通胀|邮件|量就|金融|长的|闻发|陈述|露了|面已|首次"
-  ],
   [
    1796849188.163365,
    "02|0报|15|20|2美|34|35|38|40|46|4美|56|5报|5美|63|67|69|72|83|85|95|元盎|内涨|司现|司纽|幅达|报3|报4|日内|涨幅|现货|白银|盎司|约金|约银|纽约|美元|货白|货黄|达1|达2|达3|金日|银日|黄金"
@@ -11167,10 +11163,13 @@
   [
    1797083271.9505758,
    "AI|Ax|CE|EO|I红|I革|O们|O会|io|os|xi|万斯|上警|与工|享A|人分|们与|会议|分享|利A|副总|反A|吁C|告反|呼吁|命风|国副|在C|将呼|将在|工人|总统|斯将|红利|统万|美国|警告|议上|险将|革命|风险"
+  ],
+  [
+   1797087658.1358995,
+   "00|02|0双|0指|20|22|26|2V|2年|32|50|6年|6有|76|BW|ET|F2|F景|KB|Re|TF|VR|W区|W银|ar|ch|ea|es|h分|rc|se|一个|上涨|下2|下标|下的|下跌|不可|与抵|业E|个令|个市|临困|为经|之下|也与|也导|了3|二手|于抵|于银|人担|今年|从今|令人|以来|价格|会出|似的|低迷|供信|供动|信号|信贷|克表|入熊|其后|再融|出本|出现|分担|分析|创下|到二|力银|动力|动有|劲历|势或|区域|历史|双双|双进|发放|受到|可能|史研|史高|号部|后续|周K|和K|响也|售也|售低|回落|困境|场就|场应|域银|境的|增长|夏季|大纯|季创|导致|就不|差年|市场|市此|师约|年以|年夏|年度|应当|度表|强劲|当银|当预|影响|征时|忧源|忧的|或技|房销|手房|技术|抛售|抵押|押贷|担忧|持续|指出|指数|提供|放量|数今|数从|数和|整个|既受|时市|明当|是经|显著|普5|景顺|最大|最差|有关|有望|望创|期其|本周|术面|机构|来上|来最|来累|构分|析师|析指|标普|格走|次抛|款再|款发|此次|比之|活动|济增|济面|涨了|源于|点回|熊市|特征|现强|现显|现相|现类|疲软|的一|的价|的信|的历|的影|的最|相比|研究|示银|究表|类似|累计|约翰|纯银|经济|续疲|续还|罗克|翰罗|股下|股出|股持|股的|能是|能表|致追|落超|著下|融资|行E|行业|行指|行股|行通|表明|表现|表示|计下|贷为|贷款|资活|走势|超过|跌7|跌整|跌鉴|踪银|软可|软这|过2|过提|还会|这既|进入|迷的|追踪|通过|部分|量疲|鉴于|银行|销售|长提|面临|面特|顺K|预期|高点"
   ]
  ],
  "futu": [
-  "futu:1007133258",
   "futu:1007133149",
   "futu:1007133110",
   "futu:1007132825",
@@ -11969,17 +11968,10 @@
   "futu:1007234111",
   "futu:1007233987",
   "futu:1007233957",
-  "futu:1007233823"
+  "futu:1007233823",
+  "futu:1007234184"
  ],
  "news_recent": [
-  [
-   1796315270.8473203,
-   "access alice didn give huang laptop nvidia phone unsupervised"
-  ],
-  [
-   1796315272.768711,
-   "$aapl $meta apple cto meta one rivalry sided thawing"
-  ],
   [
    1796315274.6327837,
    "$nvda along blackwell chips completing far innovation making path superior trump unthinkable vaunted well"
@@ -15171,6 +15163,14 @@
   [
    1797079303.7511096,
    "access atomic authority email energy including microsoft services staff teams unable"
+  ],
+  [
+   1797087712.8946166,
+   "earths economic establish fair house including meeting official rare reciprocal relationship tone trump white"
+  ],
+  [
+   1797088011.0541184,
+   "america bank bear flashing market news now red signs source terminal warning"
   ]
  ],
  "opt_daily_embed": {
