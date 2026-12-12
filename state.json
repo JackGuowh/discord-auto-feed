@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15600",
   "tg:WatcherGuru/15604",
   "tg:WatcherGuru/15606",
   "tg:WatcherGuru/15608",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16731",
   "tg:WatcherGuru/16733",
   "tg:WatcherGuru/16734",
-  "tg:WatcherGuru/16735"
+  "tg:WatcherGuru/16735",
+  "tg:WatcherGuru/16737"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797091133.6941557,
+ "earnings_last_check": 1797092000.602855,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7165,7 +7165,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152284",
   "tg:FinancialJuice/152283",
   "tg:FinancialJuice/152282",
   "tg:FinancialJuice/152281",
@@ -7964,7 +7963,8 @@
   "tg:FinancialJuice/153064",
   "tg:FinancialJuice/153078",
   "tg:FinancialJuice/153077",
-  "tg:FinancialJuice/153076"
+  "tg:FinancialJuice/153076",
+  "tg:FinancialJuice/153079"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11170,11 +11170,6 @@
   ]
  ],
  "futu": [
-  "futu:1007132168",
-  "futu:1007131936",
-  "futu:1007131462",
-  "futu:1007136414",
-  "futu:1007136162",
   "futu:1007136108",
   "futu:1007125715",
   "futu:1007135948",
@@ -11969,7 +11964,12 @@
   "futu:1007235105",
   "futu:1007235103",
   "futu:1007235100",
-  "futu:1007235092"
+  "futu:1007235092",
+  "futu:1007235282",
+  "futu:1007235249",
+  "futu:1007235227",
+  "futu:1007235217",
+  "futu:1007235216"
  ],
  "news_recent": [
   [
