@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797033870.166075,
+ "earnings_last_check": 1797034538.7515247,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4013,7 +4013,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797033133.8968117,
+ "gas_last_check": 1797034357.5834126,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7162,8 +7162,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152223",
-  "tg:FinancialJuice/152222",
   "tg:FinancialJuice/152233",
   "tg:FinancialJuice/152234",
   "tg:FinancialJuice/152236",
@@ -7961,7 +7959,9 @@
   "tg:FinancialJuice/153028",
   "tg:FinancialJuice/153027",
   "tg:FinancialJuice/153030",
-  "tg:FinancialJuice/153029"
+  "tg:FinancialJuice/153029",
+  "tg:FinancialJuice/153032",
+  "tg:FinancialJuice/153031"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11167,12 +11167,6 @@
   ]
  ],
  "futu": [
-  "futu:1007105900",
-  "futu:1007105901",
-  "futu:1007105861",
-  "futu:1007105624",
-  "futu:1007105349",
-  "futu:1007107462",
   "futu:1007107405",
   "futu:1007106946",
   "futu:1007106769",
@@ -11966,13 +11960,15 @@
   "futu:1007200576",
   "futu:1007200153",
   "futu:1007200134",
-  "futu:1007200111"
+  "futu:1007200111",
+  "futu:1007205103",
+  "futu:1007204823",
+  "futu:1007204819",
+  "futu:1007204817",
+  "futu:1007204812",
+  "futu:1007204806"
  ],
  "news_recent": [
-  [
-   1796314466.3731265,
-   "$nvda 2024 2026 affair alice began ceo early ended huang late nvidia"
-  ],
   [
    1796314523.7367914,
    "$nvda alice always ceo chips get huang not nvidia supplies true"
@@ -15168,6 +15164,10 @@
   [
    1797027399.7290406,
    "batteries commerce department derivatives imports launches probe trade"
+  ],
+  [
+   1797034303.923963,
+   "business goal openai product revenue trails wsj"
   ]
  ],
  "opt_daily_embed": {
