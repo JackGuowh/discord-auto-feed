@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797193689.8376539,
+ "congress_last_check": 1797195548.2396023,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797195048.4049654,
+ "earnings_last_check": 1797196032.688223,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7176,7 +7176,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152312",
   "tg:FinancialJuice/152311",
   "tg:FinancialJuice/152310",
   "tg:FinancialJuice/152309",
@@ -7975,14 +7974,11 @@
   "tg:FinancialJuice/153102",
   "tg:FinancialJuice/153101",
   "tg:FinancialJuice/153103",
-  "tg:FinancialJuice/153104"
+  "tg:FinancialJuice/153104",
+  "tg:FinancialJuice/153105"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796851465.6524103,
-   "一挥|不再|储将|再是|只要|国总|大笔|将不|总统|我大|挥美|是精|普只|朗普|特朗|笔一|精英|统特|美国|美联|联储|要我"
-  ],
   [
    1796851525.1859121,
    "不是|储应|加息|国总|应该|总统|息而|是加|普美|朗普|特朗|统特|美国|美联|而不|联储|该降|降息"
@@ -11178,10 +11174,13 @@
   [
    1797189516.8815918,
    "02|20|27|7年|AR|BP|CA|En|OC|PX|R将|SO|XE|X将|er|gy|ne|rg|y可|一个|一项|业权|个天|了一|于2|作业|作预|保留|公司|其在|出售|分非|北部|协议|及B|双方|发项|可能|司S|司阿|售其|国家|国石|在路|塞拜|天然|安那|完成|家石|将于|将保|将收|州北|工作|年完|开发|成双|拜疆|持有|探工|收购|斯安|方还|易斯|有的|权益|权钻|架协|框架|气开|油公|涉及|然气|留项|疆国|的部|的非|益B|目的|目运|石油|签署|署了|能出|英国|营权|计将|议涉|购路|路易|运营|还签|那州|部一|部分|部持|钻探|阿塞|非作|项框|项目|预计"
+  ],
+  [
+   1797195728.3495014,
+   "Az|e就|re|ur|zu|个地|事件|件的|储问|全事|出现|分析|初步|前多|区出|发现|发生|地区|多个|存储|安全|就A|就此|微软|未发|析未|此前|步分|现发|现存|生网|的证|络安|网络|证据|软就|问题|题初"
   ]
  ],
  "futu": [
-  "futu:1007165203",
   "futu:1007165168",
   "futu:1007165092",
   "futu:1007165087",
@@ -11980,13 +11979,10 @@
   "futu:1007246082",
   "futu:1007246072",
   "futu:1007246257",
-  "futu:1007246522"
+  "futu:1007246522",
+  "futu:1007246631"
  ],
  "news_recent": [
-  [
-   1796317138.8524663,
-   "alibaba chinese huang kim military nvidia presses senator ties"
-  ],
   [
    1796317407.53304,
    "$nvda allows china government huang nvidia only sell should"
@@ -15182,6 +15178,10 @@
   [
    1797189043.423484,
    "across azure disruptions facing microsoft regions several storage"
+  ],
+  [
+   1797195626.0068576,
+   "azure breach cybersecurity finds initial issue microsoft review sign storage"
   ]
  ],
  "opt_daily_embed": {
