@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797133963.3671224,
+ "earnings_last_check": 1797134766.6800776,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4013,7 +4013,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797133303.6835933,
+ "gas_last_check": 1797134525.9048178,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4118,8 +4118,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiigFBVV95cUxPcC1xS1oteXoxQmNvSTlZU3RIVTVIQUdyajAxUWdYRFFlb0wzcS1mWGwyZ3ZZUGhDa1NOdGFOVllJdWVfLXpNUDNCdk1vTy1XUDAtWFZHSE1iTDFqNjhKWHNjcTA3RTdOamR3R3NzOEVYY2pETDZtWmVlMkVrSkpqSmJfWnMwVWhNdFE",
-  "gas:CBMiwAFBVV95cUxOaU9JZi0wQXFhR0dBbzJzTXhHUDBScmd0SDdxQkgweUwxWk1QeDV3LVZBdHlGWEdVRGVnZmk3eFBEMnpFVWVmZ3FucWVRNUZ0X3JVSmtaTU0taUl0UEJMZUtCV1FXemc3NU84TFB4cjIzbGNvYUxZWlppZmRmLVd3VW5mVEpjbjJ2dTVUeV9wRzl5UHZXcGM4eEhqaDVYNlctcmtUYlluaXJEV2N5clg1TUFjNTVwbUc0YjBySGJ4Ykw",
   "gas:CBMidkFVX3lxTE5NeGhRSnI1VnB2bzdKS0hoZy1rVWJaNF9LU1Y0SHowUUxUQWRVWExEQkwyRW5Fb3E4ZTBPUEEyMk54dHVzSW9ac2FWQldyUG1sRFdIS3ZhYkRjRVAyWms1RHlpcjM4Unlyem05R09mT0Y1N0tyQnc",
   "gas:CBMixgFBVV95cUxPMm9ENHVldDVfem1POGxNSTBqdE1VWW5BWjZ0VE1ZdmtwN2NJSHpDWjFic200eldPbzdkZXJvS29tLWxkU0ktQVRmanZCS1lBQlo1YXVjd3NBUVlKYjUzOVp4SWZablVhOWlqVFZqSjg4OUdRU0l5SzZ5dUotaWFDMElOTkZJeExDLXZ4OGFLUW1USDVIaDBWbzVmMW5tTUVpalF1S3RvWElIdXZfdU5vS3hscTFXc0I1RWxYTHc4NjJSUENBMFE",
   "gas:CBMidkFVX3lxTFA2YTNUSWp0eHlDRWV2S19INS1na1loVmxWS0FMRy1JeEZFMGhIcUVHZ1o2RFhscW1pVXNsMUtTOElwdFZsZlg2dXFRbEgwakRtNlp2b3lkYUJpWUlHTnR0UUl4RHlDNmQ4NGFhVkVDNHFxVnpoaEE",
@@ -4917,7 +4915,9 @@
   "gas:CBMigAFBVV95cUxPa1REVFJaamx4MHE4YW1ia3dFV2R1dlRmcTB4V2t5WVhRbEJXRnhaOUZpR0U1M2J0dE1IVmd6OHdJTTZTelVmdWRlc3Z4VmdPQXQ2MXZmaVlhaWFTOGlPTVlMbkxOYnRIVktvU1VUYmVYbEVjbVFPMHRnSWlsQWNkQQ",
   "gas:CBMihwFBVV95cUxQaHh5TllwRTh1d0tlN29YOFB3S2ZTdUdWNm9YUGdSaWVUVlRwczhTUXY4SGNzR3RTREZzUzRsTVdad1M3OEFDdnZYRW0xYmJ6VzVEbU1qZ016QzRycGFyUHBUYUhjQlVxcmJ4UGg0RmIxa0hwVGdsRnRaYmZUYlpkUVRZS1B3czA",
   "gas:CBMiowFBVV95cUxNWmNZdDNYdjkwSmJtNU9nV0w4aEROZ25CeG9pa043Z1k1SEp4UGkzTGFzMFFwQ0dfYU5NVWU5SzV2eGQ0alQ1RUtNSzdBVTdvWC1tT09tWG1Da2lUdkFNcm1pQU4zbWlXUUVfNm81bThLMG4zMkhqanFsNEsxekhfeWdJbklmYlhoMjZrUkNYTUQ2OWlsME5PV0wzRHNjUDFvSFdR",
-  "gas:CBMiwgFBVV95cUxQenRzUk1kLXFWeUdjUzdZT2hPTGx1a21zbUgwODhvM3Y4alBFY2E1SFp4VS1TaUtxOXZ4RHEyWVpFbDU0Yy1qR2E4b3VERzhKT3NEUVZ0ZHF0SUxMemFGSEdQQ1VkeW5kWFl0a29KcmdNV0JiQVpKWVR4Y0g3UjhpOHplMm1tZXlkc3NKQnlUa0EyeUQ4dTFuU1dsZlFHRXhnUlNqaFFaMzhCY1NVaHM4Z1d0ZWZBelFHV0d3amJUQVV5d9IBxwFBVV95cUxPamFTOTNoWU43NWxheXdyS3dQQ3hLNkVYRkR0Y0p6OWhnREUwNDBuU3JwYU9MbDh6LWNfSWthMV82Sy1lVzF1eHdsalBuOGtqOGRfV3JvUktuVVB1QVF6Mm51UzE4VVRtWV93dE5OYURqcnp4T0VoRWVweE00bk9VYS1zeWV2UHUybFhzUnFnVmFIa1JnSjBhOG5OU0lUbEFURHFOQktnR2NoSVBfZDBsbC1nQ0xPWm1wV2FvOWhsOVBSdEczMXFJ"
+  "gas:CBMiwgFBVV95cUxQenRzUk1kLXFWeUdjUzdZT2hPTGx1a21zbUgwODhvM3Y4alBFY2E1SFp4VS1TaUtxOXZ4RHEyWVpFbDU0Yy1qR2E4b3VERzhKT3NEUVZ0ZHF0SUxMemFGSEdQQ1VkeW5kWFl0a29KcmdNV0JiQVpKWVR4Y0g3UjhpOHplMm1tZXlkc3NKQnlUa0EyeUQ4dTFuU1dsZlFHRXhnUlNqaFFaMzhCY1NVaHM4Z1d0ZWZBelFHV0d3amJUQVV5d9IBxwFBVV95cUxPamFTOTNoWU43NWxheXdyS3dQQ3hLNkVYRkR0Y0p6OWhnREUwNDBuU3JwYU9MbDh6LWNfSWthMV82Sy1lVzF1eHdsalBuOGtqOGRfV3JvUktuVVB1QVF6Mm51UzE4VVRtWV93dE5OYURqcnp4T0VoRWVweE00bk9VYS1zeWV2UHUybFhzUnFnVmFIa1JnSjBhOG5OU0lUbEFURHFOQktnR2NoSVBfZDBsbC1nQ0xPWm1wV2FvOWhsOVBSdEczMXFJ",
+  "gas:CBMiswFBVV95cUxPREg4dVBMMVlyUS13ekZzWThha1RQb0tJMWtSelRVLV9zNDdzY3l1Uk8yVEVmU3JXeDkxWEdpMEk0R2NHaHBSSm4wOHY1YUlTTExmSUJQYjM4TF94MC1rOHF3eGhfaThIQ05sLXQtaDEtNC1iOEJZS1A5S0lMRG5vWFZJYjAyTmVhMXpPeGRMVlF6LUFnVzBISUNkWEFBejkwTk9tYmpfQU1yM1FGbC1BYU91cw",
+  "gas:CBMi3gFBVV95cUxOUkw5OVhoMk5YRTlRTXlicHo4cHFraGU2VHpnckl0Qm9CQUh1RXlTQ3BHZzcxamxyRXRKaktsd3UwVVJ1bzNkcEpXWmRsVWUxNXFrMUVOR0hHd1Y2NHZVRjdlUG15QnNUQ2tNb1JnSjJFODI0ZTJHcHF2MUQ0MEUxTFBlYTJRQnFqNHhaeDBsXzZMeWZpblI0WXhqVzFqZDNjcTV5QnhJa01kX3BvcDZHaFh0cUlBYUk1MGp1bzdmZkRjV003SG5lOXU4QkhMT2R0d3JsUm4wcC1JWXBGNHfSAeMBQVVfeXFMTWtPYTJrajY1V3lMRkRTYjVpM1hmQkc5eVZpU2VOS3BnMGI0ME80eUVBOXBVSXdtM2VwVGp2OW9kLU1ldjR1b04xdm81SXJUUmhKVjFTZXgteHZ4TkM4dURkd2pOMGhhZ0RMSHV5UXNFd0YzWWxGR1ZOZnMwelJOamx3blptT3hnTHlQS09TX3pBYjJrSDc1ZGgzTFM1aHRERl92SE81azR4Tm1uRW5nMUVMMW5QSGFzelozOVd1MWVOYUFLaXI2UXF5M3ZhMFVZMlNNdzIwWkppanNQY2tmOGNpUTg"
  ],
  "shows_last_day": "2026-12-12",
  "shows_init": "2026-10-22",
@@ -7976,10 +7976,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796850111.221015,
-   "01|03|07|15|1比|1阿|22|23|24|2E|3K|3网|3联|44|47|4大|4日|4百|55|5晶|7热|7禾|7腾|84|B跌|CQ|EB|ET|F中|KW|QQ|Q涨|TF|WE|中C|中国|中概|亚迪|体涨|光半|克金|全新|初步|半导|反弹|团理|国指|大全|太阳|导体|小米|巴巴|巴涨|度涨|弹1|想小|想跌|指数|控股|收涨|数初|斯太|斯达|新能|日月|易涨|晶科|月光|概股|步反|步收|比亚|涨0|涨1|涨2|涨4|涨8|源涨|热门|特斯|理想|百度|禾赛|科控|米美|纳斯|网易|美团|联想|股涨|股里|能初|能源|腾讯|讯跌|赛涨|超1|跌0|跌2|跌超|达克|迪跌|里巴|里阿|金龙|门中|阳能|阿特|阿里|龙中"
-  ],
   [
    1796850173.7660172,
    "00|01|0指|11|16|1存|1西|1道|25|50|5个|5希|6标|K海|SK|一纳|三大|不一|个基|储宣|储股|光科|力士|加息|劲美|基点|士闪|大指|存储|宣布|将继|布加|希捷|年将|强劲|息2|息美|技S|技涨|指数|指涨|指跌|据涨|捷科|收盘|数据|数收|数涨|明年|普5|标普|海力|涨0|涨超|涨跌|涨逾|点预|现强|盘涨|科技|纳指|继续|续加|美光|美联|美股|联储|股三|股表|表现|西部|计明|超1|超4|跌0|跌不|迪涨|逾5|道指|部数|闪迪|预计"
@@ -11175,11 +11171,13 @@
   [
    1797133658.5647352,
    "11|12|1日|2日|不时|与乌|乌克|乌冲|乌方|于和|人士|他指|俄乌|克兰|兰总|冲突|力于|力并|力英|努力|华社|否真|和平|嗓门|国总|国金|基通|基阻|士的|平新|并质|引消|张特|总统|息人|报1|报道|指责|提高|援引|斯基|新华|方是|日与|日援|时报|时提|时气|是否|普1|普不|普指|朗普|束俄|正致|气氛|氛紧|泽连|消息|特朗|电话|疑乌|的努|的话|真正|碍结|称美|突的|紧张|结束|统泽|统特|美国|致力|英国|融时|话报|话时|责泽|质疑|连斯|通电|道称|金融|门他|阻碍|高嗓"
+  ],
+  [
+   1797134522.4615748,
+   "00|0万|0亿|0月|10|11|12|1月|25|2月|40|52|5万|70|8日|9日|万美|万股|下方|两天|举抄|之际|买入|亿美|今年|价较|价连|伍德|伟达|低散|元尽|入超|其大|其旗|减持|几近|凯茜|出5|卖出|却对|合计|和1|在1|在英|大举|天合|头姐|套现|姐凯|对其|尽管|年1|并未|底据|底而|得散|德并|户投|抄底|投资|择抄|持最|据显|据统|散户|数据|斩之|新数|方舟|旗下|日两|日和|是连|显示|最新|月8|月9|月英|月高|木头|未选|点几|现近|示其|票合|管英|统计|续减|续走|美元|者买|者却|而是|股价|股票|股英|腰斩|舟投|英伟|茜伍|获得|计今|计卖|计套|资在|资者|走低|超4|较1|达股|达获|近7|近腰|连续|选择|际木|高点"
   ]
  ],
  "futu": [
-  "futu:1007145912",
-  "futu:1007145685",
   "futu:1007145612",
   "futu:1007148817",
   "futu:1007148436",
@@ -11977,7 +11975,9 @@
   "futu:1007237803",
   "futu:1007237787",
   "futu:1007237903",
-  "futu:1007237889"
+  "futu:1007237889",
+  "futu:1007238141",
+  "futu:1007238137"
  ],
  "news_recent": [
   [
