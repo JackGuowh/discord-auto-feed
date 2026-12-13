@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797172644.7949622,
+ "earnings_last_check": 1797173326.4709504,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4014,7 +4014,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797171598.0386224,
+ "gas_last_check": 1797172846.7949953,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7175,7 +7175,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152295",
   "tg:FinancialJuice/152298",
   "tg:FinancialJuice/152297",
   "tg:FinancialJuice/152318",
@@ -7974,7 +7973,8 @@
   "tg:FinancialJuice/153094",
   "tg:FinancialJuice/153093",
   "tg:FinancialJuice/153092",
-  "tg:FinancialJuice/153095"
+  "tg:FinancialJuice/153095",
+  "tg:FinancialJuice/153096"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11180,8 +11180,6 @@
   ]
  ],
  "futu": [
-  "futu:1007156686",
-  "futu:1007156521",
   "futu:1007156177",
   "futu:1007159142",
   "futu:1007158971",
@@ -11979,13 +11977,11 @@
   "futu:1007243547",
   "futu:1007243807",
   "futu:1007243743",
-  "futu:1007243720"
+  "futu:1007243720",
+  "futu:1007243851",
+  "futu:1007243840"
  ],
  "news_recent": [
-  [
-   1796316201.82934,
-   "$nvda ceo deal denies got huang return trump"
-  ],
   [
    1796316382.6974666,
    "$nvda chinese code conduct having huang nvidia our relationship spy violation"
@@ -15181,6 +15177,10 @@
   [
    1797127770.0675926,
    "access administration benefits cuts cyberattacks data disrupting following off security social state systems unemployment"
+  ],
+  [
+   1797173210.43068,
+   "amazon drive employees launch redlands teamsters union"
   ]
  ],
  "opt_daily_embed": {
