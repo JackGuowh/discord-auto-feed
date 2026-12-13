@@ -3593,9 +3593,10 @@
   "market_fg:2026-12-11",
   "movers_pre:2026-12-11",
   "market_close:2026-12-11",
-  "movers_post:2026-12-11"
+  "movers_post:2026-12-11",
+  "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797164406.462837,
+ "earnings_last_check": 1797165274.3604777,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4013,7 +4014,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797164162.512499,
+ "gas_last_check": 1797165395.8722658,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11178,7 +11179,6 @@
   ]
  ],
  "futu": [
-  "futu:1007154243",
   "futu:1007153928",
   "futu:1007155864",
   "futu:1007155862",
@@ -11977,7 +11977,8 @@
   "futu:1007242410",
   "futu:1007242505",
   "futu:1007242460",
-  "futu:1007242445"
+  "futu:1007242445",
+  "futu:1007242580"
  ],
  "news_recent": [
   [
