@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42945",
-  "truth:https://www.trumpstruth.org/statuses/42946",
   "truth:https://www.trumpstruth.org/statuses/42947",
   "truth:https://www.trumpstruth.org/statuses/42948",
   "truth:https://www.trumpstruth.org/statuses/42949",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/43934",
   "truth:https://www.trumpstruth.org/statuses/43937",
   "truth:https://www.trumpstruth.org/statuses/43936",
-  "truth:https://www.trumpstruth.org/statuses/43938"
+  "truth:https://www.trumpstruth.org/statuses/43938",
+  "truth:https://www.trumpstruth.org/statuses/43940",
+  "truth:https://www.trumpstruth.org/statuses/43939"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797122502.312292,
+ "earnings_last_check": 1797123382.4128675,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4013,7 +4013,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797122142.378709,
+ "gas_last_check": 1797123382.7280004,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4118,7 +4118,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiY0FVX3lxTFBZa3k0cy1IVXpTeHFNbi1UeHBHcFJxOTJxd2xaZXh0ZlphQXdjWHZ3OUxlaXRHYXZlTjZiT1E3QXZzaE1uZ05hWkIwOWNIbEVvOEtTQ3V6ZzAzSEJqWkM3ZzZMZw",
   "gas:CBMi7wFBVV95cUxNcFVMT0NQQUM5aU5LVmVlSDFOQ1I3cXNyQ3hKUWxaWk9HUGhWLWx1TG1wSGlqLXN4dU5GQ2JZeVd0WFFjUEJTWDlRaDZpczRwMWxUVzFicW43aHRSUGhpR3RWOEZEU3N1MXk3amRYVGM4Y1o0d2YxOWl0V0JtTU9SV3FrRGJqTjllY1NqYWhlYVJqVkhJVXpHYTR1cjJSdmk5Z2NJM1FnUVhLVzJkQi1KdDAwejhzM0h1ZThBTGNkdWNCSkRFUmRFZFpZUzlRYnp5aFRhZ1pBTUZZWlZ3TE1ua1BGamtTUVNJLUhvVjgyUQ",
   "gas:CBMiigFBVV95cUxPcC1xS1oteXoxQmNvSTlZU3RIVTVIQUdyajAxUWdYRFFlb0wzcS1mWGwyZ3ZZUGhDa1NOdGFOVllJdWVfLXpNUDNCdk1vTy1XUDAtWFZHSE1iTDFqNjhKWHNjcTA3RTdOamR3R3NzOEVYY2pETDZtWmVlMkVrSkpqSmJfWnMwVWhNdFE",
   "gas:CBMiwAFBVV95cUxOaU9JZi0wQXFhR0dBbzJzTXhHUDBScmd0SDdxQkgweUwxWk1QeDV3LVZBdHlGWEdVRGVnZmk3eFBEMnpFVWVmZ3FucWVRNUZ0X3JVSmtaTU0taUl0UEJMZUtCV1FXemc3NU84TFB4cjIzbGNvYUxZWlppZmRmLVd3VW5mVEpjbjJ2dTVUeV9wRzl5UHZXcGM4eEhqaDVYNlctcmtUYlluaXJEV2N5clg1TUFjNTVwbUc0YjBySGJ4Ykw",
@@ -4917,7 +4916,8 @@
   "gas:CBMifkFVX3lxTE9CanFod3dESTdHWENZcmxfeWFZaXRzRUlhdFFSdU15R2NiV2hJckxpdWJsekV0WGFOdlhqR3lYSFJZc0NZaGw2Y1B5c2ZVREJickZqU1VCZlptQ3NQQ1VFTTcybVNwNGpjeDRjNjZLNVVmZzlBZkQ3RWtOcTlaQQ",
   "gas:CBMi3AFBVV95cUxQdmNXN3JlbE1tMnAxTjRRNEYtZF9YOHN3dzZlZWFGaDFLWFBkVzJNNmVOQnVtTllkbUV0VHIyYS15TDB5eWYxNmNKMFRFeVE1eXhQdlAxNHVZY3pmWXZyYzYxVktGYjc3SXZuaHFCMFB0OXNWUXFqa19VeEMxU0ZlaldJMlE4MlpZODlNODRjekF6cmFJM1BaSlZBWVhFc2ZDMU10bVhwdXprWFZiRm50Y3N5Q1dud25FRmMzajRlbFdndHBlSjVyamxRVkhkUF9oZUJFQXd4SEJIOEJx",
   "gas:CBMigAFBVV95cUxPa1REVFJaamx4MHE4YW1ia3dFV2R1dlRmcTB4V2t5WVhRbEJXRnhaOUZpR0U1M2J0dE1IVmd6OHdJTTZTelVmdWRlc3Z4VmdPQXQ2MXZmaVlhaWFTOGlPTVlMbkxOYnRIVktvU1VUYmVYbEVjbVFPMHRnSWlsQWNkQQ",
-  "gas:CBMihwFBVV95cUxQaHh5TllwRTh1d0tlN29YOFB3S2ZTdUdWNm9YUGdSaWVUVlRwczhTUXY4SGNzR3RTREZzUzRsTVdad1M3OEFDdnZYRW0xYmJ6VzVEbU1qZ016QzRycGFyUHBUYUhjQlVxcmJ4UGg0RmIxa0hwVGdsRnRaYmZUYlpkUVRZS1B3czA"
+  "gas:CBMihwFBVV95cUxQaHh5TllwRTh1d0tlN29YOFB3S2ZTdUdWNm9YUGdSaWVUVlRwczhTUXY4SGNzR3RTREZzUzRsTVdad1M3OEFDdnZYRW0xYmJ6VzVEbU1qZ016QzRycGFyUHBUYUhjQlVxcmJ4UGg0RmIxa0hwVGdsRnRaYmZUYlpkUVRZS1B3czA",
+  "gas:CBMiowFBVV95cUxNWmNZdDNYdjkwSmJtNU9nV0w4aEROZ25CeG9pa043Z1k1SEp4UGkzTGFzMFFwQ0dfYU5NVWU5SzV2eGQ0alQ1RUtNSzdBVTdvWC1tT09tWG1Da2lUdkFNcm1pQU4zbWlXUUVfNm81bThLMG4zMkhqanFsNEsxekhfeWdJbklmYlhoMjZrUkNYTUQ2OWlsME5PV0wzRHNjUDFvSFdR"
  ],
  "shows_last_day": "2026-12-12",
  "shows_init": "2026-10-22",
@@ -11178,7 +11178,6 @@
   ]
  ],
  "futu": [
-  "futu:1007143310",
   "futu:1007143293",
   "futu:1007143294",
   "futu:1007143252",
@@ -11977,7 +11976,8 @@
   "futu:1007236225",
   "futu:1007236767",
   "futu:1007236690",
-  "futu:1007236681"
+  "futu:1007236681",
+  "futu:1007236793"
  ],
  "news_recent": [
   [
