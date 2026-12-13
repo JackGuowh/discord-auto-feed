@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15609",
   "tg:WatcherGuru/15610",
   "tg:WatcherGuru/15611",
   "tg:WatcherGuru/15612",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16737",
   "tg:WatcherGuru/16738",
   "tg:WatcherGuru/16741",
-  "tg:WatcherGuru/16743"
+  "tg:WatcherGuru/16743",
+  "tg:WatcherGuru/16744"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797125716.3416853,
+ "congress_last_check": 1797127540.5103865,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3595,7 +3595,7 @@
   "market_close:2026-12-11",
   "movers_post:2026-12-11"
  ],
- "earnings_last_check": 1797127499.3629599,
+ "earnings_last_check": 1797128321.1188293,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4013,7 +4013,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797127079.6348522,
+ "gas_last_check": 1797128321.4203472,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11178,8 +11178,6 @@
   ]
  ],
  "futu": [
-  "futu:1007143188",
-  "futu:1007143189",
   "futu:1007143154",
   "futu:1007143005",
   "futu:1007143003",
@@ -11977,13 +11975,11 @@
   "futu:1007237118",
   "futu:1007237262",
   "futu:1007237194",
-  "futu:1007237298"
+  "futu:1007237298",
+  "futu:1007237462",
+  "futu:1007237408"
  ],
  "news_recent": [
-  [
-   1796316023.5538075,
-   "babe breaking but calls can chip company concise end focus follow found growing huang industry insiderpaper investigation jensen news nothing nvidia ruth should strong tough trump"
-  ],
   [
    1796316201.82934,
    "$nvda ceo deal denies got huang return trump"
@@ -15179,6 +15175,10 @@
   [
    1797122199.010466,
    "against cyberattacks defend government orders president trump use"
+  ],
+  [
+   1797127770.0675926,
+   "access administration benefits cuts cyberattacks data disrupting following off security social state systems unemployment"
   ]
  ],
  "opt_daily_embed": {
