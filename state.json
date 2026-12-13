@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211765",
-  "wscn:3211760",
   "wscn:3211761",
   "wscn:3211755",
   "wscn:3211754",
@@ -1709,7 +1707,9 @@
   "wscn:3214436",
   "wscn:3214438",
   "wscn:3214443",
-  "wscn:3214447"
+  "wscn:3214447",
+  "wscn:3214478",
+  "wscn:3214476"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15610",
   "tg:WatcherGuru/15611",
   "tg:WatcherGuru/15612",
   "tg:WatcherGuru/15613",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16738",
   "tg:WatcherGuru/16741",
   "tg:WatcherGuru/16743",
-  "tg:WatcherGuru/16744"
+  "tg:WatcherGuru/16744",
+  "tg:WatcherGuru/16746"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797170162.2846117,
+ "earnings_last_check": 1797170971.218044,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4014,7 +4014,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797169111.6758761,
+ "gas_last_check": 1797170369.4957957,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4920,7 +4920,7 @@
   "gas:CBMiowFBVV95cUxOSXU1NFVrLXNQY0M3d0tlS1dVbjdfTEw5RWU1MTVMMmRLVnptYVNQeG56Q3JkV2dpLUJYcUFHQWwyRlU0WTJHSVlVQW9wYkxwNXBGRENIOERWRDVFcy1nS19sLUJLTVl1VkludDFNZVhxbGNLZmR4UDdsa3QxVmxGc1pFNUxoWTN5VXJwaGQ5WFhSZ0tTTWtZOURQRlRIS0o0MWVn0gGoAUFVX3lxTE9DTnJTcHZUU3FORU5HazFMQmtaODZGQ1lTcnJwU3ZRNGg2WVZPM0Y4SHBObGlxdFBycUVmc25UUC11S05aN3N2b0loaGdnVUtvTXAzZUttMHBscy1ySTNnc0ZPQzR1WS16dEQ3NGV6WU1oaFFnYUFERndGWjJRY0Z1SGVETkdSbHZlSTl0dEV1OFdXNW84OTJHUU83Q0hJenozWGoyVGNyaA",
   "gas:CBMilAFBVV95cUxPbFFnN0UwZzZpTGZPR3YteENtSjRtdUN2MzB5NjRXdl9WdWRQbXY2WWQwM2YtVlFBWW1Nbl9ibVJ2eTV6UXNjWEVoNUtUa2VTRHdoaVhxN2F0U3A1VTZjS01yNDJBaUo1bGs4R042dl9tMlZFb2hKekxKWk1pdkc2cGEzTHV3WnBJSGRTcDl2REZLbVJm"
  ],
- "shows_last_day": "2026-12-12",
+ "shows_last_day": "2026-12-13",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -4952,7 +4952,8 @@
   "SPIE Advanced Lithography + Patterning 2027|90",
   "ASMS 2027（美国质谱学会年会）|180",
   "SATELLITE 2027（SATSHOW Week）|90",
-  "IWDC Sales & Purchasing Convention 2027|180"
+  "IWDC Sales & Purchasing Convention 2027|180",
+  "SpaceCom Expo 2027|30"
  ],
  "shows_v2": 1,
  "reset_id": "2026-10-22-1",
@@ -7977,18 +7978,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796850473.342394,
-   "AP|An|As|I推|Me|PI|ag|c在|c工|es|ge|hr|ic|nc|nt|op|pi|ro|sA|sa|ss|sy|th|yn|出A|在M|工具|推出"
-  ],
-  [
-   1796850533.1247911,
-   "7因|AD|Ad|BE|DB|EO|O盘|be|do|eA|ob|于预|价跌|低于|后股|因营|收预|测低|盘后|股价|营收|超7|跌超|预期|预测"
-  ],
-  [
-   1796850589.4882555,
-   "04|05|07|08|12|1半|2区|2月|30|3网|59|73|78|81|82|8科|9全|9日|ET|F收|F涨|F跌|TF|三1|业E|体E|全球|区域|半导|各异|周三|域银|导体|异银|技股|技行|指数|收跌|数E|日美|月9|涨0|涨3|涨跌|球科|科技|络股|网络|美股|股指|股行|行E|行业|跌0|跌各|银行"
-  ],
   [
    1796850649.289317,
    "00|0亿|0次|1月|20|30|40|Bl|Gl|Ne|Or|eO|en|ew|gi|ig|in|le|lu|nn|n火|n首|ri|ue|wG|一次|下一|于明|亿美|伦N|伦火|元公|元蓝|公司|划于|划明|前客|单积|压超|压金|发射|可支|台建|司称|司计|合预|后每|外新|多达|官表|客户|射台|射新|射计|展符|席执|年1|年发|年可|建发|建成|成后|户订|执行|持多|支持|新建|新格|明年|月进|期此|格伦|次发|次客|次目|此外|每年|源B|源计|火箭|目前|示公|积压|称新|符合|箭下|箭逾|美元|色起|蓝色|行官|行进|表示|计划|订单|起源|超3|超过|达4|过3|进展|进行|逾2|金额|预期|额超|首席"
@@ -11176,12 +11165,21 @@
   [
    1797169068.6890085,
    "02|0美|10|11|1彭|20|26|27|34|36|4景|6年|6而|7年|Va|Wi|an|ck|de|ec|en|ho|im|k表|mV|nd|nh|oe|一些|一定|下跌|且新|业务|两位|为1|为3|为抵|主管|了相|于全|五2|些大|产华|仍处|位数|位经|供了|债券|债务|健而|入2|全球|六年|兴市|其涨|具备|具有|冲击|冲新|况稳|击提|则预|利率|到1|到两|到良|制国|券回|券持|券指|券有|券累|券进|务业|务联|华尔|博汇|发生|发达|可比|同类|周五|回报|团预|固定|国银|国际|在发|地位|场债|场同|场地|场央|场本|场标|型银|增长|处于|备较|外部|大型|大的|央行|好控|定收|定转|实际|将达|尔街|已重|币债|市场|席主|幅将|平为|年新|年时|年跑|强的|当大|彭博|得到|御外|心通|志着|性核|截至|投资|报率|抵御|持续|指数|据显|控制|提供|支状|收支|收益|政策|数下|数据|数高|新兴|新具|时已|明年|显示|景顺|有望|有韧|望连|本币|标志|核心|正在|比的|水平|汇编|济增|涨幅|状况|率为|率仍|率将|率约|球固|球较|生一|的发|的实|的市|的投|的数|的缓|益投|盛集|相当|着全|示截|示新|稳健|第六|策利|管W|类资|累计|约为|约新|纽约|经济|续第|续跑|缓冲|编的|美国|者的|而且|而可|联席|胀得|至周|良好|行则|行的|行预|街一|表示|计2|计其|计回|计明|资产|资者|资逻|赢发|跌3|跑赢|转变|较强|较高|辑正|达到|达市|进入|连续|通胀|逻辑|部冲|重新|银行|长具|际收|际政|集团|韧性|顺驻|预计|驻纽|高水|高盛"
+  ],
+  [
+   1797170425.7194343,
+   "12|16|2月|6日|与科|业峰|于1|会并|会面|克斯|公司|出席|司首|商业|官会|定于|峰会|席商|席执|并与|执行|技公|斯新|新闻|日出|普定|月1|朗普|特朗|福克|科技|行官|面福|首席"
+  ],
+  [
+   1797170428.249636,
+   "0万|11|12|15|1亿|1日|2月|2美|38|44|4万|4股|52|58|5万|69|80|81|86|91|94|95|AD|A类|C披|DD|DO|DS|EC|In|Lt|O创|PD|SE|St|S代|S对|S每|Wa|al|d提|ee|en|es|et|ln|me|nt|nu|nv|re|st|tI|tL|tS|td|tm|tr|ut|ve|一事|一份|一财|万份|万美|万股|主体|事暂|交拟|交易|人民|人黄|亿元|代表|件显|价9|份A|份对|份总|份拟|份拼|份文|会S|体W|体拟|值折|值约|元截|元折|元测|元美|关联|减持|出售|分拼|划出|创始|到约|券交|券通|发稿|合人|员会|售9|售股|售证|售部|回应|国存|国证|地时|多P|多多|多方|多最|多美|多股|始人|委员|存托|对应|就黄|峥关|峥减|币约|币达|市值|应一|应市|应约|当地|总市|截至|托股|批A|折合|披露|拟出|拼多|持一|持股|按照|提交|收盘|文件|新收|方面|无回|日拼|日黄|时间|易委|显示|普通|暂无|最新|月1|本次|次拟|每份|民币|测算|照1|的一|盘价|知计|示当|稿拼|算这|类普|约3|约5|约8|美元|美国|联持|股A|股主|股份|股按|股普|股本|至发|表4|计划|证券|达到|这批|通知|通股|部分|间1|露的|面就|黄峥"
+  ],
+  [
+   1797171025.32731,
+   "0峰|20|G2|一些|为G|了一|些贸|代表|们已|会敲|协议|国贸|定了|尔我|峰会|已为|我们|敲定|易代|易协|格里|美国|表格|贸易|里尔"
   ]
  ],
  "futu": [
-  "futu:1007157550",
-  "futu:1007157503",
-  "futu:1007157371",
   "futu:1007157121",
   "futu:1007157115",
   "futu:1007157062",
@@ -11978,7 +11976,10 @@
   "futu:1007243204",
   "futu:1007243156",
   "futu:1007243416",
-  "futu:1007243305"
+  "futu:1007243305",
+  "futu:1007243478",
+  "futu:1007243473",
+  "futu:1007243447"
  ],
  "news_recent": [
   [
