@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3211737",
-  "wscn:3211736",
-  "wscn:3211735",
   "wscn:3211734",
   "wscn:3211914",
   "wscn:3211913",
@@ -1709,7 +1706,10 @@
   "wscn:3214585",
   "wscn:3214594",
   "wscn:3214605",
-  "wscn:3214604"
+  "wscn:3214604",
+  "wscn:3214631",
+  "wscn:3214630",
+  "wscn:3214626"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797221900.8687446,
+ "earnings_last_check": 1797222588.3934758,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4014,7 +4014,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797221087.054657,
+ "gas_last_check": 1797222346.209578,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4119,7 +4119,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMivAFBVV95cUxNQWhubHZZQU02OUlmZGMtMUxVUnVIZTczVWduS2VNcW5HWnVfSzRJcG9fa0oxbWNzNzJUcVJQdjBXaDI0S292WVZvc1p6SkJZc3hOdHpUTGZ0SndJQmZPN0xSRTJLTWFGdzgyVkZwakVGR01WSi02Z2hveDlSRzBzQTQ4dmptUFlNUURfdWp0Mmdlb3lzUDNWUVV3ZUZ1VmhLNW5VRE5GdkM3VWRlZl9xaDdxOF9NUHZMUURwTw",
   "gas:CBMiowFBVV95cUxNSGp3bFNLT0xaTVltMy1SQkFuTmNUR0EzVFN4NjNYVzBaYk8zUlpmVHJscGZUeFgteFBGSHZTNFBydnRSc2s0aURNdGVCcDRTOFdObVRUSGlUY3FxeDNacm1NQnBOcWhNdE9WNjNiX2kyREQzenVRcWpKV0V2V1VpaWpmQ1NnRzBhRjJzdlhKdGhhQ0ViN253bU5YcWc5cTRubGVJ",
   "gas:CBMi3AFBVV95cUxNM1BHMUYtdXhNb04wRjlmd010VzFaa0dVTGNhVHVQaTB2akVGVnhjSVk1WHVjNU5ONVFxai1zY21BN09lZWpYbjZUUXhJcVA5dmZhMVcySUxDVUNFcldUSVhJcURIaUtBUGpjQ0t3VmJzcXlXcVZZVV9FQmpRZC1YT1BvT1Y1bGY1cVZtbzdKeTBzRUpsTzJfMkIweFNYUl9NUnBsSEQ0M1ZWVV96NUlTTFVOVXRmb3E0Y1l3ek9NRk4tQzYxVFRkQTFkT0xlSU9odTZla1FjTmNjek16",
   "gas:CBMijgFBVV95cUxNc0xkSFQxdWFhUk5aMlN5c3FublMxbVUzMExnX19KdlFJT0ZocDlxSjhRRHplaGg1RHNvRFZOelBjcnhKTGRsUk5mczY4ZWJPU1ZqcjVwU3kwelFmcGVzNnBSWXdGSHUyR0I1TE9mUm5UeFBsWDNENDd2VGgyU19TTEZ0SE16X1BHWHlkcnpB",
@@ -4918,7 +4917,8 @@
   "gas:CBMiTkFVX3lxTE1vang0T05fbHFVc0syX3J2bFotZ3h1ZzZ3UHpIUWVqWWR1aklhX2t0Q01ra1NOalhqek5aQ0xYdDVWSHlfR2dLczFWWHlyQQ",
   "gas:CBMitwFBVV95cUxOVXdPbTNOcnYwZTFEVjBSS3NSZUhOXzV0RHZvRENqZTR2QVI5Vi1scU84X0tzM0xwdWdhXzVIQm14U3U1SkFzOGk2MHFrNjNHZWw0NjBUWEQ5RXJaSEhIY1Z5LTUxT084RmRPS2NZSllsTmhOU3lVTGdSOHU1djlsZUp5NWJUWTlhcjhhVUZNVXhUVlpubGRlcVFnOE12cnJuZ0lMTVZQNWtobHQyRHZvZVFwSXFuTFE",
   "gas:CBMinwFBVV95cUxNR1lZb1EyN2czeWpQbnVETUlLeVpkblNjTnJiNUxQQS1NZVFBVkdCclplNENPMzZ6S1hVNF9YeVNOdlFNZk1BOTA0Yl83dm5Dc2tQZ0RPbFc5dHlhMkpNUndRU0JqZWJTWWFjaWJFTnV5QVFoc1ZWSlJPMkFoak0ya21fRW1EcE9hYjJsRmgxWDhoakdubXBOcXRQS3VoOG8",
-  "gas:CBMizgFBVV95cUxNLXFlUXBMMTR3R1pPa3B6QUx1TkdrWUtBVkxZMWZjekRsUW56LU9FdHRZUVVUMHZyOTkwZWllMDg3QldvTTlBVlRsRDBRNkZUOUxFLW9HRDBuUFlCN2ZlMFg5b0U1Vks2VUU1U3B5VU1xS2tRMDdnaHRYdlRyUUEyUFhFaEdRSGpMejVUOGNRVVh6LVR4dlVVbUlhRzNubVdNaEtSRmVOWF9RMTNyQV9KTTc1NHMtOU9yRFU2Rjl6TU1yU202ejUwbmlOZDFMZw"
+  "gas:CBMizgFBVV95cUxNLXFlUXBMMTR3R1pPa3B6QUx1TkdrWUtBVkxZMWZjekRsUW56LU9FdHRZUVVUMHZyOTkwZWllMDg3QldvTTlBVlRsRDBRNkZUOUxFLW9HRDBuUFlCN2ZlMFg5b0U1Vks2VUU1U3B5VU1xS2tRMDdnaHRYdlRyUUEyUFhFaEdRSGpMejVUOGNRVVh6LVR4dlVVbUlhRzNubVdNaEtSRmVOWF9RMTNyQV9KTTc1NHMtOU9yRFU2Rjl6TU1yU202ejUwbmlOZDFMZw",
+  "gas:CBMiwgFBVV95cUxNTHphQ2tSblVhTWhMTWwwZWM1NDVEWGUyS0lrN2J3VHVyYktyUGY5MkV2QjRibGhlZV91My1OZVN4cnd0Ymw1M1J3YjVtQ3dBc1JqWFh6TGtSU2FCdnFUZ0VYZVVHTXFfdUZsLV9oSEFzcExyWjlNS3dIWXRhUnJ1WjZwN3F0ZW1QN3J5SzlHcE1YeXJoelhSeHo2OHR1SnRuWlNZX1NRbTV0RmtWRVdOSHhaUlpqX1dsTlByLVV3ZjAtUQ"
  ],
  "shows_last_day": "2026-12-13",
  "shows_init": "2026-10-22",
@@ -7176,7 +7176,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152322",
   "tg:FinancialJuice/152321",
   "tg:FinancialJuice/152320",
   "tg:FinancialJuice/152336",
@@ -7975,30 +7974,11 @@
   "tg:FinancialJuice/153128",
   "tg:FinancialJuice/153129",
   "tg:FinancialJuice/153130",
-  "tg:FinancialJuice/153131"
+  "tg:FinancialJuice/153131",
+  "tg:FinancialJuice/153132"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796853266.704923,
-   "AO|DA|NV|O未|VD|伟达|制环|并维|持有|控制|效的|有效|未能|环境|的控|维持|能设|英伟|计并|设计|达N"
-  ],
-  [
-   1796853327.4388976,
-   "AO|DA|NV|O正|VD|伟达|全许|可要|员工|国安|在审|安全|审查|工美|查员|正在|美国|英伟|要求|许可|达N"
-  ],
-  [
-   1796853328.9108768,
-   "AO|DA|NV|O公|VD|为准|伟达|公司|准则|则和|司高|和管|基调|层未|当的|未能|树立|理基|理层|的行|立适|管理|级管|能树|英伟|行为|达N|适当|高级"
-  ],
-  [
-   1796853547.6557348,
-   "CL|DC|EX|Lt|NE|TD|XT|d对|td|保持|制方|多选|对调|开放|态度|持开|探索|控制|放态|整控|方案|案探|索诸|诸多|调整|选项|项保"
-  ],
-  [
-   1796853605.0887885,
-   "02|20|25|5财|AO|DA|NV|O不|VD|不应|伟达|依赖|年年|年度|应依|度报|报告|英伟|财年|赖2|达N"
-  ],
   [
    1796853606.6859956,
    "AO|DA|NV|O公|VD|举报|伟达|信息|公司|内部|到的|司未|实施|对内|息实|报信|报热|收到|效管|施有|有效|未能|热线|的举|管控|线收|能对|英伟|达N|部举"
@@ -11178,16 +11158,29 @@
   [
    1797219220.4507146,
    "07|0涨|0跌|10|13|15|18|1跌|20|21|27|28|32|33|35|47|49|50|51|52|55|56|57|59|6港|6领|72|78|79|7港|7能|81|86|8标|8领|91|92|95|97|98|99|ET|F1|F5|F午|TF|一港|不一|化工|午间|工E|收盘|普油|标普|气E|汽车|油气|涨4|涨5|涨跌|港股|源化|盘涨|股汽|股通|能源|跌2|跌3|跌不|车E|通汽|间收|领涨|领跌"
+  ],
+  [
+   1797221928.013378,
+   "99|9的|Az|FT|MS|O就|SF|TO|e存|re|ur|zu|一步|作已|储问|取得|受影|响虚|复工|存储|就A|展超|工作|已取|已恢|影响|得进|微软|恢复|拟机|机现|步进|现已|的受|示恢|虚拟|表示|超过|软M|过9|进一|进展|问题|题表"
+  ],
+  [
+   1797222221.6488323,
+   "00|02|03|05|0指|10|19|20|22|25|26|2美|2韩|3巴|50|5和|5指|6年|9中|AI|I相|一个|一在|一定|一方|一热|一种|上涨|下了|下挫|个完|中国|临近|为在|为市|主管|之际|乐观|也呈|也密|了历|了夏|了降|于年|亚洲|交易|产持|人工|今年|以来|们对|们认|价指|会出|低风|体而|偏好|克1|克莱|关交|关注|出现|分别|切关|创下|别上|动股|势标|升带|即一|历了|历史|口我|另一|可能|史新|合约|合股|同时|后一|后年|否出|启之|呈现|周一|周开|和0|和纳|回升|国市|国综|国金|国香|图尔|圣诞|在2|在临|在今|在经|场也|场会|场有|场走|复苏|夏季|多投|大幅|好回|季以|完整|宏观|定程|寄望|密切|对风|尔科|工智|巴克|市创|市场|市普|带来|幅下|年底|年推|年最|底出|底可|底时|底风|度的|开启|强日|态势|态度|总体|恒生|情即|情同|我们|投资|报周|择了|持更|指数|挫后|据英|推动|敞口|数上|数和|数的|整交|斯达|新高|方面|日经|时也|时报|时选|易周|易是|是否|是这|普5|普遍|智能|更乐|最后|有一|望于|期货|来的|查表|标普|正是|注人|洲宏|洲股|涨0|涨1|涨2|涨另|涨态|港恒|潮在|点认|热潮|特查|现一|现上|现圣|现裂|生指|略主|痕正|的上|的复|的大|的态|的期|相关|示市|种年|种观|科特|程度|策略|管米|米图|约分|纳斯|经2|经历|综合|美国|者在|者寄|而言|股价|股市|能A|能会|苏总|英国|莱银|融时|行亚|行情|表示|裂痕|观点|观的|观策|言我|认为|许多|诞行|货合|资产|资者|走强|走高|达克|近年|这一|选择|遍走|金融|银行|际市|降低|险偏|险敞|险资|面许|韩国|风险|香港|高亚|高投"
+  ],
+  [
+   1797222340.969905,
+   "Az|e存|re|ur|zu|乎所|储服|几乎|务均|受影|响的|均已|存储|已恢|影响|微软|恢复|所有|有受|服务|的A|软几"
+  ],
+  [
+   1797222640.8764226,
+   "02|03|0亿|0以|10|12|14|19|1年|27|2年|2恒|2月|3汽|40|4比|7创|91|99|A股|七个|三大|上贾|业倡|业务|业景|业板|个季|中国|主流|亚迪|产1|亭放|人法|亿美|以上|以来|份蔚|企业|体走|倡议|元日|公司|冲高|冶炼|减产|出出|出口|创1|创业|制管|制造|力股|务大|务部|升至|半日|单报|口管|司移|合减|名单|向1|商务|善A|器人|回落|国主|国商|国辛|型制|大型|大指|大转|季度|宣布|将德|已烧|布业|年以|年已|度改|弃造|强港|德国|德豪|总中|恒指|恒生|战机|技指|报道|拉第|指半|指数|掉4|控名|改善|放弃|数冲|数升|数涨|整车|料有|日本|日涨|早间|景气|最高|月大|有限|未来|本1|机器|材料|来宣|来最|来涨|板指|比亚|气指|汇总|汽车|法拉|流铜|涨0|涨1|涨超|港股|炼企|烧掉|瑟材|生科|电力|科技|移出|第未|管制|管控|续七|美元|联合|股三|股份|股冲|股集|至2|落创|落恒|蔚来|要闻|议联|豪瑟|贾跃|走强|超5|跃亭|车整|车电|车转|转向|转战|辛德|连续|迪股|造业|造车|道中|部将|铜冶|间要|闻汇|限公|集体|高回|高连"
+  ],
+  [
+   1797222700.9245143,
+   "0加|11|13|1月|21|23|2等|30|33|35|5欧|BC|CN|CP|C公|C采|EC|I美|M2|Mu|NB|OP|PE|PI|al|em|le|m接|sa|us|一场|下均|中国|为北|主席|了解|京时|人民|以下|会融|供应|信小|储主|公布|关注|内请|加一|加德|加拿|北京|历了|原油|参加|发布|受C|可能|告2|国1|国圣|圣路|场小|场报|均为|增人|增量|大1|央行|定O|小程|小组|币供|币贷|市场|布中|布月|席M|序搜|应1|度原|待定|微信|德参|报告|拉加|拿大|接受|提醒|搜索|斯联|新增|日内|时间|易斯|更多|月C|月M|月度|月社|模增|欧洲|款待|民币|油市|注以|洲央|点关|社会|程序|等货|索见|组讨|美国|联储|能发|融资|行行|行长|见闻|规模|解更|讨论|论微|访2|请重|货币|贷款|资规|路易|醒日|采访|重点|量新|长拉|间可|闻历"
   ]
  ],
  "futu": [
-  "futu:1007180028",
-  "futu:1007180010",
-  "futu:1007179805",
-  "futu:1007179719",
-  "futu:1007179717",
-  "futu:1007179457",
-  "futu:1007179390",
   "futu:1007179391",
   "futu:1007179359",
   "futu:1007179197",
@@ -11980,13 +11973,16 @@
   "futu:1007263110",
   "futu:1007263069",
   "futu:1007262967",
-  "futu:1007262938"
+  "futu:1007262938",
+  "futu:1007263538",
+  "futu:1007263481",
+  "futu:1007263464",
+  "futu:1007263431",
+  "futu:1007263408",
+  "futu:1007263400",
+  "futu:1007263301"
  ],
  "news_recent": [
-  [
-   1796317767.5488915,
-   "$neta charm cto device expectations meta muse sales tops"
-  ],
   [
    1796317831.3627424,
    "$nvda alice asset chinese found huang intelligence may news nvidia nyt out story"
@@ -15182,6 +15178,10 @@
   [
    1797221422.8092773,
    "$ant amodei anthropic ceo company dario doesn don fully going his how inside know models own them they understand what work"
+  ],
+  [
+   1797221931.680465,
+   "advanced affected azure further issue microsoft recovery reported restored storage vms"
   ]
  ],
  "opt_daily_embed": {
