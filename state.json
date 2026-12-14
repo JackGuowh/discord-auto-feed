@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212361",
-  "wscn:3212360",
-  "wscn:3212359",
-  "wscn:3212358",
   "wscn:3212368",
   "wscn:3212367",
   "wscn:3212366",
@@ -1709,7 +1705,11 @@
   "wscn:3215124",
   "wscn:3215129",
   "wscn:3215128",
-  "wscn:3215127"
+  "wscn:3215127",
+  "wscn:3215134",
+  "wscn:3215133",
+  "wscn:3215132",
+  "wscn:3215131"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3598,7 +3598,7 @@
   "market_fg:2026-12-14",
   "movers_pre:2026-12-14"
  ],
- "earnings_last_check": 1797280189.981942,
+ "earnings_last_check": 1797281071.7330565,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7186,15 +7186,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152502",
-  "tg:FinancialJuice/152501",
-  "tg:FinancialJuice/152511",
-  "tg:FinancialJuice/152510",
-  "tg:FinancialJuice/152509",
-  "tg:FinancialJuice/152508",
-  "tg:FinancialJuice/152507",
-  "tg:FinancialJuice/152506",
-  "tg:FinancialJuice/152524",
   "tg:FinancialJuice/152523",
   "tg:FinancialJuice/152522",
   "tg:FinancialJuice/152521",
@@ -7985,22 +7976,19 @@
   "tg:FinancialJuice/153298",
   "tg:FinancialJuice/153301",
   "tg:FinancialJuice/153302",
-  "tg:FinancialJuice/153303"
+  "tg:FinancialJuice/153303",
+  "tg:FinancialJuice/153312",
+  "tg:FinancialJuice/153311",
+  "tg:FinancialJuice/153310",
+  "tg:FinancialJuice/153309",
+  "tg:FinancialJuice/153308",
+  "tg:FinancialJuice/153307",
+  "tg:FinancialJuice/153306",
+  "tg:FinancialJuice/153305",
+  "tg:FinancialJuice/153304"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796915013.9606197,
-   "AM|BC|CN|C亚|MZ|NB|NO|O选|Re|Sp|ZN|ac|at|ce|el|e合|it|iv|la|pa|ti|ty|vi|yS|下太|与埃|中与|亚马|克施|公司|司R|合作|埃里|太空|密特|据C|施密|旗下|特旗|空公|选中|逊A|里克|马逊"
-  ],
-  [
-   1796915195.75885,
-   "02|0多|20|28|70|8年|AM|Le|MZ|NO|O亚|Re|R将|R确|Sp|Te|ZN|ac|an|at|ce|el|eo|er|e签|it|iv|la|nR|o已|pa|ra|rr|ti|ty|vi|yS|与R|亚马|从2|代低|低轨|使用|保获|其可|几代|前及|务T|助部|协助|协议|卫星|及未|发射|可重|型运|复使|多次|射服|将从|将通|已与|年起|当前|得7|新协|服务|未来|来几|次发|火箭|用的|的重|确保|签署|箭T|署当|署新|获得|议将|起协|轨卫|载火|过其|运载|逊A|逊L|通过|部署|重型|重复|马逊"
-  ],
-  [
-   1796915252.7161007,
-   "13|36|68|8亿|AE|BA|E系|亿美|元装|公司|军1|司赢|合同|国陆|得美|援车|救援|甲救|系统|统公|美元|美国|装甲|赢得|车合|陆军"
-  ],
   [
    1796915495.679693,
    "00|06|07|0指|10|13|17|1刷|3银|50|6纳|77|7半|7小|7点|7生|7纳|87|低道|体指|克1|刷新|半导|导体|小盘|幅超|技指|指数|指跌|数跌|斯达|新日|日低|普5|标普|点跌|物科|生物|盘股|科技|纳指|纳斯|股指|行指|超1|超过|跌0|跌1|跌8|跌幅|跌超|达克|过1|道指|银行"
@@ -11188,22 +11176,21 @@
   [
    1797280066.1790223,
    "BC|Be|CN|C的|NB|Qu|ck|ec|ic|ky|k我|ui|yQ|不会|会接|信托|受来|巴菲|我不|托的|接受|来自|特信|的B|的资|自巴|菲特|资金"
+  ],
+  [
+   1797280528.6985087,
+   "与越|会消|南的|国总|就会|很快|快就|总统|易赤|普很|朗普|消除|特朗|的贸|统特|美国|贸易|赤字|越南|除与"
+  ],
+  [
+   1797281006.0986373,
+   "0峰|20|Cl|G2|N采|Sh|aS|au|ba|di|ei|he|ia|in|la|m表|nb|ud|um|上下|上周|上签|下周|不会|不能|与美|业做|举行|事实|二十|于迈|五就|们上|会上|会在|会期|会签|会继|会谈|但会|但双|体N|体表|作事|做法|共识|关工|利益|到双|制造|前双|十国|协议|原本|双方|双边|发生|受墨|可不|同意|周于|周五|周末|周还|和墨|和美|哥和|哥当|哥总|哥的|团G|围绕|国不|国和|国总|国集|在G|在接|在本|在此|地媒|墨方|墨西|她原|姆C|姆在|姆对|媒体|定协|实上|害墨|密举|对该|将举|就已|峰会|工作|已同|已达|希望|当地|得到|必须|总统|意推|成共|我们|损害|接受|推进|推迟|摩擦|擦辛|敲定|新的|方不|方周|方已|方认|时不|时表|易协|普敲|暂时|朗普|望在|期间|末围|本周|本希|次访|此前|此次|法发|然她|特朗|生摩|的二|的会|的利|相关|示墨|示我|示虽|签署|绕制|统特|统美|统辛|继续|续推|署协|署双|署辛|美国|能损|虽然|行新|行的|表示|西哥|认可|议但|议墨|议必|议此|访时|访问|识暂|该媒|谈协|贸易|辛鲍|边贸|达成|迈阿|还将|进相|迟签|造业|采访|问期|间与|间签|阿密|集团|须得|鲍姆"
+  ],
+  [
+   1797281126.3469522,
+   "0晚|20|CE|EO|G2|O黄|仁勋|今晚|会出|伟达|克今|出席|勋是|否会|国总|宴需|将出|席G|总统|斯克|是否|晚宴|晚将|普马|朗普|特朗|确认|统特|美国|英伟|要确|认英|达C|需要|马斯|黄仁"
   ]
  ],
  "futu": [
-  "futu:1007240796",
-  "futu:1007240781",
-  "futu:1007240725",
-  "futu:1007240923",
-  "futu:1007241225",
-  "futu:1007241349",
-  "futu:1007241246",
-  "futu:1007241508",
-  "futu:1007241649",
-  "futu:1007241784",
-  "futu:1007241732",
-  "futu:1007241728",
-  "futu:1007241850",
   "futu:1007242081",
   "futu:1007242410",
   "futu:1007242505",
@@ -11990,25 +11977,22 @@
   "futu:1007325632",
   "futu:1007325617",
   "futu:1007325281",
-  "futu:1007326000"
+  "futu:1007326000",
+  "futu:1007326801",
+  "futu:1007326780",
+  "futu:1007326781",
+  "futu:1007326782",
+  "futu:1007326779",
+  "futu:1007326775",
+  "futu:1007326488",
+  "futu:1007326474",
+  "futu:1007326465",
+  "futu:1007326401",
+  "futu:1007326399",
+  "futu:1007326395",
+  "futu:1007326381"
  ],
  "news_recent": [
-  [
-   1796359700.7119768,
-   "cpi estimated inflation"
-  ],
-  [
-   1796359702.7508302,
-   "account crude current deal finalization india moderation prices support trade"
-  ],
-  [
-   1796359704.690132,
-   "cad crude deal finalizing global india moderation positive prices trade"
-  ],
-  [
-   1796368856.9138532,
-   "2026 2027 2028 barclays basis forecasts gdp growth outlook real slow"
-  ],
   [
    1796370955.5105019,
    "$asml 1750 2150 asml bank cuts deutsche price target"
@@ -15192,6 +15176,22 @@
   [
    1797278018.9004698,
    "$nvda attend ceo dinner familiar g20 huang nvidia person resort trump"
+  ],
+  [
+   1797280829.1251335,
+   "$nvda blanche investigations multiple nvidia scandal underway"
+  ],
+  [
+   1797280831.2009706,
+   "$nvda alice blanche certainly huang not saying spy whether"
+  ],
+  [
+   1797281068.9827669,
+   "coming dinner musk tonight trump"
+  ],
+  [
+   1797281129.7722595,
+   "$nvda asked check coming dinner guests huang trump"
   ]
  ],
  "opt_daily_embed": {
