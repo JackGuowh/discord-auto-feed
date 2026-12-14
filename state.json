@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15613",
   "tg:WatcherGuru/15614",
   "tg:WatcherGuru/15615",
   "tg:WatcherGuru/15616",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16744",
   "tg:WatcherGuru/16746",
   "tg:WatcherGuru/16748",
-  "tg:WatcherGuru/16749"
+  "tg:WatcherGuru/16749",
+  "tg:WatcherGuru/16750"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797215808.3909974,
+ "congress_last_check": 1797217656.7294755,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797216913.399224,
+ "earnings_last_check": 1797217729.2515771,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4014,7 +4014,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797216168.435716,
+ "gas_last_check": 1797217415.1610103,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7980,10 +7980,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1796853145.9370034,
-   "AO|DA|NV|O警|VD|临融|云服|人工|伟达|兴云|力新|务商|告人|商正|工智|延迟|新兴|智能|服务|正面|算力|能算|英伟|融资|警告|资延|达N|面临"
-  ],
-  [
    1796853264.952692,
    "CE|EO|JP|MN|NC|O戴|PM|于公|全问|公私|力于|合作|团致|大通|安全|就网|戴蒙|摩根|根大|私合|络安|网络|致力|蒙就|通J|问题|集团|题集"
   ],
@@ -11178,11 +11174,13 @@
   [
    1797216669.7808583,
    "01|06|16|18|20|3万|60|63|8年|AI|AP|Ch|Io|PP|P显|T市|et|hi|ip|le|oT|pl|t芯|一家|万元|上海|业管|东同|为股|于2|云玚|产品|件销|份有|企业|企查|体分|供商|信息|元企|入股|全资|公司|公开|册资|决方|分立|务集|勇芯|包含|半导|及产|及服|发生|变更|司上|司为|司全|司发|司成|同时|向A|含集|咨询|品销|售半|售等|售集|商勇|商变|器件|团入|团股|围包|场的|增至|增蚂|子公|家面|导体|工商|市场|年经|开信|息显|成电|成立|技企|技是|技有|技集|提供|新增|方案|无锡|日无|时注|是一|显示|更新|有限|服务|本增|查A|查信|查查|案提|注册|海云|片及|片级|片设|玚企|理咨|生工|电路|的C|示勇|示该|示近|科技|立于|立器|等公|管理|级解|经营|股东|股份|股芯|至1|芯片|芯科|范围|营范|蚁科|蚁集|蚂蚁|解决|计及|计集|设计|询有|该公|资子|资本|路芯|路设|路销|近日|销售|锡勇|限公|集团|集成|面向"
+  ],
+  [
+   1797217652.9649417,
+   "AN|An|NT|O在|TO|cA|hr|ic|nt|op|pi|ro|th|下跌|中下|交易|在夜|夜盘|易中|盘交|跌3"
   ]
  ],
  "futu": [
-  "futu:1007176429",
-  "futu:1007176304",
   "futu:1007176190",
   "futu:1007178715",
   "futu:1007178295",
@@ -11980,7 +11978,9 @@
   "futu:1007259038",
   "futu:1007258492",
   "futu:1007259692",
-  "futu:1007259605"
+  "futu:1007259605",
+  "futu:1007260791",
+  "futu:1007260572"
  ],
  "news_recent": [
   [
