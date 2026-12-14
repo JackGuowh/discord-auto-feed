@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15614",
   "tg:WatcherGuru/15615",
   "tg:WatcherGuru/15616",
   "tg:WatcherGuru/15618",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16746",
   "tg:WatcherGuru/16748",
   "tg:WatcherGuru/16749",
-  "tg:WatcherGuru/16750"
+  "tg:WatcherGuru/16750",
+  "tg:WatcherGuru/16751"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797217656.7294755,
+ "congress_last_check": 1797219489.647129,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797219354.4197156,
+ "earnings_last_check": 1797220211.098442,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4014,7 +4014,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797218641.4371343,
+ "gas_last_check": 1797219847.8101654,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11181,8 +11181,6 @@
   ]
  ],
  "futu": [
-  "futu:1007178154",
-  "futu:1007178124",
   "futu:1007178017",
   "futu:1007178031",
   "futu:1007177979",
@@ -11980,13 +11978,11 @@
   "futu:1007261919",
   "futu:1007261858",
   "futu:1007261814",
-  "futu:1007261540"
+  "futu:1007261540",
+  "futu:1007262238",
+  "futu:1007262121"
  ],
  "news_recent": [
-  [
-   1796317407.53304,
-   "$nvda allows china government huang nvidia only sell should"
-  ],
   [
    1796317765.1887934,
    "$nvda 2023 alice end huang met"
@@ -15182,6 +15178,10 @@
   [
    1797195626.0068576,
    "azure breach cybersecurity finds initial issue microsoft review sign storage"
+  ],
+  [
+   1797220032.7544777,
+   "$ant amodei anthropic ceo china create dario deploy dominate drones mass millions society surveillance use warns world"
   ]
  ],
  "opt_daily_embed": {
