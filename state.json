@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212310",
-  "wscn:3212333",
   "wscn:3212332",
   "wscn:3212336",
   "wscn:3212335",
@@ -1709,7 +1707,9 @@
   "wscn:3215094",
   "wscn:3215100",
   "wscn:3215099",
-  "wscn:3215102"
+  "wscn:3215102",
+  "wscn:3215108",
+  "wscn:3215106"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3598,7 +3598,7 @@
   "market_fg:2026-12-14",
   "movers_pre:2026-12-14"
  ],
- "earnings_last_check": 1797274436.992752,
+ "earnings_last_check": 1797275301.797647,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4017,7 +4017,7 @@
   "er:2026-12-11:JOUT",
   "er:2026-12-14:ZDGE"
  ],
- "gas_last_check": 1797274196.3034072,
+ "gas_last_check": 1797275429.5991178,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7186,10 +7186,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152481",
-  "tg:FinancialJuice/152480",
-  "tg:FinancialJuice/152482",
-  "tg:FinancialJuice/152490",
   "tg:FinancialJuice/152489",
   "tg:FinancialJuice/152488",
   "tg:FinancialJuice/152487",
@@ -7985,22 +7981,14 @@
   "tg:FinancialJuice/153278",
   "tg:FinancialJuice/153277",
   "tg:FinancialJuice/153276",
-  "tg:FinancialJuice/153279"
+  "tg:FinancialJuice/153279",
+  "tg:FinancialJuice/153283",
+  "tg:FinancialJuice/153282",
+  "tg:FinancialJuice/153281",
+  "tg:FinancialJuice/153280"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796913113.466826,
-   "00|02|03|06|07|08|0报|0指|10|13|19|20|23|24|2报|2点|31|36|38|3点|42|43|44|4报|4点|50|51|60|6点|72|74|80|84|87|8点|91|99|9点|业平|低开|克综|合指|均指|工业|幅0|平均|开1|开4|开5|报2|报5|报7|指数|数低|斯工|斯达|普5|标普|点纳|点跌|点道|琼斯|纳斯|综合|跌幅|达克|道琼"
-  ],
-  [
-   1796913114.977259,
-   "00|09|0指|10|14|22|4C|4N|56|6特|9半|9美|An|Co|Me|Ne|We|aA|av|bi|c至|eW|ea|eb|et|e跌|hr|ic|iu|nt|op|or|pi|re|ro|s集|ta|th|us|ve|伟达|体指|克1|初英|半导|团英|多涨|多跌|导体|尔闪|希捷|开盘|技等|拉M|指数|捷科|数跌|斯拉|斯达|涨2|特尔|特斯|盘初|盘纳|科技|等至|纳斯|美股|股开|股盘|至多|英伟|英特|跌0|跌1|跌4|跌5|达克|达跌|迪希|闪迪|集团"
-  ],
-  [
-   1796913117.4147668,
-   "00|01|02|04|06|0报|0指|0日|0点|10|11|12|13|14|16|20|21|23|29|2月|32|39|3报|43|46|48|49|50|57|5点|60|63|69|72|74|85|88|8点|94|99|9报|9点|下跌|克综|合指|周四|四开|幅0|幅1|开盘|报2|报5|报7|指数|数1|斯指|斯达|日周|普5|月1|标普|点标|点纳|点跌|琼斯|盘下|纳斯|综合|跌1|跌4|跌5|跌幅|达克|道琼"
-  ],
   [
    1796913230.4342115,
    "02|04|06|08|13|34|4在|4科|6网|8银|ET|F半|F跌|TF|业E|业指|体E|初领|半导|在美|导体|工业|技行|指数|数E|盘初|科技|络股|网络|美股|股指|股盘|行业|超0|跌0|跌1|跌行|跌超|银行|领跌"
@@ -11188,18 +11176,21 @@
   [
    1797274611.845455,
    "一阶|下一|伊朗|出的|判条|受我|国必|必须|我方|接受|提出|方提|朗美|条件|段谈|的下|美国|谈判|阶段|须接"
+  ],
+  [
+   1797275002.8025222,
+   "16|6次|CX|O星|PC|SP|Sp|XO|XS|ac|ce|eX|pa|于周|划最|发射|周日|日发|早于|星舰|最早|次飞|第1|舰第|行计|计划|飞行"
+  ],
+  [
+   1797275238.01304,
+   "AI|Ch|GP|I将|I推|Op|PT|Pr|Sk|TP|at|di|en|e计|ha|iv|ky|nA|o用|pe|ro|tG|ve|yd|业高|人类|以人|以外|使用|允许|出S|区英|及所|向欧|商业|国瑞|士以|外的|将允|户以|户及|户逐|所有|控电|推出|操控|有商|机使|欧洲|步推|洲经|济区|瑞士|用户|用界|电脑|界面|的C|算机|类语|级用|经济|脑推|英国|计算|许用|语速|语音|过语|逐步|通过|速通|面O|面向|音操|高级"
+  ],
+  [
+   1797275421.9054098,
+   "CE|Ci|EO|OP|Pe|Se|Zh|ad|ao|cu|de|ec|el|en|es|gZ|ha|ie|it|lS|ng|o呼|ri|s的|ta|ti|ur|全问|决当|吁美|呼吁|国纽|地的|姆达|安全|尼解|市长|当地|的C|的安|约市|纽约|美国|解决|达尼|长马|问题|马姆"
   ]
  ],
  "futu": [
-  "futu:1007237825",
-  "futu:1007237803",
-  "futu:1007237787",
-  "futu:1007237903",
-  "futu:1007237889",
-  "futu:1007238141",
-  "futu:1007238137",
-  "futu:1007238326",
-  "futu:1007238313",
   "futu:1007238306",
   "futu:1007238365",
   "futu:1007238500",
@@ -11990,17 +11981,18 @@
   "futu:1007321577",
   "futu:1007321350",
   "futu:1007322470",
-  "futu:1007322464"
+  "futu:1007322464",
+  "futu:1007322890",
+  "futu:1007322889",
+  "futu:1007322882",
+  "futu:1007322854",
+  "futu:1007322835",
+  "futu:1007322830",
+  "futu:1007322822",
+  "futu:1007322515",
+  "futu:1007322490"
  ],
  "news_recent": [
-  [
-   1796346248.2342713,
-   "100 2026 anthropic december effective enter index nasdaq pbc"
-  ],
-  [
-   1796347504.062685,
-   "$ant 100 21st anthropic december join nasdaq"
-  ],
   [
    1796349395.8186767,
    "accc admitted ads ausnew australian breaching consumer google law statements website"
@@ -15192,6 +15184,14 @@
   [
    1797273893.6854534,
    "bloomberg enters housing market recession"
+  ],
+  [
+   1797274764.5105722,
+   "cooperation releases sanctions statement treasury"
+  ],
+  [
+   1797275061.9510796,
+   "$aapl altman apple burnham cook met openai sam tim"
   ]
  ],
  "opt_daily_embed": {
