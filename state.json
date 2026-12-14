@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15615",
   "tg:WatcherGuru/15616",
   "tg:WatcherGuru/15618",
   "tg:WatcherGuru/15620",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16748",
   "tg:WatcherGuru/16749",
   "tg:WatcherGuru/16750",
-  "tg:WatcherGuru/16751"
+  "tg:WatcherGuru/16751",
+  "tg:WatcherGuru/16753"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797219489.647129,
+ "congress_last_check": 1797221302.169882,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797221040.974487,
+ "earnings_last_check": 1797221900.8687446,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -11181,13 +11181,6 @@
   ]
  ],
  "futu": [
-  "futu:1007177981",
-  "futu:1007177972",
-  "futu:1007177663",
-  "futu:1007177050",
-  "futu:1007180199",
-  "futu:1007180200",
-  "futu:1007180139",
   "futu:1007180028",
   "futu:1007180010",
   "futu:1007179805",
@@ -11980,13 +11973,16 @@
   "futu:1007262612",
   "futu:1007262533",
   "futu:1007262483",
-  "futu:1007262438"
+  "futu:1007262438",
+  "futu:1007263274",
+  "futu:1007263264",
+  "futu:1007263165",
+  "futu:1007263110",
+  "futu:1007263069",
+  "futu:1007262967",
+  "futu:1007262938"
  ],
  "news_recent": [
-  [
-   1796317765.1887934,
-   "$nvda 2023 alice end huang met"
-  ],
   [
    1796317767.5488915,
    "$neta charm cto device expectations meta muse sales tops"
@@ -15182,6 +15178,10 @@
   [
    1797220032.7544777,
    "$ant amodei anthropic ceo china create dario deploy dominate drones mass millions society surveillance use warns world"
+  ],
+  [
+   1797221422.8092773,
+   "$ant amodei anthropic ceo company dario doesn don fully going his how inside know models own them they understand what work"
   ]
  ],
  "opt_daily_embed": {
