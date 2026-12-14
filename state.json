@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212159",
   "wscn:3212168",
   "wscn:3212167",
   "wscn:3212171",
@@ -1709,7 +1708,8 @@
   "wscn:3214960",
   "wscn:3214958",
   "wscn:3214975",
-  "wscn:3214970"
+  "wscn:3214970",
+  "wscn:3214977"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3597,7 +3597,7 @@
   "weekly:2026-12-13",
   "market_fg:2026-12-14"
  ],
- "earnings_last_check": 1797255006.8468957,
+ "earnings_last_check": 1797255866.7605655,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4016,7 +4016,7 @@
   "er:2026-12-11:JOUT",
   "er:2026-12-14:ZDGE"
  ],
- "gas_last_check": 1797254532.2714705,
+ "gas_last_check": 1797255744.6274729,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6247,7 +6247,6 @@
   "tg:disclosetv/22415"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45653",
   "tg:insiderpaper/45655",
   "tg:insiderpaper/45654",
   "tg:insiderpaper/45656",
@@ -7046,7 +7045,8 @@
   "tg:insiderpaper/46510",
   "tg:insiderpaper/46511",
   "tg:insiderpaper/46512",
-  "tg:insiderpaper/46513"
+  "tg:insiderpaper/46513",
+  "tg:insiderpaper/46514"
  ],
  "opt_daily": "2026-12-11",
  "opt_flow_last": 1793045302.4056692,
@@ -7181,11 +7181,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152390",
-  "tg:FinancialJuice/152392",
-  "tg:FinancialJuice/152394",
-  "tg:FinancialJuice/152393",
-  "tg:FinancialJuice/152395",
   "tg:FinancialJuice/152397",
   "tg:FinancialJuice/152396",
   "tg:FinancialJuice/152398",
@@ -7980,18 +7975,15 @@
   "tg:FinancialJuice/153174",
   "tg:FinancialJuice/153173",
   "tg:FinancialJuice/153172",
-  "tg:FinancialJuice/153171"
+  "tg:FinancialJuice/153171",
+  "tg:FinancialJuice/153195",
+  "tg:FinancialJuice/153194",
+  "tg:FinancialJuice/153193",
+  "tg:FinancialJuice/153192",
+  "tg:FinancialJuice/153191"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796880339.2763855,
-   "00|02|0亿|0指|0月|10|11|13|1月|20|23|30|33|3亿|3创|3年|48|50|69|74|7月|8亿|93|Ni|ft|if|ty|y5|上涨|主要|之际|买入|了结|于1|交易|人工|亿卢|亿美|从人|他领|以及|以来|会周|低于|低水|元远|入6|入以|入放|入降|全球|公布|六年|共同|关基|其他|净流|减少|创六|创纪|利了|到外|券交|协会|单月|卢比|印度|及全|发获|受到|受股|合7|同基|向其|周四|响相|四公|国家|型共|型基|域的|基金|外资|多来|大单|大幅|大涨|家证|对股|少对|工智|市上|布的|幅主|幅减|平印|年7|年多|度共|度国|度投|引发|录买|影响|所N|投资|指数|据显|推动|放缓|数1|数据|易所|显示|智能|最低|最大|月以|月大|月涨|月的|月股|来最|比约|比资|水平|流入|涨幅|涨引|涨约|球资|的3|的投|的推|的数|相关|示1|票型|票转|约1|约合|纪录|结影|缓之|美元|者1|股市|股票|能股|至2|获利|要受|证券|资创|资受|资者|资金|转向|远低|金从|金净|金协|金流|金的|际印|降至|领域"
-  ],
-  [
-   1796880716.3322186,
-   "11|19|1亿|1月|34|36|43|56|61|91|MN|N1|SM|TS|上年|为3|亿新|台币|台积|同期|币上|年同|收5|新台|月营|期为|电T|积电|营收"
-  ],
   [
    1796880937.6573684,
    "07|下跌|台积|夜盘|电美|盘下|积电|美股|股夜|跌0"
@@ -11183,20 +11175,17 @@
   [
    1797255115.2807739,
    "储穆|前对|境收|姆目|对金|并未|度并|度担|担忧|收紧|未过|环境|目前|程度|穆萨|紧程|美联|联储|莱姆|萨莱|融环|过度|金融"
+  ],
+  [
+   1797255160.7203484,
+   "与关|为止|之初|争爆|今为|以及|伊朗|储穆|关税|初相|前后|及伊|发之|后以|境收|姆迄|度与|战争|收紧|放日|日前|朗战|止金|爆发|环境|的程|相当|程度|税解|穆萨|紧的|美联|联储|莱姆|萨莱|融环|解放|迄今|金融"
+  ],
+  [
+   1797255271.169138,
+   "3亿|43|Co|We|av|eW|ea|e完|or|re|ve|亿美|元投|安排|完成|彭博|成4|投资|排彭|级融|美元|融资|资安|资级"
   ]
  ],
  "futu": [
-  "futu:1007207493",
-  "futu:1007207418",
-  "futu:1007207401",
-  "futu:1007208219",
-  "futu:1007207828",
-  "futu:1007208645",
-  "futu:1007208616",
-  "futu:1007208608",
-  "futu:1007208588",
-  "futu:1007209161",
-  "futu:1007208955",
   "futu:1007208751",
   "futu:1007208723",
   "futu:1007208719",
@@ -11985,25 +11974,20 @@
   "futu:1007302935",
   "futu:1007302892",
   "futu:1007302799",
-  "futu:1007302744"
+  "futu:1007302744",
+  "futu:1007304532",
+  "futu:1007304522",
+  "futu:1007304297",
+  "futu:1007304191",
+  "futu:1007304168",
+  "futu:1007304140",
+  "futu:1007304033",
+  "futu:1007303973",
+  "futu:1007303868",
+  "futu:1007303757",
+  "futu:1007303729"
  ],
  "news_recent": [
-  [
-   1796321377.5337284,
-   "$nvda chips ended how huang investigate iran jensen nvidia"
-  ],
-  [
-   1796321677.8070881,
-   "17th appear authorize banking commerce committee december does hearing lutnick not nvidia secretary senate subpoena votes"
-  ],
-  [
-   1796321680.066776,
-   "$nvda banking ceo ends hearing huang nvidia panel senate"
-  ],
-  [
-   1796322038.576766,
-   "$nvda continues huang nyt support trump"
-  ],
   [
    1796322098.8054285,
    "$coin accelerate against code coinbase computing cryptography declares protections quantum red threats"
@@ -15187,6 +15171,22 @@
   [
    1797255118.4667883,
    "$macro actual boc core cpi forecast mom previous"
+  ],
+  [
+   1797255323.9014916,
+   "2026 carries coreweave cost debt financing implied lowers yield"
+  ],
+  [
+   1797255325.9675984,
+   "capitalizing closes contracted coreweave customer demand facility financing further grade investment strength"
+  ],
+  [
+   1797255635.8925428,
+   "agencies along data department disclosure energy federal following fresh government hacks hit local microsoft nasa nearly office other patent powered reuters reviewed software state wave weakness"
+  ],
+  [
+   1797255688.9953125,
+   "aluminum intervention lme makes market rein squeeze third"
   ]
  ],
  "opt_daily_embed": {
