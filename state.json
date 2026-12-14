@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797221302.169882,
+ "congress_last_check": 1797223156.9006226,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797222588.3934758,
+ "earnings_last_check": 1797223456.5016174,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7176,8 +7176,6 @@
  "opt_weekly": "2026-12-07",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152321",
-  "tg:FinancialJuice/152320",
   "tg:FinancialJuice/152336",
   "tg:FinancialJuice/152335",
   "tg:FinancialJuice/152337",
@@ -7975,14 +7973,12 @@
   "tg:FinancialJuice/153129",
   "tg:FinancialJuice/153130",
   "tg:FinancialJuice/153131",
-  "tg:FinancialJuice/153132"
+  "tg:FinancialJuice/153132",
+  "tg:FinancialJuice/153134",
+  "tg:FinancialJuice/153133"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796853606.6859956,
-   "AO|DA|NV|O公|VD|举报|伟达|信息|公司|内部|到的|司未|实施|对内|息实|报信|报热|收到|效管|施有|有效|未能|热线|的举|管控|线收|能对|英伟|达N|部举"
-  ],
   [
    1796853665.200514,
    "AO|DA|NV|O将|VD|举报|伟达|冲突|利益|加强|和利|将加|强举|报热|政策|热线|益冲|突政|线和|英伟|达N"
@@ -11178,15 +11174,13 @@
   [
    1797222700.9245143,
    "0加|11|13|1月|21|23|2等|30|33|35|5欧|BC|CN|CP|C公|C采|EC|I美|M2|Mu|NB|OP|PE|PI|al|em|le|m接|sa|us|一场|下均|中国|为北|主席|了解|京时|人民|以下|会融|供应|信小|储主|公布|关注|内请|加一|加德|加拿|北京|历了|原油|参加|发布|受C|可能|告2|国1|国圣|圣路|场小|场报|均为|增人|增量|大1|央行|定O|小程|小组|币供|币贷|市场|布中|布月|席M|序搜|应1|度原|待定|微信|德参|报告|拉加|拿大|接受|提醒|搜索|斯联|新增|日内|时间|易斯|更多|月C|月M|月度|月社|模增|欧洲|款待|民币|油市|注以|洲央|点关|社会|程序|等货|索见|组讨|美国|联储|能发|融资|行行|行长|见闻|规模|解更|讨论|论微|访2|请重|货币|贷款|资规|路易|醒日|采访|重点|量新|长拉|间可|闻历"
+  ],
+  [
+   1797223215.8028057,
+   "Az|e存|re|ur|zu|不存|丢失|人就|储问|发言|在丢|失风|存储|存在|客户|就A|微软|户数|据不|数据|示客|表示|言人|软发|问题|题表|风险"
   ]
  ],
  "futu": [
-  "futu:1007179391",
-  "futu:1007179359",
-  "futu:1007179197",
-  "futu:1007179168",
-  "futu:1007179162",
-  "futu:1007179125",
   "futu:1007179119",
   "futu:1007178863",
   "futu:1007181549",
@@ -11980,13 +11974,15 @@
   "futu:1007263431",
   "futu:1007263408",
   "futu:1007263400",
-  "futu:1007263301"
+  "futu:1007263301",
+  "futu:1007263727",
+  "futu:1007263680",
+  "futu:1007263633",
+  "futu:1007263589",
+  "futu:1007263586",
+  "futu:1007263552"
  ],
  "news_recent": [
-  [
-   1796317831.3627424,
-   "$nvda alice asset chinese found huang intelligence may news nvidia nyt out story"
-  ],
   [
    1796318006.9581084,
    "$arm arm capital hunterbrook short"
@@ -15182,6 +15178,10 @@
   [
    1797221931.680465,
    "advanced affected azure further issue microsoft recovery reported restored storage vms"
+  ],
+  [
+   1797223095.9929078,
+   "azure currently detected health microsoft problems service status"
   ]
  ],
  "opt_daily_embed": {
