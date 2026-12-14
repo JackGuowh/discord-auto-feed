@@ -910,13 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212334",
-  "wscn:3212343",
-  "wscn:3212341",
-  "wscn:3212340",
-  "wscn:3212339",
-  "wscn:3212338",
-  "wscn:3212345",
   "wscn:3212344",
   "wscn:3212353",
   "wscn:3212352",
@@ -1709,7 +1702,14 @@
   "wscn:3215106",
   "wscn:3215111",
   "wscn:3215110",
-  "wscn:3215109"
+  "wscn:3215109",
+  "wscn:3215119",
+  "wscn:3215118",
+  "wscn:3215117",
+  "wscn:3215116",
+  "wscn:3215115",
+  "wscn:3215114",
+  "wscn:3215113"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15631",
   "tg:WatcherGuru/15632",
   "tg:WatcherGuru/15633",
   "tg:WatcherGuru/15635",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16761",
   "tg:WatcherGuru/16763",
   "tg:WatcherGuru/16764",
-  "tg:WatcherGuru/16765"
+  "tg:WatcherGuru/16765",
+  "tg:WatcherGuru/16766"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3598,7 +3598,7 @@
   "market_fg:2026-12-14",
   "movers_pre:2026-12-14"
  ],
- "earnings_last_check": 1797276090.5447862,
+ "earnings_last_check": 1797276936.706385,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4017,7 +4017,7 @@
   "er:2026-12-11:JOUT",
   "er:2026-12-14:ZDGE"
  ],
- "gas_last_check": 1797275429.5991178,
+ "gas_last_check": 1797276633.396723,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7186,14 +7186,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152483",
-  "tg:FinancialJuice/152492",
-  "tg:FinancialJuice/152491",
-  "tg:FinancialJuice/152495",
-  "tg:FinancialJuice/152494",
-  "tg:FinancialJuice/152493",
-  "tg:FinancialJuice/152500",
-  "tg:FinancialJuice/152499",
   "tg:FinancialJuice/152498",
   "tg:FinancialJuice/152497",
   "tg:FinancialJuice/152496",
@@ -7985,26 +7977,18 @@
   "tg:FinancialJuice/153287",
   "tg:FinancialJuice/153286",
   "tg:FinancialJuice/153285",
-  "tg:FinancialJuice/153284"
+  "tg:FinancialJuice/153284",
+  "tg:FinancialJuice/153297",
+  "tg:FinancialJuice/153296",
+  "tg:FinancialJuice/153295",
+  "tg:FinancialJuice/153294",
+  "tg:FinancialJuice/153293",
+  "tg:FinancialJuice/153292",
+  "tg:FinancialJuice/153291",
+  "tg:FinancialJuice/153290"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796913624.3323264,
-   "02|20|25|4月|5年|以来|份以|元指|创2|博美|年4|彭博|指数|数创|新高|月份|来新|美元"
-  ],
-  [
-   1796913684.150667,
-   "储将|型银|大型|定大|将最|敲定|整方|方案|最终|本调|的资|终敲|美联|联储|行的|调整|资本|银行"
-  ],
-  [
-   1796913804.3570864,
-   "18|19|25|5兆|8达|92|AI|Ac|Ca|Co|Di|Fo|In|I数|I模|I算|MW|Po|Wa|We|W的|ac|ai|al|an|ap|ar|au|av|bl|ci|ct|d1|di|eP|eW|ea|eb|el|er|e在|e宣|fi|gi|ia|ie|ig|in|it|iv|lW|ld|le|nd|ne|nt|n建|on|or|ow|pa|rC|re|rf|ta|ti|to|ty|uD|ve|we|wn|y方|一座|与F|与推|业岗|个长|中心|为当|举标|云巨|位此|佛罗|作计|充其|兆瓦|其活|划在|创造|前沿|力云|力容|区该|合作|园区|国佛|在扩|在满|在美|地创|型训|增需|头C|宣布|容量|将为|就业|岗位|州I|巨头|布与|布局|座容|建设|当地|心园|志着|成合|战略|扩充|据中|推理|数据|数百|新战|方面|旨在|最新|期就|标志|模型|此举|求预|沿A|活跃|满足|激增|理的|瓦M|电力|略布|百个|的A|的最|的激|目旨|着C|算力|练与|罗里|美国|计划|计将|训练|设一|该项|足前|跃电|达1|达州|达成|造数|里达|量A|量达|长期|需求|面的|项目|预计"
-  ],
-  [
-   1796913865.1079535,
-   "00|0指|2博|3M|50|An|Me|a特|c美|et|hr|ic|nt|op|pi|ro|ta|th|三大|光科|初走|升2|升7|升逾|博通|双双|双转|后升|大股|技续|拉升|指数|指标|指盘|数双|斯拉|普5|标普|涨A|特斯|盘初|科技|纳指|绩后|续升|美光|美股|股三|股指|走高|转涨|通绩|逾3|高纳"
-  ],
   [
    1796913928.4803503,
    "41|下降|储在|则累|后最|在资|大银|将下|整后|最大|本将|本规|的资|累计|美联|联储|行的|规则|计调|调整|资本|银行|降4"
@@ -11188,17 +11172,25 @@
   [
    1797276004.9038975,
    "1信|A1|AA|信用|加拿|大A|展望|拿大|普确|望稳|标普|用评|确认|稳定|级展|认加|评级"
+  ],
+  [
+   1797276270.0273113,
+   "14|4日|8月|一场|七项|下一|与伊|个领|为战|乐观|书雷|书面|了充|了全|予毁|争伊|争做|人胆|今年|他表|以书|件当|任何|伊斯|伊朗|伊直|伊美|伊表|会秘|估伊|何乐|何行|做好|充分|全委|全面|兰堡|准备|出伊|出的|击他|分准|判的|动伊|势雷|反击|取任|受七|员会|员若|回击|国家|国挑|国退|在今|地时|地理|场战|域进|堡谅|备忘|备若|多个|好了|如果|委员|安全|官员|家安|对多|对未|对谈|将给|将跨|局势|已为|年8|幻想|底放|弃对|式接|当地|录时|形式|彻底|得出|必须|忘录|性回|想针|战争|扎伊|挑起|接受|接沟|放弃|敌人|敢采|斯兰|日伊|时伊|时间|是必|最高|月美|朗将|朗已|朗得|朗最|朗针|朗高|望与|未来|条件|来伊|果美|毁灭|沟通|灭性|理边|界进|的任|的结|直接|示伊|示在|示如|秘书|级官|结论|给予|美国|美局|美望|胆敢|若敌|若美|行了|行动|行反|表示|观幻|解备|论是|评估|谅解|谈判|起下|越地|跨越|边界|进行|退出|通必|采取|针对|间1|雷扎|面形|面评|项条|须以|须彻|领域|高国|高级"
+  ],
+  [
+   1797276453.0744066,
+   "不要|乌冲|人工|今年|任何|估人|低估|何领|俄乌|俄罗|候问|入议|冲突|准备|列入|判俄|及俄|告诉|国总|土默|备好|外长|夫欧|夫罗|好进|工智|已准|年没|并告|应该|得任|德国|总理|拉夫|提及|斯今|斯外|普气|智能|有获|朗普|欧洲|气候|没有|洲已|特朗|理默|的风|程不|突并|继续|续列|罗夫|罗斯|能的|茨告|茨提|获得|行谈|要低|议程|诉俄|诉特|该继|谈判|进行|长拉|问题|领土|题应|风险|默茨"
+  ],
+  [
+   1797276688.98555,
+   "03|04|0美|15|1报|1月|1美|23|2美|31|32|33|37|39|3美|41|52|58|73|75|77|81|90|93|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元涨|元百|加仑|单位|原油|取暖|天然|幅0|报2|报3|报7|收报|收涨|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|涨0|涨幅|热单|然气|百万|美元|英热|货收"
+  ],
+  [
+   1797276929.9132893,
+   "与印|协议|南签|印度|国总|度越|总统|易协|普与|朗普|特朗|签署|统特|署贸|美国|贸易|越南"
   ]
  ],
  "futu": [
-  "futu:1007239684",
-  "futu:1007240084",
-  "futu:1007240065",
-  "futu:1007240007",
-  "futu:1007240215",
-  "futu:1007240118",
-  "futu:1007240271",
-  "futu:1007240388",
   "futu:1007240387",
   "futu:1007240486",
   "futu:1007240469",
@@ -11990,29 +11982,17 @@
   "futu:1007323309",
   "futu:1007323217",
   "futu:1007323099",
-  "futu:1007323102"
+  "futu:1007323102",
+  "futu:1007324096",
+  "futu:1007324064",
+  "futu:1007324055",
+  "futu:1007324031",
+  "futu:1007323770",
+  "futu:1007323733",
+  "futu:1007323726",
+  "futu:1007323727"
  ],
  "news_recent": [
-  [
-   1796358957.2044277,
-   "changed domestic dynamic growth inflation ipc last policy since somewhat"
-  ],
-  [
-   1796359039.9895647,
-   "above headline inflation near next quarters stay three"
-  ],
-  [
-   1796359341.9357164,
-   "despite inflation private resilient rising spending stays"
-  ],
-  [
-   1796359343.9023764,
-   "expansion fy27 gdp previously projected real"
-  ],
-  [
-   1796359399.2341156,
-   "activity counterbalance effects nonfarm partly resilient some"
-  ],
   [
    1796359458.9919178,
    "cpi forecast fy27 inflation previously"
@@ -15192,6 +15172,26 @@
   [
    1797276086.1094592,
    "agreed agreement bilateral friday g20 local media mexico president sheinbaum signed summit trade"
+  ],
+  [
+   1797276334.2013361,
+   "cftc derivatives discuss markets meet moving tokenization tomorrow trading"
+  ],
+  [
+   1797276693.7271018,
+   "$77 barrel cents crude futures jan nymex settle wti"
+  ],
+  [
+   1797276695.8211854,
+   "3373 futures gallon gasoline jan nymex settle"
+  ],
+  [
+   1797276751.268349,
+   "9390 futures gas jan mmbtu nat nymex settle"
+  ],
+  [
+   1797276933.8111598,
+   "deal signing trade trump vietnam"
   ]
  ],
  "opt_daily_embed": {
