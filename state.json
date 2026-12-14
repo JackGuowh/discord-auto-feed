@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212289",
-  "wscn:3212295",
-  "wscn:3212293",
-  "wscn:3212299",
   "wscn:3212298",
   "wscn:3212297",
   "wscn:3212304",
@@ -1709,7 +1705,11 @@
   "wscn:3215054",
   "wscn:3215053",
   "wscn:3215052",
-  "wscn:3215051"
+  "wscn:3215051",
+  "wscn:3215066",
+  "wscn:3215064",
+  "wscn:3215062",
+  "wscn:3215057"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797265157.6741905,
+ "congress_last_check": 1797266984.8417792,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3598,7 +3598,7 @@
   "market_fg:2026-12-14",
   "movers_pre:2026-12-14"
  ],
- "earnings_last_check": 1797266458.8525808,
+ "earnings_last_check": 1797267344.6625428,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4017,7 +4017,7 @@
   "er:2026-12-11:JOUT",
   "er:2026-12-14:ZDGE"
  ],
- "gas_last_check": 1797265634.860608,
+ "gas_last_check": 1797266862.9655652,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4124,7 +4124,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiswFBVV95cUxNQ2VaV0xya0NfdkJjMWRrVUpVUjhmSDVpZkJvSGFsT0oxcVFnLVZYd0k1SUt3UG9LVDFCUUh1UXEtdjhYVGZxcDd0RVZBMUhQRERiX2V4YWd3dEx5NkZyREFTQ2oyUVF1cnZXRzRNMC13cWl0RFdwSWhSQUJwOXJKTGhyQnpMVzBiWVlCZTVVQlJFUHFlWHhtZUN6MHczWXBEUW14WFVxbDZTZmllRkotb1FTUQ",
   "gas:CBMickFVX3lxTFBfVUNUY0wxQmx5Z1R3RlB3WGlXRVlrNFFCYkFINV9mZlNTUG0tYWdsb043M2RscWNOZlZaZzU2VVh2Y3FSR2NnbTNTT2ZjaTVUa2dqalNoclRobk1aNGFUU0JHaEN4QzRlcVA5SV9Penc2dw",
   "gas:CBMiZkFVX3lxTFBrNy1LYWxZajJrZUs5d29VeDBtNGdYRFhkY01MZjd3cTB1a0xsdXBLeVBjOTV3VG41MGlheURlWkxrNFN6anF4S19saHFRNEdtR19OUFNyM1dsODdrUGNmMERTeTBFUQ",
   "gas:CBMihAFBVV95cUxOMkNDSVA3UHBfdXJ1ZzZoajA5Mk56OWdBcTJHcGxZOTBRY0MwU3VheXRBbFRUbGlrbVpoN3dJLUxHbG1mcnBzbFFTa1lXS3draHhDeFdDRXdQb3VxOXc2b0pVRjl6elpZWHd0b0JCT0x4UF9pV1pUMGJIZzM3WGpINGVsRk4",
@@ -4923,7 +4922,8 @@
   "gas:CBMi4gFBVV95cUxOM1N1NTFBekNkSEhaZjRZTTViQW9rUEdOeUVPUUljQXhiWEJhOXo3M2d5ZndQbTlpMHdSN09pNzRPRFJYdmtXNU04X3prTzdsQzFKVEF6M0tjQmRqNW8xQXg3QkZzblV5WFBzZW1ZOFoxVDdhY3p5SzF2eVZHQmpsc09oVFBmTkhsR29OTGcxcTdYU3J5b3c4Y0VZbnhLREVxWVpMZ3VlMld6NThXWlFPZU5kRzdSemltZHdDQ1pYcFNubFg2NUFTcFJnRlkxZUJ1ZGk3VUpxM3c0ZktCdk1TTkVB",
   "gas:CBMiaEFVX3lxTE5QOU5GWU82NkxLWnpzMGlUZVJ2V0tKUjdmUTJuMzZpU01IMHlvYy1hU2tVbXhDQlBPUHR6bjNfWEZ1S3VkWnpsTXdKdkhnVzk4ekMtaTNkUzk0U0NTQ25pYWhPcWw4Qnl2",
   "gas:CBMitAFBVV95cUxQckp1R09yeWVwOUFRd2RtSXBYZVJZdk9waHBaU2hidVVWM2ZIdlYyVmR4dTBYb1RSMEpPNWVfV0p4UXJ1LUx5S3pjUHhiSHItR1h1ai1qM2FwcDI4QldpYU9CUU1rZFVrMHJUc3JTb3RQOUpUaDhnXzFHZlBHNV9iX1VEa2w4SjRCZTVIRGtFc1JWZzNadGF3UzhWVEJ3akxmMXZYb2M2XzV1S1JXOGVtVVl2LW8",
-  "gas:CBMikwNBVV95cUxOOW9ULTUyell5bjNwYVhfdzFWRGpybW9rbjNSR2hBTmtQSlhnSTJFMEEyX3NnRkd5MExqa1BmZ2Ezdm9peXRMY1hrbWp5SEp5V3hJNUtTY2d0cS1DOWtJWkp1NUdmWWhYVGRzZjFPazJtb0xldE1hZmg0V2V4X3J5U1RjeFdpbEYtZFlPWkJYRU1VSm9QdHFmbkFPQm9hckF0ZDZCMTF3aHhEUG5kejFuZ0hpYnBNQXVLTEVWaUJPanlBVHUyRmh3Z05ZdnFKUGhTUlhmclppOTB2X0JUd1ZxUjMxVHNYb2VKSExRbVRlLWZiZE5HaTZUb1gzaGhOSjZHVk8tLVVkVmhzeVUtZzBrdmlrXzB3REZESDVWaTVQY1dYZU9XYXBYT2swV3hiUnFfWmF4T1l1ajhyc1ZBcHZ2Zkt1Umdtd3FoNmdBbDhwbDQ2TXl3LTE0NEtfMGcxWjA1QlU1dlFYWjRBYjJyTjRDamhyZ0NveEpNTnVMaTR0Ym5jWWZXNldtWXdKLWxnbTgyNDdv"
+  "gas:CBMikwNBVV95cUxOOW9ULTUyell5bjNwYVhfdzFWRGpybW9rbjNSR2hBTmtQSlhnSTJFMEEyX3NnRkd5MExqa1BmZ2Ezdm9peXRMY1hrbWp5SEp5V3hJNUtTY2d0cS1DOWtJWkp1NUdmWWhYVGRzZjFPazJtb0xldE1hZmg0V2V4X3J5U1RjeFdpbEYtZFlPWkJYRU1VSm9QdHFmbkFPQm9hckF0ZDZCMTF3aHhEUG5kejFuZ0hpYnBNQXVLTEVWaUJPanlBVHUyRmh3Z05ZdnFKUGhTUlhmclppOTB2X0JUd1ZxUjMxVHNYb2VKSExRbVRlLWZiZE5HaTZUb1gzaGhOSjZHVk8tLVVkVmhzeVUtZzBrdmlrXzB3REZESDVWaTVQY1dYZU9XYXBYT2swV3hiUnFfWmF4T1l1ajhyc1ZBcHZ2Zkt1Umdtd3FoNmdBbDhwbDQ2TXl3LTE0NEtfMGcxWjA1QlU1dlFYWjRBYjJyTjRDamhyZ0NveEpNTnVMaTR0Ym5jWWZXNldtWXdKLWxnbTgyNDdv",
+  "gas:CBMifkFVX3lxTE00ZS1KRmtIbTZ3ZUJvbll4bjdjZ25rbjAyd1dROWVZNnNOazlHeVRtM1dLZEVTd1FWVG9sYk9nRVJxUnp1MFB3czhxLV9GNmUxTGFRY0hsSEtIUVVja1VBay1EY1ZkdlNVdHFYcmttWS1XVmNJNFJHNHJIQTY3Zw"
  ],
  "shows_last_day": "2026-12-14",
  "shows_init": "2026-10-22",
@@ -6251,7 +6251,6 @@
   "tg:disclosetv/22415"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45664",
   "tg:insiderpaper/45663",
   "tg:insiderpaper/45665",
   "tg:insiderpaper/45666",
@@ -7050,7 +7049,8 @@
   "tg:insiderpaper/46520",
   "tg:insiderpaper/46521",
   "tg:insiderpaper/46523",
-  "tg:insiderpaper/46522"
+  "tg:insiderpaper/46522",
+  "tg:insiderpaper/46524"
  ],
  "opt_daily": "2026-12-11",
  "opt_flow_last": 1793045302.4056692,
@@ -7185,17 +7185,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152446",
-  "tg:FinancialJuice/152445",
-  "tg:FinancialJuice/152444",
-  "tg:FinancialJuice/152443",
-  "tg:FinancialJuice/152442",
-  "tg:FinancialJuice/152441",
-  "tg:FinancialJuice/152448",
-  "tg:FinancialJuice/152447",
-  "tg:FinancialJuice/152453",
-  "tg:FinancialJuice/152452",
-  "tg:FinancialJuice/152451",
   "tg:FinancialJuice/152450",
   "tg:FinancialJuice/152449",
   "tg:FinancialJuice/152466",
@@ -7984,22 +7973,21 @@
   "tg:FinancialJuice/153230",
   "tg:FinancialJuice/153229",
   "tg:FinancialJuice/153228",
-  "tg:FinancialJuice/153227"
+  "tg:FinancialJuice/153227",
+  "tg:FinancialJuice/153251",
+  "tg:FinancialJuice/153250",
+  "tg:FinancialJuice/153249",
+  "tg:FinancialJuice/153248",
+  "tg:FinancialJuice/153247",
+  "tg:FinancialJuice/153246",
+  "tg:FinancialJuice/153245",
+  "tg:FinancialJuice/153244",
+  "tg:FinancialJuice/153243",
+  "tg:FinancialJuice/153242",
+  "tg:FinancialJuice/153241"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796907854.8859317,
-   "02|0首|20|28|50|8年|AN|LA|N的|ST|TL|于2|产成|低2|作将|全新|兰蒂|减5|出玛|划于|削减|合作|型计|将斯|将生|年推|成本|投资|拉蒂|拟将|推出|斯S|斯泰|新车|本降|款全|求削|泰兰|玛莎|生产|的投|莎拉|蒂拟|蒂斯|蒂通|计划|资需|车型|过合|通过|降低|需求|首款"
-  ],
-  [
-   1796907977.7408113,
-   "AO|LA|O达|SL|TS|与特|以解|修斯|公司|决干|协议|司表|和解|国际|已与|干电|成和|拉T|斯国|斯拉|极诉|池电|特斯|电极|电池|示已|表示|解决|解协|议以|诉讼|达成|际公|马修"
-  ],
-  [
-   1796908335.6671908,
-   "02|0至|1月|20|25|27|3月|4月|50|5个|75|7年|Ga|Mi|ae|ap|ch|el|en|ha|ic|lG|n牵|pe|一步|三次|三释|上升|个基|中写|中性|丹利|为2|为经|了理|些加|产率|以及|们预|会兑|供了|信号|储利|储周|储明|储认|兑现|共加|写道|利率|利经|利调|加息|劲通|升为|及中|号后|后调|告中|周三|和4|团队|在1|在报|在美|坚挺|基点|增至|增长|士丹|头的|学家|家在|将会|将在|年加|年将|年进|并称|强劲|彭博|性利|总共|息5|息三|息将|息次|我们|报告|挺生|提供|提高|摩根|放最|政策|数增|整利|整美|新政|明年|最新|月3|月和|月总|根士|次2|次摩|次数|次每|步加|每次|测预|济增|济学|点M|点提|牵头|率上|率提|率预|现彭|理由|生产|由并|的团|称我|策信|经济|美联|联储|胀坚|至7|至三|计明|计美|计这|认为|调整|这些|进一|通胀|道美|释放|长强|队在|预测|预计|高以"
-  ],
   [
    1796908957.3232303,
    "16|31|46|5美|65|69|6万|94|96|FS|GF|O与|SO|万股|与美|以每|价格|元的|券发|务部|协议|发行|向美|商务|国商|将以|格向|格芯|每股|的价|签订|美元|美国|股3|股票|股股|芯G|行9|行协|订证|议将|证券|部发|部签"
@@ -11187,27 +11175,21 @@
   [
    1797266351.3917725,
    "0峰|20|G2|会通|保霍|储兼|兹海|兼首|在G|尔木|峡的|峰会|式讲|方式|木兹|沙特|海峡|特王|王储|的航|相在|确保|自由|航行|行自|要确|视频|讲话|话需|过视|通过|需要|霍尔|频方|首相"
+  ],
+  [
+   1797266857.0348363,
+   "02|0年|10|15|20|24|2年|4年|5个|5年|一步|七大|七家|上周|下降|不同|不足|与债|与此|个基|之差|之间|也有|于对|于市|于长|些建|交易|以及|以来|价将|但包|体交|供支|债券|债务|债收|债走|储明|储进|储鹰|入美|关性|具体|内的|再度|划更|判断|利于|利差|利率|券期|券表|前景|加息|务来|包括|华尔|及较|发行|受美|同但|同时|呈现|员计|周自|和1|和摩|和通|和长|响短|国债|国利|国国|国财|在内|地通|场提|场预|型银|基于|基点|增长|多地|大型|大行|大通|客户|家大|对美|将下|将放|将继|少七|尔街|尽管|差将|差收|市场|师预|平美|平这|年底|年期|年继|底以|度呈|建议|强烈|影响|性也|息以|户押|所不|押注|括美|提供|摩根|撑美|支撑|收益|收窄|收紧|放缓|政策|政部|断与|时美|明年|易员|易策|景影|曲线|更多|最终|有利|有所|期2|期债|期和|期国|期收|期经|期美|期限|来满|来首|根大|次超|此同|步收|求而|注国|注美|派政|派立|济增|溢价|满足|点尽|烈的|率上|率之|率曲|率由|率的|率策|现之|现强|由于|略师|略有|的具|的判|的利|的至|的负|的预|益率|盛和|相关|着交|睐的|短期|票与|窄至|窄随|立场|策前|策略|策的|管青|紧政|线趋|终将|经济|继续|续加|续收|缓2|美债|美国|美联|美银|而股|联储|股票|胀最|自2|至不|至少|融资|行建|行短|街七|表现|计入|计划|计受|议基|议客|议押|负相|财政|资需|走高|超过|趋平|足1|足融|较长|过5|过发|这些|进一|通在|通胀|通过|部计|银行|银高|长债|长和|长期|间再|降的|限溢|随着|需求|青睐|预期|预计|首次|高盛|鹰派"
+  ],
+  [
+   1797267154.3509657,
+   "FT|MS|O西|SF|TO|出现|务出|受影|响的|复苏|影响|微软|服务|欧受|现复|的服|苏迹|西欧|软M|迹象"
+  ],
+  [
+   1797267271.6966937,
+   "02|12|16|20|25|2报|3亿|3月|51|5年|6亿|6美|AR|Ea|IP|O以|PO|Ra|R一|SA|US|ar|eE|hU|re|rt|th|一度|中新|于支|亿美|以来|份美|低该|供的|元创|元用|元资|元避|免动|公司|其扩|划而|创2|动用|发行|司U|司表|售股|国I|国政|国稀|土公|土售|安排|将通|年3|府提|府资|度跌|张计|扩张|报5|持其|提供|支持|政府|新低|月份|来盘|用于|用政|用美|的1|盘中|示将|票筹|稀土|筹资|筹集|约1|美元|美国|而非|股票|股筹|行股|表示|计划|该公|资3|资金|跌约|过发|通过|避免|金安|金美|集3|非动"
   ]
  ],
  "futu": [
-  "futu:1007233638",
-  "futu:1007234111",
-  "futu:1007233987",
-  "futu:1007233957",
-  "futu:1007233823",
-  "futu:1007234184",
-  "futu:1007235105",
-  "futu:1007235103",
-  "futu:1007235100",
-  "futu:1007235092",
-  "futu:1007235282",
-  "futu:1007235249",
-  "futu:1007235227",
-  "futu:1007235217",
-  "futu:1007235216",
-  "futu:1007235334",
-  "futu:1007235317",
-  "futu:1007235390",
   "futu:1007235374",
   "futu:1007235369",
   "futu:1007235445",
@@ -11989,17 +11971,27 @@
   "futu:1007315926",
   "futu:1007315799",
   "futu:1007315775",
-  "futu:1007315731"
+  "futu:1007315731",
+  "futu:1007316904",
+  "futu:1007316866",
+  "futu:1007316849",
+  "futu:1007316845",
+  "futu:1007316832",
+  "futu:1007316800",
+  "futu:1007316820",
+  "futu:1007316815",
+  "futu:1007316802",
+  "futu:1007316799",
+  "futu:1007316797",
+  "futu:1007316791",
+  "futu:1007316544",
+  "futu:1007316528",
+  "futu:1007316519",
+  "futu:1007316494",
+  "futu:1007316407",
+  "futu:1007316399"
  ],
  "news_recent": [
-  [
-   1796331116.0714595,
-   "$macro 100 1087 159 463 500 dow imbalance mag mln moc nasdaq"
-  ],
-  [
-   1796331837.595912,
-   "$tsla 2026 annual begins meeting shareholder tesla"
-  ],
   [
    1796332175.0684822,
    "$spcx $tsla address annual chair meeting merger musk not questions spacex talks tesla"
@@ -15191,6 +15183,14 @@
   [
    1797266222.9862425,
    "$msft 365 affecting confirms microsoft multiple network outage services"
+  ],
+  [
+   1797266812.8153408,
+   "365 com follow https insiderpaper investigating level microsoft network news outage read"
+  ],
+  [
+   1797267157.606355,
+   "$msft across europe impacted microsoft recovery seeing services signs west"
   ]
  ],
  "opt_daily_embed": {
