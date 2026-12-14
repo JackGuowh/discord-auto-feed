@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212344",
   "wscn:3212353",
   "wscn:3212352",
   "wscn:3212351",
@@ -1709,7 +1708,8 @@
   "wscn:3215116",
   "wscn:3215115",
   "wscn:3215114",
-  "wscn:3215113"
+  "wscn:3215113",
+  "wscn:3215120"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15632",
   "tg:WatcherGuru/15633",
   "tg:WatcherGuru/15635",
   "tg:WatcherGuru/15636",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16763",
   "tg:WatcherGuru/16764",
   "tg:WatcherGuru/16765",
-  "tg:WatcherGuru/16766"
+  "tg:WatcherGuru/16766",
+  "tg:WatcherGuru/16767"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3598,7 +3598,7 @@
   "market_fg:2026-12-14",
   "movers_pre:2026-12-14"
  ],
- "earnings_last_check": 1797276936.706385,
+ "earnings_last_check": 1797277869.853243,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4017,7 +4017,7 @@
   "er:2026-12-11:JOUT",
   "er:2026-12-14:ZDGE"
  ],
- "gas_last_check": 1797276633.396723,
+ "gas_last_check": 1797277870.1579545,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7186,9 +7186,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152498",
-  "tg:FinancialJuice/152497",
-  "tg:FinancialJuice/152496",
   "tg:FinancialJuice/152505",
   "tg:FinancialJuice/152504",
   "tg:FinancialJuice/152503",
@@ -7985,14 +7982,13 @@
   "tg:FinancialJuice/153293",
   "tg:FinancialJuice/153292",
   "tg:FinancialJuice/153291",
-  "tg:FinancialJuice/153290"
+  "tg:FinancialJuice/153290",
+  "tg:FinancialJuice/153300",
+  "tg:FinancialJuice/153299",
+  "tg:FinancialJuice/153298"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796913928.4803503,
-   "41|下降|储在|则累|后最|在资|大银|将下|整后|最大|本将|本规|的资|累计|美联|联储|行的|规则|计调|调整|资本|银行|降4"
-  ],
   [
    1796913987.2669508,
    "3月|与3|他银|体相|储及|储美|其他|及其|大体|提案|新规|月提|机构|构通|案大|的新|监管|相似|管机|美联|联储|行监|规与|过的|通过|银行"
@@ -11188,15 +11184,13 @@
   [
    1797276929.9132893,
    "与印|协议|南签|印度|国总|度越|总统|易协|普与|朗普|特朗|签署|统特|署贸|美国|贸易|越南"
+  ],
+  [
+   1797277145.9819677,
+   "0晚|20|Bo|CE|EO|G2|O黄|Pu|ch|hB|nc|ow|un|wl|不会|仁勋|他不|会参|伟达|但他|出席|加P|勋获|参加|国白|宫邀|宴但|席G|得美|晚宴|白宫|美国|英伟|获得|请出|达C|邀请|黄仁"
   ]
  ],
  "futu": [
-  "futu:1007240387",
-  "futu:1007240486",
-  "futu:1007240469",
-  "futu:1007240676",
-  "futu:1007240623",
-  "futu:1007240569",
   "futu:1007240842",
   "futu:1007240826",
   "futu:1007240823",
@@ -11990,17 +11984,15 @@
   "futu:1007323770",
   "futu:1007323733",
   "futu:1007323726",
-  "futu:1007323727"
+  "futu:1007323727",
+  "futu:1007324520",
+  "futu:1007324475",
+  "futu:1007324420",
+  "futu:1007324414",
+  "futu:1007324407",
+  "futu:1007324138"
  ],
  "news_recent": [
-  [
-   1796359458.9919178,
-   "cpi forecast fy27 inflation previously"
-  ],
-  [
-   1796359460.9055414,
-   "also climbs core driven food inflation prices rise"
-  ],
   [
    1796359521.170736,
    "cpi fy27 inflation outlook revised"
@@ -15192,6 +15184,14 @@
   [
    1797276933.8111598,
    "deal signing trade trump vietnam"
+  ],
+  [
+   1797277149.872456,
+   "$nvda attend but ceo g20 house huang invited nvidia punchbowl white won"
+  ],
+  [
+   1797277628.6664827,
+   "$84 bbl brent cents crude futures settle"
   ]
  ],
  "opt_daily_embed": {
