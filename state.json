@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212331",
-  "wscn:3212330",
   "wscn:3212328",
   "wscn:3212310",
   "wscn:3212333",
@@ -1709,7 +1707,9 @@
   "wscn:3215097",
   "wscn:3215096",
   "wscn:3215095",
-  "wscn:3215094"
+  "wscn:3215094",
+  "wscn:3215100",
+  "wscn:3215099"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3598,7 +3598,7 @@
   "market_fg:2026-12-14",
   "movers_pre:2026-12-14"
  ],
- "earnings_last_check": 1797272952.5106454,
+ "earnings_last_check": 1797273815.2444131,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7186,9 +7186,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152478",
-  "tg:FinancialJuice/152477",
-  "tg:FinancialJuice/152476",
   "tg:FinancialJuice/152479",
   "tg:FinancialJuice/152481",
   "tg:FinancialJuice/152480",
@@ -7985,14 +7982,13 @@
   "tg:FinancialJuice/153272",
   "tg:FinancialJuice/153271",
   "tg:FinancialJuice/153275",
-  "tg:FinancialJuice/153274"
+  "tg:FinancialJuice/153274",
+  "tg:FinancialJuice/153278",
+  "tg:FinancialJuice/153277",
+  "tg:FinancialJuice/153276"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796913052.2248845,
-   "00|02|07|08|0跌|18|1美|23|26|27|2明|2蔚|32|38|4纳|50|60|61|72|7高|84|88|8小|8标|8纳|中国|克中|公司|司跌|团涨|国超|国金|小鹏|尔跌|开盘|微公|技股|指开|指数|指跌|数涨|斯达|明星|星科|普5|来涨|标普|涨0|涨2|涨6|特尔|盘跌|科技|纳指|纳斯|美国|股英|英特|蔚来|超微|跌0|跌1|跌2|跌3|达克|通跌|道指|金龙|集团|高通|鹏集|龙指"
-  ],
   [
    1796913053.7680645,
    "00|07|08|0指|12|15|23|2英|3A|3标|4英|50|78|88|8明|8纳|AD|AM|AO|Ad|BE|CO|DA|DB|DO|EO|IN|MD|NT|NV|O跌|TC|VD|be|do|eA|ob|伟达|低开|多数|尔I|开A|开盘|技股|指数|指跌|数低|数跌|明星|星科|普5|标普|特尔|盘道|科技|纳指|美股|股多|股开|英伟|英特|超2|超3|超4|跌0|跌1|跌超|达N|道指"
@@ -11188,18 +11184,13 @@
   [
    1797272826.8459451,
    "88|8的|98|AE|ET|TA|Te|ch|ec|es|gi|hn|ie|lo|no|og|ol|s的|与T|与科|东投|人9|体与|准与|发言|合并|团发|媒体|批准|技集|投票|普媒|朗普|特朗|的合|的股|票批|科技|股东|言人|集团"
+  ],
+  [
+   1797273512.6174533,
+   "AA|AP|Ap|LO|O推|PL|Wa|at|ch|eW|h人|i苹|le|pl|pp|tc|下西|争议|人工|候监|全天|出备|功能|受争|听功|场下|备受|天候|工智|市场|推出|推迟|智能|果A|欧i|的A|监听|能全|苹果|西欧|议的|迟推"
   ]
  ],
  "futu": [
-  "futu:1007237194",
-  "futu:1007237298",
-  "futu:1007237462",
-  "futu:1007237408",
-  "futu:1007237619",
-  "futu:1007237614",
-  "futu:1007237612",
-  "futu:1007237607",
-  "futu:1007237567",
   "futu:1007237735",
   "futu:1007237837",
   "futu:1007237825",
@@ -11990,13 +11981,18 @@
   "futu:1007320816",
   "futu:1007320790",
   "futu:1007320779",
-  "futu:1007320725"
+  "futu:1007320725",
+  "futu:1007321976",
+  "futu:1007321971",
+  "futu:1007321956",
+  "futu:1007321696",
+  "futu:1007321679",
+  "futu:1007321670",
+  "futu:1007321595",
+  "futu:1007321577",
+  "futu:1007321350"
  ],
  "news_recent": [
-  [
-   1796345282.7660973,
-   "2019 access america breaking ceo clearance cnn earlier granting held him his huang jensen level nuclear nvidia recently reportedly revoked secrets security top until year"
-  ],
   [
    1796346070.8414948,
    "2019 access alamos america but ceo clearance department disclose energy granting held here him https huang jensen laboratory least level los march mbdoj9sk93 national nuclear nvidia read reportedly revoked secrets since top until www"
@@ -15192,6 +15188,10 @@
   [
    1797272720.8183997,
    "$aapl announces apple available siri software today updates"
+  ],
+  [
+   1797273455.2463446,
+   "$aapl always apple controversial delays features listening watch"
   ]
  ],
  "opt_daily_embed": {
