@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212268",
   "wscn:3212266",
   "wscn:3212265",
   "wscn:3212276",
@@ -1709,7 +1708,8 @@
   "wscn:3215036",
   "wscn:3215035",
   "wscn:3215034",
-  "wscn:3215027"
+  "wscn:3215027",
+  "wscn:3215041"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15623",
   "tg:WatcherGuru/15624",
   "tg:WatcherGuru/15625",
   "tg:WatcherGuru/15627",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16755",
   "tg:WatcherGuru/16756",
   "tg:WatcherGuru/16757",
-  "tg:WatcherGuru/16758"
+  "tg:WatcherGuru/16758",
+  "tg:WatcherGuru/16759"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3598,7 +3598,7 @@
   "market_fg:2026-12-14",
   "movers_pre:2026-12-14"
  ],
- "earnings_last_check": 1797264072.0361507,
+ "earnings_last_check": 1797264709.1160223,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4017,7 +4017,7 @@
   "er:2026-12-11:JOUT",
   "er:2026-12-14:ZDGE"
  ],
- "gas_last_check": 1797263192.5980837,
+ "gas_last_check": 1797264400.4862955,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4083,7 +4083,9 @@
   "gas:https://gawdamedia.com/?p=25366",
   "gas:https://gawdamedia.com/?p=25361",
   "gas:https://gawdamedia.com/?p=25363",
-  "gas:https://gawdamedia.com/?p=25232"
+  "gas:https://gawdamedia.com/?p=25232",
+  "gas:https://gawdamedia.com/?p=25688",
+  "gas:https://gawdamedia.com/?p=25686"
  ],
  "gas:GAWDA": [
   "gas:https://www.gawda.org/?p=13304",
@@ -4122,7 +4124,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi6wFBVV95cUxPeTBCRnFtXzlTcVExQTBLT3l0T3JIeTZ0bVcxUUZqNjFqOGowX05VeWlzWHh4emRIcml3dkZ3VnZuRUtWbUdSMEFFVUtpb1hqWlFOakVKZlJzdjhTcDBfcDBlVzdCNzdmUlM4N2pIN1BJMktHY09QVlQ4WUtOSll4alRvUzdXVksxd1h5N0dsekE2ZkpRUUxIU3JCZ3lOeWN5akUxVHZFYXI2ejVVX3pRZXlGcEtTWloxcVAzbmNxNXBCUGwwbHVOVFg5Ql9UeUhfM2RCdDA3cFNYWjdpODlveUhGQU5yTnlHSmpv0gHwAUFVX3lxTFBEdHRUeVRnN3hjTjJDN3JZVmplTE9EdjFqb3BkNThqMzNUNTkzcVd1OTUxazRnVjhUenlfUk9ZcWtmbldZMkRxWGdhLWZuTEtZczVsWGRCVWlJVEttZklCS2ozcjZKZFhncFN1U0VweXY3R2s3YXdoUXdOVmltQTlOMVVPSWx4NkVDVVkyNkRrRkM2TllUUW15N256NU5TLUJ5dnJqN3NTMXdRUDJURTVhdUFBUFpRODdrNEZfWEU1Z1BnbEZRR2RsZ3R4cjRTc0JfRWtSeE5rRlVsWjg1ZThtSEFKRGt2SHZxcjVnM1pSRQ",
   "gas:CBMiswFBVV95cUxNQ2VaV0xya0NfdkJjMWRrVUpVUjhmSDVpZkJvSGFsT0oxcVFnLVZYd0k1SUt3UG9LVDFCUUh1UXEtdjhYVGZxcDd0RVZBMUhQRERiX2V4YWd3dEx5NkZyREFTQ2oyUVF1cnZXRzRNMC13cWl0RFdwSWhSQUJwOXJKTGhyQnpMVzBiWVlCZTVVQlJFUHFlWHhtZUN6MHczWXBEUW14WFVxbDZTZmllRkotb1FTUQ",
   "gas:CBMickFVX3lxTFBfVUNUY0wxQmx5Z1R3RlB3WGlXRVlrNFFCYkFINV9mZlNTUG0tYWdsb043M2RscWNOZlZaZzU2VVh2Y3FSR2NnbTNTT2ZjaTVUa2dqalNoclRobk1aNGFUU0JHaEN4QzRlcVA5SV9Penc2dw",
   "gas:CBMiZkFVX3lxTFBrNy1LYWxZajJrZUs5d29VeDBtNGdYRFhkY01MZjd3cTB1a0xsdXBLeVBjOTV3VG41MGlheURlWkxrNFN6anF4S19saHFRNEdtR19OUFNyM1dsODdrUGNmMERTeTBFUQ",
@@ -4921,7 +4922,8 @@
   "gas:CBMiwgFBVV95cUxPSTRHaUYyLXk2S25wLXczUWR1cVl5by0zWGtEQ3M4eXhnQXByX3FxTHJGNXNkUEhrN0NRajlLV1Z0N3AyNGVaVkRtX1ZYblQ2UV9Kcnh5LVdkYkhSbkFuNFlNMkJ2UVh1aGlqV2RIbUtOaDBnR2tMcjB4d3k1OGRERUU0M21TQUZjTmcxZFcyOVdObmJLN1VoWGMxajRlMkExVTFJT0VQMlhiZEQ5X0FsenNpUklfWnBZX3FlREJDWDB0QQ",
   "gas:CBMi4gFBVV95cUxOM1N1NTFBekNkSEhaZjRZTTViQW9rUEdOeUVPUUljQXhiWEJhOXo3M2d5ZndQbTlpMHdSN09pNzRPRFJYdmtXNU04X3prTzdsQzFKVEF6M0tjQmRqNW8xQXg3QkZzblV5WFBzZW1ZOFoxVDdhY3p5SzF2eVZHQmpsc09oVFBmTkhsR29OTGcxcTdYU3J5b3c4Y0VZbnhLREVxWVpMZ3VlMld6NThXWlFPZU5kRzdSemltZHdDQ1pYcFNubFg2NUFTcFJnRlkxZUJ1ZGk3VUpxM3c0ZktCdk1TTkVB",
   "gas:CBMiaEFVX3lxTE5QOU5GWU82NkxLWnpzMGlUZVJ2V0tKUjdmUTJuMzZpU01IMHlvYy1hU2tVbXhDQlBPUHR6bjNfWEZ1S3VkWnpsTXdKdkhnVzk4ekMtaTNkUzk0U0NTQ25pYWhPcWw4Qnl2",
-  "gas:CBMitAFBVV95cUxQckp1R09yeWVwOUFRd2RtSXBYZVJZdk9waHBaU2hidVVWM2ZIdlYyVmR4dTBYb1RSMEpPNWVfV0p4UXJ1LUx5S3pjUHhiSHItR1h1ai1qM2FwcDI4QldpYU9CUU1rZFVrMHJUc3JTb3RQOUpUaDhnXzFHZlBHNV9iX1VEa2w4SjRCZTVIRGtFc1JWZzNadGF3UzhWVEJ3akxmMXZYb2M2XzV1S1JXOGVtVVl2LW8"
+  "gas:CBMitAFBVV95cUxQckp1R09yeWVwOUFRd2RtSXBYZVJZdk9waHBaU2hidVVWM2ZIdlYyVmR4dTBYb1RSMEpPNWVfV0p4UXJ1LUx5S3pjUHhiSHItR1h1ai1qM2FwcDI4QldpYU9CUU1rZFVrMHJUc3JTb3RQOUpUaDhnXzFHZlBHNV9iX1VEa2w4SjRCZTVIRGtFc1JWZzNadGF3UzhWVEJ3akxmMXZYb2M2XzV1S1JXOGVtVVl2LW8",
+  "gas:CBMikwNBVV95cUxOOW9ULTUyell5bjNwYVhfdzFWRGpybW9rbjNSR2hBTmtQSlhnSTJFMEEyX3NnRkd5MExqa1BmZ2Ezdm9peXRMY1hrbWp5SEp5V3hJNUtTY2d0cS1DOWtJWkp1NUdmWWhYVGRzZjFPazJtb0xldE1hZmg0V2V4X3J5U1RjeFdpbEYtZFlPWkJYRU1VSm9QdHFmbkFPQm9hckF0ZDZCMTF3aHhEUG5kejFuZ0hpYnBNQXVLTEVWaUJPanlBVHUyRmh3Z05ZdnFKUGhTUlhmclppOTB2X0JUd1ZxUjMxVHNYb2VKSExRbVRlLWZiZE5HaTZUb1gzaGhOSjZHVk8tLVVkVmhzeVUtZzBrdmlrXzB3REZESDVWaTVQY1dYZU9XYXBYT2swV3hiUnFfWmF4T1l1ajhyc1ZBcHZ2Zkt1Umdtd3FoNmdBbDhwbDQ2TXl3LTE0NEtfMGcxWjA1QlU1dlFYWjRBYjJyTjRDamhyZ0NveEpNTnVMaTR0Ym5jWWZXNldtWXdKLWxnbTgyNDdv"
  ],
  "shows_last_day": "2026-12-14",
  "shows_init": "2026-10-22",
@@ -6249,7 +6251,6 @@
   "tg:disclosetv/22415"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45659",
   "tg:insiderpaper/45660",
   "tg:insiderpaper/45662",
   "tg:insiderpaper/45661",
@@ -7048,7 +7049,8 @@
   "tg:insiderpaper/46516",
   "tg:insiderpaper/46517",
   "tg:insiderpaper/46518",
-  "tg:insiderpaper/46519"
+  "tg:insiderpaper/46519",
+  "tg:insiderpaper/46520"
  ],
  "opt_daily": "2026-12-11",
  "opt_flow_last": 1793045302.4056692,
@@ -7183,12 +7185,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152414",
-  "tg:FinancialJuice/152413",
-  "tg:FinancialJuice/152412",
-  "tg:FinancialJuice/152411",
-  "tg:FinancialJuice/152410",
-  "tg:FinancialJuice/152419",
   "tg:FinancialJuice/152418",
   "tg:FinancialJuice/152417",
   "tg:FinancialJuice/152421",
@@ -7982,26 +7978,16 @@
   "tg:FinancialJuice/153209",
   "tg:FinancialJuice/153208",
   "tg:FinancialJuice/153211",
-  "tg:FinancialJuice/153210"
+  "tg:FinancialJuice/153210",
+  "tg:FinancialJuice/153217",
+  "tg:FinancialJuice/153216",
+  "tg:FinancialJuice/153215",
+  "tg:FinancialJuice/153214",
+  "tg:FinancialJuice/153213",
+  "tg:FinancialJuice/153212"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796900146.2833905,
-   "00|0美|10|13|30|MU|O目|UO|下调|从1|价从|元下|光科|将美|技M|旗将|标价|目标|科技|美元|美光|至1|花旗|调至"
-  ],
-  [
-   1796900526.7576869,
-   "02|20|27|7年|AI|Al|I设|aA|ex|le|xa|一系|亚马|从2|出一|划从|列移|动A|备彭|始推|年开|开始|彭博|推出|移动|系列|计划|设备|逊计|马逊"
-  ],
-  [
-   1796900767.5498931,
-   "11|19|1月|35|43|5辆|94|FS|Fa|O1|SO|VF|Vi|as|in|nF|st|tV|为1|交付|付量|内电|初步|动汽|南国|国内|月越|步交|汽车|电动|越南|车初|量为"
-  ],
-  [
-   1796901462.9272513,
-   "00|02|04|05|0日|0美|10|12|15|20|26|2月|40|44|55|5亿|5美|6年|BI|DU|ID|O百|UO|事会|于2|亿美|会于|元每|准派|发首|团董|国存|存托|宣布|布批|年1|度B|度集|总额|息总|托股|批准|日宣|普通|月1|次现|每股|派发|现金|百度|约1|美元|美国|股0|股息|股普|股美|董事|通股|金股|集团|额约|首次"
-  ],
   [
    1796901821.3196425,
    "00|05|0指|10|克1|幅收|指数|收窄|数期|斯达|期货|窄至|纳斯|至0|货跌|跌幅|达克"
@@ -11185,17 +11171,25 @@
   [
    1797264065.8784647,
    "AI|CM|Ch|Co|Gr|G表|I工|I的|MG|Me|Ne|an|ca|ds|eM|ed|ee|ex|e推|hi|ic|il|in|ip|kt|k的|le|li|ll|l墨|nG|nk|oN|ok|oo|ot|po|ri|s的|tl|to|xi|一款|一直|临压|为C|了成|于人|于剥|人尽|人工|全美|公司|具帮|具通|具预|内推|准备|减少|出一|分析|利润|剥牛|力的|助餐|包括|单餐|卷饼|厅员|历史|压力|厨房|及当|取得|史订|司正|名为|员工|和炸|哥卷|售数|器人|围内|在全|在减|在测|基于|墨式|墨西|备多|备餐|多少|多年|定应|客需|家利|少浪|少食|尝试|尽管|工具|工时|工智|工确|帮助|年来|并节|并非|应准|店多|式烤|当日|得了|成功|房技|技术|括用|据来|推A|推出|数据|日销|旨在|时间|智能|术包|机器|来一|来预|析历|果和|款名|款基|正在|每项|求这|油果|测备|测试|测顾|浪费|润率|炸玉|烤肉|片l|牛油|物旨|率面|玉米|用于|的墨|的工|的机|直在|省人|确定|示该|管并|米片|美范|肉C|能A|节省|范围|表示|西哥|订单|订及|试厨|试都|该公|费并|过分|这家|这款|连锁|通过|都取|量C|销售|锁店|间这|需求|非每|面临|项尝|顾客|预测|预订|食物|餐厅|餐量|餐饮|饮预|饼连"
+  ],
+  [
+   1797264283.0840898,
+   "36|5服|65|Az|Do|FT|Fr|MS|Mi|O确|SF|TO|cr|eF|ft|ic|nt|of|on|oo|or|os|re|ro|r网|so|t3|tD|ur|zu|出现|区A|响多|地区|多项|层出|影响|微软|服务|欧地|现问|由层|确认|络路|网络|西欧|认西|路由|软M|问题|项M|题影"
+  ],
+  [
+   1797264641.0063424,
+   "0美|16|60|AN|An|NT|O启|TO|cA|hr|ic|nt|op|pi|ro|th|买入|予买|价1|入评|动覆|启动|团对|对A|标价|瑞银|盖研|目标|研究|究给|级目|给予|美元|覆盖|评级|银集|集团"
+  ],
+  [
+   1797264700.7360177,
+   "00|0美|50|75|80|AN|MA|N目|万事|上调|事达|从7|价从|元上|团将|将万|标价|瑞银|目标|美元|至8|调至|达M|银集|集团"
+  ],
+  [
+   1797264878.9205108,
+   "02|20|27|7年|AA|AP|Bo|D屏|ED|LE|LO|Ma|Mi|O可|PL|Pr|ac|cB|iL|in|kP|ni|ok|oo|o机|ro|产配|停止|可能|在2|场消|备M|屏幕|市场|幕的|年停|息苹|机型|果A|止生|消息|生产|的M|能在|苹果|配备"
   ]
  ],
  "futu": [
-  "futu:1007230865",
-  "futu:1007230842",
-  "futu:1007230841",
-  "futu:1007230840",
-  "futu:1007231122",
-  "futu:1007231116",
-  "futu:1007231076",
-  "futu:1007230877",
   "futu:1007231620",
   "futu:1007231411",
   "futu:1007231405",
@@ -11987,25 +11981,17 @@
   "futu:1007314120",
   "futu:1007314078",
   "futu:1007313975",
-  "futu:1007313937"
+  "futu:1007313937",
+  "futu:1007315169",
+  "futu:1007315127",
+  "futu:1007314986",
+  "futu:1007314871",
+  "futu:1007314744",
+  "futu:1007314695",
+  "futu:1007314678",
+  "futu:1007314657"
  ],
  "news_recent": [
-  [
-   1796326560.3144455,
-   "$spcx $tsla aiming announce christmas cnbc merger spacex tesla"
-  ],
-  [
-   1796327184.132607,
-   "$92 bbl brent crude down futures settle"
-  ],
-  [
-   1796327874.4129066,
-   "called morning trump warsh"
-  ],
-  [
-   1796327992.0983133,
-   "high job numbers projected told trump warsh"
-  ],
   [
    1796328628.8207858,
    "$ant anthropic disclosures encryption openai triggered warning"
@@ -15189,6 +15175,22 @@
   [
    1797264069.3658252,
    "$35 $nvda backing bln ceo closed last nvidia perplexity round substantial"
+  ],
+  [
+   1797264339.290983,
+   "$msft 365 affecting azure confirmed door europe front impacting issue layer microsoft multiple networking routing services west"
+  ],
+  [
+   1797264703.8567624,
+   "$160 $ant anthropic buy coverage initiates price rating target ubs"
+  ],
+  [
+   1797264706.1266973,
+   "$750 $800 $ma mastercard price raises target ubs"
+  ],
+  [
+   1797264883.6954398,
+   "$24 $lmt agreed arabia begin bln contract jets lockheed martin purchase saudi talks worth"
   ]
  ],
  "opt_daily_embed": {
