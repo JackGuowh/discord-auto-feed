@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42983",
   "truth:https://www.trumpstruth.org/statuses/42984",
   "truth:https://www.trumpstruth.org/statuses/42982",
   "truth:https://www.trumpstruth.org/statuses/42985",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43948",
   "truth:https://www.trumpstruth.org/statuses/43947",
   "truth:https://www.trumpstruth.org/statuses/43950",
-  "truth:https://www.trumpstruth.org/statuses/43951"
+  "truth:https://www.trumpstruth.org/statuses/43951",
+  "truth:https://www.trumpstruth.org/statuses/43952"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797245030.707373,
+ "congress_last_check": 1797246889.4644873,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797246086.043526,
+ "earnings_last_check": 1797246889.7573123,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4014,7 +4014,7 @@
   "er:2026-12-10:SFIX",
   "er:2026-12-11:JOUT"
  ],
- "gas_last_check": 1797245838.9964168,
+ "gas_last_check": 1797247063.6449475,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6244,7 +6244,6 @@
   "tg:disclosetv/22414"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45650",
   "tg:insiderpaper/45649",
   "tg:insiderpaper/45651",
   "tg:insiderpaper/45652",
@@ -7043,7 +7042,8 @@
   "tg:insiderpaper/46506",
   "tg:insiderpaper/46507",
   "tg:insiderpaper/46508",
-  "tg:insiderpaper/46509"
+  "tg:insiderpaper/46509",
+  "tg:insiderpaper/46510"
  ],
  "opt_daily": "2026-12-11",
  "opt_flow_last": 1793045302.4056692,
@@ -7981,10 +7981,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796861802.4852817,
-   "02|0全|12|20|27|2比|7年|AI|I供|I驱|K型|下表|不公|与A|两次|中金|为眼|为鹰|主要|事当|什强|以1|以抑|们认|价关|供需|保险|储以|像期|全票|公平|关税|再加|冲击|击2|分化|制A|前通|剧K|加剧|加息|动更|动的|化比|反而|可能|合适|图暗|场未|坏事|型分|外生|大幅|姿态|对市|工具|市场|幅加|平的|年或|年有|式保|引可|引更|强调|当前|必是|态明|态比|息两|息指|息点|息缩|息难|成为|我们|或再|或是|抑制|报称|担鹰|指引|明确|是坏|是更|是最|暗示|更像|更合|更重|最不|有望|望消|期权|未必|本次|权式|来自|次指|次沃|比0|比行|比起|沃什|油价|派姿|派的|消退|点大|点阵|生冲|的紧|的负|的通|的顶|眼下|研报|确我|示2|票加|称美|税与|等外|紧缩|缩工|缩表|美联|而加|联储|胀主|胀反|胀是|能成|自油|行动|表态|表或|要加|要来|认为|调高|负担|起加|退本|适的|通胀|配等|重要|金研|错配|阵图|险对|难以|需错|顶点|驱动|高通|鹰派"
-  ],
   [
    1796861925.0558207,
    "11|1月|AI|CP|I环|I缺|PI|一季|不存|不建|不清|不过|且连|业债|中金|为不|为从|为美|之后|乏新|也不|也无|些耐|从基|从市|们不|们依|们预|企业|但也|但因|位企|依然|债利|储不|储目|元指|全面|其是|内A|再多|利差|刻意|前刻|前赌|力不|加息|动性|动我|压力|变得|可能|同涨|同跌|后但|向从|和时|和美|响还|回落|因为|在大|场也|场的|基本|基础|外推|多些|大幅|存在|季度|导致|尤为|尤其|局部|展通|差走|市场|幅且|幅收|年一|度之|度外|度我|建议|式导|影响|径但|径和|得尤|心短|性有|息的|息路|意模|我们|报称|持高|指数|推加|提前|收紧|数维|新进|方向|方式|无法|无视|时间|明年|明流|是明|晰市|月C|有全|有局|有波|有限|期内|期黄|本面|模糊|比回|沟通|没有|法提|波动|流动|涨同|清晰|然认|环比|的基|的影|的沟|的角|目前|看美|短期|研报|础尤|称我|糊的|续加|维持|缺乏|美元|美联|美股|耐心|联储|股同|胀还|能有|致路|落有|要再|视加|角度|计1|认为|议无|议过|说明|赌方|走阔|跌美|路径|过度|过没|近期|还可|还需|进展|连续|通方|通胀|部压|都说|金和|金研|间变|阔都|限近|需要|面大|面看|预计|高位|黄金"
@@ -11180,15 +11176,13 @@
   [
    1797246256.528593,
    "00|02|03|0E|0停|0复|10|12|15|20|26|2月|30|5日|6年|ET|F博|TF|于2|停牌|博时|基金|复牌|将于|市起|年1|开市|当日|指1|日1|日开|时本|月1|本基|牌2|纳指|至当|起至|金将"
+  ],
+  [
+   1797246701.4714882,
+   "00|02|0亿|0兆|10|11|12|15|20|23|24|26|28|3年|4年|5亿|6亿|8年|92|AW|S与|WS|一步|一表|一领|下云|与新|业务|中心|为先|于2|云科|云计|亚马|人工|亿新|亿美|以满|位亚|体条|作为|元截|元约|兆瓦|先进|入1|公司|具体|分配|划于|初步|前正|加坡|加投|务部|务需|协议|双方|发展|司已|合9|向新|周一|和人|和芯|固新|在新|在这|地位|地日|坡云|坡作|坡元|坡经|坡获|域累|基础|增数|增长|声明|多数|定具|容量|寻求|将进|就拟|局周|展局|工智|巩固|已在|已就|年期|年至|年该|当地|得更|心容|截至|手敲|技A|技术|投入|投资|拟议|据中|数据|敲定|新加|新增|方已|施追|旗下|日益|明称|智能|更多|服务|期间|术部|条款|枢纽|款声|正寻|正着|步协|步巩|求亚|求在|济发|满足|片技|瓦的|的云|的地|的数|益增|目前|着手|础设|示双|科技|称新|签署|算业|算和|算基|累计|约合|纽的|经济|署初|署枢|美元|能和|能服|至2|芯片|获得|表示|计划|计投|计算|议分|议目|设施|该公|资1|足当|这一|进一|进人|追加|逊云|逊旗|逊正|逊计|部署|部门|配1|量以|量将|量签|长的|门亚|间向|需求|领域|马逊"
   ]
  ],
  "futu": [
-  "futu:1007193427",
-  "futu:1007193421",
-  "futu:1007193415",
-  "futu:1007193410",
-  "futu:1007193402",
-  "futu:1007193389",
   "futu:1007193384",
   "futu:1007193377",
   "futu:1007193370",
@@ -11982,13 +11976,15 @@
   "futu:1007293299",
   "futu:1007293269",
   "futu:1007293175",
-  "futu:1007293038"
+  "futu:1007293038",
+  "futu:1007294813",
+  "futu:1007294790",
+  "futu:1007294690",
+  "futu:1007294549",
+  "futu:1007294429",
+  "futu:1007294316"
  ],
  "news_recent": [
-  [
-   1796319311.3814585,
-   "$nvda dinners each huang jinping met nvidia state time twice"
-  ],
   [
    1796319371.1766346,
    "$nvda calls came huang nvidia phone probe sec trump vance"
@@ -15184,6 +15180,10 @@
   [
    1797244729.000906,
    "1000 1xwtdjydqn7w5mqgj1zg9s3c2iqjzlpqp com critical currently days dependent drive file fill gaps google https not parliamentary prepared source view war warns"
+  ],
+  [
+   1797246643.0297108,
+   "com facebook follow hit https insiderpaper instagram meta other outages platforms read whatsapp"
   ]
  ],
  "opt_daily_embed": {
