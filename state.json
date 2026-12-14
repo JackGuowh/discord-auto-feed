@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797246889.4644873,
+ "congress_last_check": 1797248691.143342,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3596,7 +3596,7 @@
   "movers_post:2026-12-11",
   "weekly:2026-12-13"
  ],
- "earnings_last_check": 1797248553.528373,
+ "earnings_last_check": 1797249354.9406474,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6242,10 +6242,10 @@
   "tg:disclosetv/22409",
   "tg:disclosetv/22411",
   "tg:disclosetv/22413",
-  "tg:disclosetv/22414"
+  "tg:disclosetv/22414",
+  "tg:disclosetv/22415"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45649",
   "tg:insiderpaper/45651",
   "tg:insiderpaper/45652",
   "tg:insiderpaper/45653",
@@ -7044,7 +7044,8 @@
   "tg:insiderpaper/46507",
   "tg:insiderpaper/46508",
   "tg:insiderpaper/46509",
-  "tg:insiderpaper/46510"
+  "tg:insiderpaper/46510",
+  "tg:insiderpaper/46511"
  ],
  "opt_daily": "2026-12-11",
  "opt_flow_last": 1793045302.4056692,
@@ -11184,12 +11185,6 @@
   ]
  ],
  "futu": [
-  "futu:1007193959",
-  "futu:1007193957",
-  "futu:1007193950",
-  "futu:1007193944",
-  "futu:1007193718",
-  "futu:1007193717",
   "futu:1007194429",
   "futu:1007194332",
   "futu:1007194329",
@@ -11983,13 +11978,15 @@
   "futu:1007296421",
   "futu:1007296412",
   "futu:1007296396",
-  "futu:1007296166"
+  "futu:1007296166",
+  "futu:1007297690",
+  "futu:1007297537",
+  "futu:1007297529",
+  "futu:1007297449",
+  "futu:1007297392",
+  "futu:1007297235"
  ],
  "news_recent": [
-  [
-   1796319371.1766346,
-   "$nvda calls came huang nvidia phone probe sec trump vance"
-  ],
   [
    1796319432.3841505,
    "$nvda ceo did house huang not nvidia probe promise protect sec white"
@@ -15185,6 +15182,10 @@
   [
    1797246643.0297108,
    "com facebook follow hit https insiderpaper instagram meta other outages platforms read whatsapp"
+  ],
+  [
+   1797248750.3915772,
+   "chaos com flights follow https india indigo insiderpaper microsoft outage read resume sparks"
   ]
  ],
  "opt_daily_embed": {
