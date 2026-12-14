@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212256",
-  "wscn:3212255",
-  "wscn:3212252",
   "wscn:3212249",
   "wscn:3212248",
   "wscn:3212262",
@@ -1709,7 +1706,10 @@
   "wscn:3215007",
   "wscn:3215018",
   "wscn:3215021",
-  "wscn:3215019"
+  "wscn:3215019",
+  "wscn:3215024",
+  "wscn:3215023",
+  "wscn:3215022"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3598,7 +3598,7 @@
   "market_fg:2026-12-14",
   "movers_pre:2026-12-14"
  ],
- "earnings_last_check": 1797261522.434307,
+ "earnings_last_check": 1797262407.00592,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4017,7 +4017,7 @@
   "er:2026-12-11:JOUT",
   "er:2026-12-14:ZDGE"
  ],
- "gas_last_check": 1797260728.664058,
+ "gas_last_check": 1797261972.6674523,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4122,7 +4122,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMilgFBVV95cUxPSXhkYjFOZERkdUZ0Njkzb0ZZVFdRTDFzbkZjSTV0MkpiZFhRdVBENlFUUk1DTnlYRmx3X1VBdC00Wld4VlgtVkFZclZGYmlYZUpKUW5qVloxX1FMMF9XNzQ0NlpIWGtWNlo1VXpxOGNPMGh1dHNJanQtZl9Ha3BhaDRtX2k5YWNpaVNDQkFZWGFybnlIeEE",
   "gas:CBMi6wFBVV95cUxPeTBCRnFtXzlTcVExQTBLT3l0T3JIeTZ0bVcxUUZqNjFqOGowX05VeWlzWHh4emRIcml3dkZ3VnZuRUtWbUdSMEFFVUtpb1hqWlFOakVKZlJzdjhTcDBfcDBlVzdCNzdmUlM4N2pIN1BJMktHY09QVlQ4WUtOSll4alRvUzdXVksxd1h5N0dsekE2ZkpRUUxIU3JCZ3lOeWN5akUxVHZFYXI2ejVVX3pRZXlGcEtTWloxcVAzbmNxNXBCUGwwbHVOVFg5Ql9UeUhfM2RCdDA3cFNYWjdpODlveUhGQU5yTnlHSmpv0gHwAUFVX3lxTFBEdHRUeVRnN3hjTjJDN3JZVmplTE9EdjFqb3BkNThqMzNUNTkzcVd1OTUxazRnVjhUenlfUk9ZcWtmbldZMkRxWGdhLWZuTEtZczVsWGRCVWlJVEttZklCS2ozcjZKZFhncFN1U0VweXY3R2s3YXdoUXdOVmltQTlOMVVPSWx4NkVDVVkyNkRrRkM2TllUUW15N256NU5TLUJ5dnJqN3NTMXdRUDJURTVhdUFBUFpRODdrNEZfWEU1Z1BnbEZRR2RsZ3R4cjRTc0JfRWtSeE5rRlVsWjg1ZThtSEFKRGt2SHZxcjVnM1pSRQ",
   "gas:CBMiswFBVV95cUxNQ2VaV0xya0NfdkJjMWRrVUpVUjhmSDVpZkJvSGFsT0oxcVFnLVZYd0k1SUt3UG9LVDFCUUh1UXEtdjhYVGZxcDd0RVZBMUhQRERiX2V4YWd3dEx5NkZyREFTQ2oyUVF1cnZXRzRNMC13cWl0RFdwSWhSQUJwOXJKTGhyQnpMVzBiWVlCZTVVQlJFUHFlWHhtZUN6MHczWXBEUW14WFVxbDZTZmllRkotb1FTUQ",
   "gas:CBMickFVX3lxTFBfVUNUY0wxQmx5Z1R3RlB3WGlXRVlrNFFCYkFINV9mZlNTUG0tYWdsb043M2RscWNOZlZaZzU2VVh2Y3FSR2NnbTNTT2ZjaTVUa2dqalNoclRobk1aNGFUU0JHaEN4QzRlcVA5SV9Penc2dw",
@@ -4921,7 +4920,8 @@
   "gas:CBMipwFBVV95cUxQUk9JNG9XeGY4OTNOTFBZZlEwbUUwdmNGTUd3OXV6aHZ5V1NLR3VtRE9IdWtseFZUOTRlRFhzSlVOQ3VxTm44UmNTcFZBTE1xSExjMFRneTh6bEhqRkF1U3pjYUFidW83QXItNUUwQWcxTXRmY1JRcGFqb21TS2xFZ0FpcGhzbTNuc0hGZzZXQXhDS1VRcXFKamg4Ul9QNTdwNXh5bUFzVQ",
   "gas:CBMiwgFBVV95cUxPSTRHaUYyLXk2S25wLXczUWR1cVl5by0zWGtEQ3M4eXhnQXByX3FxTHJGNXNkUEhrN0NRajlLV1Z0N3AyNGVaVkRtX1ZYblQ2UV9Kcnh5LVdkYkhSbkFuNFlNMkJ2UVh1aGlqV2RIbUtOaDBnR2tMcjB4d3k1OGRERUU0M21TQUZjTmcxZFcyOVdObmJLN1VoWGMxajRlMkExVTFJT0VQMlhiZEQ5X0FsenNpUklfWnBZX3FlREJDWDB0QQ",
   "gas:CBMi4gFBVV95cUxOM1N1NTFBekNkSEhaZjRZTTViQW9rUEdOeUVPUUljQXhiWEJhOXo3M2d5ZndQbTlpMHdSN09pNzRPRFJYdmtXNU04X3prTzdsQzFKVEF6M0tjQmRqNW8xQXg3QkZzblV5WFBzZW1ZOFoxVDdhY3p5SzF2eVZHQmpsc09oVFBmTkhsR29OTGcxcTdYU3J5b3c4Y0VZbnhLREVxWVpMZ3VlMld6NThXWlFPZU5kRzdSemltZHdDQ1pYcFNubFg2NUFTcFJnRlkxZUJ1ZGk3VUpxM3c0ZktCdk1TTkVB",
-  "gas:CBMiaEFVX3lxTE5QOU5GWU82NkxLWnpzMGlUZVJ2V0tKUjdmUTJuMzZpU01IMHlvYy1hU2tVbXhDQlBPUHR6bjNfWEZ1S3VkWnpsTXdKdkhnVzk4ekMtaTNkUzk0U0NTQ25pYWhPcWw4Qnl2"
+  "gas:CBMiaEFVX3lxTE5QOU5GWU82NkxLWnpzMGlUZVJ2V0tKUjdmUTJuMzZpU01IMHlvYy1hU2tVbXhDQlBPUHR6bjNfWEZ1S3VkWnpsTXdKdkhnVzk4ekMtaTNkUzk0U0NTQ25pYWhPcWw4Qnl2",
+  "gas:CBMitAFBVV95cUxQckp1R09yeWVwOUFRd2RtSXBYZVJZdk9waHBaU2hidVVWM2ZIdlYyVmR4dTBYb1RSMEpPNWVfV0p4UXJ1LUx5S3pjUHhiSHItR1h1ai1qM2FwcDI4QldpYU9CUU1rZFVrMHJUc3JTb3RQOUpUaDhnXzFHZlBHNV9iX1VEa2w4SjRCZTVIRGtFc1JWZzNadGF3UzhWVEJ3akxmMXZYb2M2XzV1S1JXOGVtVVl2LW8"
  ],
  "shows_last_day": "2026-12-14",
  "shows_init": "2026-10-22",
@@ -6249,7 +6249,6 @@
   "tg:disclosetv/22415"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45656",
   "tg:insiderpaper/45657",
   "tg:insiderpaper/45658",
   "tg:insiderpaper/45659",
@@ -7048,7 +7047,8 @@
   "tg:insiderpaper/46513",
   "tg:insiderpaper/46514",
   "tg:insiderpaper/46515",
-  "tg:insiderpaper/46516"
+  "tg:insiderpaper/46516",
+  "tg:insiderpaper/46517"
  ],
  "opt_daily": "2026-12-11",
  "opt_flow_last": 1793045302.4056692,
@@ -7183,8 +7183,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152406",
-  "tg:FinancialJuice/152405",
   "tg:FinancialJuice/152416",
   "tg:FinancialJuice/152415",
   "tg:FinancialJuice/152414",
@@ -7982,18 +7980,12 @@
   "tg:FinancialJuice/153205",
   "tg:FinancialJuice/153204",
   "tg:FinancialJuice/153203",
-  "tg:FinancialJuice/153207"
+  "tg:FinancialJuice/153207",
+  "tg:FinancialJuice/153209",
+  "tg:FinancialJuice/153208"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796898165.9316523,
-   "0日|10|12|2月|9日|业优|业作|业充|业吸|业和|业容|业带|业影|业结|中央|中小|主体|举行|京举|人工|企业|优先|优化|会议|估和|体支|作会|作用|充分|先政|出要|分发|创业|加强|务业|动就|化就|北京|发挥|各类|吸纳|和有|和服|响的|在北|大就|央经|容量|对中|对人|对搞|小微|就业|工作|工智|带动|应对|强化|强对|影响|微企|扩大|持创|指出|挥中|搞活|支持|政策|效应|日在|日至|智能|月9|有效|服务|构加|活各|测评|济工|的监|监测|策扩|类经|纳就|经济|经营|结构|能就|至1|营主|行会|要强|议1|议加|议指|评估|量优"
-  ],
-  [
-   1796898167.367689,
-   "0日|10|12|2月|9日|一揽|严肃|中央|中小|举行|京举|人工|优化|会议|体系|作会|促进|保网|保融|债务|债方|债确|假化|做好|健康|全面|关金|出优|出要|制促|务虚|务风|化债|化完|化解|化险|北京|厄尔|及时|发展|台按|各类|和及|和数|和风|善人|善相|善资|在北|地方|场平|场稳|基础|增量|增隐|处置|处违|大自|央经|好一|好各|好超|妥推|子化|存量|安全|完善|实施|实有|害风|对全|小金|尔尼|尼诺|展中|展防|工作|工智|市场|市机|平台|平稳|序化|应对|府债|康发|建立|强厄|性债|患建|扎实|持政|指出|按时|据安|排查|推进|揽子|支持|改革|政府|政策|效防|数据|新增|方政|方案|施好|施风|日在|日至|时清|时退|智能|月9|有序|有效|本市|机制|机构|构改|查和|查处|案严|治理|济工|清除|源完|灾害|然灾|理和|用好|相关|础设|确保|稳健|稳妥|稳市|立完|策稳|筹用|类风|系确|经济|络和|统筹|网络|置体|置资|肃查|能治|自然|至1|范增|范处|范重|虚假|融支|融机|融资|行会|要有|规新|解地|解存|议1|议完|议指|设施|诺应|资平|资本|资源|超强|进中|进资|违规|退出|重大|量风|金融|防范|除基|险做|险处|险实|险扎|险有|险统|险防|险隐|隐性|隐患|面排|革化|风险"
-  ],
   [
    1796898285.9451292,
    "02|0日|10|12|20|26|27|2月|6年|7年|9日|丁薛|中共|中央|中总|主席|举行|乐际|习近|书记|京举|会议|作会|作分|作总|作提|作李|做好|共中|军委|出席|出要|分析|前经|势部|北京|华社|发表|国家|在北|在重|央军|央总|央政|央经|奇丁|好明|委主|委李|宁蔡|实习|家主|对贯|局常|工作|希出|席中|席习|席会|常委|平出|平发|平在|平总|年经|并发|强作|强赵|当前|形势|彻落|总书|总结|提出|政治|新华|日在|日至|明年|月9|李希|李强|析当|求新|沪宁|治局|济工|济形|王沪|神做|祥李|精神|经济|结2|结讲|署2|至1|落实|蔡奇|薛祥|行中|行习|表重|要求|要讲|议1|议习|议在|议并|记国|记重|讲话|话中|话对|话精|贯彻|赵乐|近平|部署|重要|际王"
@@ -11185,16 +11177,17 @@
   [
    1797261641.257632,
    "00|02|03|04|0吨|0年|10|20|25|28|30|35|40|50|5吨|5年|63|80|86|8年|Or|an|no|o周|ra|一表|三倍|三分|三大|上并|不及|业项|中国|中心|中期|中约|临供|为1|为8|之二|二来|于2|亚博|亚铀|产商|产最|产量|代中|以上|以支|以维|价已|余来|作出|供应|倍受|倍欧|克斯|全球|公司|六年|其中|其余|决定|出重|分之|划在|利亚|到2|前警|前铀|加拿|动过|勘探|升至|博茨|原来|去六|及数|及时|及欧|反应|发不|发随|受能|古国|可能|司可|司计|吨以|吨其|吨国|吨此|启纳|告若|周一|哈萨|商法|团欧|国及|国核|国美|国铀|国际|在8|在年|在澳|地开|场或|坦公|型及|堆预|外公|大其|大利|大铀|安诺|定该|展勘|已升|已足|市场|年产|年代|年作|年全|年投|年铀|并推|应堆|应紧|建核|开发|开展|张推|当前|心扩|或自|扩张|投产|投资|拿大|持年|据中|探以|推动|推进|撑新|支撑|数据|斯坦|新建|新矿|时全|最终|期面|机构|来的|来自|构此|核反|核能|欧安|欧洲|此前|此外|比亚|求可|法国|洲新|源转|潜在|澳大|球第|球铀|瓦纳|生产|的三|的最|目于|目开|目的|着中|矿业|矿开|矿潜|矿项|示当|第三|等地|米比|紧张|约三|纳等|纳米|终年|终投|维持|美国|翻倍|能于|能源|能翻|能集|自2|自加|自哈|至原|若新|茨瓦|萨克|蒙古|表示|警告|计划|计到|该矿|诺2|诺O|资决|足以|转型|达2|过去|进蒙|重启|量为|量在|量达|铀产|铀价|铀市|铀生|铀矿|铀需|际机|随着|集团|需求|面临|项目|预计"
+  ],
+  [
+   1797261665.7964995,
+   "00|0亿|10|11|12|14|1月|24|2月|3万|4亿|4日|8月|FR|He|MP|Mo|OF|Pa|P准|RM|R担|SO|Vo|aj|an|a和|ck|er|hr|is|jV|ka|ki|ll|ly|nk|oh|ol|ra|rc|s在|yH|一个|一份|一项|万亿|上周|上重|上限|不再|不太|不过|与债|个风|中写|主要|之上|之后|买主|买同|买在|于与|于约|五表|亿美|以来|件由|份报|保隔|债务|债有|债本|储上|储决|储购|储还|元的|元规|关的|内进|再投|再需|写道|决定|准备|划在|划进|利率|力期|务上|动态|区间|压力|变融|可能|同期|后不|向年|启准|启购|告中|周五|周期|和M|和不|在1|在一|在截|在联|基数|基金|备金|夜融|大通|太可|定自|实质|对于|就是|师P|师预|年末|度周|态策|性改|截至|投资|报告|报在|担保|措施|摩根|改变|数而|施美|日的|是一|曾报|月1|月之|月以|月度|月末|有望|望缓|期内|期美|期间|末的|末融|末风|本就|条件|来首|标区|根大|模温|次重|温和|点策|率曾|理购|由于|略师|的再|的准|的动|的月|的风|目标|相关|相对|示美|示计|策略|管理|约1|约3|缓释|美元|美联|而言|联储|联邦|能实|自8|至1|融资|行1|行约|表示|要R|要是|规模|言1|计2|计划|质性|购买|购债|资利|资压|资条|资购|过相|还计|进行|通美|通表|道不|邦基|释年|释措|重启|金基|金目|金管|间S|间上|限之|限相|险摩|险点|险缓|隔夜|需要|面向|项面|预计|风险|首次"
+  ],
+  [
+   1797261795.0085664,
+   "00|0美|60|80|CO|IN|NT|O目|TC|下调|中性|从8|价从|元下|元评|券将|在中|将英|尔I|持在|标价|特尔|目标|级维|维持|美元|美银|至6|英特|证券|评级|调至|银证"
   ]
  ],
  "futu": [
-  "futu:1007227920",
-  "futu:1007227650",
-  "futu:1007227956",
-  "futu:1007228725",
-  "futu:1007228678",
-  "futu:1007228664",
-  "futu:1007228969",
   "futu:1007229329",
   "futu:1007229330",
   "futu:1007229328",
@@ -11987,13 +11980,16 @@
   "futu:1007311319",
   "futu:1007311207",
   "futu:1007311143",
-  "futu:1007311001"
+  "futu:1007311001",
+  "futu:1007312638",
+  "futu:1007312141",
+  "futu:1007312094",
+  "futu:1007312046",
+  "futu:1007312036",
+  "futu:1007312015",
+  "futu:1007311844"
  ],
  "news_recent": [
-  [
-   1796326381.1666565,
-   "$84 barrel crude down futures nymex settle wti"
-  ],
   [
    1796326383.152042,
    "6590 futures gas jan mmbtu nat nymex settle"
@@ -15189,6 +15185,10 @@
   [
    1797260775.3198135,
    "$msft 365 access may microsoft services some unable users"
+  ],
+  [
+   1797262094.1711001,
+   "2027 55g allowing dept general issues june license related russia sakhalin services some tied treasury until"
   ]
  ],
  "opt_daily_embed": {
