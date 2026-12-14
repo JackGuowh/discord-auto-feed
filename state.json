@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212328",
   "wscn:3212310",
   "wscn:3212333",
   "wscn:3212332",
@@ -1709,7 +1708,8 @@
   "wscn:3215095",
   "wscn:3215094",
   "wscn:3215100",
-  "wscn:3215099"
+  "wscn:3215099",
+  "wscn:3215102"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15630",
   "tg:WatcherGuru/15631",
   "tg:WatcherGuru/15632",
   "tg:WatcherGuru/15633",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16760",
   "tg:WatcherGuru/16761",
   "tg:WatcherGuru/16763",
-  "tg:WatcherGuru/16764"
+  "tg:WatcherGuru/16764",
+  "tg:WatcherGuru/16765"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797272416.9055965,
+ "congress_last_check": 1797274255.7313006,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3598,7 +3598,7 @@
   "market_fg:2026-12-14",
   "movers_pre:2026-12-14"
  ],
- "earnings_last_check": 1797273815.2444131,
+ "earnings_last_check": 1797274436.992752,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4017,7 +4017,7 @@
   "er:2026-12-11:JOUT",
   "er:2026-12-14:ZDGE"
  ],
- "gas_last_check": 1797272952.805206,
+ "gas_last_check": 1797274196.3034072,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7186,7 +7186,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152479",
   "tg:FinancialJuice/152481",
   "tg:FinancialJuice/152480",
   "tg:FinancialJuice/152482",
@@ -7985,14 +7984,11 @@
   "tg:FinancialJuice/153274",
   "tg:FinancialJuice/153278",
   "tg:FinancialJuice/153277",
-  "tg:FinancialJuice/153276"
+  "tg:FinancialJuice/153276",
+  "tg:FinancialJuice/153279"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796913053.7680645,
-   "00|07|08|0指|12|15|23|2英|3A|3标|4英|50|78|88|8明|8纳|AD|AM|AO|Ad|BE|CO|DA|DB|DO|EO|IN|MD|NT|NV|O跌|TC|VD|be|do|eA|ob|伟达|低开|多数|尔I|开A|开盘|技股|指数|指跌|数低|数跌|明星|星科|普5|标普|特尔|盘道|科技|纳指|美股|股多|股开|英伟|英特|超2|超3|超4|跌0|跌1|跌超|达N|道指"
-  ],
   [
    1796913113.466826,
    "00|02|03|06|07|08|0报|0指|10|13|19|20|23|24|2报|2点|31|36|38|3点|42|43|44|4报|4点|50|51|60|6点|72|74|80|84|87|8点|91|99|9点|业平|低开|克综|合指|均指|工业|幅0|平均|开1|开4|开5|报2|报5|报7|指数|数低|斯工|斯达|普5|标普|点纳|点跌|点道|琼斯|纳斯|综合|跌幅|达克|道琼"
@@ -11188,11 +11184,13 @@
   [
    1797273512.6174533,
    "AA|AP|Ap|LO|O推|PL|Wa|at|ch|eW|h人|i苹|le|pl|pp|tc|下西|争议|人工|候监|全天|出备|功能|受争|听功|场下|备受|天候|工智|市场|推出|推迟|智能|果A|欧i|的A|监听|能全|苹果|西欧|议的|迟推"
+  ],
+  [
+   1797274611.845455,
+   "一阶|下一|伊朗|出的|判条|受我|国必|必须|我方|接受|提出|方提|朗美|条件|段谈|的下|美国|谈判|阶段|须接"
   ]
  ],
  "futu": [
-  "futu:1007237735",
-  "futu:1007237837",
   "futu:1007237825",
   "futu:1007237803",
   "futu:1007237787",
@@ -11990,13 +11988,11 @@
   "futu:1007321670",
   "futu:1007321595",
   "futu:1007321577",
-  "futu:1007321350"
+  "futu:1007321350",
+  "futu:1007322470",
+  "futu:1007322464"
  ],
  "news_recent": [
-  [
-   1796346070.8414948,
-   "2019 access alamos america but ceo clearance department disclose energy granting held here him https huang jensen laboratory least level los march mbdoj9sk93 national nuclear nvidia read reportedly revoked secrets since top until www"
-  ],
   [
    1796346248.2342713,
    "100 2026 anthropic december effective enter index nasdaq pbc"
@@ -15192,6 +15188,10 @@
   [
    1797273455.2463446,
    "$aapl always apple controversial delays features listening watch"
+  ],
+  [
+   1797273893.6854534,
+   "bloomberg enters housing market recession"
   ]
  ],
  "opt_daily_embed": {
