@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212926",
-  "wscn:3212925",
-  "wscn:3212924",
-  "wscn:3212927",
-  "wscn:3212932",
   "wscn:3212931",
   "wscn:3212930",
   "wscn:3212929",
@@ -1709,7 +1704,12 @@
   "wscn:3215761",
   "wscn:3215760",
   "wscn:3215759",
-  "wscn:3215766"
+  "wscn:3215766",
+  "wscn:3215770",
+  "wscn:3215769",
+  "wscn:3215768",
+  "wscn:3215767",
+  "wscn:3215771"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15661",
   "tg:WatcherGuru/15662",
   "tg:WatcherGuru/15663",
   "tg:WatcherGuru/15665",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16790",
   "tg:WatcherGuru/16792",
   "tg:WatcherGuru/16793",
-  "tg:WatcherGuru/16794"
+  "tg:WatcherGuru/16794",
+  "tg:WatcherGuru/16795"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797358493.1396954,
+ "congress_last_check": 1797360301.481264,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3602,7 +3602,7 @@
   "market_fg:2026-12-15",
   "movers_pre:2026-12-15"
  ],
- "earnings_last_check": 1797359732.510054,
+ "earnings_last_check": 1797360367.3873763,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4026,7 +4026,7 @@
   "er:2026-12-14:ABVX",
   "er:2026-12-15:EH"
  ],
- "gas_last_check": 1797359131.389159,
+ "gas_last_check": 1797360368.9941204,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7202,19 +7202,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152821",
-  "tg:FinancialJuice/152820",
-  "tg:FinancialJuice/152819",
-  "tg:FinancialJuice/152818",
-  "tg:FinancialJuice/152824",
-  "tg:FinancialJuice/152823",
-  "tg:FinancialJuice/152822",
-  "tg:FinancialJuice/152828",
-  "tg:FinancialJuice/152827",
-  "tg:FinancialJuice/152826",
-  "tg:FinancialJuice/152825",
-  "tg:FinancialJuice/152831",
-  "tg:FinancialJuice/152830",
   "tg:FinancialJuice/152829",
   "tg:FinancialJuice/152835",
   "tg:FinancialJuice/152834",
@@ -8001,58 +7988,23 @@
   "tg:FinancialJuice/153611",
   "tg:FinancialJuice/153610",
   "tg:FinancialJuice/153609",
-  "tg:FinancialJuice/153608"
+  "tg:FinancialJuice/153608",
+  "tg:FinancialJuice/153630",
+  "tg:FinancialJuice/153629",
+  "tg:FinancialJuice/153628",
+  "tg:FinancialJuice/153627",
+  "tg:FinancialJuice/153626",
+  "tg:FinancialJuice/153625",
+  "tg:FinancialJuice/153624",
+  "tg:FinancialJuice/153623",
+  "tg:FinancialJuice/153622",
+  "tg:FinancialJuice/153621",
+  "tg:FinancialJuice/153620",
+  "tg:FinancialJuice/153619",
+  "tg:FinancialJuice/153618"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797001512.5036147,
-   "于解|储古|储的|分职|古尔|在于|尔斯|斯比|比美|的部|美联|职责|联储|解释|责在|部分"
-  ],
-  [
-   1797001656.4838955,
-   "0项|60|一个|一份|一系|上升|业并|业施|业游|业的|个由|主义|义抬|了6|了一|争力|争医|事态|以保|以及|以回|以提|价以|价等|份报|体组|作组|保护|保险|修改|关重|关键|其制|内的|出了|出口|列措|制定|制药|力一|力包|力瑞|加强|加的|包括|医疗|升以|压力|及药|发展|发布|取一|口行|告提|命科|和制|品定|回应|团体|国压|国际|在内|在加|在考|士政|士考|头在|学行|定价|定者|对日|对美|对该|展至|工作|布了|并应|应对|应特|府对|府表|建议|强生|态发|成本|成的|战的|护主|护制|报告|抬头|括保|括修|挑战|措施|提出|提高|改药|政府|政策|施以|施加|日益|旨在|普政|朗普|本上|正在|游说|激烈|烈的|特朗|瑞士|生命|由政|疗保|的压|的国|的工|的建|的竞|益激|示正|示重|科学|竞争|等挑|策制|系列|组发|组成|美国|考虑|者和|至关|药业|药品|药行|虑修|虑采|行业|表示|视包|议政|该关|说团|采取|重要|重视|键出|际事|际竞|险成|项旨|高其"
-  ],
-  [
-   1797001657.901605,
-   "Go|be|ee|e存|ls|ol|oo|sb|主席|于形|储主|储政|加哥|动落|势曲|危险|后于|哥联|国芝|在美|存在|席G|形势|政策|曲线|的危|策行|线的|美国|美联|联储|芝加|落后|行动"
-  ],
-  [
-   1797001659.383735,
-   "Ba|El|Sc|ab|au|be|ch|de|eS|ei|er|et|hB|hn|id|is|li|me|ne|r在|sa|th|um|上表|从而|以防|们希|价格|会上|做好|内政|准备|压从|发布|品价|响新|国对|在新|士内|士药|备以|好准|对瑞|布会|希望|影响|我们|政部|新药|新闻|施压|望做|格施|瑞士|的获|示我|美国|而影|药品|药的|获取|表示|部长|长E|闻发|防美"
-  ],
-  [
-   1797001660.8579957,
-   "FN|Gu|MF|N政|Pa|ar|el|in|li|me|n表|rm|uy|yP|不确|以及|关税|及总|反复|国反|国待|在造|士经|复无|大的|威胁|定性|常的|待遇|总统|惠国|成最|政策|无常|普的|最大|最惠|朗普|正在|济部|特朗|瑞士|的不|的关|的最|确定|示美|税威|策正|经济|统特|美国|胁以|表示|造成|遇M|部长|长G"
-  ],
-  [
-   1797001663.435197,
-   "6个|不同|且将|个月|们在|们本|会采|储古|前就|取不|古尔|同的|回落|在6|如果|始回|将持|尔斯|就知|并未|开始|我们|持续|斯比|月前|未开|本会|果我|比如|的行|知道|续我|美联|联储|胀并|落且|行动|通胀|道通|采取"
-  ],
-  [
-   1797001664.8753054,
-   "储古|储存|古尔|后的|在落|存在|尔斯|斯比|比美|的风|美联|联储|落后|风险"
-  ],
-  [
-   1797001723.639882,
-   "02|20|25|5年|不后|储古|古尔|后悔|在2|对降|尔斯|年对|异议|息持|悔在|持异|斯比|比不|美联|联储|降息"
-  ],
-  [
-   1797001725.1420956,
-   "储古|势发|发展|取更|古尔|可能|尔斯|展可|形势|措施|斯比|更激|比随|激进|的措|着形|美联|联储|能需|要采|进的|采取|随着|需要"
-  ],
-  [
-   1797001780.3432193,
-   "不存|与就|业使|之间|使命|储古|前并|取舍|古尔|命之|在与|存在|尔斯|就业|并不|斯比|权衡|比目|的权|目前|美联|联储|衡取|间的"
-  ],
-  [
-   1797001782.2623127,
-   "储古|古尔|尔斯|所在|才是|斯比|是问|比通|美联|联储|胀才|通胀|问题|题所"
-  ],
-  [
-   1797001839.161205,
-   "CP|I服|PI|业通|仍然|储古|务业|古尔|尔斯|常高|改善|斯比|有改|服务|比C|没有|然非|美联|联储|胀仍|通胀|非常|高没"
-  ],
   [
    1797002018.2039316,
    "中心|储古|动的|古尔|可能|始扩|尔斯|开始|心驱|扩散|据中|数据|斯比|比数|的通|美联|联储|胀可|能开|通胀|驱动"
@@ -11204,23 +11156,57 @@
   [
    1797359661.2673562,
    "02|20|27|7年|AI|CE|ES|I驱|Sy|S消|no|op|ps|sy|s将|yn|ys|上展|于2|人工|动的|子展|将于|展上|展示|工智|工程|年C|思科|技S|技术|新思|智能|术进|消费|电子|的工|示人|科技|程技|者电|能A|费者|进步|驱动"
+  ],
+  [
+   1797359754.5900424,
+   "02|20|27|7年|AI|C永|FO|I将|MC|OM|一个|三把|个驱|主席|久投|享有|健增|储三|储主|动因|号称|因素|国纽|增长|姆斯|威廉|将是|席享|年稳|廉姆|手威|把手|投票|斯A|是2|有F|权号|永久|的一|票权|称美|稳健|约联|纽约|美国|美联|联储|长的|驱动"
+  ],
+  [
+   1797359759.1016986,
+   "为推|人工|储威|动力|动良|增长|好增|姆斯|威廉|将成|将持|工智|并将|廉姆|建设|成为|持续|推动|推进|斯预|智能|的重|续推|美联|联储|能建|良好|要动|计人|设将|进并|重要|长的|预计"
+  ],
+  [
+   1797359761.6615162,
+   "值得|储威|全始|关注|姆斯|始终|威廉|安全|廉姆|得思|思考|斯网|是关|注重|点值|终是|络安|网络|美联|联储|重点"
+  ],
+  [
+   1797359877.7540724,
+   "不确|产率|人工|储威|升的|大幅|姆斯|威廉|尚不|工智|带来|幅提|廉姆|提升|斯人|时间|智能|来生|率大|生产|的时|确定|美联|联储|能带|间尚"
+  ],
+  [
+   1797359879.3887923,
+   "之一|也是|人工|储威|姆斯|威廉|工智|年风|廉姆|斯人|明年|是明|智能|来源|源之|的来|美联|联储|能也|险的|风险"
+  ],
+  [
+   1797359997.6582222,
+   "不确|人工|储威|出围|势反|反映|围绕|姆斯|威廉|定性|工智|市走|廉姆|斯股|映出|智能|的不|确定|绕人|美联|联储|股市|能的|走势"
+  ],
+  [
+   1797360059.4225714,
+   "24|Ab|C石|EC|OP|PE|Ro|Sa|a2|al|an|az|bd|bi|du|in|iy|iz|la|lm|ma|nO|nS|os|si|ss|ul|ya|zb|zi|上限|不应|争期|产量|们不|佩克|供应|克及|其盟|出国|及其|友们|国组|在战|大臣|子能|定产|应上|应该|战争|期间|欧佩|沙特|油输|源大|特王|王子|盟友|石油|组织|织欧|能源|臣A|设定|该在|输出|量供|间设|限R"
+  ],
+  [
+   1797360115.2420354,
+   "一大|不明|亏平|储威|前盈|力市|力规|动力|劳动|化目|变化|场的|增长|大变|姆斯|威廉|尚不|市场|平衡|廉姆|斯劳|明确|是劳|模零|点尚|的一|盈亏|目前|美联|联储|衡点|规模|长是|零增"
+  ],
+  [
+   1797360116.6661837,
+   "下降|业中|业增|中就|健的|储威|在稳|增长|姆斯|威廉|定稳|将有|就业|廉姆|所下|据将|数据|斯预|有所|的行|稳健|稳定|美联|联储|行业|计在|长数|预计"
+  ],
+  [
+   1797360234.5744262,
+   "业率|于4|低于|储威|失业|姆斯|威廉|廉姆|斯自|然失|率略|略低|美联|联储|自然"
+  ],
+  [
+   1797360354.5571907,
+   "与巴|刚刚|刚启|加拿|动与|协议|卡尼|启动|大总|尼刚|巴西|总理|拿大|易协|理卡|由贸|的自|自由|西的|议谈|谈判|贸易"
+  ],
+  [
+   1797360535.247842,
+   "0峰|20|D万|G2|JD|一于|一幕|一张|万斯|与万|与卢|与拉|与美|与遭|中出|举行|乐部|了卢|了特|了这|于特|互交|交流|交谈|交部|京出|京此|亲自|人交|人发|他西|代表|会普|会期|使威|例证|俄罗|俄高|俯身|俱乐|克和|克等|其亲|其他|再接|几张|出席|出现|到拉|前谢|副总|务卿|单独|卢比|卿马|发布|发言|另一|后相|员开|周一|和美|园俱|国副|国务|国家|国特|在G|在与|在周|场聚|基米|外交|夫交|夫代|夫俯|夫在|夫正|夫的|夫罗|奥与|奥单|奥等|奥马|威特|官再|官员|客在|宴结|家排|宾客|尔普|尔科|展接|峰会|布的|席了|席的|幕另|庄园|府与|开展|式晚|弗拉|张照|总统|拉基|拉夫|拉的|捉到|捕捉|排斥|接触|提议|政府|斥的|斯交|斯克|斯卢|斯国|斯外|斯官|斯总|斯拉|新例|方国|是特|显示|晚宴|普京|普政|普海|普邀|最新|有一|朗普|期间|束后|正在|正式|此前|比奥|流拉|海湖|湖庄|照片|片中|片捕|片显|特使|特斯|特朗|特科|独交|现了|的一|的俄|的发|的提|的最|的正|的照|的马|相互|示拉|示特|科卢|科夫|等人|等宾|米尔|结束|绝了|统J|统弗|罗夫|罗斯|美俄|美国|聚会|自出|行的|表俄|西方|触万|触的|言人|议几|证拉|请其|谈俄|谈的|谈还|谈这|谢绝|身与|还有|这场|这是|遭其|邀请|部举|部长|长拉|间与|间美|马尔|马斯|高官"
   ]
  ],
  "futu": [
-  "futu:1007330419",
-  "futu:1007330360",
-  "futu:1007330107",
-  "futu:1007330108",
-  "futu:1007330063",
-  "futu:1007329751",
-  "futu:1007329709",
-  "futu:1007329614",
-  "futu:1007330774",
-  "futu:1007332089",
-  "futu:1007332069",
-  "futu:1007331589",
-  "futu:1007331578",
-  "futu:1007331559",
   "futu:1007331407",
   "futu:1007332673",
   "futu:1007332674",
@@ -12006,53 +11992,23 @@
   "futu:1007443958",
   "futu:1007443953",
   "futu:1007443928",
-  "futu:1007443549"
+  "futu:1007443549",
+  "futu:1007445017",
+  "futu:1007445010",
+  "futu:1007444991",
+  "futu:1007444990",
+  "futu:1007444984",
+  "futu:1007444961",
+  "futu:1007444816",
+  "futu:1007444766",
+  "futu:1007444643",
+  "futu:1007444584",
+  "futu:1007444579",
+  "futu:1007444554",
+  "futu:1007444549",
+  "futu:1007444550"
  ],
  "news_recent": [
-  [
-   1796421295.8509626,
-   "escalated executive former hotline not nvidia"
-  ],
-  [
-   1796421507.9811108,
-   "$nvda board exec former investigation nvidia part puri"
-  ],
-  [
-   1796422314.5033348,
-   "before december house huang intel nvidia panel statement testify"
-  ],
-  [
-   1796422613.9798973,
-   "ajay company computer includes leader linked micro nvidia policies probe puri relationship sales super violations"
-  ],
-  [
-   1796422796.9104226,
-   "ceo closed december door huang jensen lawmakers nvidia publish testimony transcript"
-  ],
-  [
-   1796423068.6514306,
-   "addendum amazon aws enters filing life360 pricing private sec services web"
-  ],
-  [
-   1796437903.073601,
-   "artists away cutting disclose effort entirely here https human jy4j12m6o2 low made market money off pulling read royalties saying share songs subscription tracks www youtube"
-  ],
-  [
-   1796461024.530752,
-   "billions caused closure energy hit hormuz kaabi losses minister qatar revenues severely strait"
-  ],
-  [
-   1796485026.5512815,
-   "blocks gpu high large musk networked prices quality rental rise sees sharply spacex"
-  ],
-  [
-   1796491422.5864065,
-   "anthropic cryptography issue joint openai progress recent statement"
-  ],
-  [
-   1796491485.7334497,
-   "anthropic cryptography internet models openai recent researchers reveal say tests unreleased vulnerabilities"
-  ],
   [
    1796491487.7776031,
    "anthropic government notified promptly these vulnerabilities"
@@ -15208,6 +15164,50 @@
   [
    1797359253.8945987,
    "china greer like market sorghum things ustr"
+  ],
+  [
+   1797359768.570951,
+   "big build continue driver expects fed good growth out williams"
+  ],
+  [
+   1797359770.6119666,
+   "2027 driver fed growth solid williams"
+  ],
+  [
+   1797359820.305964,
+   "always cybersecurity fed mind relevant think williams"
+  ],
+  [
+   1797359822.3672256,
+   "also fed next risks source williams year"
+  ],
+  [
+   1797359824.3594325,
+   "big fed gains productivity timing uncertain williams"
+  ],
+  [
+   1797360003.737875,
+   "around fed market moves reflecting stock uncertainty williams"
+  ],
+  [
+   1797360065.9856598,
+   "big breakeven change fed force growth job labor market now unclear what williams"
+  ],
+  [
+   1797360122.7919006,
+   "expects fed growth lower numbers payroll sector see solid stable williams"
+  ],
+  [
+   1797360124.820976,
+   "all but fed growing labor market not solid williams"
+  ],
+  [
+   1797360181.3773086,
+   "$ant agents all almost anthropic communication company employees involves now outnumber substantially"
+  ],
+  [
+   1797360240.488524,
+   "bit fed little natural rate under unemployment williams"
   ]
  ],
  "opt_daily_embed": {
