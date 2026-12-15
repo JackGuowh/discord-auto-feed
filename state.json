@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212931",
-  "wscn:3212930",
-  "wscn:3212929",
-  "wscn:3212937",
   "wscn:3212936",
   "wscn:3212935",
   "wscn:3212939",
@@ -1709,7 +1705,11 @@
   "wscn:3215769",
   "wscn:3215768",
   "wscn:3215767",
-  "wscn:3215771"
+  "wscn:3215771",
+  "wscn:3215776",
+  "wscn:3215774",
+  "wscn:3215773",
+  "wscn:3215772"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3602,7 +3602,7 @@
   "market_fg:2026-12-15",
   "movers_pre:2026-12-15"
  ],
- "earnings_last_check": 1797360367.3873763,
+ "earnings_last_check": 1797361237.2485914,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7202,20 +7202,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152829",
-  "tg:FinancialJuice/152835",
-  "tg:FinancialJuice/152834",
-  "tg:FinancialJuice/152833",
-  "tg:FinancialJuice/152832",
-  "tg:FinancialJuice/152838",
-  "tg:FinancialJuice/152837",
-  "tg:FinancialJuice/152836",
-  "tg:FinancialJuice/152841",
-  "tg:FinancialJuice/152840",
-  "tg:FinancialJuice/152839",
-  "tg:FinancialJuice/152843",
-  "tg:FinancialJuice/152842",
-  "tg:FinancialJuice/152844",
   "tg:FinancialJuice/152846",
   "tg:FinancialJuice/152845",
   "tg:FinancialJuice/152847",
@@ -8001,38 +7987,24 @@
   "tg:FinancialJuice/153621",
   "tg:FinancialJuice/153620",
   "tg:FinancialJuice/153619",
-  "tg:FinancialJuice/153618"
+  "tg:FinancialJuice/153618",
+  "tg:FinancialJuice/153644",
+  "tg:FinancialJuice/153643",
+  "tg:FinancialJuice/153642",
+  "tg:FinancialJuice/153641",
+  "tg:FinancialJuice/153640",
+  "tg:FinancialJuice/153639",
+  "tg:FinancialJuice/153638",
+  "tg:FinancialJuice/153637",
+  "tg:FinancialJuice/153636",
+  "tg:FinancialJuice/153635",
+  "tg:FinancialJuice/153634",
+  "tg:FinancialJuice/153633",
+  "tg:FinancialJuice/153632",
+  "tg:FinancialJuice/153631"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797002018.2039316,
-   "中心|储古|动的|古尔|可能|始扩|尔斯|开始|心驱|扩散|据中|数据|斯比|比数|的通|美联|联储|胀可|能开|通胀|驱动"
-  ],
-  [
-   1797002077.0039592,
-   "00|03|0月|0表|10|2该|32|AI|I相|OA|O表|O货|TO|WT|上升|下全|与A|与人|世界|业投|东地|中东|了这|于1|于日|于长|产业|产品|人工|仍保|以及|份升|但受|位于|保持|全球|关产|关电|内瓦|冲了|冲突|出口|分负|前保|加推|动与|动全|劲W|劲推|势水|区持|升的|升至|单增|及与|受人|口订|品贸|品需|响因|因此|在出|在年|地区|增加|增长|子产|家总|对冲|将在|尽管|工智|带来|年底|底前|强劲|影响|性世|性这|总部|投资|拖累|持强|持续|持韧|指标|推动|撑下|支撑|日内|明货|易仍|易增|易带|易年|易晴|易组|易量|易预|晴雨|智能|月份|期趋|机构|来拖|构表|标高|此全|水平|求上|求强|活跃|物贸|球货|球贸|瓦的|电子|界贸|的支|的机|相关|示在|示尽|突给|管中|箱航|累但|组织|织W|给贸|续冲|能A|能产|至1|航运|表1|表明|表示|装箱|计将|订单|该指|负面|货物|贸易|资增|趋势|跃以|运活|这家|这部|部位|部分|量高|长对|长期|长集|集装|雨表|需求|面影|韧性|预计|高于"
-  ],
-  [
-   1797002079.4683478,
-   "储古|出效|古尔|子通|尔斯|应推|推动|效应|斯比|比消|消费|溢出|由溢|电子|美联|联储|胀由|费电|通胀"
-  ],
-  [
-   1797002137.6074238,
-   "与人|人工|储巴|动经|增长|尔金|工智|巴尔|投资|持续|推动|智能|济持|消费|潮推|热潮|经济|续增|美联|联储|能投|费与|资热|金消"
-  ],
-  [
-   1797002139.1757061,
-   "上涨|人们|们有|作工|依然|储巴|出依|尔金|工作|工资|巴尔|平至|持平|支出|有工|活跃|消费|然活|美联|者支|联储|至上|费者|资持|跃人|金消"
-  ],
-  [
-   1797002197.954054,
-   "主党|么以|了什|了解|什么|以及|众议|伟达|何时|克知|党领|务部|卢特|及何|及英|商务|国众|国商|尼克|弗里|斯谈|时知|晓了|杰弗|民主|特尼|知晓|美国|英伟|袖杰|要了|解美|议院|谈及|达需|部长|里斯|长卢|院民|需要|领袖"
-  ],
-  [
-   1797002482.4064438,
-   "一个|不增|个劳|于一|储巴|前处|力不|力市|动力|劳动|场中|增长|处于|奇怪|尔金|巴尔|市场|怪劳|的奇|目前|美联|联储|金目|长的"
-  ],
   [
    1797002483.7658515,
    "为劳|主认|今雇|储巴|力市|动力|劳动|场是|如今|尔金|巴尔|市场|平衡|是平|美联|联储|衡的|认为|金如|雇主"
@@ -11204,18 +11176,37 @@
   [
    1797360535.247842,
    "0峰|20|D万|G2|JD|一于|一幕|一张|万斯|与万|与卢|与拉|与美|与遭|中出|举行|乐部|了卢|了特|了这|于特|互交|交流|交谈|交部|京出|京此|亲自|人交|人发|他西|代表|会普|会期|使威|例证|俄罗|俄高|俯身|俱乐|克和|克等|其亲|其他|再接|几张|出席|出现|到拉|前谢|副总|务卿|单独|卢比|卿马|发布|发言|另一|后相|员开|周一|和美|园俱|国副|国务|国家|国特|在G|在与|在周|场聚|基米|外交|夫交|夫代|夫俯|夫在|夫正|夫的|夫罗|奥与|奥单|奥等|奥马|威特|官再|官员|客在|宴结|家排|宾客|尔普|尔科|展接|峰会|布的|席了|席的|幕另|庄园|府与|开展|式晚|弗拉|张照|总统|拉基|拉夫|拉的|捉到|捕捉|排斥|接触|提议|政府|斥的|斯交|斯克|斯卢|斯国|斯外|斯官|斯总|斯拉|新例|方国|是特|显示|晚宴|普京|普政|普海|普邀|最新|有一|朗普|期间|束后|正在|正式|此前|比奥|流拉|海湖|湖庄|照片|片中|片捕|片显|特使|特斯|特朗|特科|独交|现了|的一|的俄|的发|的提|的最|的正|的照|的马|相互|示拉|示特|科卢|科夫|等人|等宾|米尔|结束|绝了|统J|统弗|罗夫|罗斯|美俄|美国|聚会|自出|行的|表俄|西方|触万|触的|言人|议几|证拉|请其|谈俄|谈的|谈还|谈这|谢绝|身与|还有|这场|这是|遭其|邀请|部举|部长|长拉|间与|间美|马尔|马斯|高官"
+  ],
+  [
+   1797360565.5720634,
+   "中所|为的|传导|供应|储威|冲击|击的|前认|在系|姆斯|威廉|导在|应冲|廉姆|所需|斯供|时间|更长|此前|比此|的传|的更|系统|统中|美联|联储|认为|间比|需时"
+  ],
+  [
+   1797360694.8699632,
+   "于限|传导|供给|储威|关键|冲击|击的|制供|在于|姆斯|威廉|币政|廉姆|政策|斯货|的传|的关|策的|给冲|美联|联储|货币|键在|限制"
+  ],
+  [
+   1797360803.9658256,
+   "了美|他国|储威|关税|其他|国家|国通|姆斯|威廉|家的|廉姆|推高|斯关|的通|税推|美国|美联|而非|联储|胀而|通胀|非其|高了"
+  ],
+  [
+   1797361044.2664447,
+   "0墨|0峰|20|G2|一确|上与|上签|不在|与美|业获|两国|临时|举行|了数|二十|二在|于周|产品|令关|会上|但两|但随|低美|克劳|免的|关税|关键|减免|创制|判但|制裁|制造|劳迪|十国|华盛|协议|即离|压要|原定|双方|同意|向总|周一|周二|周旨|和铝|品关|哥原|哥最|哥未|哥汽|商墨|团G|国对|国已|国达|国集|在峰|在迈|在降|墨西|姆周|姆施|威胁|娅辛|定于|实施|密举|对墨|尽管|峰会|已同|希望|并向|开G|得关|总统|意不|成贸|数周|新制|方进|施压|施新|旨在|时协|易协|最终|望破|未签|未能|步墨|求让|汽车|灭辛|的二|的希|的谈|盛顿|着华|破灭|确认|离开|税减|税的|税重|签署|签美|管双|终未|统克|署临|署协|美国|美贸|胁实|能签|获得|行业|行了|行的|裁并|西哥|要求|认尽|让步|议令|议但|议即|谈判|贸易|车钢|辛鲍|达成|迈阿|进行|迪娅|造商|重创|钢铁|铁和|铝产|键行|阿密|降低|随着|集团|顿威|鲍姆"
+  ],
+  [
+   1797361045.7265065,
+   "C永|FO|MC|OM|三把|不是|主席|久投|享有|供前|候政|做出|储三|储主|出反|利率|前瞻|反应|号称|国纽|在不|姆斯|威廉|对数|将需|就利|席享|廉姆|引的|手威|把手|投票|指引|据做|提供|政策|数据|斯现|时候|是就|有F|权号|永久|率提|现在|的时|瞻指|票权|称美|策将|约联|纽约|美国|美联|联储|要对|需要"
+  ],
+  [
+   1797361106.2608137,
+   "一整|于分|享对|储威|储拥|具可|分享|前景|可用|和前|套沟|姆斯|威廉|对政|工具|廉姆|拥有|政策|整套|斯美|景的|有一|沟通|用于|的看|看法|策和|美联|联储|通工"
+  ],
+  [
+   1797361168.9902935,
+   "了相|储威|储对|其经|出了|和政|姆斯|威廉|对其|廉姆|当清|思路|政策|斯美|晰的|济和|清晰|的看|相当|看法|策思|经济|给出|美联|联储|路给"
   ]
  ],
  "futu": [
-  "futu:1007331407",
-  "futu:1007332673",
-  "futu:1007332674",
-  "futu:1007332653",
-  "futu:1007332637",
-  "futu:1007332638",
-  "futu:1007332629",
-  "futu:1007332630",
-  "futu:1007332598",
   "futu:1007332582",
   "futu:1007333326",
   "futu:1007333322",
@@ -12006,41 +11997,18 @@
   "futu:1007444579",
   "futu:1007444554",
   "futu:1007444549",
-  "futu:1007444550"
+  "futu:1007444550",
+  "futu:1007445821",
+  "futu:1007445635",
+  "futu:1007445610",
+  "futu:1007445590",
+  "futu:1007445584",
+  "futu:1007445508",
+  "futu:1007445183",
+  "futu:1007445160",
+  "futu:1007445080"
  ],
  "news_recent": [
-  [
-   1796491487.7776031,
-   "anthropic government notified promptly these vulnerabilities"
-  ],
-  [
-   1796491601.405904,
-   "accelerating anthropic back cryptography post quantum shift strongly"
-  ],
-  [
-   1796491723.4954844,
-   "aiding anthropic around attacks both commercial companies cryptography development enhancing internal models safeguards stop them used widely"
-  ],
-  [
-   1796491900.474601,
-   "$ant anthropic cryptography disclosed discovered internet jointly models openai protects their unreleased weaknesses"
-  ],
-  [
-   1796498869.1125283,
-   "attacks computer cryptographic designed elon encryption money musk post quantum ready resist"
-  ],
-  [
-   1796561837.6513574,
-   "bites com expected federal follow https inflation insiderpaper raise rates read reserve"
-  ],
-  [
-   1796565341.474421,
-   "anthropic but com cryptography find follow https immediate insiderpaper openai out read rule threat weaknesses"
-  ],
-  [
-   1796566773.1140947,
-   "abc associated attorney blanch companies due general identity investigations nvidia underway"
-  ],
   [
    1796566894.1349144,
    "abc blanche cases citizen cooperating corporate nvidia responsible various"
@@ -15208,6 +15176,38 @@
   [
    1797360240.488524,
    "bit fed little natural rate under unemployment williams"
+  ],
+  [
+   1797360630.376105,
+   "fed longer move once pass shocks supply system takes thought through williams"
+  ],
+  [
+   1797360698.341634,
+   "critical fed limit monetary pass policy shocks supply through williams"
+  ],
+  [
+   1797360869.3333735,
+   "countries drove fed inflation not other tariffs williams"
+  ],
+  [
+   1797360872.178389,
+   "classic demand facing fed now shock williams"
+  ],
+  [
+   1797361050.1117923,
+   "data fed forward guidance need not policy rates respond time williams"
+  ],
+  [
+   1797361172.927622,
+   "communications fed outlook policy share suite tools views williams"
+  ],
+  [
+   1797361229.8766615,
+   "clear economy fed policy pretty providing thinking view williams"
+  ],
+  [
+   1797361233.7648292,
+   "china cooperation countries dialogue established other president ready"
   ]
  ],
  "opt_daily_embed": {
