@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212967",
   "wscn:3212966",
   "wscn:3212981",
   "wscn:3212980",
@@ -1709,7 +1708,8 @@
   "wscn:3215806",
   "wscn:3215805",
   "wscn:3215802",
-  "wscn:3215801"
+  "wscn:3215801",
+  "wscn:3215808"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3602,7 +3602,7 @@
   "market_fg:2026-12-15",
   "movers_pre:2026-12-15"
  ],
- "earnings_last_check": 1797366027.3610911,
+ "earnings_last_check": 1797366881.0194974,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4026,7 +4026,7 @@
   "er:2026-12-14:ABVX",
   "er:2026-12-15:EH"
  ],
- "gas_last_check": 1797365322.9209442,
+ "gas_last_check": 1797366580.1208675,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7202,7 +7202,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152891",
   "tg:FinancialJuice/152890",
   "tg:FinancialJuice/152898",
   "tg:FinancialJuice/152897",
@@ -8001,7 +8000,8 @@
   "tg:FinancialJuice/153680",
   "tg:FinancialJuice/153679",
   "tg:FinancialJuice/153678",
-  "tg:FinancialJuice/153677"
+  "tg:FinancialJuice/153677",
+  "tg:FinancialJuice/153690"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11207,16 +11207,6 @@
   ]
  ],
  "futu": [
-  "futu:1007347991",
-  "futu:1007347992",
-  "futu:1007347963",
-  "futu:1007347956",
-  "futu:1007347945",
-  "futu:1007347946",
-  "futu:1007347904",
-  "futu:1007347841",
-  "futu:1007347774",
-  "futu:1007347680",
   "futu:1007347617",
   "futu:1007347494",
   "futu:1007347434",
@@ -12006,7 +11996,17 @@
   "futu:1007449582",
   "futu:1007449580",
   "futu:1007449540",
-  "futu:1007449541"
+  "futu:1007449541",
+  "futu:1007450678",
+  "futu:1007450674",
+  "futu:1007450672",
+  "futu:1007450673",
+  "futu:1007450668",
+  "futu:1007450662",
+  "futu:1007450578",
+  "futu:1007450511",
+  "futu:1007450192",
+  "futu:1007450111"
  ],
  "news_recent": [
   [
