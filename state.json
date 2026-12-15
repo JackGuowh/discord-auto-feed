@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212502",
   "wscn:3212521",
   "wscn:3212515",
   "wscn:3212529",
@@ -1709,7 +1708,8 @@
   "wscn:3215330",
   "wscn:3215341",
   "wscn:3215334",
-  "wscn:3215342"
+  "wscn:3215342",
+  "wscn:3215346"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3600,7 +3600,7 @@
   "market_close:2026-12-14",
   "movers_post:2026-12-14"
  ],
- "earnings_last_check": 1797312629.0566552,
+ "earnings_last_check": 1797313553.5144985,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4023,7 +4023,7 @@
   "er:2026-12-14:PLAY",
   "er:2026-12-14:ABVX"
  ],
- "gas_last_check": 1797312268.999811,
+ "gas_last_check": 1797313486.154525,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7193,10 +7193,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152670",
-  "tg:FinancialJuice/152673",
-  "tg:FinancialJuice/152672",
-  "tg:FinancialJuice/152677",
   "tg:FinancialJuice/152676",
   "tg:FinancialJuice/152675",
   "tg:FinancialJuice/152674",
@@ -7992,14 +7988,14 @@
   "tg:FinancialJuice/153462",
   "tg:FinancialJuice/153461",
   "tg:FinancialJuice/153470",
-  "tg:FinancialJuice/153469"
+  "tg:FinancialJuice/153469",
+  "tg:FinancialJuice/153474",
+  "tg:FinancialJuice/153473",
+  "tg:FinancialJuice/153472",
+  "tg:FinancialJuice/153471"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796930750.9320083,
-   "II|IS|S发|S漏|互联|信息|全更|划安|利用|到I|务I|发布|安全|实际|对互|已监|布非|微软|息服|新称|更新|服务|正被|洞正|测到|漏洞|监测|称已|网信|联网|被实|计划|软针|针对|际利|非计"
-  ],
   [
    1796930810.2890437,
    "Ba|FT|II|IS|MS|Ou|O发|SF|Se|S的|TO|Up|an|at|cu|dS|da|ec|fB|it|nd|of|pd|ri|te|to|ty|ur|ut|yU|互联|信息|全更|务I|发布|外安|安全|对互|布针|带外|微软|息服|新O|更新|服务|的带|网信|联网|软M|针对"
@@ -11195,17 +11191,13 @@
   [
    1797312501.275782,
    "上调|下调|业评|低配|品板|国必|国材|国金|国非|块评|富瑞|将美|平配|必需|投行|料行|材料|杰富|板块|消费|瑞将|级上|级下|美国|至低|至平|至超|融板|行业|行杰|评级|调至|费品|超配|配将|配投|金融|需消|非必"
+  ],
+  [
+   1797313186.4214063,
+   "06|10|3月|6为|DX|XY|Y站|上1|为去|以来|元指|去年|年3|指数|数D|月以|来首|站上|美元|首次"
   ]
  ],
  "futu": [
-  "futu:1007268372",
-  "futu:1007268335",
-  "futu:1007268241",
-  "futu:1007268150",
-  "futu:1007268829",
-  "futu:1007268799",
-  "futu:1007268721",
-  "futu:1007268715",
   "futu:1007268651",
   "futu:1007268575",
   "futu:1007268570",
@@ -11997,17 +11989,17 @@
   "futu:1007366302",
   "futu:1007366095",
   "futu:1007366083",
-  "futu:1007366075"
+  "futu:1007366075",
+  "futu:1007367930",
+  "futu:1007367864",
+  "futu:1007367825",
+  "futu:1007367515",
+  "futu:1007367516",
+  "futu:1007367438",
+  "futu:1007367145",
+  "futu:1007367146"
  ],
  "news_recent": [
-  [
-   1796396465.681482,
-   "$macro actual forecast inflation michigan prelim previous university"
-  ],
-  [
-   1796396998.9761894,
-   "adviser economy even happen hassett lower numbers payroll strong"
-  ],
   [
    1796397157.0909593,
    "adviser gdp got growth hassett headline high"
@@ -15199,6 +15191,14 @@
   [
    1797311116.0624456,
    "days deal given gpus meta nvidia payment separate settle"
+  ],
+  [
+   1797313548.5176396,
+   "cpi data government november rises saudi year"
+  ],
+  [
+   1797313550.6979778,
+   "arabia cpi data govt nov rises saudi"
   ]
  ],
  "opt_daily_embed": {
