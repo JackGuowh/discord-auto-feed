@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213007",
-  "wscn:3213006",
   "wscn:3213021",
   "wscn:3213020",
   "wscn:3213019",
@@ -1709,7 +1707,9 @@
   "wscn:3215857",
   "wscn:3215865",
   "wscn:3215864",
-  "wscn:3215869"
+  "wscn:3215869",
+  "wscn:3215877",
+  "wscn:3215870"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797376753.3189049,
+ "congress_last_check": 1797378573.1408367,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797378339.063147,
+ "earnings_last_check": 1797379051.689885,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4031,7 +4031,7 @@
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN"
  ],
- "gas_last_check": 1797377614.0562034,
+ "gas_last_check": 1797378857.663848,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7207,23 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152953",
-  "tg:FinancialJuice/152952",
-  "tg:FinancialJuice/152962",
-  "tg:FinancialJuice/152961",
-  "tg:FinancialJuice/152960",
-  "tg:FinancialJuice/152959",
-  "tg:FinancialJuice/152964",
-  "tg:FinancialJuice/152963",
-  "tg:FinancialJuice/152966",
-  "tg:FinancialJuice/152965",
-  "tg:FinancialJuice/152968",
-  "tg:FinancialJuice/152967",
-  "tg:FinancialJuice/152981",
-  "tg:FinancialJuice/152980",
-  "tg:FinancialJuice/152979",
-  "tg:FinancialJuice/152978",
-  "tg:FinancialJuice/152977",
   "tg:FinancialJuice/152976",
   "tg:FinancialJuice/152975",
   "tg:FinancialJuice/152974",
@@ -8006,18 +7989,27 @@
   "tg:FinancialJuice/153747",
   "tg:FinancialJuice/153746",
   "tg:FinancialJuice/153745",
-  "tg:FinancialJuice/153744"
+  "tg:FinancialJuice/153744",
+  "tg:FinancialJuice/153773",
+  "tg:FinancialJuice/153772",
+  "tg:FinancialJuice/153771",
+  "tg:FinancialJuice/153770",
+  "tg:FinancialJuice/153769",
+  "tg:FinancialJuice/153768",
+  "tg:FinancialJuice/153767",
+  "tg:FinancialJuice/153766",
+  "tg:FinancialJuice/153765",
+  "tg:FinancialJuice/153764",
+  "tg:FinancialJuice/153763",
+  "tg:FinancialJuice/153762",
+  "tg:FinancialJuice/153761",
+  "tg:FinancialJuice/153760",
+  "tg:FinancialJuice/153759",
+  "tg:FinancialJuice/153758",
+  "tg:FinancialJuice/153757"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797016711.499994,
-   "一场|举生|举行|了一|事沃|于核|会让|位置|储理|况更|刚举|刚刚|勒刚|只会|在降|场选|处于|心位|息只|情况|成本|更糟|本问|核心|沃勒|活成|现在|理事|生活|置现|美联|联储|行了|让情|选举|问题|降息|题处"
-  ],
-  [
-   1797016767.3046186,
-   "不大|事沃|仍未|储所|储理|到美|勒核|化不|变化|大仍|心通|所需|未达|核心|水平|沃勒|理事|美联|联储|胀变|达到|通胀|需水"
-  ],
   [
    1797016827.6650016,
    "下降|不得|不采|不降|事沃|以进|会下|储可|储理|几次|加息|勒美|取更|可以|可能|否会|多行|如果|得不|息看|是否|更多|果通|次加|沃勒|理事|看看|看通|美联|联储|胀不|胀是|能不|行几|行动|进行|通胀|采取|降如|降美"
@@ -11209,15 +11201,17 @@
   [
    1797377512.9003937,
    "12|15|2月|5日|主席|举行|习近|会晤|同美|国家|国总|在迈|地时|央视|家主|密同|席习|平同|平在|当地|总统|新闻|日国|时间|晤央|晤当|普举|月1|朗普|特朗|统特|美国|行会|视新|迈阿|近平|间1|阿密"
+  ],
+  [
+   1797378617.3348079,
+   "02|20|27|7年|于2|初访|国财|将于|年初|根廷|森特|特将|美国|访问|贝森|财长|长贝|问阿|阿根"
+  ],
+  [
+   1797378970.1421132,
+   "00|01|02|0份|12|15|17|19|20|26|29|2月|49|4名|54|5日|6年|75|89|90|94|98|9年|一名|事及|于2|份单|份受|公司|共2|其2|出合|划向|制股|单位|及1|受限|司根|合共|名董|名雇|向一|员授|年1|年计|想汽|据其|授出|日本|月1|本公|根据|汽车|理想|股份|董事|计划|车于|限制|雇员"
   ]
  ],
  "futu": [
-  "futu:1007374775",
-  "futu:1007374758",
-  "futu:1007374729",
-  "futu:1007374694",
-  "futu:1007374684",
-  "futu:1007374634",
   "futu:1007374619",
   "futu:1007374508",
   "futu:1007374473",
@@ -12011,17 +12005,15 @@
   "futu:1007463603",
   "futu:1007463599",
   "futu:1007460827",
-  "futu:1007463163"
+  "futu:1007463163",
+  "futu:1007465041",
+  "futu:1007464950",
+  "futu:1007464949",
+  "futu:1007464947",
+  "futu:1007464946",
+  "futu:1007464945"
  ],
  "news_recent": [
-  [
-   1796662309.8119178,
-   "$msft $nvda agents between can consortium data ensuring exchange focused form microsoft nvidia openai users various"
-  ],
-  [
-   1796662569.4480922,
-   "$ant anthropic attacks cryptographic efforts increase openai prevent"
-  ],
   [
    1796662827.9525576,
    "267 barrels crude fell last level lowest mln oil record spr stocks week"
@@ -15213,6 +15205,14 @@
   [
    1797378335.9050393,
    "2026 2027 argentina cash gdp imf primary projected stable staff surplus"
+  ],
+  [
+   1797378570.4803302,
+   "2026 argentina cuts forecast gdp imf october staff weo"
+  ],
+  [
+   1797378930.8020625,
+   "business chinese congress data firms insider openai privately sales scrutinize urged"
   ]
  ],
  "opt_daily_embed": {
