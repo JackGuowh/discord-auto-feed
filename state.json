@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212907",
-  "wscn:3212906",
   "wscn:3212905",
   "wscn:3212904",
   "wscn:3212903",
@@ -1709,7 +1707,9 @@
   "wscn:3215735",
   "wscn:3215733",
   "wscn:3215737",
-  "wscn:3215736"
+  "wscn:3215736",
+  "wscn:3215741",
+  "wscn:3215740"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15659",
   "tg:WatcherGuru/15661",
   "tg:WatcherGuru/15662",
   "tg:WatcherGuru/15663",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16788",
   "tg:WatcherGuru/16790",
   "tg:WatcherGuru/16792",
-  "tg:WatcherGuru/16793"
+  "tg:WatcherGuru/16793",
+  "tg:WatcherGuru/16794"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3602,7 +3602,7 @@
   "market_fg:2026-12-15",
   "movers_pre:2026-12-15"
  ],
- "earnings_last_check": 1797354668.5452561,
+ "earnings_last_check": 1797355650.2196171,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4026,7 +4026,7 @@
   "er:2026-12-14:ABVX",
   "er:2026-12-15:EH"
  ],
- "gas_last_check": 1797354243.2324455,
+ "gas_last_check": 1797355467.580746,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7202,10 +7202,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152787",
-  "tg:FinancialJuice/152786",
-  "tg:FinancialJuice/152785",
-  "tg:FinancialJuice/152791",
   "tg:FinancialJuice/152795",
   "tg:FinancialJuice/152794",
   "tg:FinancialJuice/152793",
@@ -8001,14 +7997,14 @@
   "tg:FinancialJuice/153579",
   "tg:FinancialJuice/153585",
   "tg:FinancialJuice/153587",
-  "tg:FinancialJuice/153586"
+  "tg:FinancialJuice/153586",
+  "tg:FinancialJuice/153591",
+  "tg:FinancialJuice/153590",
+  "tg:FinancialJuice/153589",
+  "tg:FinancialJuice/153588"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796999544.4160395,
-   "00|01|03|08|0报|0指|10|15|17|1点|23|24|33|35|37|3点|41|48|4点|50|51|57|58|5报|5点|64|68|70|73|79|7报|7点|84|85|89|95|96|业平|低开|克综|合指|均指|工业|幅0|平均|开1|开2|报2|报4|报7|指数|数低|数高|斯工|斯达|普5|标普|涨幅|点涨|点纳|点跌|点道|琼斯|纳斯|综合|跌幅|达克|道琼|高开"
-  ],
   [
    1796999545.8722682,
    "00|01|0指|10|16|1中|1戴|23|2A|3中|3美|78|7谷|87|8C|AP|An|CQ|Ce|Co|Me|Ne|Pa|QQ|Q涨|We|al|an|as|av|a博|be|bi|cC|eW|ea|eb|er|et|e美|hr|ic|ir|iu|la|nt|op|or|pi|ra|re|ro|r特|s系|s集|ta|th|ti|us|ve|中概|伟达|光至|克1|初英|博通|团C|多涨|多跌|小鹏|尔跌|巴巴|巴至|度小|开盘|想蔚|戴尔|拉至|指数|数涨|斯拉|斯达|来百|概指|概股|歌A|涨0|涨1|涨2|涨7|特斯|理想|百度|盘初|盘纳|系统|纳斯|统M|美光|美股|股开|股理|股盘|至多|英伟|蔚来|谷歌|跌0|跌2|跌8|达克|达跌|迪N|通闪|里巴|闪迪|阿里|集团|鹏阿"
@@ -11204,27 +11200,13 @@
   [
    1797354412.3978183,
    "GO|OG|OO|O达|与谷|人工|内容|协议|场消|容授|工智|市场|息纽|成人|报与|授权|时报|智能|权协|歌G|消息|约时|纽约|能内|谷歌|达成"
+  ],
+  [
+   1797355040.4611692,
+   "02|12|14|20|24|26|2亿|2月|3笔|43|49|4亿|4日|52|62|6年|74|85|9亿|AI|IP|I热|O新|PO|三位|上这|不及|与存|与的|业务|业承|两位|中拔|丹利|为6|之首|争对|交易|人工|亿美|从榜|以7|以及|但参|位为|位超|债券|元但|元摩|元紧|入不|公开|其后|利以|利和|券发|券承|务中|动融|募股|升两|华尔|博涵|去年|参与|及可|及纪|及股|发售|发行|可转|后摩|和摩|售以|团有|国股|国首|在2|在彭|场承|士丹|大通|大高|头筹|存量|家华|对手|尔街|居所|工智|市场|年美|年跃|开募|录高|彭博|得头|截至|所有|手摩|扩大|承销|投行|拔得|挂钩|换债|据显|排行|推动|摩根|收入|数据|料登|新股|日在|易规|易达|易额|显示|智能|月1|有望|有银|望在|本市|权融|权资|根士|根大|榜上|榜行|榜首|模扩|次公|涵盖|潮推|点随|热潮|登顶|的交|的承|的股|盖美|盛料|盛的|盛集|着人|示高|票及|票挂|竞争|笔居|第三|筹截|紧随|纪录|美元|美国|股I|股与|股发|股权|股票|能A|至1|至第|融资|行业|行之|行榜|行的|行较|街投|规模|证券|费收|资交|资承|资本|超越|越竞|跃升|跌至|转换|较去|达2|达8|这家|通从|通数|量股|钩证|银行|销业|销交|销排|销榜|销费|随其|随着|集团|顶美|额达|首次|首跌|高点|高盛"
   ]
  ],
  "futu": [
-  "futu:1007325281",
-  "futu:1007326000",
-  "futu:1007326801",
-  "futu:1007326780",
-  "futu:1007326781",
-  "futu:1007326782",
-  "futu:1007326779",
-  "futu:1007326775",
-  "futu:1007326488",
-  "futu:1007326474",
-  "futu:1007326465",
-  "futu:1007326401",
-  "futu:1007326399",
-  "futu:1007326395",
-  "futu:1007326381",
-  "futu:1007327385",
-  "futu:1007327341",
-  "futu:1007327342",
   "futu:1007327311",
   "futu:1007327288",
   "futu:1007327281",
@@ -12006,25 +11988,27 @@
   "futu:1007439575",
   "futu:1007439555",
   "futu:1007439503",
-  "futu:1007439432"
+  "futu:1007439432",
+  "futu:1007440876",
+  "futu:1007440868",
+  "futu:1007440804",
+  "futu:1007440763",
+  "futu:1007440737",
+  "futu:1007440724",
+  "futu:1007440418",
+  "futu:1007440323",
+  "futu:1007440283",
+  "futu:1007440261",
+  "futu:1007440231",
+  "futu:1007440207",
+  "futu:1007440208",
+  "futu:1007440199",
+  "futu:1007440196",
+  "futu:1007440178",
+  "futu:1007440175",
+  "futu:1007440153"
  ],
  "news_recent": [
-  [
-   1796416901.5947833,
-   "adviser but fed hassett raise rates shouldn they think"
-  ],
-  [
-   1796417018.890393,
-   "adviser asked companies hassett lot making market money"
-  ],
-  [
-   1796417531.3288581,
-   "$macro 100 2572 2950 500 779 790 dow imbalance mag mln moc nasdaq"
-  ],
-  [
-   1796417591.2943513,
-   "advanced behind breaking china cia citing computer fbi friday government hackers hacking including intrusions likely networks officials recent reported sensitive several systems tied times tool using york"
-  ],
   [
    1796417891.437259,
    "$xom china cnpc executives exxon heavy inspected key mobil oil project sources stake venezuela which"
@@ -15208,6 +15192,22 @@
   [
    1797354538.4140725,
    "authorises com follow https insiderpaper internet news provide read services spacex starlink syria"
+  ],
+  [
+   1797355046.6219652,
+   "administration bill bipartisan block introduce let models national security senators threaten trump"
+  ],
+  [
+   1797355053.1446145,
+   "anthropic detects foreign linked operation recruit russia"
+  ],
+  [
+   1797355055.1165102,
+   "anthropic disrupted each linked meta openai operations russia"
+  ],
+  [
+   1797355349.275246,
+   "administrative anthropic claude deceptive incident including operation recruit recruitment software tasks technical tracking used"
   ]
  ],
  "opt_daily_embed": {
