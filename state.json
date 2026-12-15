@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212521",
   "wscn:3212515",
   "wscn:3212529",
   "wscn:3212533",
@@ -1709,7 +1708,8 @@
   "wscn:3215341",
   "wscn:3215334",
   "wscn:3215342",
-  "wscn:3215346"
+  "wscn:3215346",
+  "wscn:3215348"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3600,7 +3600,7 @@
   "market_close:2026-12-14",
   "movers_post:2026-12-14"
  ],
- "earnings_last_check": 1797313553.5144985,
+ "earnings_last_check": 1797314237.4746444,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7193,9 +7193,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152676",
-  "tg:FinancialJuice/152675",
-  "tg:FinancialJuice/152674",
   "tg:FinancialJuice/152678",
   "tg:FinancialJuice/152679",
   "tg:FinancialJuice/152682",
@@ -7992,7 +7989,10 @@
   "tg:FinancialJuice/153474",
   "tg:FinancialJuice/153473",
   "tg:FinancialJuice/153472",
-  "tg:FinancialJuice/153471"
+  "tg:FinancialJuice/153471",
+  "tg:FinancialJuice/153477",
+  "tg:FinancialJuice/153476",
+  "tg:FinancialJuice/153475"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11198,9 +11198,6 @@
   ]
  ],
  "futu": [
-  "futu:1007268651",
-  "futu:1007268575",
-  "futu:1007268570",
   "futu:1007268418",
   "futu:1007269691",
   "futu:1007269396",
@@ -11997,7 +11994,10 @@
   "futu:1007367516",
   "futu:1007367438",
   "futu:1007367145",
-  "futu:1007367146"
+  "futu:1007367146",
+  "futu:1007368006",
+  "futu:1007368570",
+  "futu:1007368324"
  ],
  "news_recent": [
   [
