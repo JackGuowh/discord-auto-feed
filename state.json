@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797319849.0685973,
+ "congress_last_check": 1797321676.8460255,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3600,7 +3600,7 @@
   "market_close:2026-12-14",
   "movers_post:2026-12-14"
  ],
- "earnings_last_check": 1797321536.8768456,
+ "earnings_last_check": 1797322396.6493297,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4023,7 +4023,7 @@
   "er:2026-12-14:PLAY",
   "er:2026-12-14:ABVX"
  ],
- "gas_last_check": 1797320910.1800814,
+ "gas_last_check": 1797322154.2467136,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7193,13 +7193,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152695",
-  "tg:FinancialJuice/152694",
-  "tg:FinancialJuice/152693",
-  "tg:FinancialJuice/152692",
-  "tg:FinancialJuice/152691",
-  "tg:FinancialJuice/152690",
-  "tg:FinancialJuice/152700",
   "tg:FinancialJuice/152704",
   "tg:FinancialJuice/152703",
   "tg:FinancialJuice/152702",
@@ -7992,7 +7985,14 @@
   "tg:FinancialJuice/153480",
   "tg:FinancialJuice/153492",
   "tg:FinancialJuice/153491",
-  "tg:FinancialJuice/153493"
+  "tg:FinancialJuice/153493",
+  "tg:FinancialJuice/153500",
+  "tg:FinancialJuice/153499",
+  "tg:FinancialJuice/153498",
+  "tg:FinancialJuice/153497",
+  "tg:FinancialJuice/153496",
+  "tg:FinancialJuice/153495",
+  "tg:FinancialJuice/153494"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11198,16 +11198,6 @@
   ]
  ],
  "futu": [
-  "futu:1007282674",
-  "futu:1007282675",
-  "futu:1007282363",
-  "futu:1007281986",
-  "futu:1007281985",
-  "futu:1007281576",
-  "futu:1007284794",
-  "futu:1007284737",
-  "futu:1007284723",
-  "futu:1007284558",
   "futu:1007284441",
   "futu:1007284369",
   "futu:1007284318",
@@ -11997,13 +11987,19 @@
   "futu:1007380888",
   "futu:1007380792",
   "futu:1007380163",
-  "futu:1007379744"
+  "futu:1007379744",
+  "futu:1007383023",
+  "futu:1007382920",
+  "futu:1007382480",
+  "futu:1007382430",
+  "futu:1007381918",
+  "futu:1007381751",
+  "futu:1007381799",
+  "futu:1007381634",
+  "futu:1007381414",
+  "futu:1007381267"
  ],
  "news_recent": [
-  [
-   1796397214.9454956,
-   "$nvda adviser board buck cnbc economic end hassett nvidia stops"
-  ],
   [
    1796397219.2846792,
    "$nvda adviser already blackwell chips economic hassett news yesterday"
@@ -15199,6 +15195,10 @@
   [
    1797317362.9036057,
    "$nvda amazon buy chips deal gives later now nvidia pay"
+  ],
+  [
+   1797321729.856476,
+   "$macro actual cpi final forecast mom previous spanish"
   ]
  ],
  "opt_daily_embed": {
