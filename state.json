@@ -3600,7 +3600,7 @@
   "market_close:2026-12-14",
   "movers_post:2026-12-14"
  ],
- "earnings_last_check": 1797302155.166669,
+ "earnings_last_check": 1797302952.8685708,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4023,7 +4023,7 @@
   "er:2026-12-14:PLAY",
   "er:2026-12-14:ABVX"
  ],
- "gas_last_check": 1797301217.1693032,
+ "gas_last_check": 1797302429.470444,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7193,17 +7193,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152628",
-  "tg:FinancialJuice/152627",
-  "tg:FinancialJuice/152626",
-  "tg:FinancialJuice/152625",
-  "tg:FinancialJuice/152624",
-  "tg:FinancialJuice/152623",
-  "tg:FinancialJuice/152629",
-  "tg:FinancialJuice/152630",
-  "tg:FinancialJuice/152631",
-  "tg:FinancialJuice/152632",
-  "tg:FinancialJuice/152652",
   "tg:FinancialJuice/152651",
   "tg:FinancialJuice/152650",
   "tg:FinancialJuice/152649",
@@ -7992,7 +7981,18 @@
   "tg:FinancialJuice/153413",
   "tg:FinancialJuice/153412",
   "tg:FinancialJuice/153411",
-  "tg:FinancialJuice/153410"
+  "tg:FinancialJuice/153410",
+  "tg:FinancialJuice/153433",
+  "tg:FinancialJuice/153432",
+  "tg:FinancialJuice/153431",
+  "tg:FinancialJuice/153430",
+  "tg:FinancialJuice/153429",
+  "tg:FinancialJuice/153428",
+  "tg:FinancialJuice/153427",
+  "tg:FinancialJuice/153426",
+  "tg:FinancialJuice/153425",
+  "tg:FinancialJuice/153424",
+  "tg:FinancialJuice/153423"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11198,18 +11198,6 @@
   ]
  ],
  "futu": [
-  "futu:1007259692",
-  "futu:1007259605",
-  "futu:1007260791",
-  "futu:1007260572",
-  "futu:1007261245",
-  "futu:1007261954",
-  "futu:1007261919",
-  "futu:1007261858",
-  "futu:1007261814",
-  "futu:1007261540",
-  "futu:1007262238",
-  "futu:1007262121",
   "futu:1007262612",
   "futu:1007262533",
   "futu:1007262483",
@@ -11997,13 +11985,21 @@
   "futu:1007350790",
   "futu:1007350763",
   "futu:1007350764",
-  "futu:1007350560"
+  "futu:1007350560",
+  "futu:1007354336",
+  "futu:1007354303",
+  "futu:1007354135",
+  "futu:1007354073",
+  "futu:1007353785",
+  "futu:1007353686",
+  "futu:1007353640",
+  "futu:1007353561",
+  "futu:1007352925",
+  "futu:1007352887",
+  "futu:1007352829",
+  "futu:1007352830"
  ],
  "news_recent": [
-  [
-   1796392844.7660031,
-   "delay expected filing nvidia semafor"
-  ],
   [
    1796392906.0197117,
    "december effective fed funds rate"
@@ -15199,6 +15195,10 @@
   [
    1797302035.6060119,
    "any competitive deal edge future maintain manage minister offers protections tariffs"
+  ],
+  [
+   1797302472.4497678,
+   "exports face india indian market minister nearly tariffs trade zero"
   ]
  ],
  "opt_daily_embed": {
