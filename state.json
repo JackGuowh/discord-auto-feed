@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212443",
   "wscn:3212445",
   "wscn:3212444",
   "wscn:3212450",
@@ -1709,7 +1708,8 @@
   "wscn:3215263",
   "wscn:3215285",
   "wscn:3215266",
-  "wscn:3215293"
+  "wscn:3215293",
+  "wscn:3215298"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797299715.652147,
+ "congress_last_check": 1797301540.613375,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3600,7 +3600,7 @@
   "market_close:2026-12-14",
   "movers_post:2026-12-14"
  ],
- "earnings_last_check": 1797301279.7290914,
+ "earnings_last_check": 1797302155.166669,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7193,19 +7193,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152614",
-  "tg:FinancialJuice/152613",
-  "tg:FinancialJuice/152612",
-  "tg:FinancialJuice/152611",
-  "tg:FinancialJuice/152610",
-  "tg:FinancialJuice/152609",
-  "tg:FinancialJuice/152608",
-  "tg:FinancialJuice/152607",
-  "tg:FinancialJuice/152619",
-  "tg:FinancialJuice/152618",
-  "tg:FinancialJuice/152620",
-  "tg:FinancialJuice/152621",
-  "tg:FinancialJuice/152622",
   "tg:FinancialJuice/152628",
   "tg:FinancialJuice/152627",
   "tg:FinancialJuice/152626",
@@ -7992,22 +7979,23 @@
   "tg:FinancialJuice/153396",
   "tg:FinancialJuice/153395",
   "tg:FinancialJuice/153394",
-  "tg:FinancialJuice/153393"
+  "tg:FinancialJuice/153393",
+  "tg:FinancialJuice/153422",
+  "tg:FinancialJuice/153421",
+  "tg:FinancialJuice/153420",
+  "tg:FinancialJuice/153419",
+  "tg:FinancialJuice/153418",
+  "tg:FinancialJuice/153417",
+  "tg:FinancialJuice/153416",
+  "tg:FinancialJuice/153415",
+  "tg:FinancialJuice/153414",
+  "tg:FinancialJuice/153413",
+  "tg:FinancialJuice/153412",
+  "tg:FinancialJuice/153411",
+  "tg:FinancialJuice/153410"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796928315.265721,
-   "CN|N关|上升|上行|东供|中东|中断|为中|于铝|供应|关于|升带|和能|团C|带来|应中|成本|断和|旗集|本上|来上|源成|能源|花旗|行风|认为|铝认|集团|风险"
-  ],
-  [
-   1796928493.6015582,
-   "AO|CE|DA|EO|NV|OC|O黄|VD|仁勋|伟达|全许|加强|勋英|取和|可方|和维|团队|在获|安全|持安|方面|流程|的流|程需|维持|英伟|获取|要加|许可|达N|达团|队在|需要|面的|黄仁"
-  ],
-  [
-   1796928494.9966924,
-   "AO|CE|DA|EO|NV|OC|O黄|VD|不得|不拥|云服|仁勋|伟达|供商|其并|务提|勋云|售其|商不|并不|得转|拥有|提供|有的|服务|的系|系统|英伟|转售|达N|黄仁"
-  ],
   [
    1796928496.3867917,
    "AO|CE|DA|EO|NV|OC|O黄|VD|云服|仁勋|伟达|供商|信息|务提|勋新|商披|将要|户信|披露|提供|新框|最终|服务|架将|框架|求云|用户|终用|英伟|要求|达N|露最|黄仁"
@@ -11195,22 +11183,21 @@
   [
    1797301169.3041298,
    "0晚|20|CE|EO|G2|O桑|O蒂|伊现|克谷|姆库|尔皮|库克|晚宴|果C|查伊|桑达|歌C|现身|皮查|苹果|蒂姆|谷歌|身G|达尔"
+  ],
+  [
+   1797301718.7708786,
+   "21|An|c股|hr|ic|nt|op|pi|ro|th|上涨|中上|交易|价在|在夜|夜盘|易中|涨2|盘交|股价"
+  ],
+  [
+   1797301720.71319,
+   "00|03|0亿|0年|0韩|20|25|30|50|90|AI|Al|Dr|If|I智|I服|I模|KT|Ka|K电|SK|Ta|T公|T推|ak|al|ao|be|cu|eK|ee|eu|fo|kT|ka|k这|lK|lk|ll|l参|mc|or|o公|o的|rT|ra|ub|um|一天|一样|三家|三款|三项|上表|上述|不仅|不受|与公|与该|业在|业联|为A|为D|为e|为公|主导|举行|事务|二正|于全|于由|于韩|些A|些服|人一|人以|人工|人都|亿韩|仅能|代表|以代|以及|任务|企业|众提|会上|估这|体不|体分|体名|体旨|作项|使用|供不|信息|信部|像聊|元为|免费|入2|全球|公众|公共|公司|公私|共服|关服|关的|其是|内部|出三|出的|分别|划明|划至|划让|则名|别由|制的|前一|务上|务名|务基|务尤|务并|务的|务相|参与|及连|发属|发布|发的|受使|可以|司和|司牵|各类|合体|合作|名为|周二|和K|器人|回答|国政|国本|国科|土A|在前|在通|型则|型开|型聊|基于|处理|够像|天举|天机|头S|头的|学技|家企|导的|少持|尤其|属于|工智|布会|年投|并计|府主|府周|府系|府计|开发|式推|当于|性能|息通|户处|所有|技术|投入|持续|据内|接政|推出|提供|政府|数限|旨在|明年|是与|智能|有人|服务|本土|术信|机器|样回|根据|模型|次数|款人|正式|牵头|球免|理各|用人|用型|用户|用次|由S|由韩|电讯|的9|的A|的三|的任|的公|的发|的性|的服|的模|的相|的计|的通|目A|目的|相关|相当|示根|私合|科学|答问|类事|系统|约相|统的|续至|聊天|联合|能体|能免|能够|能智|能约|能这|至2|至少|行的|表用|表示|计划|让所|讯K|讯开|评估|该项|费A|费使|过政|还可|这三|这些|连接|述企|通信|通用|通过|部牵|部评|都能|问题|限制|韩元|韩国|项服|项目|题还"
+  ],
+  [
+   1797301958.2239928,
+   "0版|20|AI|I执|I浏|Li|Ta|ab|bb|bi|in|it|nu|t2|ux|x客|一句|上处|上线|下A|与全|与妙|专属|中文|云端|从云|从能|件同|件用|任务|伸至|全功|出本|制首|功能|务模|动A|句话|可直|同时|同步|名页|向帮|启用|器T|器从|回答|团上|在电|地任|境从|处理|多账|大文|妙用|完成|定制|客户|将A|小软|属桌|帮完|应用|延伸|建功|式与|户可|户数|户端|打造|执行|据隔|接在|推出|推动|搭建|数据|文件|文名|新版|旗下|日美|时启|本同|本地|本将|本机|机推|桌面|模式|步上|浏览|版本|环境|理大|用一|用中|用应|用户|用搭|电脑|直接|离与|端延|端推|答迈|线定|线旗|美团|能L|能回|能用|脑上|至本|行环|览器|话打|账户|软件|迈向|近日|造专|问新|隔离|面小|页多|页问|首页"
   ]
  ],
  "futu": [
-  "futu:1007257059",
-  "futu:1007257010",
-  "futu:1007256964",
-  "futu:1007256863",
-  "futu:1007256546",
-  "futu:1007256547",
-  "futu:1007256002",
-  "futu:1007258407",
-  "futu:1007258300",
-  "futu:1007258041",
-  "futu:1007257795",
-  "futu:1007259038",
-  "futu:1007258492",
   "futu:1007259692",
   "futu:1007259605",
   "futu:1007260791",
@@ -11997,13 +11984,22 @@
   "futu:1007349546",
   "futu:1007348908",
   "futu:1007348796",
-  "futu:1007348699"
+  "futu:1007348699",
+  "futu:1007351987",
+  "futu:1007351989",
+  "futu:1007351988",
+  "futu:1007351833",
+  "futu:1007351814",
+  "futu:1007351191",
+  "futu:1007351179",
+  "futu:1007351087",
+  "futu:1007350987",
+  "futu:1007350790",
+  "futu:1007350763",
+  "futu:1007350764",
+  "futu:1007350560"
  ],
  "news_recent": [
-  [
-   1796391731.8262708,
-   "$nvda better blackwell chip far next nvidia trump"
-  ],
   [
    1796392844.7660031,
    "delay expected filing nvidia semafor"
@@ -15199,6 +15195,10 @@
   [
    1797300862.4490438,
    "advanced australia critical cyberattacks fight government hackers help infrastructure keep models now openai safe using wave"
+  ],
+  [
+   1797302035.6060119,
+   "any competitive deal edge future maintain manage minister offers protections tariffs"
   ]
  ],
  "opt_daily_embed": {
