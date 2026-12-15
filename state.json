@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212867",
-  "wscn:3212866",
-  "wscn:3212865",
-  "wscn:3212883",
   "wscn:3212882",
   "wscn:3212881",
   "wscn:3212880",
@@ -1709,7 +1705,11 @@
   "wscn:3215699",
   "wscn:3215698",
   "wscn:3215697",
-  "wscn:3215696"
+  "wscn:3215696",
+  "wscn:3215704",
+  "wscn:3215703",
+  "wscn:3215702",
+  "wscn:3215668"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15653",
   "tg:WatcherGuru/15654",
   "tg:WatcherGuru/15655",
   "tg:WatcherGuru/15656",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16781",
   "tg:WatcherGuru/16782",
   "tg:WatcherGuru/16784",
-  "tg:WatcherGuru/16786"
+  "tg:WatcherGuru/16786",
+  "tg:WatcherGuru/16787"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3602,7 +3602,7 @@
   "market_fg:2026-12-15",
   "movers_pre:2026-12-15"
  ],
- "earnings_last_check": 1797348257.743373,
+ "earnings_last_check": 1797348965.5840049,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6268,8 +6268,6 @@
   "tg:disclosetv/22422"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45680",
-  "tg:insiderpaper/45682",
   "tg:insiderpaper/45683",
   "tg:insiderpaper/45684",
   "tg:insiderpaper/45685",
@@ -7067,7 +7065,9 @@
   "tg:insiderpaper/46537",
   "tg:insiderpaper/46538",
   "tg:insiderpaper/46539",
-  "tg:insiderpaper/46540"
+  "tg:insiderpaper/46540",
+  "tg:insiderpaper/46542",
+  "tg:insiderpaper/46541"
  ],
  "opt_daily": "2026-12-14",
  "opt_flow_last": 1793045302.4056692,
@@ -7202,8 +7202,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152767",
-  "tg:FinancialJuice/152775",
   "tg:FinancialJuice/152774",
   "tg:FinancialJuice/152773",
   "tg:FinancialJuice/152772",
@@ -8001,14 +7999,12 @@
   "tg:FinancialJuice/153566",
   "tg:FinancialJuice/153570",
   "tg:FinancialJuice/153569",
-  "tg:FinancialJuice/153568"
+  "tg:FinancialJuice/153568",
+  "tg:FinancialJuice/153572",
+  "tg:FinancialJuice/153571"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796988706.9433506,
-   "13|1此|31|6亿|EN|GM|ME|N盘|下跌|亿股|公司|出售|划出|前下|前公|司计|售6|戏驿|此前|游戏|盘前|站G|股票|股股|计划|跌1|驿站"
-  ],
   [
    1796988765.4329333,
    "05|27|30|5美|75|BM|IB|Iv|MI|MN|N目|Yo|eI|es|il|kv|le|ll|or|rk|s将|ve|vi|上调|从2|价从|元上|将I|标价|目标|美元|至3|调至"
@@ -11204,16 +11200,13 @@
   [
    1797347944.3273005,
    "0年|10|2年|Al|He|en|le|ll|nr|n在|ry|yA|一些|一定|一现|上可|上收|上源|下滑|下理|不必|不足|不齐|与1|与经|两年|中写|为过|为这|举了|之所|之间|了以|于巧|些指|仅凭|从全|他一|以下|以受|以敲|以说|任何|何时|倒挂|候都|债收|充分|入衰|全球|关性|关注|关系|关联|其他|写道|凭收|出现|出这|分理|列举|到关|到警|前曾|历史|去两|去美|参差|受到|可以|可能|可靠|史上|史记|合从|合宏|告中|响警|因为|因果|围来|国2|国债|国国|国经|在一|在多|在很|在报|地预|多次|够更|大程|存在|宏观|定程|对美|巧合|差不|师H|年任|年期|并不|并列|并指|度上|弱有|录参|很大|德意|德银|必对|必是|志银|性未|意志|感到|所以|投资|报告|挂与|挂并|挂感|挂有|挂本|指出|指标|据表|接近|收益|敲响|日美|时候|明其|是历|是因|是相|曲线|更可|更接|曾出|有充|有证|期与|期国|未必|本身|来看|果关|标能|次巧|比过|注是|测经|济下|济衰|济陷|源于|滑之|率曲|现收|现象|球范|理由|由历|由是|由认|略师|的关|益率|相关|看收|示投|种联|程度|策略|系仅|系在|线倒|线可|线比|经济|美债|美国|者不|联在|联系|联较|能倒|能够|范围|行表|表明|表示|衰退|观策|觉德|觉理|警觉|警钟|认为|记录|证据|说是|象之|资者|足以|身并|较弱|过去|近倒|近日|这一|这种|退之|退前|道近|都更|钟并|银不|银行|间的|陷入|靠地|预测|齐存"
+  ],
+  [
+   1797348713.74342,
+   "0亿|20|亿美|以每|低规|元的|公司|到目|司预|后将|启股|回购|国石|在杠|将以|少2|年至|最低|杆率|杠杆|标后|模重|每年|油公|率达|的最|目标|石油|票回|美元|股票|至少|英国|规模|计在|达到|重启|预计"
   ]
  ],
  "futu": [
-  "futu:1007320710",
-  "futu:1007320704",
-  "futu:1007320647",
-  "futu:1007320648",
-  "futu:1007320638",
-  "futu:1007320583",
-  "futu:1007320395",
   "futu:1007320353",
   "futu:1007321202",
   "futu:1007321113",
@@ -12006,13 +11999,16 @@
   "futu:1007431785",
   "futu:1007431771",
   "futu:1007431758",
-  "futu:1007431685"
+  "futu:1007431685",
+  "futu:1007433828",
+  "futu:1007433793",
+  "futu:1007433636",
+  "futu:1007433588",
+  "futu:1007433517",
+  "futu:1007433165",
+  "futu:1007433166"
  ],
  "news_recent": [
-  [
-   1796410139.9825318,
-   "$tsla cybertruck day elon make musk one optimus tesla using"
-  ],
   [
    1796411075.0218036,
    "11th 7th ahead december economic indicators week"
@@ -15208,6 +15204,10 @@
   [
    1797347491.5683098,
    "200 2027 500 700 cuts end jpmorgan target year"
+  ],
+  [
+   1797349013.5504868,
+   "$ba 250 another boeing brand buy get jets ordered planes trump try"
   ]
  ],
  "opt_daily_embed": {
