@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213004",
-  "wscn:3213003",
   "wscn:3213008",
   "wscn:3213007",
   "wscn:3213006",
@@ -1709,7 +1707,9 @@
   "wscn:3215848",
   "wscn:3215853",
   "wscn:3215858",
-  "wscn:3215857"
+  "wscn:3215857",
+  "wscn:3215865",
+  "wscn:3215864"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797374917.1435509,
+ "congress_last_check": 1797376753.3189049,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797376711.6486259,
+ "earnings_last_check": 1797377344.6542082,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7207,12 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152936",
-  "tg:FinancialJuice/152935",
-  "tg:FinancialJuice/152934",
-  "tg:FinancialJuice/152933",
-  "tg:FinancialJuice/152942",
-  "tg:FinancialJuice/152944",
   "tg:FinancialJuice/152943",
   "tg:FinancialJuice/152946",
   "tg:FinancialJuice/152945",
@@ -8006,22 +8000,16 @@
   "tg:FinancialJuice/153734",
   "tg:FinancialJuice/153733",
   "tg:FinancialJuice/153732",
-  "tg:FinancialJuice/153737"
+  "tg:FinancialJuice/153737",
+  "tg:FinancialJuice/153743",
+  "tg:FinancialJuice/153742",
+  "tg:FinancialJuice/153741",
+  "tg:FinancialJuice/153740",
+  "tg:FinancialJuice/153739",
+  "tg:FinancialJuice/153738"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797016648.4175775,
-   "之后|了之|了美|事沃|件读|储理|删掉|到了|勒确|后删|国总|子邮|实收|总统|掉了|收到|普的|朗普|沃勒|特朗|理事|电子|的电|确实|统特|美国|美联|联储|读了|邮件"
-  ],
-  [
-   1797016650.6191828,
-   "不同|中没|事沃|人的|件中|任何|何不|何人|储理|内容|勒美|同或|响任|因此|国总|容因|影响|总统|想法|或新|新内|普的|有任|朗普|未影|此未|沃勒|没有|特朗|理事|的想|的邮|统特|美国|美联|联储|邮件"
-  ],
-  [
-   1797016708.9156253,
-   "了总|事会|事沃|会的|储理|删除|勒已|发送|已经|并删|总统|普发|朗普|沃勒|特朗|理事|的邮|经阅|给美|统特|美联|联储|读并|送给|邮件|阅读|除了"
-  ],
   [
    1797016711.499994,
    "一场|举生|举行|了一|事沃|于核|会让|位置|储理|况更|刚举|刚刚|勒刚|只会|在降|场选|处于|心位|息只|情况|成本|更糟|本问|核心|沃勒|活成|现在|理事|生活|置现|美联|联储|行了|让情|选举|问题|降息|题处"
@@ -11209,14 +11197,21 @@
   [
    1797375989.6033442,
    "CX|O的|PC|SP|Sp|XO|XS|ac|ce|eX|pa|们分|克希|分发|发S|向美|周开|国的|始向|子们|孩子|希望|开始|斯克|望本|本周|的孩|的股|美国|股票|马斯"
+  ],
+  [
+   1797376856.0335445,
+   "02|11|12|1月|24|29|2个|34|3的|4创|4折|9其|CE|CP|E价|E环|I和|I数|Ni|PC|PI|PP|Ti|ao|ck|ic|im|ir|kT|mi|os|ra|s在|三年|上涨|个月|为2|人士|价格|传声|储传|公布|其1|再次|创三|前预|化涨|升至|合年|同比|后大|和P|在C|士目|声筒|多数|大多|如果|将再|将升|布后|幅为|幅将|平如|年化|年来|录得|得接|心P|折合|指数|据公|接近|数将|数据|数预|新高|月同|月核|来新|果1|核心|格指|次录|比上|比涨|水平|测人|涨0|涨幅|环比|的通|目前|筒N|美联|联储|胀水|至3|计核|近3|通胀|预测|预计"
+  ],
+  [
+   1797377338.0103452,
+   "22|26|6亿|业园|为新|产业|亿美|作为|克萨|区所|县作|台积|园区|园项|国得|在地|地台|州州|州长|布拉|建芯|得克|所在|投资|拉索|择布|斯县|斯州|新园|新建|片产|电新|电选|目投|积电|索斯|美元|美国|芯片|萨斯|资额|达2|选择|长台|项目|额达"
+  ],
+  [
+   1797377512.9003937,
+   "12|15|2月|5日|主席|举行|习近|会晤|同美|国家|国总|在迈|地时|央视|家主|密同|席习|平同|平在|当地|总统|新闻|日国|时间|晤央|晤当|普举|月1|朗普|特朗|统特|美国|行会|视新|迈阿|近平|间1|阿密"
   ]
  ],
  "futu": [
-  "futu:1007371416",
-  "futu:1007370825",
-  "futu:1007370803",
-  "futu:1007373424",
-  "futu:1007372809",
   "futu:1007374775",
   "futu:1007374758",
   "futu:1007374729",
@@ -12011,13 +12006,14 @@
   "futu:1007462939",
   "futu:1007462937",
   "futu:1007462491",
-  "futu:1007462272"
+  "futu:1007462272",
+  "futu:1007463643",
+  "futu:1007463603",
+  "futu:1007463599",
+  "futu:1007460827",
+  "futu:1007463163"
  ],
  "news_recent": [
-  [
-   1796659451.6946137,
-   "2026 fed november"
-  ],
   [
    1796660204.0654423,
    "bids bills bln fed month total"
@@ -15213,6 +15209,10 @@
   [
    1797374286.9085252,
    "damaged definitely economy nvidia situation trump"
+  ],
+  [
+   1797377341.616793,
+   "a$15 australian cofco court directs futures manipulating million pay prices subsidiaries two wheat"
   ]
  ],
  "opt_daily_embed": {
