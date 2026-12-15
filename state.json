@@ -3600,7 +3600,7 @@
   "market_close:2026-12-14",
   "movers_post:2026-12-14"
  ],
- "earnings_last_check": 1797303837.5017354,
+ "earnings_last_check": 1797304476.7566044,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7193,21 +7193,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152640",
-  "tg:FinancialJuice/152639",
-  "tg:FinancialJuice/152638",
-  "tg:FinancialJuice/152637",
-  "tg:FinancialJuice/152636",
-  "tg:FinancialJuice/152635",
-  "tg:FinancialJuice/152634",
-  "tg:FinancialJuice/152633",
-  "tg:FinancialJuice/152658",
-  "tg:FinancialJuice/152657",
-  "tg:FinancialJuice/152656",
-  "tg:FinancialJuice/152655",
-  "tg:FinancialJuice/152654",
-  "tg:FinancialJuice/152653",
-  "tg:FinancialJuice/152660",
   "tg:FinancialJuice/152659",
   "tg:FinancialJuice/152661",
   "tg:FinancialJuice/152663",
@@ -7992,7 +7977,22 @@
   "tg:FinancialJuice/153437",
   "tg:FinancialJuice/153436",
   "tg:FinancialJuice/153435",
-  "tg:FinancialJuice/153434"
+  "tg:FinancialJuice/153434",
+  "tg:FinancialJuice/153459",
+  "tg:FinancialJuice/153458",
+  "tg:FinancialJuice/153457",
+  "tg:FinancialJuice/153456",
+  "tg:FinancialJuice/153455",
+  "tg:FinancialJuice/153454",
+  "tg:FinancialJuice/153453",
+  "tg:FinancialJuice/153452",
+  "tg:FinancialJuice/153451",
+  "tg:FinancialJuice/153450",
+  "tg:FinancialJuice/153449",
+  "tg:FinancialJuice/153448",
+  "tg:FinancialJuice/153447",
+  "tg:FinancialJuice/153446",
+  "tg:FinancialJuice/153445"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11198,11 +11198,6 @@
   ]
  ],
  "futu": [
-  "futu:1007263431",
-  "futu:1007263408",
-  "futu:1007263400",
-  "futu:1007263301",
-  "futu:1007263727",
   "futu:1007263680",
   "futu:1007263633",
   "futu:1007263589",
@@ -11997,17 +11992,14 @@
   "futu:1007354550",
   "futu:1007354495",
   "futu:1007354456",
-  "futu:1007354457"
+  "futu:1007354457",
+  "futu:1007356851",
+  "futu:1007356802",
+  "futu:1007356218",
+  "futu:1007356187",
+  "futu:1007356169"
  ],
  "news_recent": [
-  [
-   1796392907.9399002,
-   "$nvda delay known not nvidia reason semafor"
-  ],
-  [
-   1796393853.2514617,
-   "$nvda delay due expected filing nvidia reportedly today"
-  ],
   [
    1796394732.8892543,
    "$macro 100 500 dow imbalance mag mln moo nasdaq"
@@ -15199,6 +15191,14 @@
   [
    1797303533.788364,
    "countries developed europe japan like minister rates reduced tariff unconcerned"
+  ],
+  [
+   1797304298.0136373,
+   "deal ethanol imports opening under"
+  ],
+  [
+   1797304399.5494523,
+   "approval believe congress deal minister require won"
   ]
  ],
  "opt_daily_embed": {
