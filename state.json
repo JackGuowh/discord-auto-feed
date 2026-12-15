@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212991",
   "wscn:3213002",
   "wscn:3213001",
   "wscn:3213000",
@@ -1709,7 +1708,8 @@
   "wscn:3215844",
   "wscn:3215843",
   "wscn:3215841",
-  "wscn:3215840"
+  "wscn:3215840",
+  "wscn:3215845"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797371289.8582382,
+ "congress_last_check": 1797373103.6525238,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797372650.5450225,
+ "earnings_last_check": 1797373293.11671,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4031,7 +4031,7 @@
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN"
  ],
- "gas_last_check": 1797371531.1909115,
+ "gas_last_check": 1797372746.102969,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7207,11 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152922",
-  "tg:FinancialJuice/152921",
-  "tg:FinancialJuice/152920",
-  "tg:FinancialJuice/152919",
-  "tg:FinancialJuice/152918",
   "tg:FinancialJuice/152917",
   "tg:FinancialJuice/152931",
   "tg:FinancialJuice/152930",
@@ -8006,18 +8001,15 @@
   "tg:FinancialJuice/153720",
   "tg:FinancialJuice/153719",
   "tg:FinancialJuice/153718",
-  "tg:FinancialJuice/153717"
+  "tg:FinancialJuice/153717",
+  "tg:FinancialJuice/153725",
+  "tg:FinancialJuice/153724",
+  "tg:FinancialJuice/153723",
+  "tg:FinancialJuice/153722",
+  "tg:FinancialJuice/153721"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797016408.8760657,
-   "12|1月|25|2月|5个|一次|个基|事沃|于1|储理|加息|勒1|和1|基点|大幅|幅度|度的|当于|息2|更大|月一|月加|次更|沃勒|点和|点相|理事|的加|相当|美联|联储"
-  ],
-  [
-   1797016468.4909282,
-   "25|5个|且没|个基|了适|事沃|于点|信号|储理|出异|加息|勒由|号因|因此|图释|基点|异议|当的|息2|持加|提出|支持|放了|有提|此支|沃勒|没有|派信|点且|点阵|理事|由于|的鹰|美联|联储|适当|释放|阵图|鹰派"
-  ],
   [
    1797016469.9271128,
    "02|20|27|7年|三次|不会|两次|事沃|会有|会透|储理|加息|勒不|否预|年会|或三|是否|有两|次加|次或|沃勒|理事|美联|联储|计2|透露|露是|预计"
@@ -11209,17 +11201,17 @@
   [
    1797372647.0556648,
    "04|0个|19|1月|25|26|3月|42|49|4累|4美|50|5个|6加|6累|74|80|96|99|CM|E美|ME|不变|个基|为1|为4|为7|为8|储到|储明|储观|利率|到明|加息|变的|基点|察美|年1|年3|息2|息5|持利|据C|明年|月维|概率|点的|率不|率为|的概|累计|维持|美联|联储|观察|计加"
+  ],
+  [
+   1797372858.6717668,
+   "以实|们可|低利|储降|利率|可以|国总|增长|大的|如果|实现|总统|我们|普如|更大|朗普|果美|特朗|率我|现更|的增|统特|美国|美联|联储|降低"
+  ],
+  [
+   1797372978.0893743,
+   "一份|与加|份协|会与|加拿|协议|可能|哥达|国总|墨西|大墨|总统|成一|拿大|普可|朗普|特朗|统特|美国|能会|西哥|达成"
   ]
  ],
  "futu": [
-  "futu:1007366638",
-  "futu:1007366538",
-  "futu:1007366522",
-  "futu:1007366493",
-  "futu:1007366344",
-  "futu:1007366302",
-  "futu:1007366095",
-  "futu:1007366083",
   "futu:1007366075",
   "futu:1007367930",
   "futu:1007367864",
@@ -12011,17 +12003,17 @@
   "futu:1007456986",
   "futu:1007456944",
   "futu:1007456945",
-  "futu:1007456933"
+  "futu:1007456933",
+  "futu:1007459225",
+  "futu:1007459192",
+  "futu:1007458829",
+  "futu:1007458692",
+  "futu:1007458664",
+  "futu:1007458589",
+  "futu:1007458469",
+  "futu:1007458199"
  ],
  "news_recent": [
-  [
-   1796659338.329965,
-   "eased expectations fed higher household jobless november now october rate year"
-  ],
-  [
-   1796659340.3198948,
-   "access credit current fed finds future november pessimism survey"
-  ],
   [
    1796659391.7718346,
    "current fed financial finds future mixed november situations survey views"
@@ -15213,6 +15205,14 @@
   [
    1797372223.420687,
    "astra can documents gpt openai overhead pieces reconstruct scan shredded single using"
+  ],
+  [
+   1797373099.9286537,
+   "china discussions guardrails key may topic trump"
+  ],
+  [
+   1797373289.9375167,
+   "amazon area chicago delivery drivers emails face grievance labor nlrb reveal"
   ]
  ],
  "opt_daily_embed": {
