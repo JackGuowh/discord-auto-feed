@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212882",
   "wscn:3212881",
   "wscn:3212880",
   "wscn:3212879",
@@ -1709,7 +1708,8 @@
   "wscn:3215704",
   "wscn:3215703",
   "wscn:3215702",
-  "wscn:3215668"
+  "wscn:3215668",
+  "wscn:3215706"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15654",
   "tg:WatcherGuru/15655",
   "tg:WatcherGuru/15656",
   "tg:WatcherGuru/15657",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16782",
   "tg:WatcherGuru/16784",
   "tg:WatcherGuru/16786",
-  "tg:WatcherGuru/16787"
+  "tg:WatcherGuru/16787",
+  "tg:WatcherGuru/16788"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797347496.226328,
+ "congress_last_check": 1797349350.950293,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3602,7 +3602,7 @@
   "market_fg:2026-12-15",
   "movers_pre:2026-12-15"
  ],
- "earnings_last_check": 1797348965.5840049,
+ "earnings_last_check": 1797349829.1208827,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4026,7 +4026,7 @@
   "er:2026-12-14:ABVX",
   "er:2026-12-15:EH"
  ],
- "gas_last_check": 1797348143.3681839,
+ "gas_last_check": 1797349351.651755,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6268,7 +6268,6 @@
   "tg:disclosetv/22422"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45683",
   "tg:insiderpaper/45684",
   "tg:insiderpaper/45685",
   "tg:insiderpaper/45686",
@@ -7067,7 +7066,8 @@
   "tg:insiderpaper/46539",
   "tg:insiderpaper/46540",
   "tg:insiderpaper/46542",
-  "tg:insiderpaper/46541"
+  "tg:insiderpaper/46541",
+  "tg:insiderpaper/46543"
  ],
  "opt_daily": "2026-12-14",
  "opt_flow_last": 1793045302.4056692,
@@ -7202,9 +7202,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152774",
-  "tg:FinancialJuice/152773",
-  "tg:FinancialJuice/152772",
   "tg:FinancialJuice/152783",
   "tg:FinancialJuice/152782",
   "tg:FinancialJuice/152781",
@@ -8001,14 +7998,13 @@
   "tg:FinancialJuice/153569",
   "tg:FinancialJuice/153568",
   "tg:FinancialJuice/153572",
-  "tg:FinancialJuice/153571"
+  "tg:FinancialJuice/153571",
+  "tg:FinancialJuice/153575",
+  "tg:FinancialJuice/153574",
+  "tg:FinancialJuice/153573"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796988765.4329333,
-   "05|27|30|5美|75|BM|IB|Iv|MI|MN|N目|Yo|eI|es|il|kv|le|ll|or|rk|s将|ve|vi|上调|从2|价从|元上|将I|标价|目标|美元|至3|调至"
-  ],
   [
    1796988882.4264963,
    "12|16|19|2月|3亿|6亿|8亿|93|99|9亿|9日|BI|BV|CO|EP|FR|Gl|Ha|IB|II|Mi|OS|PF|RG|ST|T沃|Vi|ae|al|ar|a和|ba|ch|el|et|ha|ic|is|lH|lo|l的|ne|ob|rt|sa|tn|tt|t等|一周|万事|下行|为优|乎躲|九只|了九|事达|于下|人似|人问|亿美|优质|似乎|债券|元债|元而|元资|元黄|克夏|入1|入8|入9|入全|入最|入货|全球|其次|出M|则遭|券却|券流|加密|势债|包括|却无|只被|吸引|周现|和万|和股|国银|在截|场和|场基|基金|处于|夏苹|多人|多其|大盘|宝洁|密货|尔玛|币则|币市|市场|市正|师援|师称|引1|引E|引的|彭博|截至|括C|据称|援引|数据|无人|日的|是股|最多|月9|来柏|果宝|柏克|次是|正处|沃尔|洁B|津美|津许|流入|流出|港的|玛礼|现金|球股|略师|的一|的大|的数|的资|盘股|礼来|票基|票货|称在|称股|称资|等策|策略|美元|美国|而加|股包|股市|股票|至1|苹果|行称|行策|行趋|被视|视为|许多|货币|质避|资金|趋势|躲进|达彭|进了|遇3|遭遇|避风|金债|金吸|金流|银行|问津|风港|黄金"
@@ -11204,22 +11200,13 @@
   [
    1797348713.74342,
    "0亿|20|亿美|以每|低规|元的|公司|到目|司预|后将|启股|回购|国石|在杠|将以|少2|年至|最低|杆率|杠杆|标后|模重|每年|油公|率达|的最|目标|石油|票回|美元|股票|至少|英国|规模|计在|达到|重启|预计"
+  ],
+  [
+   1797349592.302732,
+   "0公|0峰|20|AI|G2|I彭|I称|SI|一条|不久|中最|中脚|为人|为今|为超|主席|久的|之争|争人|二十|于对|人同|人工|人注|人警|今年|他国|会的|位领|使用|偏好|公报|关风|其他|其称|内容|出于|出现|到的|十国|博新|可能|各国|同意|同时|后果|告这|唐纳|团G|国主|国家|国的|国集|国领|在一|在不|多位|好的|家将|容出|密G|对美|导人|将人|将其|将来|尊重|峰会|工智|席国|年迈|开术|引人|彭博|德特|性后|意使|成为|成灾|技术|抛开|报中|报草|新闻|时注|明其|普偏|智能|最引|朗普|术在|术语|条脚|来可|案同|案采|注中|注明|注目|注称|灾难|特朗|现在|用唐|用特|用语|的公|的内|的将|的尊|的术|的用|的重|目的|相关|看到|社看|称为|称出|级智|纳德|美国|能A|能S|能二|能抛|能相|能称|能造|脚注|草案|要议|警告|议题|语之|语将|超级|迈阿|这项|造成|采用|重各|重要|闻社|阿密|险成|难性|集团|项技|领导|题多|风险"
   ]
  ],
  "futu": [
-  "futu:1007320353",
-  "futu:1007321202",
-  "futu:1007321113",
-  "futu:1007321072",
-  "futu:1007321069",
-  "futu:1007321053",
-  "futu:1007321045",
-  "futu:1007320861",
-  "futu:1007320816",
-  "futu:1007320790",
-  "futu:1007320779",
-  "futu:1007320725",
-  "futu:1007321976",
   "futu:1007321971",
   "futu:1007321956",
   "futu:1007321696",
@@ -12006,13 +11993,22 @@
   "futu:1007433588",
   "futu:1007433517",
   "futu:1007433165",
-  "futu:1007433166"
+  "futu:1007433166",
+  "futu:1007435393",
+  "futu:1007435076",
+  "futu:1007434809",
+  "futu:1007434761",
+  "futu:1007434724",
+  "futu:1007434618",
+  "futu:1007434614",
+  "futu:1007434605",
+  "futu:1007434542",
+  "futu:1007433986",
+  "futu:1007433905",
+  "futu:1007433864",
+  "futu:1007433847"
  ],
  "news_recent": [
-  [
-   1796411075.0218036,
-   "11th 7th ahead december economic indicators week"
-  ],
   [
    1796411436.2823915,
    "before ipo north openai revenue staff star target tells"
@@ -15208,6 +15204,10 @@
   [
    1797349013.5504868,
    "$ba 250 another boeing brand buy get jets ordered planes trump try"
+  ],
+  [
+   1797349823.7301276,
+   "again basis chance fed fomc hikes interest meeting month next points rates"
   ]
  ],
  "opt_daily_embed": {
