@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213008",
   "wscn:3213007",
   "wscn:3213006",
   "wscn:3213021",
@@ -1709,7 +1708,8 @@
   "wscn:3215858",
   "wscn:3215857",
   "wscn:3215865",
-  "wscn:3215864"
+  "wscn:3215864",
+  "wscn:3215869"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15667",
   "tg:WatcherGuru/15668",
   "tg:WatcherGuru/15669",
   "tg:WatcherGuru/15670",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16795",
   "tg:WatcherGuru/16796",
   "tg:WatcherGuru/16797",
-  "tg:WatcherGuru/16798"
+  "tg:WatcherGuru/16798",
+  "tg:WatcherGuru/16799"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797377344.6542082,
+ "earnings_last_check": 1797378339.063147,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4031,7 +4031,7 @@
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN"
  ],
- "gas_last_check": 1797376410.2326066,
+ "gas_last_check": 1797377614.0562034,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7207,19 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152943",
-  "tg:FinancialJuice/152946",
-  "tg:FinancialJuice/152945",
-  "tg:FinancialJuice/152948",
-  "tg:FinancialJuice/152947",
-  "tg:FinancialJuice/152950",
-  "tg:FinancialJuice/152949",
-  "tg:FinancialJuice/152951",
-  "tg:FinancialJuice/152958",
-  "tg:FinancialJuice/152957",
-  "tg:FinancialJuice/152956",
-  "tg:FinancialJuice/152955",
-  "tg:FinancialJuice/152954",
   "tg:FinancialJuice/152953",
   "tg:FinancialJuice/152952",
   "tg:FinancialJuice/152962",
@@ -8006,7 +7993,20 @@
   "tg:FinancialJuice/153741",
   "tg:FinancialJuice/153740",
   "tg:FinancialJuice/153739",
-  "tg:FinancialJuice/153738"
+  "tg:FinancialJuice/153738",
+  "tg:FinancialJuice/153756",
+  "tg:FinancialJuice/153755",
+  "tg:FinancialJuice/153754",
+  "tg:FinancialJuice/153753",
+  "tg:FinancialJuice/153752",
+  "tg:FinancialJuice/153751",
+  "tg:FinancialJuice/153750",
+  "tg:FinancialJuice/153749",
+  "tg:FinancialJuice/153748",
+  "tg:FinancialJuice/153747",
+  "tg:FinancialJuice/153746",
+  "tg:FinancialJuice/153745",
+  "tg:FinancialJuice/153744"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -12015,22 +12015,6 @@
  ],
  "news_recent": [
   [
-   1796660204.0654423,
-   "bids bills bln fed month total"
-  ],
-  [
-   1796661137.8724062,
-   "$msft $nvda agents make microsoft nvidia openai unite useful"
-  ],
-  [
-   1796661193.494891,
-   "$macro 220 255 actual bill forecast high month previous yield"
-  ],
-  [
-   1796661253.0774374,
-   "$95 255 auction awards bid bids bill bln cover high month sells yield"
-  ],
-  [
    1796662309.8119178,
    "$msft $nvda agents between can consortium data ensuring exchange focused form microsoft nvidia openai users various"
   ],
@@ -15213,6 +15197,22 @@
   [
    1797377341.616793,
    "a$15 australian cofco court directs futures manipulating million pay prices subsidiaries two wheat"
+  ],
+  [
+   1797378031.3102624,
+   "$10 2027 2028 argentina baseline billion bond excludes financing foreign imf law sales staff"
+  ],
+  [
+   1797378033.368091,
+   "2027 argentina baseline billion bonds creditors currency financing foreign imf includes law loans local official staff supported"
+  ],
+  [
+   1797378274.2357473,
+   "2027 argentina end estimate imf inflation previous projects staff versus"
+  ],
+  [
+   1797378335.9050393,
+   "2026 2027 argentina cash gdp imf primary projected stable staff surplus"
   ]
  ],
  "opt_daily_embed": {
