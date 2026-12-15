@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212998",
-  "wscn:3213005",
   "wscn:3213004",
   "wscn:3213003",
   "wscn:3213008",
@@ -1709,7 +1707,9 @@
   "wscn:3215851",
   "wscn:3215850",
   "wscn:3215848",
-  "wscn:3215853"
+  "wscn:3215853",
+  "wscn:3215858",
+  "wscn:3215857"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797375051.1395714,
+ "earnings_last_check": 1797375855.4020038,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4031,7 +4031,7 @@
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN"
  ],
- "gas_last_check": 1797373978.8497603,
+ "gas_last_check": 1797375193.9505265,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7207,11 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152932",
-  "tg:FinancialJuice/152941",
-  "tg:FinancialJuice/152940",
-  "tg:FinancialJuice/152939",
-  "tg:FinancialJuice/152938",
   "tg:FinancialJuice/152937",
   "tg:FinancialJuice/152936",
   "tg:FinancialJuice/152935",
@@ -8006,14 +8001,15 @@
   "tg:FinancialJuice/153727",
   "tg:FinancialJuice/153726",
   "tg:FinancialJuice/153731",
-  "tg:FinancialJuice/153730"
+  "tg:FinancialJuice/153730",
+  "tg:FinancialJuice/153736",
+  "tg:FinancialJuice/153735",
+  "tg:FinancialJuice/153734",
+  "tg:FinancialJuice/153733",
+  "tg:FinancialJuice/153732"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797016590.6645875,
-   "事库|于更|储理|克情|分析|助于|地理|库克|弱性|情景|景分|更详|有助|析有|理事|理解|细地|美联|联储|脆弱|解脆|详细"
-  ],
   [
    1797016592.2083802,
    "不会|个别|临风|事沃|会再|使通|供给|储理|再有|冲击|击到|击的|别供|到来|前提|勒看|可能|提是|新的|是不|有新|期面|来这|沃勒|理事|的冲|的前|看穿|穿个|给冲|美联|联储|胀预|能使|这可|通胀|面临|预期|风险"
@@ -11209,16 +11205,13 @@
   [
    1797375093.6482801,
    "25|5万|一场|万亿|不喜|与纳|世界|举特|举而|举行|了2|了一|二道|于选|亿美|们创|元的|全世|内涨|创造|加了|去年|后举|周二|咎于|喜欢|地时|场选|增加|富增|富随|将此|幅转|年内|归咎|当地|我们|抹去|指与|指抹|时间|普将|普表|朗普|欢这|此归|涨幅|特朗|界都|的财|示我|纳指|美元|而全|行了|表示|财富|跌特|转跌|这场|选举|造了|道指|都不|间周|随后"
+  ],
+  [
+   1797375538.6313858,
+   "不确|么做|伊朗|会这|但我|协议|否会|国总|定我|希望|总统|成协|我不|我是|是否|普伊|朗希|朗普|望达|特朗|确定|统特|美国|议但|达成|这么"
   ]
  ],
  "futu": [
-  "futu:1007368006",
-  "futu:1007368570",
-  "futu:1007368324",
-  "futu:1007369671",
-  "futu:1007369554",
-  "futu:1007369158",
-  "futu:1007370253",
   "futu:1007370039",
   "futu:1007372114",
   "futu:1007372096",
@@ -12011,7 +12004,14 @@
   "futu:1007461071",
   "futu:1007460742",
   "futu:1007460182",
-  "futu:1007460133"
+  "futu:1007460133",
+  "futu:1007461985",
+  "futu:1007461681",
+  "futu:1007461666",
+  "futu:1007461611",
+  "futu:1007461605",
+  "futu:1007461599",
+  "futu:1007461427"
  ],
  "news_recent": [
   [
