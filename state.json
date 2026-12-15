@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212952",
   "wscn:3212950",
   "wscn:3212949",
   "wscn:3212948",
@@ -1709,7 +1708,8 @@
   "wscn:3215791",
   "wscn:3215790",
   "wscn:3215789",
-  "wscn:3215788"
+  "wscn:3215788",
+  "wscn:3215795"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797362101.507148,
+ "congress_last_check": 1797363923.393074,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3602,7 +3602,7 @@
   "market_fg:2026-12-15",
   "movers_pre:2026-12-15"
  ],
- "earnings_last_check": 1797363711.819756,
+ "earnings_last_check": 1797364574.07601,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4026,7 +4026,7 @@
   "er:2026-12-14:ABVX",
   "er:2026-12-15:EH"
  ],
- "gas_last_check": 1797362847.663724,
+ "gas_last_check": 1797364093.6470935,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7202,9 +7202,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152867",
-  "tg:FinancialJuice/152866",
-  "tg:FinancialJuice/152865",
   "tg:FinancialJuice/152871",
   "tg:FinancialJuice/152872",
   "tg:FinancialJuice/152873",
@@ -8001,18 +7998,13 @@
   "tg:FinancialJuice/153662",
   "tg:FinancialJuice/153661",
   "tg:FinancialJuice/153660",
-  "tg:FinancialJuice/153659"
+  "tg:FinancialJuice/153659",
+  "tg:FinancialJuice/153670",
+  "tg:FinancialJuice/153669",
+  "tg:FinancialJuice/153668"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797004766.1279008,
-   "1费|3亚|3成|4A|6明|7美|An|Me|Sp|X涨|ac|a涨|ce|c涨|eX|et|hr|ic|nt|op|pa|pi|ro|ta|th|中博|亚马|体指|光涨|分股|半导|博通|城半|大至|导体|幅扩|成分|扩大|技股|指数|指涨|数涨|明星|星科|涨3|涨幅|涨超|涨近|科技|纳指|美光|股M|股中|至1|费城|超2|超3|超4|超6|近7|逊S|通涨|马逊"
-  ],
-  [
-   1797004937.791603,
-   "业显|企业|储巴|决心|出转|嫁更|尔金|巴尔|成本|显示|更高|本的|的决|示出|美联|联储|转嫁|金企|高成"
-  ],
   [
    1797004939.2391279,
    "价格|低整|体通|储巴|尔金|巴尔|希望|整体|望汽|格能|汽油|油价|美联|联储|能降|通胀|金希|降低"
@@ -11204,14 +11196,17 @@
   [
    1797363767.8246634,
    "书雷|伊朗|伊目|会秘|全委|切实|前正|取切|员会|国家|国封|在采|委员|安全|实措|家安|封锁|扎伊|打破|措施|施打|最高|朗最|正在|目前|破美|秘书|美国|采取|雷扎|高国"
+  ],
+  [
+   1797363971.1323938,
+   "且该|业在|中断|产领|代表|企业|关键|出现|国企|国贸|在巴|域拥|域未|大投|尔美|巴西|投资|拥有|易代|有重|未出|格里|现中|矿产|美国|表格|西关|该领|贸易|资且|里尔|重大|键矿|领域"
+  ],
+  [
+   1797364151.8969753,
+   "1月|AO|CE|DA|ES|In|NV|O首|Th|VD|at|eI|fo|he|io|ma|nf|n据|on|or|rm|ti|一位|为特|举行|人士|仁勋|伟达|位熟|作为|出席|划作|初在|加斯|勋日|勋计|嘉宾|国际|在拉|士透|子展|安排|官黄|宾出|展C|席1|席执|悉黄|执行|拉斯|据T|据一|排的|斯举|斯维|日程|月初|消费|熟悉|特邀|电子|的人|的国|程安|维加|英伟|行官|行的|计划|费电|达N|透露|邀嘉|际消|露英|首席|黄仁"
   ]
  ],
  "futu": [
-  "futu:1007342152",
-  "futu:1007342097",
-  "futu:1007343803",
-  "futu:1007343786",
-  "futu:1007343735",
   "futu:1007343462",
   "futu:1007343416",
   "futu:1007343384",
@@ -12006,13 +12001,14 @@
   "futu:1007447550",
   "futu:1007447548",
   "futu:1007447523",
-  "futu:1007447510"
+  "futu:1007447510",
+  "futu:1007448560",
+  "futu:1007448550",
+  "futu:1007448176",
+  "futu:1007448102",
+  "futu:1007448085"
  ],
  "news_recent": [
-  [
-   1796644769.3899248,
-   "$spcx $tsla agree ends failing merger spacex talks tesla valuation"
-  ],
   [
    1796644892.548199,
    "breaking discussions filing merger sec spacex terminated tesla"
@@ -15208,6 +15204,10 @@
   [
    1797363410.0598695,
    "$15 $nvda $orcl financing nvidia oracle provided semafor vendor"
+  ],
+  [
+   1797364212.8359478,
+   "$nvda appear ces huang information january jensen set"
   ]
  ],
  "opt_daily_embed": {
