@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3212416",
-  "wscn:3212423",
   "wscn:3212422",
   "wscn:3212421",
   "wscn:3212425",
@@ -1709,7 +1707,9 @@
   "wscn:3215203",
   "wscn:3215202",
   "wscn:3215214",
-  "wscn:3215213"
+  "wscn:3215213",
+  "wscn:3215247",
+  "wscn:3215239"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797296070.0645108,
+ "congress_last_check": 1797297913.6476877,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3600,7 +3600,7 @@
   "market_close:2026-12-14",
   "movers_post:2026-12-14"
  ],
- "earnings_last_check": 1797297236.810323,
+ "earnings_last_check": 1797298036.5156775,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4023,7 +4023,7 @@
   "er:2026-12-14:PLAY",
   "er:2026-12-14:ABVX"
  ],
- "gas_last_check": 1797296308.3724856,
+ "gas_last_check": 1797297559.7155201,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4130,7 +4130,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiwAFBVV95cUxQdUNLRGhROFVxYnUzYVZSbExGNGV3VW00eXIxRElvT25ZX2xKR2NxX2hiZndhZEVHQXN6QmJkQmFDVWZHSE9UakdjOVh1RV8yc3RDZnRNdU5FbVpPYWV3b0s5dEZXZGdTRi01NEZDUFlUQzdvQ1JpVVRUTTdJaGZDRU5yN0Vod0x2ZUVMQlQzLXZORUpFOHN2MUc5d3pGeE1ucFhhMFZxOGprU0pUb3Z3b0pIQzI4WWtSSHZGaElaMFM",
   "gas:CBMivwFBVV95cUxNZG9MVk83dnNudW56QTlQZk9OUHVmRlZOMDZ6Z0RHYkdxSExfa2JoeGlBbnlrcEpuMjVYOE1GUU85c2FqOV96cXdVMWc5OUFZWXV2TS1EMTFMQS1iRUstbS1Nd1UtbS1nT0VSX2pPZW1MUDhvVnBGM0wzbFFvak95cnFDQ2hkQWdpWnhVampUTXFSS19WX2JJeHJxMUQ5VzhkdF8zWHN3QmZSNExqTlkzSnRvOS1CTGxyMFlvd2gycw",
   "gas:CBMihAFBVV95cUxOdE8xSTRXWWUxci1tX2dZZ0Z1LUVOZnpuSUVsMVY2d3V1YVVjOFc3LXh4ak4wcmVJNURFNnM3cnFyRVhscnFVZjI5eVFiU29aWWJyaTloYWk5Q1MycFdJTDhickU5bkstakFLX2pPSF80d0EweTJKQW1FOUtfMWxOTWQxS28",
   "gas:CBMiywFBVV95cUxPTTZ0OFBsQUZBa2tPRTlDMTZTbllhWGY2VkFYMExqM2xObmJESE9wUE1fUk4yQ1Vtbk5ER0xwcjF0Sm4yOFpOTkFmSW5BdGl0Sy1ISzZuUUJyNmJtYlMtMFZIdEU4WEh0MjJ5Y2FDeUtGTG1rdjhWM1RCMmQ4UEdsUWI4LW82V2t4cjIySWMyay1LcmZpbnBwV2lSeE5zXzZERXZLY05pSFB4aGRTb29nLVBZaHE3U3psRFE2UHNocmFWbThCWnlOVmZtRQ",
@@ -4929,7 +4928,8 @@
   "gas:CBMiiwFBVV95cUxQbkVnc1dCTWs2UXk1aHk3QXR4Z0VCODgwOVg1VFFlcnNsZFNLZTg2bG9HaERHbTlLWVhrWlAyVXc1QjBNNXJqSVdpVU9kcGJKZkFvdklsVmJOaTBfNnM2TTROblJiMmlRYl8xOUVZcXp4YVJ5RGZZTDRzS2RKREttSUhFRUlXWDU2ajJ3",
   "gas:CBMikgFBVV95cUxOOE5jd3BFMTE5UFE0SGRMWTlrcFk0Y0hWQUQyejF0emg2X0pMVGNZUy1PSGI4NDVmbFJTV1lrWEhpUjBWTExvbmZmVTZ6T1FGRnRkUG51dDA2NXZ4MjV1ajR4MjFxREc3cjZNTlNnRWZZMTVQV0JWTnJPNG1ZSGU0aEE3V0VVdkZIa2RKNWFJZmhWUdIBlwFBVV95cUxQTHR0UlhMRGY5SzRIa1FlY0IyUklXT2JSMkZTRlREZFJ3eVJsdEpiVjF1V3E5OWJqZlMzei1JdjZJVlNDdHhxX2NKWEhmU01JZmRkLUhROVlNSlFhS1NqeUZ2dE42OVFBLXhhLWg2N1dBUFRNZzJ5SnpPXzNPdzFqLUdTdUxnTGFTQzN3Q3JyYWtLaHJoWE9B",
   "gas:CBMiU0FVX3lxTFBxeTBkWGFNV2loS1JHVVJtUHZ3UGl4R3RMM213YkhjQ0M2SU9va24ycElJOU9TTWpfOHl6YVVKOG1Sc01DMGxWejlmbi1LbEZOUVJV",
-  "gas:CBMijgFBVV95cUxOTmlWN1pQSkVQZi0wSnlBVU92bm9JSEFmSDZiaXNObS1HaWt3bFBXcjZWQVFMUUpTNVlZWUZMcHRSbHB2WE1uWmJ1QWZpakdwU2lpbTNWSGpkeFVQYU1JZVEtdWpYUkVpT1B4VkhJUWtJVUZTdGdCT294VjlPTmNpVWhUMlBDNWlfMHlTanJ3"
+  "gas:CBMijgFBVV95cUxOTmlWN1pQSkVQZi0wSnlBVU92bm9JSEFmSDZiaXNObS1HaWt3bFBXcjZWQVFMUUpTNVlZWUZMcHRSbHB2WE1uWmJ1QWZpakdwU2lpbTNWSGpkeFVQYU1JZVEtdWpYUkVpT1B4VkhJUWtJVUZTdGdCT294VjlPTmNpVWhUMlBDNWlfMHlTanJ3",
+  "gas:CBMilAFBVV95cUxQMzdzS1g4eHdrREZ4cks0OVRHalNmdVNMLUpsRmlfNmtOU2pEUWcyV0JWdm5tdmp1b2VDWEU3NmIycnhqRVRkSnhNb3huQjVBRWRXLU56T1NOdDBGakpaRzVBekl5VjMwUlBSM25VZWVfaGI3RzNMLW5NNUk0elVyS3k0MUZwNEhQekV5c1BWWi1pNm1t0gGaAUFVX3lxTE9fREdjLXVuVGgzZUNLMzJiZmJLX0gxdzh6U2g3T0VmSzFTaWlPaHhFVkVRUFZ2SEU2OXlUVHh0THlBS2NoMkVfazU3ZHhJVWwxMG82UlN1VnZsRTNlSXNPUDNDNFktMVRyd2ZmTEQxbFhHOGJRNGRNWWE4aGxmU1JZWGRyOVBBYl9vTUdsYk1adEhpbHdFTU5SYXc"
  ],
  "shows_last_day": "2026-12-14",
  "shows_init": "2026-10-22",
@@ -7193,10 +7193,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152594",
-  "tg:FinancialJuice/152593",
-  "tg:FinancialJuice/152592",
-  "tg:FinancialJuice/152591",
   "tg:FinancialJuice/152590",
   "tg:FinancialJuice/152589",
   "tg:FinancialJuice/152588",
@@ -7992,18 +7988,14 @@
   "tg:FinancialJuice/153381",
   "tg:FinancialJuice/153380",
   "tg:FinancialJuice/153379",
-  "tg:FinancialJuice/153378"
+  "tg:FinancialJuice/153378",
+  "tg:FinancialJuice/153386",
+  "tg:FinancialJuice/153385",
+  "tg:FinancialJuice/153384",
+  "tg:FinancialJuice/153383"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1796927331.1326907,
-   "CE|EO|O黄|仁勋|众议|伟达|加闭|勋抵|参加|听证|国众|将参|抵达|提醒|美国|英伟|议院|证会|达C|达美|醒英|门听|闭门|院将|黄仁"
-  ],
-  [
-   1796927391.6660676,
-   "00|05|08|0吨|0月|10|16|1至|2万|30|34|36|4至|4达|51|53|62|64|8万|Co|ch|co|de|el|hi|il|lc|o1|oc|od|o数|万吨|下降|业公|业委|亚瓦|产量|份埃|份科|会C|公司|利国|到3|司C|同比|吨1|员会|国家|埃斯|增长|委员|家铜|康迪|据显|数据|斯康|显示|智利|月份|月铜|比下|瓦西|的铜|矿产|矿的|示智|科亚|至1|西铜|达到|达铜|迪达|量同|量增|铜业|铜产|铜矿|长3|降1|降5"
-  ],
   [
    1796927753.1590652,
    "AO|CE|DA|EO|NV|OC|O黄|VD|上没|仁勋|会的|伟达|前往|勋在|受记|听证|在前|场消|市场|往听|息英|接受|有接|没有|消息|的路|者采|英伟|记者|证会|路上|达N|采访|黄仁"
@@ -11195,18 +11187,17 @@
   [
    1797294864.198823,
    "0峰|12|14|20|2月|4日|G2|为G|主席|举行|习近|二十|人峰|代表|会各|会欢|出席|十国|各代|团团|团长|团领|园为|国家|国总|国集|在海|地时|夫妇|央视|妇在|宴央|宴当|家主|导人|将出|峰会|席习|席二|席美|平将|庄园|当地|总统|新闻|日晚|时间|晚国|晚宴|普夫|月1|朗普|欢迎|海湖|湖庄|特朗|的欢|统特|美国|行的|表团|视新|迎晚|近平|长举|间1|集团|领导"
+  ],
+  [
+   1797297729.5540879,
+   "09|11|15|1亿|23|3亿|5亿|5年|70|95|AI|An|BI|DA|EB|IT|I公|TD|c签|hr|ic|nt|op|pi|ro|th|一份|一座|一旦|三个|与A|且假|个阶|中心|为1|为期|二表|于悉|亿澳|亿美|份为|位于|假设|元7|元数|元的|元该|入运|全面|公司|划开|利润|前利|协议|及摊|司A|司预|合同|同将|后者|周二|均按|始计|将位|将每|尼的|已与|年的|年贡|座数|建设|开始|心租|息税|悉尼|成本|技与|技周|投入|折旧|按计|据中|摊销|数据|施全|施的|旦该|旧及|期1|本预|格理|段均|每年|润E|澳元|献约|理科|的一|的建|的息|的租|示已|科技|租约|租给|租赁|税折|签7|签署|约2|约为|约麦|给后|署一|美元|者该|营且|表示|计一|计划|计约|计费|议将|设三|设成|设施|该公|该合|该设|贡献|费该|赁协|运营|销前|阶段|面投|预计|麦格"
+  ],
+  [
+   1797298090.622417,
+   "02|0万|11|17|18|1根|1至|20|26|35|5至|6年|71|80|88|8亿|Om|S耳|TW|WS|a2|a的|di|ia|md|万台|三季|下滑|下降|个人|了无|产品|人智|亿台|体声|入门|全球|冲减|减了|凸显|出市|出货|劲增|化程|台入|台凸|同比|向差|场需|增1|增长|声T|备出|头戴|季度|定消|差异|市场|年第|度全|度更|异化|式耳|强劲|戴式|据O|新研|无线|显出|智能|更高|最新|机出|机激|机的|根据|正转|比下|求正|求的|消费|滑无|满足|激增|特定|现冲|球个|疲软|的产|的强|的最|的疲|真无|研究|程度|究2|立体|第三|级真|线头|线立|耳机|能满|能音|至1|表现|设备|货量|费需|足特|转向|软表|量下|量同|量增|长1|长无|门级|降3|需求|音频|频设|高能"
   ]
  ],
  "futu": [
-  "futu:1007248998",
-  "futu:1007248940",
-  "futu:1007249552",
-  "futu:1007249459",
-  "futu:1007249385",
-  "futu:1007249362",
-  "futu:1007249261",
-  "futu:1007249750",
-  "futu:1007249732",
   "futu:1007249665",
   "futu:1007249605",
   "futu:1007250155",
@@ -11997,13 +11988,18 @@
   "futu:1007342413",
   "futu:1007342290",
   "futu:1007342152",
-  "futu:1007342097"
+  "futu:1007342097",
+  "futu:1007343803",
+  "futu:1007343786",
+  "futu:1007343735",
+  "futu:1007343462",
+  "futu:1007343416",
+  "futu:1007343384",
+  "futu:1007343354",
+  "futu:1007343289",
+  "futu:1007343205"
  ],
  "news_recent": [
-  [
-   1796391212.6625018,
-   "bets data fed hikes jobs rate traders trim"
-  ],
   [
    1796391215.0577624,
    "data futures interest jobs jump rate short term"
@@ -15199,6 +15195,10 @@
   [
    1797286131.6903913,
    "$350 files filing kodiak million offer prospectus sec securities"
+  ],
+  [
+   1797297689.9209452,
+   "apiece group hk$11 offer price shares start tanboer trading versus"
   ]
  ],
  "opt_daily_embed": {
