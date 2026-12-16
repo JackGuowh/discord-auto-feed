@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213590",
   "wscn:3213589",
   "wscn:3213587",
   "wscn:3213601",
@@ -1709,7 +1708,8 @@
   "wscn:3216439",
   "wscn:3216437",
   "wscn:3216444",
-  "wscn:3216442"
+  "wscn:3216442",
+  "wscn:3216447"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3606,7 +3606,7 @@
   "market_fg:2026-12-16",
   "movers_pre:2026-12-16"
  ],
- "earnings_last_check": 1797453584.0445185,
+ "earnings_last_check": 1797454449.5278735,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4035,7 +4035,7 @@
   "er:2026-12-16:ABM",
   "er:2026-12-16:JBL"
  ],
- "gas_last_check": 1797452776.2579286,
+ "gas_last_check": 1797454026.046755,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4142,7 +4142,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMikAFBVV95cUxOM1RQSGdCUkJ4ODJ0S1dHdnU3XzdveVJMWjBfNkdSSV9oc2N4aDNxRnNiSW81M1dZZU80eGVSQzJLRXJjZXdjeTdwbXZ4MUI3dG9JZFR1NC1UbDJRNFZ6aXl5aHl3N3dUZ2t2VlM3MlBoMWZvd3BRcUxGVDU4b3h1NmZzeURjajRtb2VzYU5uaEk",
   "gas:CBMi6wFBVV95cUxPUkpGcEpQaktsM0ZZanREbWpsX19DN29YOFVZWlNTaUtDZkliZjFJU21TN3FLQmlSYTlrUXZGcnFWQk4tUWFqVkxMWWs5SUJIU1dpanB2WEZnRExzUU0xdWdiaUFxcVNKeVZqb1lvOXJRM250THN1S1ZEdENYNWUyeHNPNWl6d0pfRHJiRi1KMWY3ZWRtRjFfWnlIRUpyR2ZRd3dPZ0d6UGIweTZ0S1pFS1NBM1dtSl9QSkpETEpLTVJJUWh2NU5WR1A1eWJ0OWg3NDRBZnBLVlJFZG9fOEo3T2cwbUxCVDlNZl9r",
   "gas:CBMiU0FVX3lxTE5wVklyTnZUOUR4OG9LVmNJbG45UXhPR1lWU2xoUmRIVEZKRTdOU1NucmxBdjZzR0wyMXM0NFA3LTNySDZ1RlU0TjNlSmcxYkEyMXZR",
   "gas:CBMiVkFVX3lxTFBZRlZfc0lKS3NZQTl5cWdWLVVhMENWX0dFY3RCMTRxb0d2S0JCeWVNbTNqdlFESkE2aWdNcGdJVWxrRmYzazhnd2FhN3JUeWxGYWlvX0VR",
@@ -4941,7 +4940,8 @@
   "gas:CBMid0FVX3lxTE10WGtVc3VFZXRUTUdXa0pITm1KVnh2MFJxM3Z4YlJpSU5KUzNhRE1oZFVvcVRGWjFNR0lVQlVZRHFhcVRuX0loMTdmU1dtSDFsdU04MGZrYUx5Q2lYc05TeGFaSE9jSEhxZmcwUVU1aE1YOXlUZXc4",
   "gas:CBMipgFBVV95cUxPTGZNZ0hfMTJMZjdHVEthVkVnbzJVNDFyRy1NVElfd0JqX3B1d3hKTU5pTDU0UmQ1a3YxMzBUM2g2NGIzT3c4YjZYem42MXJCUlJ4dFdzUTdmcGZEdlhuNWVRTGRxaXJJbXc4Z2Zza2FlNWVzZGE2aVQ1V3BhdlpjREFkWG9XQjhlX2hidzhoNFhLZWRFLWItRWpkS0RQYnd5OFB5czFn",
   "gas:CBMizAFBVV95cUxNbUEwb1NfcUFNMUlGeW0zNVQtX0trNnU2YVFLT1ZfMXVweXdhY3lqYWdZM0RBdm9sMzh4N2hmVWxVMmhVeFhHeTZrMFN1UGNWMXloeEQ2VjZnVTFyNVNLcWVCMS1lcHJoWGNvSHpweGY1aFBJVG1ySTlKNE45cG1yeFZWYXFCNTFRUGg2aU5kUERxc0N0X0pyVzhzWlpqUEtxeEgzRnBjQ1BiQ0ZKZ2xnUFowaWd5cnBZVGNaWVpmb0QteWQ0aHRoY2tLeTQ",
-  "gas:CBMi2AFBVV95cUxPaE0xUDFQeTRZbGhBZ1JJenNpMHNNR1FGUTRvUGxJaTd3djRnYUcxUUZxdkVDaVlkOEFaT25BSTZ6aHl2NlRYaU8zaWVkX01ybTU5OGE4QjF6WE9RdC1JQ2FSaFRjZ1A3ZGZWTUgwdHRGdW1CUF9ZblgwcjduS1JYLTJDX0FNY2F6SmlUX01VN2drQzFyR3dycVpvWnU1dWY1Wk10dVJpZG9ibERsVF9MZFY3OG5YTTM0WWpfejN1cVdSSklHSXVjZ05henhVV09vRklNMVBaNk4"
+  "gas:CBMi2AFBVV95cUxPaE0xUDFQeTRZbGhBZ1JJenNpMHNNR1FGUTRvUGxJaTd3djRnYUcxUUZxdkVDaVlkOEFaT25BSTZ6aHl2NlRYaU8zaWVkX01ybTU5OGE4QjF6WE9RdC1JQ2FSaFRjZ1A3ZGZWTUgwdHRGdW1CUF9ZblgwcjduS1JYLTJDX0FNY2F6SmlUX01VN2drQzFyR3dycVpvWnU1dWY1Wk10dVJpZG9ibERsVF9MZFY3OG5YTTM0WWpfejN1cVdSSklHSXVjZ05henhVV09vRklNMVBaNk4",
+  "gas:CBMidkFVX3lxTE5PbGJNcnVuel9zdVl6R3hVbVZHN0NCd1ZvTXhNa0dlcUhTVHN5X0RtaEtsWjVUMnQzS2szZTlGbW51ak5keF9FRGRuX1JLZ1lHS1gxV3lYbGxXRHo2TWdPcWZoeE9QUEhERXVBS3B1NzZwVGpKcXc"
  ],
  "shows_last_day": "2026-12-16",
  "shows_init": "2026-10-22",
@@ -7216,9 +7216,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153232",
-  "tg:FinancialJuice/153231",
-  "tg:FinancialJuice/153230",
   "tg:FinancialJuice/153229",
   "tg:FinancialJuice/153228",
   "tg:FinancialJuice/153227",
@@ -8015,30 +8012,13 @@
   "tg:FinancialJuice/154026",
   "tg:FinancialJuice/154033",
   "tg:FinancialJuice/154032",
-  "tg:FinancialJuice/154034"
+  "tg:FinancialJuice/154034",
+  "tg:FinancialJuice/154037",
+  "tg:FinancialJuice/154036",
+  "tg:FinancialJuice/154035"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797263883.7132459,
-   "12|14|2月|4日|一次|上午|主席|习近|二十|人第|会央|会当|出席|十一|十国|午国|团领|国家|国迈|国集|在美|地时|央视|家主|密出|导人|峰会|席习|席二|平出|平在|当地|日上|时间|月1|次峰|第二|美国|迈阿|近平|间1|阿密|集团|领导"
-  ],
-  [
-   1797264000.64794,
-   "0亿|35|50|Pe|er|ex|it|le|pl|rp|ty|xi|y首|一轮|上一|亿美|以3|伟达|估值|值完|元估|力支|大力|完成|官表|席执|得英|执行|持上|支持|的大|示上|美元|英伟|获得|融资|行官|表示|资以|资获|轮融|达的|首席"
-  ],
-  [
-   1797264065.8784647,
-   "AI|CM|Ch|Co|Gr|G表|I工|I的|MG|Me|Ne|an|ca|ds|eM|ed|ee|ex|e推|hi|ic|il|in|ip|kt|k的|le|li|ll|l墨|nG|nk|oN|ok|oo|ot|po|ri|s的|tl|to|xi|一款|一直|临压|为C|了成|于人|于剥|人尽|人工|全美|公司|具帮|具通|具预|内推|准备|减少|出一|分析|利润|剥牛|力的|助餐|包括|单餐|卷饼|厅员|历史|压力|厨房|及当|取得|史订|司正|名为|员工|和炸|哥卷|售数|器人|围内|在全|在减|在测|基于|墨式|墨西|备多|备餐|多少|多年|定应|客需|家利|少浪|少食|尝试|尽管|工具|工时|工智|工确|帮助|年来|并节|并非|应准|店多|式烤|当日|得了|成功|房技|技术|括用|据来|推A|推出|数据|日销|旨在|时间|智能|术包|机器|来一|来预|析历|果和|款名|款基|正在|每项|求这|油果|测备|测试|测顾|浪费|润率|炸玉|烤肉|片l|牛油|物旨|率面|玉米|用于|的墨|的工|的机|直在|省人|确定|示该|管并|米片|美范|肉C|能A|节省|范围|表示|西哥|订单|订及|试厨|试都|该公|费并|过分|这家|这款|连锁|通过|都取|量C|销售|锁店|间这|需求|非每|面临|项尝|顾客|预测|预订|食物|餐厅|餐量|餐饮|饮预|饼连"
-  ],
-  [
-   1797264283.0840898,
-   "36|5服|65|Az|Do|FT|Fr|MS|Mi|O确|SF|TO|cr|eF|ft|ic|nt|of|on|oo|or|os|re|ro|r网|so|t3|tD|ur|zu|出现|区A|响多|地区|多项|层出|影响|微软|服务|欧地|现问|由层|确认|络路|网络|西欧|认西|路由|软M|问题|项M|题影"
-  ],
-  [
-   1797264641.0063424,
-   "0美|16|60|AN|An|NT|O启|TO|cA|hr|ic|nt|op|pi|ro|th|买入|予买|价1|入评|动覆|启动|团对|对A|标价|瑞银|盖研|目标|研究|究给|级目|给予|美元|覆盖|评级|银集|集团"
-  ],
   [
    1797264700.7360177,
    "00|0美|50|75|80|AN|MA|N目|万事|上调|事达|从7|价从|元上|团将|将万|标价|瑞银|目标|美元|至8|调至|达M|银集|集团"
@@ -11218,16 +11198,29 @@
   [
    1797453340.4005473,
    "0天|60|AI|I护|Wa|ar|er|ne|rn|r计|为期|以制|冲刺|划开|制定|刺以|参议|国参|天的|定实|实际|展为|开展|护栏|期6|的A|的冲|美国|计划|议院|际的|院W"
+  ],
+  [
+   1797454084.4333665,
+   "BE|ER|N计|RN|UB|Ub|be|er|rU|为忠|会员|信用|再次|出信|划再|华尔|员推|实会|尔街|忠实|报U|据华|推出|日报|次为|用卡|街日|计划"
+  ],
+  [
+   1797454142.6414437,
+   "On|Ub|be|er|e会|ne|rO|r计|一款|一资|与银|为U|优步|会员|作项|信用|其忠|出一|出现|出联|划推|卡优|卡合|卡同|卡面|合作|同步|名信|向其|员优|员推|在角|实会|忠实|拟为|推出|本等|机构|构正|款信|正与|正在|步U|步信|步拟|步正|步金|洽谈|现信|现金|用卡|第一|等机|联名|融第|行洽|角逐|计划|谈推|资本|返现|逐优|金融|金返|银行|面向|项目"
+  ],
+  [
+   1797454444.0822382,
+   "AV|CX|GO|OO|O合|O正|PC|SP|Sp|VG|XO|XS|ac|ce|eX|pa|与博|人士|人工|作开|博通|发自|合作|士称|工智|开发|息人|智能|正与|消息|研人|称S|能芯|自研|芯片|通A"
+  ],
+  [
+   1797454506.596562,
+   "02|20|28|8年|CX|O力|PC|SP|Sp|XO|XS|ac|ce|eX|pa|争最|于2|人士|力争|士称|完成|年完|息人|成该|早于|最早|消息|片设|称S|芯片|设计|该芯"
+  ],
+  [
+   1797454508.1674283,
+   "CX|MN|N制|O计|PC|SM|SP|Sp|TS|XO|XS|ac|ce|eX|pa|人士|使用|划使|制造|台积|士称|息人|消息|用台|电T|积电|称S|芯片|计划|该芯|造该"
   ]
  ],
  "futu": [
-  "futu:1007472393",
-  "futu:1007472398",
-  "futu:1007472300",
-  "futu:1007474834",
-  "futu:1007474720",
-  "futu:1007474035",
-  "futu:1007473991",
   "futu:1007473968",
   "futu:1007473830",
   "futu:1007473810",
@@ -12020,17 +12013,16 @@
   "futu:1007582270",
   "futu:1007583065",
   "futu:1007582721",
-  "futu:1007582717"
+  "futu:1007582717",
+  "futu:1007584083",
+  "futu:1007584063",
+  "futu:1007584062",
+  "futu:1007584056",
+  "futu:1007583494",
+  "futu:1007583490",
+  "futu:1007583424"
  ],
  "news_recent": [
-  [
-   1796790857.2592175,
-   "100 acceptance bonds china extra finance hong issues kong minimum ministry price rmb statement tendered treasury year"
-  ],
-  [
-   1796795402.3210676,
-   "allies aragchi blockade confident foreign iran iraqi minister permit sanctions snn won"
-  ],
   [
    1796797267.1251237,
    "advance boj can governor payments say treasury ueda what"
@@ -15222,6 +15214,14 @@
   [
    1797452595.3934572,
    "$185 air billion cost delayed force icbm may plan program releases rollout sentinel years"
+  ],
+  [
+   1797454328.5659845,
+   "$macro 100 149 336 423 500 dow imbalance mag mln moc nasdaq"
+  ],
+  [
+   1797454446.8066292,
+   "$avgo $spcx $tsm broadcom chip developing house manufacture plans sources spacex tsmc use"
   ]
  ],
  "opt_daily_embed": {
