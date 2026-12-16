@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43011",
   "truth:https://www.trumpstruth.org/statuses/43012",
   "truth:https://www.trumpstruth.org/statuses/43013",
   "truth:https://www.trumpstruth.org/statuses/43003",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43957",
   "truth:https://www.trumpstruth.org/statuses/43954",
   "truth:https://www.trumpstruth.org/statuses/43958",
-  "truth:https://www.trumpstruth.org/statuses/43959"
+  "truth:https://www.trumpstruth.org/statuses/43959",
+  "truth:https://www.trumpstruth.org/statuses/43960"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213614",
-  "wscn:3213613",
-  "wscn:3213620",
   "wscn:3213621",
   "wscn:3213619",
   "wscn:3213625",
@@ -1709,7 +1706,10 @@
   "wscn:3216466",
   "wscn:3216465",
   "wscn:3216471",
-  "wscn:3216468"
+  "wscn:3216468",
+  "wscn:3216475",
+  "wscn:3216474",
+  "wscn:3216473"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15697",
   "tg:WatcherGuru/15698",
   "tg:WatcherGuru/15699",
   "tg:WatcherGuru/15703",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16828",
   "tg:WatcherGuru/16830",
   "tg:WatcherGuru/16831",
-  "tg:WatcherGuru/16832"
+  "tg:WatcherGuru/16832",
+  "tg:WatcherGuru/16833"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797457678.1816757,
+ "earnings_last_check": 1797458604.0891047,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6287,7 +6287,6 @@
   "tg:disclosetv/22428"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45713",
   "tg:insiderpaper/45732",
   "tg:insiderpaper/45731",
   "tg:insiderpaper/45730",
@@ -7086,7 +7085,8 @@
   "tg:insiderpaper/46569",
   "tg:insiderpaper/46570",
   "tg:insiderpaper/46575",
-  "tg:insiderpaper/46571"
+  "tg:insiderpaper/46571",
+  "tg:insiderpaper/46576"
  ],
  "opt_daily": "2026-12-15",
  "opt_flow_last": 1793045302.4056692,
@@ -8024,14 +8024,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797267154.3509657,
-   "FT|MS|O西|SF|TO|出现|务出|受影|响的|复苏|影响|微软|服务|欧受|现复|的服|苏迹|西欧|软M|迹象"
-  ],
-  [
-   1797267271.6966937,
-   "02|12|16|20|25|2报|3亿|3月|51|5年|6亿|6美|AR|Ea|IP|O以|PO|Ra|R一|SA|US|ar|eE|hU|re|rt|th|一度|中新|于支|亿美|以来|份美|低该|供的|元创|元用|元资|元避|免动|公司|其扩|划而|创2|动用|发行|司U|司表|售股|国I|国政|国稀|土公|土售|安排|将通|年3|府提|府资|度跌|张计|扩张|报5|持其|提供|支持|政府|新低|月份|来盘|用于|用政|用美|的1|盘中|示将|票筹|稀土|筹资|筹集|约1|美元|美国|而非|股票|股筹|行股|表示|计划|该公|资3|资金|跌约|过发|通过|避免|金安|金美|集3|非动"
-  ],
   [
    1797267731.8867052,
    "AI|GO|Ge|I展|I智|Me|OG|OO|Op|O推|a和|em|en|et|iA|in|mi|nA|ni|pe|ta|与M|体与|出G|和O|场消|展开|市场|开竞|息谷|推出|智能|歌G|消息|竞争|能体|谷歌"
@@ -11223,6 +11215,14 @@
   [
    1797457556.041539,
    "何回|回应|国财|如何|字税|巴西|应巴|政部|数字|新版|正研|版数|的新|研究|究如|美国|西的|财政|部正"
+  ],
+  [
+   1797458299.4476821,
+   "00|03|04|09|0美|11|12|13|15|16|17|1月|21|24|25|26|29|2月|33|34|36|37|38|3美|41|42|4报|50|53|58|5日|5美|61|65|67|6日|6曾|6跌|70|77|7报|7美|82|85|8美|93|9报|CO|EX|ME|OM|X铜|三1|下挫|之后|亚太|京时|以来|元C|元之|元盎|元磅|元逼|初以|北京|升现|司0|司亚|后有|周三|回升|太盘|尾盘|底部|所回|报3|报4|报5|持续|挫北|日底|日纽|时间|曾跌|月1|月2|有所|期货|来持|涨0|现货|白银|盎司|盘初|盘现|约尾|纽约|续下|美元|至3|至4|货涨|货白|货黄|跌0|跌1|跌至|近1|逼近|部3|金跌|铜期|银跌|间0|黄金"
+  ],
+  [
+   1797458422.147393,
+   "中新|关功|具中|功能|危机|在危|增疫|工具|应急|急韧|性相|情应|新增|机工|歌在|疫情|相关|谷歌|韧性"
   ]
  ],
  "futu": [
@@ -12028,14 +12028,6 @@
   "futu:1007587396"
  ],
  "news_recent": [
-  [
-   1796820194.0508199,
-   "addresses amazon disclose google here hold https ipv4 microsoft military now read suifkmsi8q together www"
-  ],
-  [
-   1796820734.90931,
-   "$nvda chairman crawford hearing house huang intelligence outcome prejudge won"
-  ],
   [
    1796822523.29691,
    "$225 $275 cuts oppenheimer oracle price target"
@@ -15227,6 +15219,14 @@
   [
    1797457736.9278512,
    "$57 63b assets dec down ended fund imoneynet market money week"
+  ],
+  [
+   1797458000.5848894,
+   "cramer jim market oversold really"
+  ],
+  [
+   1797458361.4930453,
+   "accounts beyond google now page requires results search sign their users view"
   ]
  ],
  "opt_daily_embed": {
