@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213011",
-  "wscn:3213010",
-  "wscn:3213027",
-  "wscn:3213024",
   "wscn:3213029",
   "wscn:3213033",
   "wscn:3213032",
@@ -1709,7 +1705,11 @@
   "wscn:3215920",
   "wscn:3215950",
   "wscn:3215947",
-  "wscn:3215959"
+  "wscn:3215959",
+  "wscn:3215982",
+  "wscn:3215978",
+  "wscn:3215977",
+  "wscn:3215976"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797393743.143718,
+ "earnings_last_check": 1797394538.465975,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6273,7 +6273,6 @@
   "tg:disclosetv/22422"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45693",
   "tg:insiderpaper/45697",
   "tg:insiderpaper/45696",
   "tg:insiderpaper/45695",
@@ -7072,7 +7071,8 @@
   "tg:insiderpaper/46549",
   "tg:insiderpaper/46551",
   "tg:insiderpaper/46552",
-  "tg:insiderpaper/46553"
+  "tg:insiderpaper/46553",
+  "tg:insiderpaper/46554"
  ],
  "opt_daily": "2026-12-15",
  "opt_flow_last": 1793045302.4056692,
@@ -7207,15 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153002",
-  "tg:FinancialJuice/153001",
-  "tg:FinancialJuice/153000",
-  "tg:FinancialJuice/152999",
-  "tg:FinancialJuice/152998",
-  "tg:FinancialJuice/152997",
-  "tg:FinancialJuice/152996",
-  "tg:FinancialJuice/152995",
-  "tg:FinancialJuice/152994",
   "tg:FinancialJuice/152993",
   "tg:FinancialJuice/152992",
   "tg:FinancialJuice/153006",
@@ -8006,18 +7997,19 @@
   "tg:FinancialJuice/153787",
   "tg:FinancialJuice/153786",
   "tg:FinancialJuice/153791",
-  "tg:FinancialJuice/153790"
+  "tg:FinancialJuice/153790",
+  "tg:FinancialJuice/153800",
+  "tg:FinancialJuice/153799",
+  "tg:FinancialJuice/153798",
+  "tg:FinancialJuice/153797",
+  "tg:FinancialJuice/153796",
+  "tg:FinancialJuice/153795",
+  "tg:FinancialJuice/153794",
+  "tg:FinancialJuice/153793",
+  "tg:FinancialJuice/153792"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797017900.6136281,
-   "中化|事沃|作进|储内|储理|内部|勒美|化工|展顺|工作|沃勒|理事|美联|职能|联储|能集|进展|部职|集中|顺利"
-  ],
-  [
-   1797017959.539765,
-   "一定|一直|不一|业率|事沃|人地|但这|健康|储理|勒失|味着|地稳|失业|它是|定但|定意|并不|康的|惊人|意味|是健|沃勒|率一|理事|直惊|着它|稳定|美联|联储|这并"
-  ],
   [
    1797018020.2495632,
    "02|1日|20|21|27|5月|7年|AI|I基|与金|丽莎|事丽|于2|人工|仍具|以及|以支|会议|估现|但美|体系|储将|储理|储需|克称|克表|全问|其是|具韧|决策|分析|加以|化风|华尔|参与|及人|及网|及金|发展|变化|召开|否足|国金|场的|基础|增加|安全|定会|定风|家庭|将于|尔街|尤其|展带|工智|市场|带来|年5|库克|应用|庭参|开金|性但|性变|承担|投资|担增|持政|持续|支持|政策|施投|日召|是A|是否|智能|月2|有经|来的|构性|析框|架是|框架|济及|点讨|现有|理事|用及|的结|的金|础设|示美|称美|稳定|策决|系仍|系分|经济|结构|络安|续评|网络|美国|美联|联储|能发|莎库|融体|融市|融稳|街应|表示|要持|讨论|议重|论家|设施|评估|资华|足以|重点|金融|问题|险尤|险承|需要|韧性|题库|风险"
@@ -11209,11 +11201,17 @@
   [
    1797393786.6394923,
    "02|1月|20|25|27|3月|5个|7年|个基|为3|于2|储将|前预|加息|基点|将于|年1|息2|月加|此前|测为|点此|盛预|美联|联储|计美|预测|预计|高盛"
+  ],
+  [
+   1797393929.902251,
+   "00|07|0指|10|1标|50|克1|大至|幅扩|扩大|指数|数期|斯达|普5|期货|标普|涨0|涨幅|纳斯|至1|货涨|达克"
+  ],
+  [
+   1797394244.8102489,
+   "12|15|2月|5日|两国|中美|主席|举行|习近|交换|元首|入交|共同|共识|关心|关系|出席|华社|及共|同关|园应|国元|国家|国总|在迈|地时|多拉|宴两|宴据|家主|密多|尔庄|就中|席习|席美|平出|平在|庄园|应邀|当地|心的|总统|意见|成重|拉尔|换意|据新|新华|日晚|时间|晚国|晚宴|普举|月1|朗普|深入|特朗|的晚|的问|社当|系及|统特|美关|美国|行的|要共|见达|达成|迈阿|近平|邀出|重要|问题|间1|阿密|题深|首就"
   ]
  ],
  "futu": [
-  "futu:1007391512",
-  "futu:1007391277",
   "futu:1007391052",
   "futu:1007393877",
   "futu:1007393806",
@@ -12011,13 +12009,11 @@
   "futu:1007491482",
   "futu:1007491350",
   "futu:1007491182",
-  "futu:1007491163"
+  "futu:1007491163",
+  "futu:1007492942",
+  "futu:1007492177"
  ],
  "news_recent": [
-  [
-   1796666548.9021282,
-   "centers congressional data democrats elon musk ramp scrutiny wsj"
-  ],
   [
    1796666551.0834086,
    "center data details environmental gts impacts including jamie letters musk projects raskin representative seeking sent their wsj"
@@ -15213,6 +15209,10 @@
   [
    1797393545.6502934,
    "admits ceo concerns foreign huang jensen nvidia nyt relations sparking women"
+  ],
+  [
+   1797394057.4462817,
+   "admitted affairs ceo closed congressional door during foreign having huang including jensen last multiple nvidia nyt reportedly taiwan testimony week woman women"
   ]
  ],
  "opt_daily_embed": {
