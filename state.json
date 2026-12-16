@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213534",
-  "wscn:3213533",
-  "wscn:3213532",
-  "wscn:3213531",
   "wscn:3213530",
   "wscn:3213544",
   "wscn:3213543",
@@ -1709,7 +1705,11 @@
   "wscn:3216370",
   "wscn:3216369",
   "wscn:3216375",
-  "wscn:3216374"
+  "wscn:3216374",
+  "wscn:3216381",
+  "wscn:3216380",
+  "wscn:3216379",
+  "wscn:3216378"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797438793.159059,
+ "congress_last_check": 1797440606.6009214,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3606,7 +3606,7 @@
   "market_fg:2026-12-16",
   "movers_pre:2026-12-16"
  ],
- "earnings_last_check": 1797439908.5782113,
+ "earnings_last_check": 1797440728.1170526,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4035,7 +4035,7 @@
   "er:2026-12-16:ABM",
   "er:2026-12-16:JBL"
  ],
- "gas_last_check": 1797439204.5660567,
+ "gas_last_check": 1797440422.253278,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4142,9 +4142,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMivgFBVV95cUxNSDNjM0VqdjB4TWFRTzBBdktwRk1VcnVMdmp5dHpFZm16cnZiNGdTdi1LVUs4VzlEMHAySnhCenowejRaRldjbC1raTFIUloxVExrdmZMUThKTlp2NUM3YWhyblZMajE4U18zQWZRYTQ3T0M5Ul9Ua19MREZaWGpmV2R4X2JEWVVWSVZDZUpuQXR2TGN3MFQ1ZDlEY05KcUhGUFhFQ2dWUE1CQXRsQ3pxdVJnYlJGOS05UVlSa0pR",
-  "gas:CBMi0AFBVV95cUxQdEpWU1FjVVo1WURkN3p1RGsycTUwalhBSzBzdHdPZGVXZWtiS2t3OUtQWVdqZTB3SnVGeG5wdnlUMG5kcndsVDBQdFlEMklHeEItRnRZVi1fbWRnbXR4Y0VIcG9xM3Q2NS1LNmJJdk11SEtGeEp2ZG81dEI4ZU1waEZhV2ZLTjJFM3cwSnU5ZUQtSHBGVXhKOTdFWVpuUmpWTTVUdlF5cWFvWi1fWTlSX1h6aWFQd3g5ZnhpYi1qNi10X3ZaU2JFWV9haGJPdjli",
-  "gas:CBMi7gFBVV95cUxPbHFTMTN4d3lsUTNKSlJ3eE9COGNkaGZfbkFnTXFTaTBDNHIwZnRpLWllaEhyWE9PbUpzS1JDNWF3ejVrX2R3MURMcG5ZaWE2SVgyZU0tVENlclA5dGVLZFZidmxGc2tHVzk3NVVxeVdxc3dGQnk5MG9xZnRibUhoOTZ1ZU9yNVNnMXJzZVVpLUJJSDliRVNmU3pVR2FIS2IyYWcwTDJEemJmQnJCZkIwaXlidzNFeml1TGtzc29wSXgwcmtHcGtBX2NhQVZmZWVnV0VkSll5OHRfRUNnUUFGcXJYSUpyWmp0bzRRaDJB",
   "gas:CBMi0AFBVV95cUxPNTQyek5BWXdFY01qQmRiWHU4NGxWclo5a25qZzcyb1Qzbm45TlhuVmdMU0dpdTRPMlJ4UVZpZjl1RnJGQjNWdjVqOUNQLUVKNkZRVzN1WmxVYWVqQzBrX25UWUNHVmNLRlIydUpXbVdUUnJYUXR4NHk3cWQ4b3A4VkpPa0hMOEtEX3FRamhjSExWNGVEc0Z0Y3pScnplN2x1ZHppdF9xaGlKZkZKUmwxbXhnR1hlRTdyUUkzOXZQMjRYRFNWVDd1MlJzeEl5SzVB",
   "gas:CBMimgFBVV95cUxQallaSlFrNEwyZVBfdnh0S09Dd3diQnNMTlNjaXFGRlJDRXFwckVTM1RWY20wMnZueWxLVFctc3hpTzJDalFiVklXUFkzeE1FdUZSN1dnb3hLQ3Z0Yld5UFh0U0VGbkVNb0ZPUDNaZjRXTUx0d0N1S2t4OVptN2ZsZG44c2M1dDRKRVJ1LUh0VjA3WDV6OWtjWVN3",
   "gas:CBMimgFBVV95cUxPOGVNZmxWSU9sNThXVHdUUnZjU0FxX1Zpb0xUbDAtSWFyZ0wzaTRrVXZyV3Uwc1pDLUdublNKSmxLTURzRGNvTV9SQzkyU3JsVjNJcE1sSzZPd1YxbGFwT1QxalRVRHkwTmFsNE5PU2VGZWc0R0k3ODJXRmlaTHA0N1VpbXUtcnJMZnVXWUNOT2Fad0ZhVEtEZWFR",
@@ -4941,7 +4938,10 @@
   "gas:CBMi9wFBVV95cUxNdm5kdXNkeXBhU2c3MVVodXp1UzZPeEZJbHZxWVQ4OFFKNTF2NjU3ejFpamJxREtSdllLckplVHlzeGdrek4wRXNBMWtta2x3Q3dJbkY1S0xkVFpZY1JiU25WYURMRGMyZFo3N21aRUVJaHdJdUVYV2RJR0ZtWVZ5UTBEX0pMamxGQWhBeEkxcloyRWJOczJEVG1fazEyNGdJYndnVVp5azkxd1JsbWlHekdwZnpoaVpuUDg4ZTR2Nkd6RzdodWZtY28zMnFIaG00QU5YdjdXbDBTLVF2UlhkOXFJaXhJTWlMMHpDR3lmVmZUR0RiQWVj",
   "gas:CBMieEFVX3lxTFBrZFpTaXh0R04tV2Y1N3hvYktrVGJZWDJBVjlYVEQzN1JxVFhtMGtaQ2RlTm4tUExUNzRoM1k4S05LUTRNV2M1bFFidlBKaktETlBWazFxWHNaQmFSOEZJYkNsNGFEQk9iX0VwdlkwcWdiM2w4NnBaZg",
   "gas:CBMivgFBVV95cUxQWkt3LXUxTkxCQkZyaWJmcGhmSEtta1BYUTlvZHM4Q19aazhKWXN4VTZkQVBpRl9MTmFoU3p2YWt5OWFZcUZIa2RXNm9JMVFpVkJ0RVZQbXE3VTJYbE90X19YNFNScUVzT2ZYUnVyRlRKLWNDZ2tQdGpNWmZoUkhkUmxYTzZMQUoxTEN0Q1cyQ08yd0pwN0FvLXdhM05qVUZGRnJPM2JtYUZpQ3NQNkhYd0pGeFlVTE1Telo3cTFB",
-  "gas:CBMi1AFBVV95cUxQa3F2RFpxc0hTa0RtTE1aQjhHREQ1S09kUEYtbGNnVjBVZTJOcXo0d3JBWE1tX1duaEU5cVVac2tGT2o3QW1jem1qSTA1NFhqZU5WUFVzdW43aUR6Z2RZWDNIVHFONksxZXJMU2xiYkdIWHNVb1J4YXNmai1JXy1PNUZwWGl6UUdRRnE5R2dlTDhLaHBsaWZfcUhhQ2lQWUFGRWJ0Q2psNFp0a3lHZUgzMWI1T241ZlVfRHFfSkpHYU1NVll2OURVdnBVaDNyb3htdDZ6cA"
+  "gas:CBMi1AFBVV95cUxQa3F2RFpxc0hTa0RtTE1aQjhHREQ1S09kUEYtbGNnVjBVZTJOcXo0d3JBWE1tX1duaEU5cVVac2tGT2o3QW1jem1qSTA1NFhqZU5WUFVzdW43aUR6Z2RZWDNIVHFONksxZXJMU2xiYkdIWHNVb1J4YXNmai1JXy1PNUZwWGl6UUdRRnE5R2dlTDhLaHBsaWZfcUhhQ2lQWUFGRWJ0Q2psNFp0a3lHZUgzMWI1T241ZlVfRHFfSkpHYU1NVll2OURVdnBVaDNyb3htdDZ6cA",
+  "gas:CBMiiAFBVV95cUxPZnE3YVB5RGVlYXFvOWZsSi0tOWRQWkV1TE9fbjdUQll2Ty1TQ3hXLU5YMnF1YnFrazVpdVdwRVJSeDlWbGlpVlBTdms1c1ZfS0cySDVHWmpRN1NSVGsxcHdUTnpPa05SRFBjYmFZUk9xN1BCQUY1TWw0Y19NbU12ZEZiR0laeUhR",
+  "gas:CBMi0gFBVV95cUxONE0yUlBOeEdBNTlldXFTU0FSUUV2dzVud2RkVllUYXUzMV8wU1hLdF80TkhvRlJ2cnVkejhQa2F5aVFhbGdhb2lHQjFsc2JkeURvem9fM3lzMjdFb3k5TGhmY0Q3R3l4dEY0M0pVVEJhQTVVNG1mM3FSSEc4OVBfbU5KVGNPNzl3WHV4TDdFTGt6Y3laWF9zVGhvczgyTzFuZGR2Yjh1ZjN1MlZXeG02VV9DNWZJbjl0VkNqOGdkZnYyUW1FcnNhMEdNUkJ3S0daVEE",
+  "gas:CBMikAFBVV95cUxPMlhxbTYxRTN2dnZBeG15cnVWVm9mUFJtQXVRd1NzUFY4d0RpZEVuZ3NiamtSTlA5akZTcUhlWktxREpTMXdJZWZTWXBqdzNzY0J0TDJUVlo3TmozU1Job1c3NWFGVm9KRzNoRFlqUVNyeGV5d2duRXpwbENzWThsemVrZmlkZVB3MmVXS0VtUEo"
  ],
  "shows_last_day": "2026-12-16",
  "shows_init": "2026-10-22",
@@ -7215,15 +7215,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153186",
-  "tg:FinancialJuice/153185",
-  "tg:FinancialJuice/153184",
-  "tg:FinancialJuice/153183",
-  "tg:FinancialJuice/153182",
-  "tg:FinancialJuice/153181",
-  "tg:FinancialJuice/153180",
-  "tg:FinancialJuice/153179",
-  "tg:FinancialJuice/153178",
   "tg:FinancialJuice/153177",
   "tg:FinancialJuice/153176",
   "tg:FinancialJuice/153175",
@@ -8014,34 +8005,19 @@
   "tg:FinancialJuice/153969",
   "tg:FinancialJuice/153968",
   "tg:FinancialJuice/153974",
-  "tg:FinancialJuice/153973"
+  "tg:FinancialJuice/153973",
+  "tg:FinancialJuice/153983",
+  "tg:FinancialJuice/153982",
+  "tg:FinancialJuice/153981",
+  "tg:FinancialJuice/153980",
+  "tg:FinancialJuice/153979",
+  "tg:FinancialJuice/153978",
+  "tg:FinancialJuice/153977",
+  "tg:FinancialJuice/153976",
+  "tg:FinancialJuice/153975"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797254517.797227,
-   "35|5且|且基|储穆|基础|姆核|广泛|心通|接近|核心|率接|础广|穆萨|美联|联储|胀率|莱姆|萨莱|近3|通胀"
-  ],
-  [
-   1797254519.3543644,
-   "储穆|在收|姆货|币政|收紧|政策|旨在|条件|穆萨|策旨|紧金|美联|联储|莱姆|萨莱|融条|货币|金融"
-  ],
-  [
-   1797254577.057809,
-   "供健|健康|储穆|和银|在提|场和|姆资|市场|康的|提供|本市|正在|的融|穆萨|美联|联储|莱姆|萨莱|融资|行正|规模|资本|资规|银行"
-  ],
-  [
-   1797254578.5979507,
-   "12|2月|9月|储穆|加息|取消|和1|在取|姆9|宽松|息旨|政策|旨在|月和|月的|松政|消宽|的加|穆萨|美联|联储|莱姆|萨莱"
-  ],
-  [
-   1797254634.249775,
-   "2的|一目|与这|于实|仍有|储穆|前核|力于|大差|姆致|实现|差距|平与|很大|心通|有很|标仍|标目|核心|水平|现2|的目|目前|目标|穆萨|美联|联储|胀水|致力|莱姆|萨莱|这一|通胀"
-  ],
-  [
-   1797254712.8776972,
-   "仍有|但仍|信力|储穆|公信|削弱|力点|参考|和沟|图是|姆调|将削|弱公|改进|政策|整通|是政|有改|标将|沟通|点阵|的重|目标|穆萨|空间|策和|美联|考但|联储|胀目|莱姆|萨莱|要参|调整|进空|通的|通胀|重要|阵图"
-  ],
   [
    1797254755.61291,
    "2我|们需|储穆|几次|加息|姆要|将通|我们|次加|穆萨|美联|联储|胀降|至2|莱姆|萨莱|要几|要将|通胀|降至|需要"
@@ -11217,14 +11193,33 @@
   [
    1797439959.730251,
    "00|0家|20|AI|AN|AR|An|Ar|Cl|HS|I智|I未|MH|MO|NT|O与|O联|RM|S软|TO|au|cA|de|e等|hr|ic|la|mA|nt|op|pi|rm|ro|th|ud|与A|业使|中加|人并|人移|仪器|件标|企业|体能|作例|作多|作记|使用|例如|入可|全限|准中|准让|制机|制防|前已|加入|动作|动方|动范|协议|厂设|及机|双方|发M|可审|台设|合开|同时|向和|和安|和活|器人|器及|在标|备实|备目|多台|够远|如限|安全|实验|审计|室仪|家企|工厂|已有|并支|开发|录和|执行|持同|授权|控工|操作|操控|支持|方向|方还|时操|智能|有约|未经|机器|权执|标准|止A|活动|用该|的操|目前|移动|程操|等A|约2|经授|联合|能体|能够|范围|行动|计的|让C|议双|记录|设备|该协|软件|还在|远程|防止|限制|验室"
+  ],
+  [
+   1797440116.5401182,
+   "0亿|10|21|AC|BA|CN|JP|MN|N将|N美|PM|为纽|亿美|供融|元芯|厂提|国银|大通|将为|州获|工厂|持的|据日|提供|摩根|支持|新闻|日本|日经|本支|根大|片工|的2|约州|纽约|经新|美元|美国|芯片|获日|融资|行B|通J|银行|闻摩"
+  ],
+  [
+   1797440299.244263,
+   "0亿|10|21|EX|I将|NE|XI|中的|为摩|为日|亿美|以最|份额|低损|供合|供担|保以|保险|元融|出资|厂提|合计|和美|国银|在该|大通|大限|失风|将为|工厂|度降|担保|损失|提供|摩根|新闻|日本|日经|易保|最大|本出|本贸|根大|片工|的份|的纽|约芯|纽约|经新|美元|美国|芯片|融资|行在|行将|计2|该融|贸易|资中|资日|资的|通和|通美|银行|降低|限度|险N|险日|额提|风险"
+  ],
+  [
+   1797440356.5119734,
+   "EP|Mi|Pl|P企|ae|an|ch|el|e表|ha|ic|lP|la|nt|te|一种|一项|三个|三的|上升|不会|与生|业内|业对|个季|个月|主要|之三|乐观|也不|于其|于谨|产E|产商|产油|产量|仍趋|他们|以及|们也|价持|价格|企业|伐的|会改|但增|使油|储助|储发|储调|克萨|其前|其预|内正|出一|分之|划达|前三|前景|副总|加谨|动在|动连|助理|勘探|升美|即使|及勘|发布|受访|变得|变现|和新|哥州|商仍|商变|四分|四季|回落|国石|在第|增速|增长|墨西|季度|安那|对其|尽管|州和|州的|州等|州路|布的|度扩|度继|张但|得克|得更|总裁|情绪|慎情|慎没|慎近|所放|扩张|拉斯|持续|探与|改变|放缓|斯安|斯州|斯联|新墨|新滋|明显|明行|易斯|显回|显示|景乐|更加|月有|有所|有计|查显|格他|正重|步伐|气活|没过|油价|油州|油气|油生|活动|滋生|现有|理副|生产|生出|的一|的受|的放|的明|的油|石油|示即|示尽|示得|示油|种谨|第三|第四|等主|算价|管产|管表|继续|绪的|续扩|续第|续高|缓以|缓生|美国|美联|联储|萨斯|落表|行业|表明|表示|裁M|西哥|要产|观情|计划|访高|调查|谨慎|趋于|路易|较前|达拉|过达|过过|近四|连续|速较|那州|重新|量上|长步|项调|预算|高于|高管"
+  ],
+  [
+   1797440478.4214594,
+   "Co|an|gn|iz|ni|nt|og|t与|za|与谷|云合|合作|歌云|谷歌"
+  ],
+  [
+   1797440536.215806,
+   "02|1日|1月|20|25|27|31|5个|7年|AI|GO|I视|OG|OO|O截|Vi|Wo|ac|ce|ds|e账|id|ks|or|pa|rk|sp|s中|个A|个人|中免|人谷|任何|何拥|免费|可在|在谷|均可|多2|年1|成最|或谷|截至|户均|户或|户的|拥有|日任|最多|月3|有个|歌G|歌V|歌W|歌账|生成|用户|的用|至2|视频|谷歌|账户|费生"
+  ],
+  [
+   1797440598.755258,
+   "FT|MS|O系|SF|TO|一连|一部|串人|了美|人工|克斯|击了|击的|利用|动的|发动|司法|国司|在漏|存在|客攻|工智|微软|据福|攻击|斯新|新闻|是利|智能|法部|洞的|漏洞|用存|的一|的微|福克|系统|络攻|统发|网络|美国|能网|软M|连串|部分|部是|闻黑|黑客"
   ]
  ],
  "futu": [
-  "futu:1007454426",
-  "futu:1007454407",
-  "futu:1007454339",
-  "futu:1007454312",
-  "futu:1007454249",
   "futu:1007454241",
   "futu:1007454214",
   "futu:1007454185",
@@ -12019,21 +12014,14 @@
   "futu:1007571751",
   "futu:1007571711",
   "futu:1007571532",
-  "futu:1007571434"
+  "futu:1007571434",
+  "futu:1007572777",
+  "futu:1007572625",
+  "futu:1007572485",
+  "futu:1007572421",
+  "futu:1007572255"
  ],
  "news_recent": [
-  [
-   1796756097.092206,
-   "$nvda cooperating enforcement government law nvidia"
-  ],
-  [
-   1796756637.5333579,
-   "bonds january nz$700m offer treasury zealand"
-  ],
-  [
-   1796756844.9194317,
-   "$184b budget cbo deficit estimate november"
-  ],
   [
    1796758325.195584,
    "$82 barrel cents crude futures jan nymex settle wti"
@@ -15221,6 +15209,18 @@
   [
    1797439843.2310724,
    "discussed early executives february filing information ipo late making openai public"
+  ],
+  [
+   1797440181.3942823,
+   "$21bn $bac $jpm backed bofa chip fabs finance japan jpmorgan nikkei york"
+  ],
+  [
+   1797440183.4053185,
+   "$550 bln both companies deal investments japan lending nikkei part plants pledged semiconductor state tariff under york"
+  ],
+  [
+   1797440304.0228732,
+   "bofa export funding guaranteed insurance investment jpmorgan losses minimize nikkei nippon portion risk"
   ]
  ],
  "opt_daily_embed": {
