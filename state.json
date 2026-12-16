@@ -910,12 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213598",
-  "wscn:3213597",
-  "wscn:3213596",
-  "wscn:3213595",
-  "wscn:3213607",
-  "wscn:3213605",
   "wscn:3213604",
   "wscn:3213603",
   "wscn:3213602",
@@ -1709,7 +1703,13 @@
   "wscn:3216455",
   "wscn:3216454",
   "wscn:3216453",
-  "wscn:3216451"
+  "wscn:3216451",
+  "wscn:3216464",
+  "wscn:3216463",
+  "wscn:3216461",
+  "wscn:3216460",
+  "wscn:3216459",
+  "wscn:3216449"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3606,7 +3606,7 @@
   "market_fg:2026-12-16",
   "movers_pre:2026-12-16"
  ],
- "earnings_last_check": 1797455259.3116083,
+ "earnings_last_check": 1797456121.671224,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4033,7 +4033,8 @@
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN",
   "er:2026-12-16:ABM",
-  "er:2026-12-16:JBL"
+  "er:2026-12-16:JBL",
+  "er:2026-12-16:MLKN"
  ],
  "gas_last_check": 1797455259.4923377,
  "gas:GAWDA Media": [
@@ -6279,11 +6280,10 @@
   "tg:disclosetv/22424",
   "tg:disclosetv/22425",
   "tg:disclosetv/22426",
-  "tg:disclosetv/22427"
+  "tg:disclosetv/22427",
+  "tg:disclosetv/22428"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45712",
-  "tg:insiderpaper/45711",
   "tg:insiderpaper/45713",
   "tg:insiderpaper/45732",
   "tg:insiderpaper/45731",
@@ -7081,7 +7081,9 @@
   "tg:insiderpaper/46567",
   "tg:insiderpaper/46568",
   "tg:insiderpaper/46569",
-  "tg:insiderpaper/46570"
+  "tg:insiderpaper/46570",
+  "tg:insiderpaper/46575",
+  "tg:insiderpaper/46571"
  ],
  "opt_daily": "2026-12-15",
  "opt_flow_last": 1793045302.4056692,
@@ -7216,7 +7218,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153247",
   "tg:FinancialJuice/153246",
   "tg:FinancialJuice/153245",
   "tg:FinancialJuice/153244",
@@ -8015,30 +8016,11 @@
   "tg:FinancialJuice/154041",
   "tg:FinancialJuice/154040",
   "tg:FinancialJuice/154039",
-  "tg:FinancialJuice/154038"
+  "tg:FinancialJuice/154038",
+  "tg:FinancialJuice/154045"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797265152.825659,
-   "不到|作不|储工|到位|国总|工作|总统|普美|朗普|特朗|统特|美国|美联|联储"
-  ],
-  [
-   1797265388.3491695,
-   "00|05|0指|0标|50|IX|VI|X波|内跌|则涨|前则|动率|幅达|恐慌|慌指|指数|数V|数目|日内|普5|标普|波动|涨约|率日|目前|约0|跌幅|达5"
-  ],
-  [
-   1797265571.5574744,
-   "与俄|京对|俄罗|刚与|刚刚|国总|对话|总统|斯总|普京|普刚|朗普|特朗|统普|统特|罗斯|美国"
-  ],
-  [
-   1797265628.3975055,
-   "02|1和|20|21|22|27|2年|7年|Co|KK|KR|RC|R上|R廉|R的|o全|一个|一项|三大|上他|上周|与资|业盈|个融|中写|中最|临更|为楼|主导|主管|举了|之上|了一|了他|产配|亨利|人工|仍将|从自|他列|他在|他称|他预|付出|代终|代资|价资|企业|但这|供应|债期|做将|催生|充道|克维|全和|全球|关注|其中|再融|写道|出显|出更|列举|利但|利和|利率|利麦|前是|剧的|力K|力人|力他|力并|加剧|动力|动扶|努力|包括|压力|发债|发布|变为|可能|后一|启了|告中|周发|和2|和供|和加|困难|国家|在2|在K|在收|在该|场将|场的|场需|多努|多的|够获|大结|大规|安全|宏观|家安|容错|导市|将主|将在|将能|将需|展望|工智|市场|布的|年从|年可|年大|年展|并补|应链|廉价|建立|开启|弱的|彭博|性投|成本|扶梯|投资|报告|括更|收窄|时代|明年|是K|显著|景包|智能|更困|更多|更高|最后|望之|期催|期将|本市|本更|构他|构性|样做|梯转|梯麦|楼梯|模发|正在|注点|浪潮|潮开|点麦|率走|球宏|生的|的2|的三|的企|的再|的利|的努|的时|的背|的评|的首|盈利|目前|着2|示投|示随|称其|空间|窄彭|立在|管亨|终结|结市|结构|维的|维表|置主|者仍|背景|能国|能够|能面|自动|获利|著更|融资|补充|表示|要付|要关|观与|规模|论建|评论|该报|资产|资压|资成|资本|资浪|资者|资金|资驱|走弱|转变|这样|道容|道明|配置|重构|金时|链重|错空|间正|随着|难的|需要|面临|项目|预期|首要|驱动|高的|麦克"
-  ],
-  [
-   1797265696.0702908,
-   "0美|39|63|90|99|AO|LA|L高|Mo|O将|SL|TS|YL|de|el|lY|od|上调|价上|售价|国市|场M|将美|市场|拉T|斯拉|版售|特斯|级版|美元|美国|至6|调至|高级"
-  ],
   [
    1797265929.295694,
    "0峰|20|G2|上表|会上|低利|储没|储降|利率|到前|制经|前所|反而|国总|国经|在G|在抑|增长|好职|如果|将达|履行|峰会|平并|并指|总统|所未|抑制|指责|普在|有履|朗普|未见|果美|水平|没有|济增|济将|特朗|率美|的增|示如|经济|统特|美国|美联|而在|职责|联储|行好|表示|见的|责反|责美|达到|长水|降低"
@@ -11218,11 +11200,29 @@
   [
    1797455192.1542048,
    "AE|ET|TA|Te|ch|ec|es|gi|hn|ie|lo|no|og|ol|s完|与T|与科|体与|合并|团与|媒体|完成|成合|技集|普媒|朗普|特朗|科技|集团"
+  ],
+  [
+   1797455395.1887848,
+   "02|20|28|29|8年|9年|AI|I芯|Sp|X和|X对|X正|X计|ac|ce|eX|pa|一款|下太|与博|中生|举可|也可|于2|产这|人士|人工|会降|伟达|但S|低S|作开|依赖|克旗|公S|内部|准备|划最|划由|初完|到2|制造|博通|发一|发内|可能|台积|合作|和博|圆制|在2|士透|备好|太空|好进|完成|对英|工智|年中|年初|年年|年才|并准|开发|情人|成芯|成该|才能|报道|据知|探索|斯克|旗下|早于|早在|晶圆|智能|最早|款人|款芯|正与|此举|片但|片据|片此|片的|片设|片路|生产|由台|电制|的依|的设|知情|积电|空探|索公|能A|能会|能完|能要|芯片|英伟|行晶|要到|计划|计并|计最|设计|该芯|赖S|路透|达的|这款|进行|透露|通也|通合|造S|造该|道S|部A|降低|露马|马斯"
+  ],
+  [
+   1797455514.641061,
+   "03|12|15|16|21|2月|30|3全|4全|54|55|6日|ET|F收|F普|F科|F网|F至|F跌|TF|三1|上涨|业E|体E|全球|半导|周三|多涨|导体|技股|技行|指数|收涨|数E|日美|普遍|月1|涨3|涨5|涨半|球科|球航|科技|空业|络股|网络|美股|股指|股行|至多|航空|行业|跌2|遍上"
+  ],
+  [
+   1797455637.8611288,
+   "02|1降|20|23|26|27|3升|3长|41|4长|6年|6至|7年|8该|BM|He|M健|M拆|Op|PB|Rx|al|ea|h的|lt|mH|mR|pt|th|tu|um|x旗|x的|x进|下的|专科|业利|业务|业模|业面|临日|为2|为6|为O|举正|之际|从2|企业|使该|保险|值拥|健康|入名|公司|其药|分为|利润|利管|剧的|加剧|加透|务P|务并|务监|务表|务转|务部|升温|升至|司和|司预|合健|名为|告的|和药|和财|品福|商业|团表|国企|审查|审视|对O|将专|将从|将使|将把|年报|年的|并将|康保|康重|康集|式和|房业|房的|把其|报告|披露|拆分|拥有|政治|旗下|日益|明预|更加|有P|期目|查之|标为|模式|正值|此举|治审|测O|润率|温联|独立|率将|现更|理业|的2|的3|的4|的商|的政|的独|的美|的营|的部|益加|监管|目标|示对|示将|福利|科药|立业|立披|管审|管理|组药|美国|联合|至2|至8|药品|药房|营业|行独|表现|表示|视升|计O|该业|该公|财务|转入|进行|透明|部门|重组|长期|门此|门的|际联|降至|险公|集团|露将|面临|预测|预计"
+  ],
+  [
+   1797455816.858123,
+   "AI|I最|Op|en|nA|pe|一轮|仍未|完成|新一|最新|未完|融资|资仍|轮融"
+  ],
+  [
+   1797455876.5693238,
+   "00|03|05|0指|11|14|1个|25|2日|3电|3能|43|50|52|53|个板|中信|信息|信板|品板|块中|块收|块涨|块跌|息技|技术|技板|指数|收涨|数的|日用|普5|术科|板块|标普|消费|涨0|涨1|涨2|源板|用消|电信|的1|科技|能源|费品|跌0"
   ]
  ],
  "futu": [
-  "futu:1007478076",
-  "futu:1007477272",
   "futu:1007477264",
   "futu:1007480524",
   "futu:1007479966",
@@ -12020,21 +12020,11 @@
   "futu:1007584559",
   "futu:1007584537",
   "futu:1007584534",
-  "futu:1007584516"
+  "futu:1007584516",
+  "futu:1007585776",
+  "futu:1007585405"
  ],
  "news_recent": [
-  [
-   1796811074.1022747,
-   "2036 388 austria average bond eu517 million sells"
-  ],
-  [
-   1796811160.9534547,
-   "2033 920 austria average bonds launches million"
-  ],
-  [
-   1796816346.9472451,
-   "american brink brought claim com conserve day declared east economic energy follow fuel government govt https insiderpaper iran middle officials one pressure prompting read shutdown shuts strains supplies tehran war wednesday"
-  ],
   [
    1796820015.3957553,
    "authorities belgium breaking centre com data follow google https insiderpaper permit read rejected setback"
@@ -15222,6 +15212,18 @@
   [
    1797455375.1275616,
    "china chips cooperate elite non trump willing"
+  ],
+  [
+   1797455641.476933,
+   "abilities artist astra before cup deciphering demonstrated demonstrations dice documents drawing engine entire estimating experiments footage gpt guessing hands handwriting heart identifying including independently inside lips listings numbers opaque openai ordinary paper passwords phone photo predicting problems process property rates reading recent reconstructing remarkable revealed rolls roulette screen seeing shredded silent simulating some someone sound sports their these they tours turning typing verified videos viral virtual watching what winning without yet"
+  ],
+  [
+   1797455881.0171921,
+   "fortune funding latest openai remains round unfilled"
+  ],
+  [
+   1797455935.9585054,
+   "anthropic arm bloomberg bringing chip claude control enable etc factory giant machinery partnering physical remotely robots world"
   ]
  ],
  "opt_daily_embed": {
