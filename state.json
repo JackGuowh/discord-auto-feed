@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213530",
-  "wscn:3213544",
-  "wscn:3213543",
-  "wscn:3213542",
   "wscn:3213541",
   "wscn:3213540",
   "wscn:3213539",
@@ -1709,7 +1705,11 @@
   "wscn:3216381",
   "wscn:3216380",
   "wscn:3216379",
-  "wscn:3216378"
+  "wscn:3216378",
+  "wscn:3216388",
+  "wscn:3216386",
+  "wscn:3216384",
+  "wscn:3216382"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15690",
   "tg:WatcherGuru/15691",
   "tg:WatcherGuru/15692",
   "tg:WatcherGuru/15694",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16820",
   "tg:WatcherGuru/16822",
   "tg:WatcherGuru/16823",
-  "tg:WatcherGuru/16825"
+  "tg:WatcherGuru/16825",
+  "tg:WatcherGuru/16827"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3606,7 +3606,7 @@
   "market_fg:2026-12-16",
   "movers_pre:2026-12-16"
  ],
- "earnings_last_check": 1797440728.1170526,
+ "earnings_last_check": 1797441607.0723653,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6281,7 +6281,6 @@
   "tg:disclosetv/22426"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45708",
   "tg:insiderpaper/45707",
   "tg:insiderpaper/45706",
   "tg:insiderpaper/45710",
@@ -7080,7 +7079,8 @@
   "tg:insiderpaper/46563",
   "tg:insiderpaper/46564",
   "tg:insiderpaper/46566",
-  "tg:insiderpaper/46565"
+  "tg:insiderpaper/46565",
+  "tg:insiderpaper/46567"
  ],
  "opt_daily": "2026-12-15",
  "opt_flow_last": 1793045302.4056692,
@@ -8018,14 +8018,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797254755.61291,
-   "2我|们需|储穆|几次|加息|姆要|将通|我们|次加|穆萨|美联|联储|胀降|至2|莱姆|萨莱|要几|要将|通胀|降至|需要"
-  ],
-  [
-   1797254874.824045,
-   "为何|为货|以及|何以|何将|信息|储穆|关重|其如|化为|及为|央行|如何|姆对|对央|将信|币政|息转|政策|明其|穆萨|策至|美联|而言|联储|至关|莱姆|萨莱|行而|言阐|货币|转化|重要|阐明"
-  ],
   [
    1797254876.2483242,
    "于或|于潜|储穆|前经|在水|增速|处于|姆目|或高|水平|济增|潜在|目前|穆萨|经济|美联|联储|莱姆|萨莱|速处|高于"
@@ -11217,18 +11209,17 @@
   [
    1797440598.755258,
    "FT|MS|O系|SF|TO|一连|一部|串人|了美|人工|克斯|击了|击的|利用|动的|发动|司法|国司|在漏|存在|客攻|工智|微软|据福|攻击|斯新|新闻|是利|智能|法部|洞的|漏洞|用存|的一|的微|福克|系统|络攻|统发|网络|美国|能网|软M|连串|部分|部是|闻黑|黑客"
+  ],
+  [
+   1797440881.9835103,
+   "不愿|仍然|国银|客户|意抄|愿意|户仍|户客|抄底|散户|然不|美国|行散|银行"
+  ],
+  [
+   1797441239.82445,
+   "34|40|6美|86|伦特|元桶|内涨|原油|布伦|日内|桶日|油突|涨3|特原|破8|突破|美元"
   ]
  ],
  "futu": [
-  "futu:1007454241",
-  "futu:1007454214",
-  "futu:1007454185",
-  "futu:1007454120",
-  "futu:1007453957",
-  "futu:1007453663",
-  "futu:1007453664",
-  "futu:1007453619",
-  "futu:1007453541",
   "futu:1007455719",
   "futu:1007455625",
   "futu:1007455627",
@@ -12019,13 +12010,18 @@
   "futu:1007572625",
   "futu:1007572485",
   "futu:1007572421",
-  "futu:1007572255"
+  "futu:1007572255",
+  "futu:1007573569",
+  "futu:1007573550",
+  "futu:1007573458",
+  "futu:1007573442",
+  "futu:1007573035",
+  "futu:1007573033",
+  "futu:1007572960",
+  "futu:1007572954",
+  "futu:1007572944"
  ],
  "news_recent": [
-  [
-   1796758325.195584,
-   "$82 barrel cents crude futures jan nymex settle wti"
-  ],
   [
    1796758327.3654563,
    "4876 futures gallon gasoline jan nymex settle"
@@ -15221,6 +15217,10 @@
   [
    1797440304.0228732,
    "bofa export funding guaranteed insurance investment jpmorgan losses minimize nikkei nippon portion risk"
+  ],
+  [
+   1797440829.4290848,
+   "cyberattack data department exposing federal hit justice personnel powered"
   ]
  ],
  "opt_daily_embed": {
