@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213017",
   "wscn:3213016",
   "wscn:3213015",
   "wscn:3213014",
@@ -1709,7 +1708,8 @@
   "wscn:3215881",
   "wscn:3215886",
   "wscn:3215884",
-  "wscn:3215887"
+  "wscn:3215887",
+  "wscn:3215894"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797380415.837997,
+ "congress_last_check": 1797382238.3297882,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797381597.979022,
+ "earnings_last_check": 1797382238.6848319,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7207,7 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152971",
   "tg:FinancialJuice/152970",
   "tg:FinancialJuice/152969",
   "tg:FinancialJuice/152991",
@@ -8006,7 +8005,8 @@
   "tg:FinancialJuice/153778",
   "tg:FinancialJuice/153777",
   "tg:FinancialJuice/153776",
-  "tg:FinancialJuice/153775"
+  "tg:FinancialJuice/153775",
+  "tg:FinancialJuice/153779"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11212,9 +11212,6 @@
   ]
  ],
  "futu": [
-  "futu:1007373720",
-  "futu:1007373704",
-  "futu:1007373695",
   "futu:1007373677",
   "futu:1007373628",
   "futu:1007375657",
@@ -12011,7 +12008,10 @@
   "futu:1007468411",
   "futu:1007467825",
   "futu:1007467776",
-  "futu:1007467672"
+  "futu:1007467672",
+  "futu:1007469296",
+  "futu:1007469232",
+  "futu:1007469218"
  ],
  "news_recent": [
   [
