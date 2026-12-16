@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213049",
-  "wscn:3213057",
-  "wscn:3213062",
   "wscn:3213060",
   "wscn:3213067",
   "wscn:3213078",
@@ -1709,7 +1706,10 @@
   "wscn:3216234",
   "wscn:3216253",
   "wscn:3216258",
-  "wscn:3216257"
+  "wscn:3216257",
+  "wscn:3216264",
+  "wscn:3216262",
+  "wscn:3216002"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797426042.7587163,
+ "earnings_last_check": 1797426832.7477279,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4033,7 +4033,7 @@
   "er:2026-12-16:ABM",
   "er:2026-12-16:JBL"
  ],
- "gas_last_check": 1797425608.308262,
+ "gas_last_check": 1797426833.0943775,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4140,7 +4140,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMingFBVV95cUxQbWtER3E2SHk3UE5QNmd5V1pTd05uWnViMjZheG1kbGtaUDdvRURQdTdpeTlJZDBCZ2xrOTRjNXBDRVdRQnIzZGJVY1B0NG1DSUdydEZRWS1XNHRxRDNjcnhpZVJUci1UX29WYzU4YmRnYmdUalZmSmJQYldBUzhqRU5zNFJDcGRtZnZaWlJwRnJwSHZoa0FYMV9SVDlxUQ",
   "gas:CBMipAFBVV95cUxQZU81MlA2cEJ4cnBVeEVpcjBWUWNwUS02dHlMZFh3TFlQa3dUN0hBVFVRNHNUYXhpREM1RDJnLVlMTWNDc2Ffb2R0SUk4eEcwZVJGUnczREt1WFJxb01JMEVGWEhnY19adGZhX3NCbG8yZlU5bjdOd0QxSVhUTFNLemk3dVZObDF0WFM4S3F0N3NlR01wa0tNNUMwcXlMLVdWOW9fdg",
   "gas:CBMirwFBVV95cUxOZmUtNmtQX2ZNZndWY2JVMURuRzBEaERLWTR0VU5QaTM4dmVOOVEySjNPSEdnbFVpRGtOTmdHYWxMbFowT1lKUkNLRFJjcFBOTWFoS1lGOTdneTlxa1Uza3JxOXM5RGRRbl9jaEZzdERqRWNNWHZoV3dwalR0eWwtLU1qVE95REJXenA5WWpfc2E4NVZqYlplcDFZR3owZU14ZEFDY1BETXdjd19JVHRZ",
   "gas:CBMipwFBVV95cUxNa2UtSUR6b2E5VGJjeUJxVGdVN0IwWk5nYW93cmoycUVjM2xoMmI3Ymh5VWxZbUVNV2NSNHd6WHlCNnNXTzJsTmpaM054dXIydlNIT2F2M0lGOWRXNWM3WFl4LWhUVW9hbXk0a0NQSHpSdlk1Q3BuUkRQTTNKcmYzM0FnUEYxNnFrNXJHOXlsRHZjcWZUN1hMY0ZlTzRseTFXRmJtNlpLZw",
@@ -4939,7 +4938,8 @@
   "gas:CBMihgFBVV95cUxOYl9YdGJIalZuSzB4Z3p6Y2EtTzF0ZXV2b2drSUNSellmREZITnJzNlJleTlpbGMyZnV1Wm9KZGRmUTFEamxQM0VaY0RmeDVjcl9saFlJeTgxNkczb09yb2E4VHdOSEdDdEU1RkRrZlgtck9mYTd6WXI4NFliYlE5QllndkhQUQ",
   "gas:CBMiowFBVV95cUxOVjVGbnlocHh4blM2aXQ3dUlIaWduTjloQWItZkpIMXVUYkQ1bjN0dUx5LXJONlVaVkc3cFQxUjVtWERvWVVaLXRNazFubnl2aVJIQ25RQUJ0Qi03RnZoUlNJejNJYjRsbzlUeVJjSUoxdjNVdTVRdElMeVJsWnJ4eGk1SGl6T3ZSdWNMdEZLUjFLOHR5bl9BU0h6TEY3dUQtMnQ4",
   "gas:CBMiwwFBVV95cUxOQTRrMzQ1MWwwQk9GczNhdmpjcEtnQXI3VTdoM3JGbUY2c2prbmNxWGpwRXp2a2paajItT1hpZTZ6WllBa1QtSVhfV2YtTVpMREM2d3NoMklubXRkSXhzbnFFUEhUVS1adFdvOWk4UkpLWDZ5aHRQZkFqdkNINmxqVzkzamlLWE1wdnI5M0hxcS1oMVNzTGNLRVJCcXJuMjZ4UEowdE9xaFg0bU44VHl6b3hPVXJQR3FLdjI2WXpxZFhZOGM",
-  "gas:CBMirwFBVV95cUxQaGRRMGRoTTJfdW9iR0txNGpSR0VhdEtKVGxuNFp3UGdqZE83TFVXa3hLMTFVM0JMU19wMm1JY3VxOHVYT1FjTGpkM0wyQ09IVFhnUWJXdnQzdks1d3dvaTlnUU9iMUtsQXp2c3JsSV8tc2RHalRZMTUxeGxfdjRPU3JENjVRSEhEU0ZfQjhSYVNJSTRxRlJKR1AtZTVDOVhJYl9UcjdBMXgxTk4yWVRj"
+  "gas:CBMirwFBVV95cUxQaGRRMGRoTTJfdW9iR0txNGpSR0VhdEtKVGxuNFp3UGdqZE83TFVXa3hLMTFVM0JMU19wMm1JY3VxOHVYT1FjTGpkM0wyQ09IVFhnUWJXdnQzdks1d3dvaTlnUU9iMUtsQXp2c3JsSV8tc2RHalRZMTUxeGxfdjRPU3JENjVRSEhEU0ZfQjhSYVNJSTRxRlJKR1AtZTVDOVhJYl9UcjdBMXgxTk4yWVRj",
+  "gas:CBMiqAFBVV95cUxPWDBSNFk3blAxc0ZiWDJBRWtLcWlOTENqMnlfajh0aV80MC1xSDFfMWE2X2dXMzNLdUczSHEyRzBTck5YNVhrRTZ1WUdNMGZpTDJRaXllTElSdVFETzdNWEVsMHNaaV9GTWxDcEdCaGFhajQ3cnVQSjZwOTEzOTRpeWdrWHlFNWtXTEdOYlpNSHA0VFphb2xzS0YtTHdzS2VsS0QzOXhHbVQ"
  ],
  "shows_last_day": "2026-12-15",
  "shows_init": "2026-10-22",
@@ -6277,7 +6277,6 @@
   "tg:disclosetv/22424"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45698",
   "tg:insiderpaper/45699",
   "tg:insiderpaper/45700",
   "tg:insiderpaper/45701",
@@ -7076,7 +7075,8 @@
   "tg:insiderpaper/46554",
   "tg:insiderpaper/46555",
   "tg:insiderpaper/46556",
-  "tg:insiderpaper/46557"
+  "tg:insiderpaper/46557",
+  "tg:insiderpaper/46558"
  ],
  "opt_daily": "2026-12-15",
  "opt_flow_last": 1793045302.4056692,
@@ -7211,10 +7211,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153057",
-  "tg:FinancialJuice/153056",
-  "tg:FinancialJuice/153058",
-  "tg:FinancialJuice/153059",
   "tg:FinancialJuice/153061",
   "tg:FinancialJuice/153060",
   "tg:FinancialJuice/153063",
@@ -8010,18 +8006,14 @@
   "tg:FinancialJuice/153855",
   "tg:FinancialJuice/153854",
   "tg:FinancialJuice/153853",
-  "tg:FinancialJuice/153852"
+  "tg:FinancialJuice/153852",
+  "tg:FinancialJuice/153859",
+  "tg:FinancialJuice/153858",
+  "tg:FinancialJuice/153857",
+  "tg:FinancialJuice/153856"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797064494.3463194,
-   "12|2日|AN|A在|A里|NA|上午|下的|与会|与确|专用|乐部|也已|了与|仍可|会员|使用|信息|俱乐|值机|停了|停未|停止|全日|公司|关的|典机|出该|击A|分服|到重|前正|务已|务目|午起|受到|变更|可进|司A|司运|否存|员专|员信|响恢|因系|在1|在线|在网|在调|复的|大影|天上|存在|尚未|已停|已暂|当天|录状|影响|态下|恢复|息相|报道|指出|据日|接收|收也|攻击|故障|新机|新闻|新预|方面|无法|日空|日经|日表|时间|是否|暂停|更与|有受|服务|未登|未确|机票|机等|查是|止报|正在|没有|法使|特典|状态|用登|用页|电话|登录|的会|的在|的新|的时|的特|的电|的预|目前|相关|确定|确认|示因|票等|票预|程俱|空公|空航|等仍|等新|等服|等部|系统|线机|经新|络攻|统故|网络|自当|航空|营方|行与|表示|订变|订的|订等|订预|认值|话接|该航|调查|起暂|运营|进行|道全|道指|部分|部的|里程|重大|间尚|闻报|障自|面无|面没|页面|预订"
-  ],
-  [
-   1797071353.411902,
-   "不要|与中|世贸|业不|业中|业并|业能|业链|中国|中方|中美|了通|争中|事共|于提|产业|产品|人士|人就|介绍|付出|以来|企业|企有|企来|企能|使得|供应|供稳|信守|做有|全球|公平|公正|共同|共睹|关企|关情|关系|关问|兴业|况答|出的|则所|力于|务部|动有|华与|华投|发言|可预|同维|否介|和可|品开|商务|商环|国产|国企|国政|国车|在华|境使|士表|外国|够在|守承|定公|定商|定的|就约|展公|履行|平公|平和|并致|应链|府欢|开展|得所|息人|情况|所付|所有|承诺|投资|护全|损中|提供|提醒|政府|新闻|方信|有关|有外|有损|有消|有目|期以|期的|期约|来中|来华|欢迎|正的|汽车|消息|环境|球汽|用汽|的事|的竞|的营|的行|目共|示商|稳定|竞争|等美|答记|答长|系稳|约谈|组织|织规|绍有|经贸|维护|美国|美经|者问|能否|能够|致力|营商|行世|行动|表示|要做|规则|言人|记者|诺履|谈了|谈通|贸关|贸组|资兴|车产|车企|车等|迎美|近期|通用|部提|部新|部近|醒有|链供|链稳|长期|问有|问问|问题|闻发|预期|题答"
-  ],
   [
    1797079362.9614592,
    "FT|MS|O电|SF|TO|Te|am|ea|ms|s等|一家|三作|不明|不清|中并|为近|为预|了部|事件|于周|人员|人士|仍无|仍然|件和|件始|件已|件成|件的|似遭|体原|何时|作为|作人|作正|作英|使用|充称|全事|全可|六表|关服|关活|关闭|其运|具体|击的|分微|到控|制恢|前尚|前工|务何|务的|务相|动仍|原因|原子|又一|及相|发工|受害|受网|变研|可靠|员仍|周三|周六|和T|国原|国核|国金|在进|场所|士透|复尚|复工|头英|始于|子能|子邮|安全|害者|家受|尚不|局表|局遭|工作|已得|并补|得到|微软|恢复|情人|成为|所及|报报|报道|据英|控制|措施|攻击|施该|无法|时恢|时报|明确|服务|期疑|机构|权限|构关|构周|构负|核聚|楚此|次事|正在|此次|法使|活动|清楚|然安|牵头|理局|用微|电子|疑似|的具|的又|的访|目前|相关|知情|研发|确该|示此|称其|等服|管理|络安|络攻|网络|者该|聚变|能管|英国|营场|融时|行中|补充|表示|访问|该机|负责|责牵|软M|软服|运营|近期|进行|透露|遇网|道英|遭受|遭遇|邮件|部分|金融|闭了|问权|防措|限知|露目|靠目|预防"
@@ -11213,15 +11205,17 @@
   [
    1797426139.8400729,
    "0亿|23|36|60|Da|ab|at|br|ck|ic|ks|ri|s获|ta|一轮|亿美|估值|值升|公司|升至|华尔|司D|尔街|得新|投资|报数|据华|据智|数据|新一|日报|智能|美元|能公|至2|获得|街日|资估|轮投"
+  ],
+  [
+   1797426409.1093416,
+   "37|7此|AI|An|Fa|IP|I股|Ne|O后|PO|ab|bl|c美|eN|ex|hr|ic|le|nt|op|pi|ro|tA|th|t的|xt|一款|为F|之后|乎有|于卖|交媒|似乎|体热|前社|卖压|压的|同时|名为|后投|后的|售期|在I|在新|型F|型同|夜盘|媒体|媒热|对于|忧似|所缓|投资|担忧|新模|时在|有所|期结|束之|模型|款名|此前|涨A|涨约|潜在|热议|的担|的潜|的禁|盘涨|盘领|社交|社媒|票社|禁售|约3|结束|缓解|美股|者对|股夜|股票|议一|议潜|资者|领涨"
+  ],
+  [
+   1797426587.9526207,
+   "0美|15|27|50|5公|75|Ap|Cr|Lo|eo|in|it|n美|ov|pL|pp|ri|te|vi|以每|元收|公司|前拟|前涨|司此|幅收|拟以|收窄|收购|此前|每股|涨幅|盘前|窄至|美元|美股|股2|股盘|至1|购C"
   ]
  ],
  "futu": [
-  "futu:1007437243",
-  "futu:1007437214",
-  "futu:1007438462",
-  "futu:1007438203",
-  "futu:1007438194",
-  "futu:1007438195",
   "futu:1007438133",
   "futu:1007438127",
   "futu:1007438044",
@@ -12015,21 +12009,15 @@
   "futu:1007549534",
   "futu:1007549141",
   "futu:1007548991",
-  "futu:1007548924"
+  "futu:1007548924",
+  "futu:1007551563",
+  "futu:1007551547",
+  "futu:1007551542",
+  "futu:1007551226",
+  "futu:1007550659",
+  "futu:1007550565"
  ],
  "news_recent": [
-  [
-   1796700848.9374113,
-   "australia forecasts full impact increases next rate rba show treasurer treasury two unfold week year"
-  ],
-  [
-   1796704897.804997,
-   "easy inflation reduce way"
-  ],
-  [
-   1796705544.3305438,
-   "base not our recession scenario"
-  ],
   [
    1796705546.4110498,
    "increase probably unemployment"
@@ -15217,6 +15205,18 @@
   [
    1797426144.3504696,
    "court development filing halt high independent order oversight release risk safety seek states systems without"
+  ],
+  [
+   1797426172.2156174,
+   "$googl $meta chinese court filing firms five google meta openai other risks safety states sue"
+  ],
+  [
+   1797426174.3973732,
+   "$amd accelerate amd announces core deloitte enterprise era hybrid infrastructure optimized relationship strategic"
+  ],
+  [
+   1797426830.0800452,
+   "$crm agents cloud expands marketing salesforce"
   ]
  ],
  "opt_daily_embed": {
