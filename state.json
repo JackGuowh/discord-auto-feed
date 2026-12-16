@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213631",
-  "wscn:3213630",
   "wscn:3213636",
   "wscn:3213635",
   "wscn:3213634",
@@ -1709,7 +1707,9 @@
   "wscn:3216483",
   "wscn:3216476",
   "wscn:3216489",
-  "wscn:3216488"
+  "wscn:3216488",
+  "wscn:3216495",
+  "wscn:3216494"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797460909.9639888,
+ "earnings_last_check": 1797461722.026264,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4039,7 +4039,7 @@
   "er:2026-12-16:MLKN",
   "er:2026-12-16:LEN"
  ],
- "gas_last_check": 1797460222.2184403,
+ "gas_last_check": 1797461473.0049047,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7221,13 +7221,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153256",
-  "tg:FinancialJuice/153260",
-  "tg:FinancialJuice/153266",
-  "tg:FinancialJuice/153265",
-  "tg:FinancialJuice/153264",
-  "tg:FinancialJuice/153263",
-  "tg:FinancialJuice/153262",
   "tg:FinancialJuice/153261",
   "tg:FinancialJuice/153270",
   "tg:FinancialJuice/153269",
@@ -8020,26 +8013,17 @@
   "tg:FinancialJuice/154051",
   "tg:FinancialJuice/154057",
   "tg:FinancialJuice/154056",
-  "tg:FinancialJuice/154058"
+  "tg:FinancialJuice/154058",
+  "tg:FinancialJuice/154065",
+  "tg:FinancialJuice/154064",
+  "tg:FinancialJuice/154063",
+  "tg:FinancialJuice/154062",
+  "tg:FinancialJuice/154061",
+  "tg:FinancialJuice/154060",
+  "tg:FinancialJuice/154059"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797269982.1994119,
-   "0日|10|12|2月|35|5名|83|AR|N通|RN|WA|个地|中表|公司|减约|华盛|发布|司在|各个|名员|员工|在1|在华|地点|将在|州的|布的|日发|月1|波音|点裁|的W|的各|盛顿|知中|示将|约8|表示|裁减|通知|音公|顿州"
-  ],
-  [
-   1797270039.3695927,
-   "AA|AI|AP|I创|LO|Op|O执|PL|en|nA|pe|事长|二十|人奥|克O|克在|创始|十国|单上|名单|和苹|团晚|国集|在二|场消|奥尔|始人|客名|宴的|宾客|尔特|市场|库克|息马|执行|斯克|晚宴|曼和|果A|消息|特曼|的宾|苹果|董事|行董|长库|集团|马斯"
-  ],
-  [
-   1797270040.7406757,
-   "02|12|1人|1月|20|22|27|2日|2月|31|4人|7年|83|AN|BA|N预|于2|人裁|员将|始预|将于|年1|年2|开始|日开|月1|月2|波音|裁员|计4|计8|音B|预计"
-  ],
-  [
-   1797270100.0257008,
-   "AO|DA|NV|O代|VD|不在|二十|仁勋|代表|伟达|勋和|十国|单上|名单|和英|团晚|国集|在二|场消|客名|宴宾|宾客|市场|息黄|晚宴|消息|英伟|表不|达N|集团|黄仁"
-  ],
   [
    1797270164.2158234,
    "AN|An|CE|EO|GO|NT|OC|OG|OO|O皮|O阿|TO|cA|hr|ic|nt|op|pi|ro|th|也在|二十|代伊|伊也|伊和|十国|单上|名单|和谷|团晚|国集|在二|场消|客名|宴宾|宾客|市场|息A|晚宴|查伊|歌G|消息|皮查|莫代|谷歌|阿莫|集团"
@@ -11223,21 +11207,25 @@
   [
    1797460791.166844,
    "00|0亿|50|In|Th|at|eI|fo|he|io|ma|nf|n阿|on|or|rm|ti|与高|亿美|以支|伟达|元芯|创新|持英|据T|支持|新融|构以|波罗|片项|盛设|结构|罗与|美元|芯片|英伟|融资|计创|设计|资结|达5|阿波|项目|高盛"
+  ],
+  [
+   1797461591.1300025,
+   "12|25|5的|Es|aE|a美|de|el|ie|la|ll|pr|ri|sp|亚官|些商|伦比|关税|取消|员d|品取|哥伦|商品|国将|国某|官员|对我|将对|我国|某些|比亚|消1|的关|美国"
+  ],
+  [
+   1797461714.2100148,
+   "22|26|6亿|MN|N公|SM|TS|上的|亿美|公司|出预|到约|台积|司在|在该|将达|总资|支出|本支|电T|的总|目上|积电|约2|美元|计将|该项|资本|达到|项目|预计"
+  ],
+  [
+   1797461716.4523015,
+   "00|0多|20|MN|N该|SM|TS|专业|业岗|个高|创造|台积|多个|将直|岗位|技专|接创|施将|电T|直接|科技|积电|设施|该设|造2|高科"
+  ],
+  [
+   1797461771.293035,
+   "与哥|亚完|亚将|产品|伦比|关税|农产|出口|协议|口撤|品出|哥伦|商哥|国与|壁垒|完成|对等|对美|将对|成对|撤销|方农|易协|比亚|磋商|税壁|等贸|美国|美方|议磋|贸易|销非|非关"
   ]
  ],
  "futu": [
-  "futu:1007483919",
-  "futu:1007486632",
-  "futu:1007486354",
-  "futu:1007485494",
-  "futu:1007488133",
-  "futu:1007488125",
-  "futu:1007488119",
-  "futu:1007487738",
-  "futu:1007487626",
-  "futu:1007487479",
-  "futu:1007487499",
-  "futu:1007487366",
   "futu:1007487339",
   "futu:1007486904",
   "futu:1007489137",
@@ -12025,33 +12013,21 @@
   "futu:1007588823",
   "futu:1007590203",
   "futu:1007590836",
-  "futu:1007590737"
+  "futu:1007590737",
+  "futu:1007592064",
+  "futu:1007592037",
+  "futu:1007592030",
+  "futu:1007592026",
+  "futu:1007592002",
+  "futu:1007592001",
+  "futu:1007591994",
+  "futu:1007591924",
+  "futu:1007591920",
+  "futu:1007591919",
+  "futu:1007591882",
+  "futu:1007591348"
  ],
  "news_recent": [
-  [
-   1796822757.238393,
-   "10th cpi december prep"
-  ],
-  [
-   1796823506.6342247,
-   "against also china don explicitly mention proposals trade used wsj"
-  ],
-  [
-   1796824624.6374216,
-   "access asml china important leadership market reyn tech"
-  ],
-  [
-   1796824866.4484031,
-   "december effective fed funds rate"
-  ],
-  [
-   1796825033.0001774,
-   "$ant agent anthropic axios gemini googl google models openai tap"
-  ],
-  [
-   1796826191.6556163,
-   "$tsla agreement approval chance driving european german good minister see self tesla transport"
-  ],
   [
    1796826715.1324515,
    "$googl business google handle minis recurring tasks teases"
@@ -15227,6 +15203,30 @@
   [
    1797460673.5376666,
    "$500 apollo back billion chip devise goldman information innovative nvidia project structure"
+  ],
+  [
+   1797461535.7732253,
+   "colombia concluded negotiations pact president reciprocal trade"
+  ],
+  [
+   1797461538.4709451,
+   "agreement among apparel colombia emeralds flowers handicrafts includes oil other palm president products reciprocal tariffs zero"
+  ],
+  [
+   1797461655.655027,
+   "billion colombia exempt exports nearly president tariff worth"
+  ],
+  [
+   1797461719.2104845,
+   "colombia colombian exempt exports president reciprocal tariffs"
+  ],
+  [
+   1797461835.3484325,
+   "colombia finish house negotiation pact reciprocal substantially trade white"
+  ],
+  [
+   1797461837.6235623,
+   "agricultural colombia house imports pledges quotas remaining remove tariffs white"
   ]
  ],
  "opt_daily_embed": {
