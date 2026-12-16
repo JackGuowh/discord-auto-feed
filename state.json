@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213055",
-  "wscn:3213053",
   "wscn:3213049",
   "wscn:3213057",
   "wscn:3213062",
@@ -1709,7 +1707,9 @@
   "wscn:3216229",
   "wscn:3216240",
   "wscn:3216234",
-  "wscn:3216253"
+  "wscn:3216253",
+  "wscn:3216258",
+  "wscn:3216257"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797424177.294462,
+ "congress_last_check": 1797426042.4289076,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797425172.406765,
+ "earnings_last_check": 1797426042.7587163,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4033,7 +4033,7 @@
   "er:2026-12-16:ABM",
   "er:2026-12-16:JBL"
  ],
- "gas_last_check": 1797424366.180956,
+ "gas_last_check": 1797425608.308262,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4140,10 +4140,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiugFBVV95cUxQeERndllOLURQSEY0b2oxZnlJekp6d0dyWnNzQUlHdW9EQWVoYXZKbjJZLUNpa1lMU29GdDd3TS1pVExfQUxXVXRNUHRmLTJUcktTejFCYV9JcFBoM1VtbnFZM0tnbV9wblhFNndqUWtkM29neDNUUWJpQ3M2TnNKUkV6U2xNcnota3I2RFhySTdLdFdhNjVPRWJ3Z2hwSVh1allnOWtlVHk1c3JfekdVOTNUMGVmQUw3X3c",
-  "gas:CBMitgFBVV95cUxPVVFJQzEybnBwWHBTUnF3a1ZRUjVXMkd2TGE5Wm84ZEllOF9ZVTZvaDBQbDhZcjRHZzRfR1pTRDRtY19EM3NtTnJidGpuWlNfUVV0Njc3dDZpby1MSGRkcjBhcHdmaGlFV2RvMnhVa2xsdF9tbkdlTzJydVJRcU9DZHYwX2RRWDluSjVCN3d1OFIxREVtTEVuZ0dKWl9UUUFCWEdHcmdaQUI0WGtTdEpOU2RrTWVmQQ",
-  "gas:CBMijgFBVV95cUxOQUdzOWMyRW9UUWpyRzVFMjZPSGsyb1JCc2pBZUFkaF83ckppRktsaEM5VVdZWmZwUnc3U3h2eHpJdTFMdU5rNFpSdGRXaGZBTzY5bGhtc3ZSczN3RTVhaE9DVlhialA0bkJROXo2TFZFc3ExaDZGSVpjZkpjXzR2Z1hJX3REODQwRGxmbkln",
-  "gas:CBMixAFBVV95cUxQY1hfRkFUQVFiVFBQM3BXT2JhczF1SlhyUXN0Q01yYUpiYmc0dUJjSGJfV2JmSTVVdk5lVW14dV8yWVVKQmtMMHJaWW5WTVpMYldUU0ZtNDYyc3ZHaFlwb3RoVTZnbFJxMU1acDYwZFNWUk1kTTA0Mm1tWGlCQjJnM1VkY2otX0FSM2NvSmVmUFJZRkg0LXJ6V1NZR0phc2dHRS1mb1pWcUVnVHFqT3pUMUU2dmt3YkJRTTdldXhIREQ5TFhI",
   "gas:CBMingFBVV95cUxQbWtER3E2SHk3UE5QNmd5V1pTd05uWnViMjZheG1kbGtaUDdvRURQdTdpeTlJZDBCZ2xrOTRjNXBDRVdRQnIzZGJVY1B0NG1DSUdydEZRWS1XNHRxRDNjcnhpZVJUci1UX29WYzU4YmRnYmdUalZmSmJQYldBUzhqRU5zNFJDcGRtZnZaWlJwRnJwSHZoa0FYMV9SVDlxUQ",
   "gas:CBMipAFBVV95cUxQZU81MlA2cEJ4cnBVeEVpcjBWUWNwUS02dHlMZFh3TFlQa3dUN0hBVFVRNHNUYXhpREM1RDJnLVlMTWNDc2Ffb2R0SUk4eEcwZVJGUnczREt1WFJxb01JMEVGWEhnY19adGZhX3NCbG8yZlU5bjdOd0QxSVhUTFNLemk3dVZObDF0WFM4S3F0N3NlR01wa0tNNUMwcXlMLVdWOW9fdg",
   "gas:CBMirwFBVV95cUxOZmUtNmtQX2ZNZndWY2JVMURuRzBEaERLWTR0VU5QaTM4dmVOOVEySjNPSEdnbFVpRGtOTmdHYWxMbFowT1lKUkNLRFJjcFBOTWFoS1lGOTdneTlxa1Uza3JxOXM5RGRRbl9jaEZzdERqRWNNWHZoV3dwalR0eWwtLU1qVE95REJXenA5WWpfc2E4NVZqYlplcDFZR3owZU14ZEFDY1BETXdjd19JVHRZ",
@@ -4939,7 +4935,11 @@
   "gas:CBMifkFVX3lxTE9rcDJOclJUcGpnQVBOVDNESElSS1JEc3ZGZ2dkdm1uSmlTbWNxTV9OTUNDM21KdEQyMXZiRzg1V0xyOFRvMXV2WWh1Y0NhZ1ZVRnZSek1HWUFOYUN4RlBKVU50bGlzZ1BmVnBER0l6a3ZtRTFFNy1DOUUyQkpoUQ",
   "gas:CBMixwFBVV95cUxPY012bEdZbzBHbWJoNFdZVm9MR0pHRVpNUVctVGRGV01Cb0s1RmxGRVBuRWhydkdGWHVnb3lTa2VJOW5GWFFqS3dZUGtLMkxMVXRrVEdMWC1WLU1kbHYybjE3WDA2UzZiWDlEWkcxNWw4MzY1cUNTQjZ6VHpuaXN4R3U4Qkh2WDV5RHVqMHNDM0xJaVM3NThHd0ZjLVhVT0FpQjg4YzlHMzZYN1NMTFpBcmF1Rkcwb3JxeGVZWDFTcjhVVTRJcVk0",
   "gas:CBMilwFBVV95cUxPdzZXVkhjZXNFWVZzZzBvRmFlbi1JOS02cXpOZjlqNWhZZ1YxMk9WbmJuaERURGdiODJMajlIdHNLNVdlaWRZcjdVSXRKRE0wWHZlbkR2OUF1SlFWejB5R1g4LUs0cnU2UVg2d0dwcU02RTlKZkZucHloOFZubk1yUE5jWVZOMmFuVW1LRjhVNUJqbGJkeEhz",
-  "gas:CBMirAFBVV95cUxORDI1dlcxQ3J5LThNdlluVzg4cUhHUzBHNDA5XzlnYzVWUEVnRWxpTjVSZFZUU1ZGbVVFaXVqZ2NfNElUNlIzdVF1SnNUNUZNXzNIYTQ5bDhaRU0wUUN3Y2wxWTRVTVpiOFdxaTZyMmVwVzdjbEtYbC1EOEF5aWVRbmRBbEY2NXMxaEdGZ3E2T1h0UUYxUEhPVW44OTJ4alFqWU1SLWUwSHZQZjNV"
+  "gas:CBMirAFBVV95cUxORDI1dlcxQ3J5LThNdlluVzg4cUhHUzBHNDA5XzlnYzVWUEVnRWxpTjVSZFZUU1ZGbVVFaXVqZ2NfNElUNlIzdVF1SnNUNUZNXzNIYTQ5bDhaRU0wUUN3Y2wxWTRVTVpiOFdxaTZyMmVwVzdjbEtYbC1EOEF5aWVRbmRBbEY2NXMxaEdGZ3E2T1h0UUYxUEhPVW44OTJ4alFqWU1SLWUwSHZQZjNV",
+  "gas:CBMihgFBVV95cUxOYl9YdGJIalZuSzB4Z3p6Y2EtTzF0ZXV2b2drSUNSellmREZITnJzNlJleTlpbGMyZnV1Wm9KZGRmUTFEamxQM0VaY0RmeDVjcl9saFlJeTgxNkczb09yb2E4VHdOSEdDdEU1RkRrZlgtck9mYTd6WXI4NFliYlE5QllndkhQUQ",
+  "gas:CBMiowFBVV95cUxOVjVGbnlocHh4blM2aXQ3dUlIaWduTjloQWItZkpIMXVUYkQ1bjN0dUx5LXJONlVaVkc3cFQxUjVtWERvWVVaLXRNazFubnl2aVJIQ25RQUJ0Qi03RnZoUlNJejNJYjRsbzlUeVJjSUoxdjNVdTVRdElMeVJsWnJ4eGk1SGl6T3ZSdWNMdEZLUjFLOHR5bl9BU0h6TEY3dUQtMnQ4",
+  "gas:CBMiwwFBVV95cUxOQTRrMzQ1MWwwQk9GczNhdmpjcEtnQXI3VTdoM3JGbUY2c2prbmNxWGpwRXp2a2paajItT1hpZTZ6WllBa1QtSVhfV2YtTVpMREM2d3NoMklubXRkSXhzbnFFUEhUVS1adFdvOWk4UkpLWDZ5aHRQZkFqdkNINmxqVzkzamlLWE1wdnI5M0hxcS1oMVNzTGNLRVJCcXJuMjZ4UEowdE9xaFg0bU44VHl6b3hPVXJQR3FLdjI2WXpxZFhZOGM",
+  "gas:CBMirwFBVV95cUxQaGRRMGRoTTJfdW9iR0txNGpSR0VhdEtKVGxuNFp3UGdqZE83TFVXa3hLMTFVM0JMU19wMm1JY3VxOHVYT1FjTGpkM0wyQ09IVFhnUWJXdnQzdks1d3dvaTlnUU9iMUtsQXp2c3JsSV8tc2RHalRZMTUxeGxfdjRPU3JENjVRSEhEU0ZfQjhSYVNJSTRxRlJKR1AtZTVDOVhJYl9UcjdBMXgxTk4yWVRj"
  ],
  "shows_last_day": "2026-12-15",
  "shows_init": "2026-10-22",
@@ -7211,10 +7211,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153052",
-  "tg:FinancialJuice/153053",
-  "tg:FinancialJuice/153054",
-  "tg:FinancialJuice/153055",
   "tg:FinancialJuice/153057",
   "tg:FinancialJuice/153056",
   "tg:FinancialJuice/153058",
@@ -8010,26 +8006,14 @@
   "tg:FinancialJuice/153846",
   "tg:FinancialJuice/153849",
   "tg:FinancialJuice/153850",
-  "tg:FinancialJuice/153851"
+  "tg:FinancialJuice/153851",
+  "tg:FinancialJuice/153855",
+  "tg:FinancialJuice/153854",
+  "tg:FinancialJuice/153853",
+  "tg:FinancialJuice/153852"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797051168.1571183,
-   "Sk|Va|au|ky|lt|t的|ul|yV|一位|不再|与该|业S|业务|中心|为数|也不|人表|们也|们的|企业|位发|作为|作推|全退|公司|其持|再与|再符|出其|创企|初创|务活|动已|华尔|发言|司合|合作|合我|后已|团曾|完全|尔街|已不|已完|心初|心项|我们|投资|报软|持股|据中|据华|推进|数据|数月|日报|曾作|月此|标我|此后|活动|的业|的投|的目|目标|示软|符合|者数|股S|街日|表示|言人|该公|资者|软银|进数|退出|银一|银集|集团|项目"
-  ],
-  [
-   1797055974.7068098,
-   "AI|AN|An|I实|NT|O早|TO|cA|hr|ic|nt|op|pi|ro|th|利轻|国金|塔林|安全|实验|室重|扬塔|批A|投资|报A|据英|方扬|早期|时报|期投|林批|英国|融时|资方|轻安|重利|金融|验室"
-  ],
-  [
-   1797058752.787327,
-   "02|11|12|1月|20|23|26|27|2日|2月|3日|6年|7年|AI|CE|Ca|EO|IC|I产|I投|OI|O精|RO|ap|ex|pe|xR|x指|下修|不排|不确|业信|业发|业基|两难|中主|中信|临持|主动|于两|产业|人权|人民|仁勋|仍面|从对|以及|件料|价逻|任1|任C|份的|会标|伟达|体硬|使得|信任|信证|修2|全球|分配|创始|券表|力分|动下|勋2|半导|博弈|及1|双重|发展|可能|合规|同时|向产|听证|响从|响来|四季|四重|回归|因素|国际|在2|地人|基本|境地|增强|处于|头在|始人|威产|季度|定价|定性|对美|对英|导体|将继|展国|展的|巨头|年1|年C|年四|度财|弈的|引的|强同|归以|影响|得A|志美|性等|性逐|慎的|战不|技巨|技股|投资|报中|持续|持谨|指引|挑战|排除|政治|料将|日回|日离|时全|月1|月2|月份|本面|权威|束创|来看|标志|民财|治博|渐增|点黄|球A|由产|的不|的双|的可|的听|的定|的影|的挑|的观|看合|硬件|确定|示对|离任|科技|等仍|精力|素使|约束|继续|续处|续性|续的|美股|股半|股持|股的|股科|能美|英伟|表示|观点|规约|证会|证券|谨慎|财报|财讯|资持|转向|辑由|达的|逐渐|逻辑|配四|重因|重影|际政|除科|难境|面临|面转|黄仁"
-  ],
-  [
-   1797062506.2982585,
-   "AO|D监|FS|LA|O特|SD|SL|TS|乌拉|亚乌|伦比|利哥|功能|南美|和阿|哥伦|在智|圭和|将很|廷推|很快|快在|拉F|拉T|拉圭|推出|斯拉|智利|根廷|比亚|洲该|版登|特斯|登陆|监督|督版|美洲|能将|该功|阿根|陆南"
-  ],
   [
    1797064494.3463194,
    "12|2日|AN|A在|A里|NA|上午|下的|与会|与确|专用|乐部|也已|了与|仍可|会员|使用|信息|俱乐|值机|停了|停未|停止|全日|公司|关的|典机|出该|击A|分服|到重|前正|务已|务目|午起|受到|变更|可进|司A|司运|否存|员专|员信|响恢|因系|在1|在线|在网|在调|复的|大影|天上|存在|尚未|已停|已暂|当天|录状|影响|态下|恢复|息相|报道|指出|据日|接收|收也|攻击|故障|新机|新闻|新预|方面|无法|日空|日经|日表|时间|是否|暂停|更与|有受|服务|未登|未确|机票|机等|查是|止报|正在|没有|法使|特典|状态|用登|用页|电话|登录|的会|的在|的新|的时|的特|的电|的预|目前|相关|确定|确认|示因|票等|票预|程俱|空公|空航|等仍|等新|等服|等部|系统|线机|经新|络攻|统故|网络|自当|航空|营方|行与|表示|订变|订的|订等|订预|认值|话接|该航|调查|起暂|运营|进行|道全|道指|部分|部的|里程|重大|间尚|闻报|障自|面无|面没|页面|预订"
@@ -11213,17 +11197,25 @@
   [
    1797425168.8287222,
    "02|13|20|27|3公|7财|AM|Co|DC|EP|MD|PS|S预|We|av|eW|ea|e盘|or|re|ve|于预|光科|公司|前升|前飙|升1|升幅|司2|后E|大至|幅扩|年调|扩大|技A|技盘|捷普|整后|普科|期美|期高|盘前|科技|美光|至5|调整|财年|预期|飙升|高于"
+  ],
+  [
+   1797425422.2067451,
+   "02|0创|16|20|22|27|62|7年|EG|G数|LS|SE|一份|三升|三菱|上加|上涨|不太|不断|个半|中表|为日|为美|也不|五的|以来|份报|会议|使日|供支|储2|储的|元兑|元周|元提|元的|克哈|兑日|具限|分困|创四|制性|加息|动美|势将|十分|升温|升至|半月|即使|受市|可能|告中|周三|周五|哈尔|四个|因此|团的|困难|在一|在周|场对|场显|场较|太可|央行|如预|对美|将十|尔彭|尼在|尼表|币政|市场|年加|彭尼|德里|性因|息也|息的|扭转|报告|据显|推动|提供|撑L|支撑|政策|数据|断升|新高|日元|日本|日联|显然|显示|更具|月以|期不|期在|本央|来的|此要|涨趋|温推|然认|的上|的德|的新|的货|的预|示即|示受|示市|立场|策会|策立|美元|美联|联储|联金|能为|至1|菱日|融集|行如|行更|表示|要扭|认为|议上|货币|趋势|转美|较日|里克|金融|限制|集团|预期|高哈"
+  ],
+  [
+   1797425959.2551398,
+   "AI|An|Ax|IA|I企|I模|Me|Op|Sp|X等|ac|a和|ce|c谷|eX|en|et|hr|ic|io|nA|nt|op|os|pa|pe|pi|ro|ta|th|xi|一代|业包|业明|产品|仍持|代A|企业|作诉|停新|全隐|公司|关技|其正|包括|发工|发并|发的|发美|叫停|司要|合提|合起|名州|和S|和开|品存|四名|四州|国四|在安|在开|型开|型的|多家|存在|安全|家A|察长|对的|州检|州联|工作|并要|开发|患仍|技术|括O|持续|指控|控多|推进|提起|新一|新模|时叫|明知|暂时|暂缓|术研|检察|模型|歌M|歌等|正在|求暂|求法|法院|的产|的企|的训|相关|知其|研发|等A|等公|练和|续推|缓新|美国|联合|联邦|要求|训练|讼指|讼针|诉O|诉讼|谷歌|起联|起诉|进相|邦诉|针对|长联|院暂|隐患"
+  ],
+  [
+   1797426081.062055,
+   "0亿|78|80|Co|Ra|am|at|e领|mp|oa|p在|tu|ue|中估|亿美|估值|值达|元彭|到7|在C|彭博|投的|的融|美元|融资|资轮|轮中|达到|领投"
+  ],
+  [
+   1797426139.8400729,
+   "0亿|23|36|60|Da|ab|at|br|ck|ic|ks|ri|s获|ta|一轮|亿美|估值|值升|公司|升至|华尔|司D|尔街|得新|投资|报数|据华|据智|数据|新一|日报|智能|美元|能公|至2|获得|街日|资估|轮投"
   ]
  ],
  "futu": [
-  "futu:1007437698",
-  "futu:1007437689",
-  "futu:1007437582",
-  "futu:1007437566",
-  "futu:1007437561",
-  "futu:1007437538",
-  "futu:1007437524",
-  "futu:1007437522",
   "futu:1007437243",
   "futu:1007437214",
   "futu:1007438462",
@@ -12015,13 +12007,17 @@
   "futu:1007547815",
   "futu:1007547816",
   "futu:1007547799",
-  "futu:1007547751"
+  "futu:1007547751",
+  "futu:1007550320",
+  "futu:1007550129",
+  "futu:1007549757",
+  "futu:1007549563",
+  "futu:1007549534",
+  "futu:1007549141",
+  "futu:1007548991",
+  "futu:1007548924"
  ],
  "news_recent": [
-  [
-   1796698520.3211396,
-   "consider deadline directors earnings further meet nvidia postponement rushes semafor"
-  ],
   [
    1796700848.9374113,
    "australia forecasts full impact increases next rate rba show treasurer treasury two unfold week year"
@@ -15217,6 +15213,10 @@
   [
    1797424921.0896895,
    "billionaire dalio debt defaulting devalue dollar instead ray"
+  ],
+  [
+   1797426144.3504696,
+   "court development filing halt high independent order oversight release risk safety seek states systems without"
   ]
  ],
  "opt_daily_embed": {
