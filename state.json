@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213571",
-  "wscn:3213570",
-  "wscn:3213569",
   "wscn:3213568",
   "wscn:3213566",
   "wscn:3213564",
@@ -1709,7 +1706,10 @@
   "wscn:3216411",
   "wscn:3216414",
   "wscn:3216413",
-  "wscn:3216412"
+  "wscn:3216412",
+  "wscn:3216420",
+  "wscn:3216419",
+  "wscn:3216418"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797446072.0101783,
+ "congress_last_check": 1797447928.3898163,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3606,7 +3606,7 @@
   "market_fg:2026-12-16",
   "movers_pre:2026-12-16"
  ],
- "earnings_last_check": 1797447299.7562163,
+ "earnings_last_check": 1797448053.6355362,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4035,7 +4035,7 @@
   "er:2026-12-16:ABM",
   "er:2026-12-16:JBL"
  ],
- "gas_last_check": 1797446580.3385303,
+ "gas_last_check": 1797447814.2102432,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7216,11 +7216,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153199",
-  "tg:FinancialJuice/153198",
-  "tg:FinancialJuice/153201",
-  "tg:FinancialJuice/153200",
-  "tg:FinancialJuice/153202",
   "tg:FinancialJuice/153206",
   "tg:FinancialJuice/153205",
   "tg:FinancialJuice/153204",
@@ -8015,22 +8010,15 @@
   "tg:FinancialJuice/153997",
   "tg:FinancialJuice/153996",
   "tg:FinancialJuice/153995",
-  "tg:FinancialJuice/153994"
+  "tg:FinancialJuice/153994",
+  "tg:FinancialJuice/154002",
+  "tg:FinancialJuice/154001",
+  "tg:FinancialJuice/154000",
+  "tg:FinancialJuice/153999",
+  "tg:FinancialJuice/153998"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797258693.8691342,
-   "00|01|02|05|08|0指|0点|14|15|18|20|22|23|24|25|29|2报|32|35|36|46|49|4点|50|52|5报|62|6点|70|81|89|8点|90|96|9点|业平|克综|合指|均指|工业|幅0|平均|开1|开2|开3|报2|报4|报7|指数|数高|斯工|斯达|普5|标普|涨幅|点涨|点纳|点道|琼斯|纳斯|综合|达克|道琼|高开"
-  ],
-  [
-   1797258695.325581,
-   "00|01|02|0指|10|11|14|16|1A|1标|1美|21|25|2美|3中|4C|5C|An|CQ|Co|QQ|Q跌|We|av|c跌|eW|ea|e跌|hr|ic|nt|op|or|pi|re|ro|th|ve|中概|光科|克1|初特|多涨|开盘|想涨|技闪|拉涨|指数|数涨|斯拉|斯达|普涨|标普|概股|涨0|涨1|涨2|特斯|理想|盘初|盘纳|科技|纳斯|美光|美股|股开|股理|股盘|至多|跌1|跌3|达克|迪至|闪迪"
-  ],
-  [
-   1797258697.7362776,
-   "23|32|3期|AI|El|FA|FF|Fa|Fu|IU|In|I期|S盘|US|ad|ar|ay|cF|cI|ct|da|eI|ec|el|en|ge|ic|ig|le|li|ll|nc|nt|ra|re|ri|tE|te|tr|tu|ur|ut|yF|上涨|与机|业务|中上|人技|价格|具身|出售|出整|击查|制造|务并|动较|受宣|向具|响F|售汽|器人|大请|宣布|布出|并退|影响|意风|技术|整车|智能|期权|术影|机器|权价|权链|查看|格波|汽车|波动|注意|涨3|点击|盘中|看F|能与|请注|身智|车业|车制|转向|较大|退出|造转|险点|风险"
-  ],
   [
    1797258813.421603,
    "00|02|04|08|0指|0点|10|12|14|16|22|23|24|26|29|2报|2月|2点|32|36|3报|43|49|4报|4日|50|68|69|6点|70|7点|82|83|87|90|一开|上涨|克综|合指|周一|幅0|开盘|报2|报4|报7|指数|数1|斯指|斯达|日周|普5|月1|标普|涨1|涨8|涨幅|点涨|点纳|点道|琼斯|盘上|纳斯|综合|达克|道琼"
@@ -11218,15 +11206,21 @@
   [
    1797447290.4991984,
    "了旧|事件|件影|全事|司法|响了|国司|安全|影响|旧系|法部|系统|络安|网络|美国|部网"
+  ],
+  [
+   1797447739.6209004,
+   "们呼|会议|务部|卢特|吁调|员们|呼吁|商务|国会|国国|尼克|查商|特尼|美国|议员|调查|部长|长卢"
+  ],
+  [
+   1797448040.3216157,
+   "02|20|27|7年|Ba|Ti|ak|er|im|ke|mB|r在|一份|一定|上半|中指|乎是|也显|于利|他补|们预|份报|会出|估值|似乎|但出|但预|体看|保持|值也|偏高|元会|元估|元出|元在|元的|充道|全球|出现|出美|利差|利率|半年|及全|合理|同时|告中|回调|因此|国及|在2|在一|外汇|宏观|定程|对2|对于|将保|尽管|差而|已显|市同|师T|年上|年将|年美|度的|得偏|德意|德银|志银|性但|总体|意志|我们|报告|持对|持韧|指出|时相|是合|显得|显著|此他|汇宏|涨观|点但|率利|现一|现回|现已|球股|理的|略师|的回|的德|的总|的表|相对|看涨|示尽|程度|策略|管我|管该|维持|美元|美国|而言|股市|著跑|行维|行表|补充|表现|表示|观点|观策|言美|计美|该行|调似|调外|赢美|跑赢|道尽|银2|银行|韧性|预计|高因"
+  ],
+  [
+   1797448100.0168192,
+   "0届|12|20|AI|I安|一份|一套|三支|中表|主党|举行|了一|于人|些原|人周|人工|人表|人还|他赞|价他|任众|任的|份声|众议|众院|会初|会并|传票|作据|作证|候任|先进|党人|全测|公室|关立|划就|则将|则民|则进|初期|制A|制作|制性|办公|动用|即将|原则|同了|否支|听证|周三|哈基|国众|国会|国候|在声|在第|型进|基于|基姆|声明|外众|套原|姆杰|安全|定价|室在|室的|对先|导明|将在|将就|将指|就人|就任|就是|届国|工作|工智|年的|并动|并支|弗里|强制|性独|投票|持对|持强|持禁|持这|指导|据杰|控定|支持|斯办|斯支|斯民|明中|明年|明称|是否|智能|期就|权强|杰弗|模型|止基|民主|法外|法工|测试|独立|用传|的一|的监|的立|的美|监控|相关|示这|示除|票权|票该|禁止|称美|立安|立法|第1|美国|能举|能模|能的|能相|行听|行强|行投|表示|计划|计将|议长|议院|证会|试即|试并|该办|赞同|过人|还计|这些|进人|进行|通过|里斯|长哈|长杰|院民|院议|院预|除通|预计"
   ]
  ],
  "futu": [
-  "futu:1007460094",
-  "futu:1007460032",
-  "futu:1007460006",
-  "futu:1007459994",
-  "futu:1007461071",
-  "futu:1007460742",
   "futu:1007460182",
   "futu:1007460133",
   "futu:1007461985",
@@ -12020,25 +12014,15 @@
   "futu:1007577937",
   "futu:1007577905",
   "futu:1007577866",
-  "futu:1007577767"
+  "futu:1007577767",
+  "futu:1007578870",
+  "futu:1007578860",
+  "futu:1007578835",
+  "futu:1007578830",
+  "futu:1007578831",
+  "futu:1007578825"
  ],
  "news_recent": [
-  [
-   1796760205.4336278,
-   "boosting discuss east energy flows invites middle oil traders"
-  ],
-  [
-   1796760446.015371,
-   "across capabilities citi controls data firm made management our progress risk significant strengthening"
-  ],
-  [
-   1796760863.0715556,
-   "$aapl apple engineers hardware resolve snags software working"
-  ],
-  [
-   1796760865.2805476,
-   "$aapl 2027 aims apple consumer end higher homeview release"
-  ],
   [
    1796760867.327896,
    "$aapl apple launch next powered pushes robot tabletop year"
@@ -15222,6 +15206,22 @@
   [
    1797446933.5398982,
    "attack chinese cryptography curve elliptic find internet model openai researcher secures theoretical uses way"
+  ],
+  [
+   1797447807.2477775,
+   "bessent live secretary speaks treasury watch"
+  ],
+  [
+   1797447809.2615912,
+   "canadian carney deal detailed officials potential talks trade"
+  ],
+  [
+   1797447867.1639674,
+   "call commerce lawmakers lutnick probe sec"
+  ],
+  [
+   1797447924.6674592,
+   "canada carney deals nations other tariff there trade zero"
   ]
  ],
  "opt_daily_embed": {
