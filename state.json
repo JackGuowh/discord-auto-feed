@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43012",
-  "truth:https://www.trumpstruth.org/statuses/43013",
   "truth:https://www.trumpstruth.org/statuses/43003",
   "truth:https://www.trumpstruth.org/statuses/43004",
   "truth:https://www.trumpstruth.org/statuses/43005",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/43954",
   "truth:https://www.trumpstruth.org/statuses/43958",
   "truth:https://www.trumpstruth.org/statuses/43959",
-  "truth:https://www.trumpstruth.org/statuses/43960"
+  "truth:https://www.trumpstruth.org/statuses/43960",
+  "truth:https://www.trumpstruth.org/statuses/43961",
+  "truth:https://www.trumpstruth.org/statuses/43962"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213641",
   "wscn:3213639",
   "wscn:3213637",
   "wscn:3213638",
@@ -1709,7 +1708,8 @@
   "wscn:3216494",
   "wscn:3216501",
   "wscn:3216500",
-  "wscn:3216497"
+  "wscn:3216497",
+  "wscn:3216503"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797463397.776838,
+ "earnings_last_check": 1797464282.2238147,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4039,7 +4039,7 @@
   "er:2026-12-16:MLKN",
   "er:2026-12-16:LEN"
  ],
- "gas_last_check": 1797462678.77693,
+ "gas_last_check": 1797463933.8622332,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6288,7 +6288,6 @@
   "tg:disclosetv/22429"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45732",
   "tg:insiderpaper/45731",
   "tg:insiderpaper/45730",
   "tg:insiderpaper/45729",
@@ -7087,7 +7086,8 @@
   "tg:insiderpaper/46570",
   "tg:insiderpaper/46575",
   "tg:insiderpaper/46571",
-  "tg:insiderpaper/46576"
+  "tg:insiderpaper/46576",
+  "tg:insiderpaper/46577"
  ],
  "opt_daily": "2026-12-16",
  "opt_flow_last": 1793045302.4056692,
@@ -11227,8 +11227,6 @@
   ]
  ],
  "futu": [
-  "futu:1007488289",
-  "futu:1007488255",
   "futu:1007488240",
   "futu:1007488225",
   "futu:1007488143",
@@ -12026,7 +12024,9 @@
   "futu:1007592736",
   "futu:1007592089",
   "futu:1007592069",
-  "futu:1007593165"
+  "futu:1007593165",
+  "futu:1007594278",
+  "futu:1007593875"
  ],
  "news_recent": [
   [
