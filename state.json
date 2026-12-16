@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213160",
-  "wscn:3213176",
   "wscn:3213202",
   "wscn:3213201",
   "wscn:3213200",
@@ -1709,7 +1707,9 @@
   "wscn:3216275",
   "wscn:3216274",
   "wscn:3216273",
-  "wscn:3216272"
+  "wscn:3216272",
+  "wscn:3216285",
+  "wscn:3216284"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3605,7 +3605,7 @@
   "movers_post:2026-12-15",
   "market_fg:2026-12-16"
  ],
- "earnings_last_check": 1797428510.4115362,
+ "earnings_last_check": 1797429319.929853,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4034,7 +4034,7 @@
   "er:2026-12-16:ABM",
   "er:2026-12-16:JBL"
  ],
- "gas_last_check": 1797428091.4563253,
+ "gas_last_check": 1797429320.108197,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4141,8 +4141,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMipwFBVV95cUxNa2UtSUR6b2E5VGJjeUJxVGdVN0IwWk5nYW93cmoycUVjM2xoMmI3Ymh5VWxZbUVNV2NSNHd6WHlCNnNXTzJsTmpaM054dXIydlNIT2F2M0lGOWRXNWM3WFl4LWhUVW9hbXk0a0NQSHpSdlk1Q3BuUkRQTTNKcmYzM0FnUEYxNnFrNXJHOXlsRHZjcWZUN1hMY0ZlTzRseTFXRmJtNlpLZw",
-  "gas:CBMiogFBVV95cUxQWDl5OU96S2d5cGtJdGJfOThRN1JROXh3OXdKZS1pSTJNQks4X0lkX29zRm84LTBkSEhpY3I1Z054dmZMRUZRQ092cHVDRnpKUU5qbG5yNGVnRGpQT0NHS1dycXRWdEVMSGZ2Z3J3YzVEUUIwdGF3T1ZicVg2WmtpR3lmTF92UnJxNnNremJtRWtxRnlWb1ZvaERfTnUyeHoxWnc",
   "gas:CBMiqAFBVV95cUxPcXJHTjNtamlLN0hrdU9PeWR5T2hXdERHcTRlRTIxaE1FWUN3UXlsX3U2NnFjdVNYRGwxcDZpV1I5b2hncUVTQm13QjE5NURtT0M2RVRfRUpLREpzNUNhR2VfYWxUQzZxamJvMC1xQTF1ZHZ3N0xkWUcwU2VpZVhZM0lyUG1xYVY1aDYyS1hlQ3NhTlJUQ1k1a2NVdXdEX3BXSVhKMzJsRzA",
   "gas:CBMivgFBVV95cUxQb0FwYVh5R3hNWTdMZVRxeHpRLWtZYUNsVEpjckVUOTZBeDZfc1N6dzJndmhlWDhoejFMbHFXS3ZGRWJIUHFKVWYxcGlKM3hpVWoxaTV0RnhHUUVPakJZS0xsbHBqaDktMzJaOEJlblJ6SHZPMTNvT2JIUXJ1Uk5WallaRXRSQWV0NG9Nb1pSQTZONXRIT2lrSEU1dUhEZW9tQWFKd2RqLTY1dXM5YzFiR0h3WXhxOHZwdXBlZXpB",
   "gas:CBMiqAFBVV95cUxQaTV1N3U4TGI3bENWMDk0Qk5OcWpVMDI1VnoyY1JYSWdvcXdvTFV0RzV4Y1VNdXVJa09jTUdqZVJDVkE5aTZ4eFpITENSMEwzT2JRbFNIcTdPY3ZhTFl2NGkxajhQNTYzLVJOQVZ6TzFmSWUtLVpLaTd4Ql9KRUhMUnZ5NjFCRGtFZE5lYlF3SjVqQXB1N2pHX0tCVXNEb3RhV3pXQ0h5Mlg",
@@ -4940,7 +4938,9 @@
   "gas:CBMirwFBVV95cUxQaGRRMGRoTTJfdW9iR0txNGpSR0VhdEtKVGxuNFp3UGdqZE83TFVXa3hLMTFVM0JMU19wMm1JY3VxOHVYT1FjTGpkM0wyQ09IVFhnUWJXdnQzdks1d3dvaTlnUU9iMUtsQXp2c3JsSV8tc2RHalRZMTUxeGxfdjRPU3JENjVRSEhEU0ZfQjhSYVNJSTRxRlJKR1AtZTVDOVhJYl9UcjdBMXgxTk4yWVRj",
   "gas:CBMiqAFBVV95cUxPWDBSNFk3blAxc0ZiWDJBRWtLcWlOTENqMnlfajh0aV80MC1xSDFfMWE2X2dXMzNLdUczSHEyRzBTck5YNVhrRTZ1WUdNMGZpTDJRaXllTElSdVFETzdNWEVsMHNaaV9GTWxDcEdCaGFhajQ3cnVQSjZwOTEzOTRpeWdrWHlFNWtXTEdOYlpNSHA0VFphb2xzS0YtTHdzS2VsS0QzOXhHbVQ",
   "gas:CBMiU0FVX3lxTE96RXo0eTh5Y3JpZlYxNWF3WlhndG9rTThpRTU2LUtMbVdrclpScWJCMmgxRWw3aTQ5SXIyVkZHc2tlVGgyTDdIWVlkeVhWNktPckFB",
-  "gas:CBMivAFBVV95cUxNdTQwbk9LQnhIMmZ0d1BlTjhKRThhRzJRN29Da09fOG05Njkza3QtMmc5Qk5fQ1o4eV9udEZaWW9IMXRoRkU2WGdWOW13enk2NXMyRHR4Ui1feVF4eUVlVE5FRU9sZGJWWW5TbVFVTjY2OVJMdXJBRHEybzdDamV3YTRCZlFBLTRYTlRKZklOU3ZiQXZidldvMElEUDVXOF9KVEVQMmEtdlV6YkZhbTNLT0dXNmZ4OGYzckFkcg"
+  "gas:CBMivAFBVV95cUxNdTQwbk9LQnhIMmZ0d1BlTjhKRThhRzJRN29Da09fOG05Njkza3QtMmc5Qk5fQ1o4eV9udEZaWW9IMXRoRkU2WGdWOW13enk2NXMyRHR4Ui1feVF4eUVlVE5FRU9sZGJWWW5TbVFVTjY2OVJMdXJBRHEybzdDamV3YTRCZlFBLTRYTlRKZklOU3ZiQXZidldvMElEUDVXOF9KVEVQMmEtdlV6YkZhbTNLT0dXNmZ4OGYzckFkcg",
+  "gas:CBMiqAFBVV95cUxOR21hNzZlZlA1SExNaE1PamdWcl91SnpmWHIteDZQMlNSN21TczVINDhnNkNhWXVUQnNrSjZSNjVULXRPSGljQ01jMHVjdk9JaU1qTHJwcThWbkpjejlBbkpyMDdvVXJ6M0dsdVZmOHd5WkthekZteVo5aEkySWtmNFFYbk9ndjdHbmkzMWZ2SkxDVlVkQW5KaDFYanU0ZUtsSnpxdnlyQWM",
+  "gas:CBMilgFBVV95cUxOeXN5Yzc3cWotY3pYV3F3VGM2dXdKOGxFcXNBVmVkMnh2YU91bWw4a0c1ckpYa2FEZmJDcUFnajBqSDMteWZJT0dWN185SFBZOTJWcTVhZ2VYS1I3eU9YSk83QldoWHVMdkk0NlY5X3V0V2xXbXdjeUdaSmwtbFVvemJRMElTcDZXSkxfanRqTGEwZEdaOVE"
  ],
  "shows_last_day": "2026-12-15",
  "shows_init": "2026-10-22",
@@ -6275,7 +6275,8 @@
   "tg:disclosetv/22421",
   "tg:disclosetv/22422",
   "tg:disclosetv/22423",
-  "tg:disclosetv/22424"
+  "tg:disclosetv/22424",
+  "tg:disclosetv/22425"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45699",
@@ -7212,10 +7213,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153067",
-  "tg:FinancialJuice/153066",
-  "tg:FinancialJuice/153065",
-  "tg:FinancialJuice/153064",
   "tg:FinancialJuice/153078",
   "tg:FinancialJuice/153077",
   "tg:FinancialJuice/153076",
@@ -8011,7 +8008,11 @@
   "tg:FinancialJuice/153868",
   "tg:FinancialJuice/153867",
   "tg:FinancialJuice/153866",
-  "tg:FinancialJuice/153865"
+  "tg:FinancialJuice/153865",
+  "tg:FinancialJuice/153875",
+  "tg:FinancialJuice/153874",
+  "tg:FinancialJuice/153873",
+  "tg:FinancialJuice/153872"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11217,13 +11218,6 @@
   ]
  ],
  "futu": [
-  "futu:1007440868",
-  "futu:1007440804",
-  "futu:1007440763",
-  "futu:1007440737",
-  "futu:1007440724",
-  "futu:1007440418",
-  "futu:1007440323",
   "futu:1007440283",
   "futu:1007440261",
   "futu:1007440231",
@@ -12016,13 +12010,16 @@
   "futu:1007552810",
   "futu:1007552808",
   "futu:1007552811",
-  "futu:1007552770"
+  "futu:1007552770",
+  "futu:1007555809",
+  "futu:1007555602",
+  "futu:1007555373",
+  "futu:1007555180",
+  "futu:1007555050",
+  "futu:1007555046",
+  "futu:1007554918"
  ],
  "news_recent": [
-  [
-   1796708353.4600792,
-   "catfish china compete create customer driving effect experience full genuine industry pushing rollout self tesla"
-  ],
   [
    1796717289.888437,
    "amazon cloud designates dma microsoft services under"
@@ -15218,6 +15215,10 @@
   [
    1797428507.4588118,
    "bessent economic healey met priorities secretary shared treasury"
+  ],
+  [
+   1797428732.9169567,
+   "bessent chancellor healey implications market secretary talk treasury vision year"
   ]
  ],
  "opt_daily_embed": {
