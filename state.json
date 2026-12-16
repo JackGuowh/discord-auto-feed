@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213018",
   "wscn:3213017",
   "wscn:3213016",
   "wscn:3213015",
@@ -1709,7 +1708,8 @@
   "wscn:3215870",
   "wscn:3215881",
   "wscn:3215886",
-  "wscn:3215884"
+  "wscn:3215884",
+  "wscn:3215887"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797380733.856318,
+ "earnings_last_check": 1797381597.979022,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4031,7 +4031,7 @@
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN"
  ],
- "gas_last_check": 1797380074.8860235,
+ "gas_last_check": 1797381294.625834,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4138,7 +4138,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi0AFBVV95cUxNZWZSd3FITDRseVlhbkpkcFoyQy14UnlIMUZrQ2FwOXVBY2pWdzNxbXh0eFNuTlNSOTBJeXQ3VkJwbnlTUzVqVXN0eXNVLWhOSk4tZ3JzZ2NFTHZRejZaUXV0czBNR0ZmWG5lOW9wSmR0LS1mS25ock42MTlad1NWRFppNXgtc2ZJbDlJVVp4eUZhN05ES01MelBWSHoydHYyU0JocXQ4VklQcUJjZGFnZVdJbjM0VlAxdktVMWY2WGg3NjdxMjFFR1VBOEI5T0N1",
   "gas:CBMirwFBVV95cUxQT3Fxa1I5VW1zVzg3T2ZUdHQ0dy15amxxNG1ldEVoY0NNdHpIR0RYSkZMQXRTZUJmcGszTWlJTFRZTzZ1bHAzOUdicUgySEFkUEhPRFZHVXVUWWpsUE9DTFV6MjBJUklaNEdBSTN2QVd5T19UZkZvWmQ4d0sxcmNBS0R5TzNydkFwaE9jaHdIcDQ1U3d5dXRGLWNvNXhibTFyOGFSZDVyRzJ0UmNaRWhj",
   "gas:CBMiVkFVX3lxTE1SVjMyVEVaR2NPV0F0LS1KeXNsa3Ffb0I5cnFmbUdMLVo1ZWtRNHVKMzd3c3FVTmF2cTVwd0Zsb0hiaHZPS2pxMzZnM3FXRkx6UGhqZWJn",
   "gas:CBMixgFBVV95cUxNZS1YLU1YaklYODRNZGlxRmVfMW5YbGlNaWxwaU5lTlV0MUdrREJxMWFFVzdZZXB6aE9RRnk1eDRPbWFZYTBxbElhRHNLdnZGblBXUVc2MV9KQXlfQnFXdlRFcmRHOTd4aTJpdmxuTWVmX3pTNjFZMkFiVEFxZlZVXzc5dlhXX1lrTjN1M0dfZGZUOTV2d2sxbkZpVFUzVHBwNkl1S3Z1T3VYM2p0NGZvSzNDdVVWbDJJUG5jaHV2VnUxaEpRWUE",
@@ -4937,7 +4936,8 @@
   "gas:CBMimAFBVV95cUxNNUNiSzQ0WTA4VHJhVlEwbTZQa1M0M2Y3dmszYl9pblJIUnNjajFXc1QxTW5ldjFuQWZZNGtOX3dRMGVNSmUxN04wNUtDVVZlNHFieHFlVTd5SlFfY0toSE9rTDN4RWJyQ1QtZGxMYjgzdGVDT0FZdU9zMmZEUDIzNUhSUGVXVHBYb1N2Q2xsaWFLY0xaNm1IMg",
   "gas:CBMixwFBVV95cUxNRjJUVFhCby1zazJyLXUwQVpvYnFiLXg4WVBjQ241RU1tQm9FVlhjdEtSejhnbHVpUlY3cXZWSWc3cnpsU1NrdjdSX2tuWm1hTnBfWUsxWnVfOTQ2MGpmWFRUMlNmUEdfMVFSMlkxQWx6ZF9nSllRYTIyVFRqSm52MFZXVkRIMG9xanJpYjVfOTY2eFNhZ1cxTzVZdnBDaW5zQjYySXpVRFh6ZmxZbUpiQkVmdmtwYU8zWnREanYtaGU3NGwwZGxN",
   "gas:CBMiygJBVV95cUxPY0tRSWFQTzFfX241R09wYTlacF9TOWhFWExiTmdhYldUUXFjdVFxdDNycWpyY25zMGVGSHZNaS14NlRtTURRcjZfYUNkcVBBNXdiNlNEajJ6R2NyWkhHNHF6Nk1HODBWR1BnZHJKN0QyXzBCU3JUVnMtVUJsMHRBSDdMUXV4WVJ4YUxjajYxekhmT2Q3dENLTW1Hb21fU2VHNVVoNjVMV1F2a0MtX1lRZDZ2eUNBaWJXeUpobWdGMUhKY2RSbnhCdFh6RC1DajBwQjljM2czRERxZnRUZUpkTGJldEk5SHJKdnM0RzhDejFhUzBLY0l6Q3J0SmZVcU1pZkdlYnlZRG1ZRi1vdXVtdnI1eUZuZjBSM2xDa0dFM0M1UlYyeGxzLXk5Q0lGNV8wZUQyVTQzeHhPV09mLXBZX3kxTFRLVjJiOFE",
-  "gas:CBMinAFBVV95cUxPVndXU2F4TlQ2Y2R2OUo4RUZZR1B0akl1LUtiTjYxMXNzZ2FYNE9vYmZtVmx6NG96dnk5eGVHUGRCRzJkQzBDSEVBNUYyMUIwUmFtNkE4cXRKbDVfSGVmMzFDZVcwRlVNSGpBX2Y4alk2QVVPVTJIbXZ0UDFVS0k4czdlWTRSMjlpM2lubmtTN2M4RHFGTEtBNXNNS20"
+  "gas:CBMinAFBVV95cUxPVndXU2F4TlQ2Y2R2OUo4RUZZR1B0akl1LUtiTjYxMXNzZ2FYNE9vYmZtVmx6NG96dnk5eGVHUGRCRzJkQzBDSEVBNUYyMUIwUmFtNkE4cXRKbDVfSGVmMzFDZVcwRlVNSGpBX2Y4alk2QVVPVTJIbXZ0UDFVS0k4czdlWTRSMjlpM2lubmtTN2M4RHFGTEtBNXNNS20",
+  "gas:CBMivwJBVV95cUxQR2ZzeExJRHVrZExDdWJaZWJlcnJESFN0QjJjRFdRcUF2dllDUnY4TEpPeXNrQW03Mm5DQWtzN09hQ0FnaGQtRHNGVXlVdlhTcDdSOXFULXU2VGxfdXI4Q1UzeF93X0pfSVZIMjI0bWlmaFhobkVZLXh2Rk9DR0NPbkl4UDNmSjVsRGN5TW9NcDR1TWZHTXQtUUpfQ1FBOXRRU2RUa3lFUEJheUl6RmI3Y2wycXMtcDdkQ2JnSjRBOERrblFlWnlSSXh1UXo1WTJmVkh4ZUxWUTVQOVpCUDBkOEFySHVrOV80eGdFOV9uSGhQdTNwenJ1Vmw1Q3J2b2FEVS1wQ1FEUWVCVVRsNGptVTVPSlZIMVRkVkxva3lpeWJpSHJ2Sko2ZG54TEh1V0Q5a01IOXpHNHVteVFodnpV"
  ],
  "shows_last_day": "2026-12-15",
  "shows_init": "2026-10-22",
@@ -7207,10 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152975",
-  "tg:FinancialJuice/152974",
-  "tg:FinancialJuice/152973",
-  "tg:FinancialJuice/152972",
   "tg:FinancialJuice/152971",
   "tg:FinancialJuice/152970",
   "tg:FinancialJuice/152969",
@@ -8006,14 +8002,14 @@
   "tg:FinancialJuice/153759",
   "tg:FinancialJuice/153758",
   "tg:FinancialJuice/153757",
-  "tg:FinancialJuice/153774"
+  "tg:FinancialJuice/153774",
+  "tg:FinancialJuice/153778",
+  "tg:FinancialJuice/153777",
+  "tg:FinancialJuice/153776",
+  "tg:FinancialJuice/153775"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797017215.3766196,
-   "BD|CB|C的|DC|一想|不再|不复|中央|中心|事沃|于中|他们|们无|任体|任和|体系|依赖|信任|倡导|储理|兄弟|兴趣|再认|减弱|则的|到他|加密|勒各|化金|去中|各国|和治|回避|国家|国对|在建|复存|多国|央机|央行|字货|存在|家不|密兄|对央|导者|已不|已减|已经|币C|建立|弟旨|弱许|心化|想法|意识|探索|数字|无信|无法|旨在|机构|构框|构的|架加|标已|框架|沃勒|治理|法去|法回|独立|理事|理规|的兴|的无|的机|的目|目标|真探|立于|立独|系的|索这|经意|美联|者已|联储|融倡|行数|规则|认真|许多|识到|货币|赖信|趣已|这一|避依|金融"
-  ],
   [
    1797017217.735362,
    "一部|中涉|主义|义的|也没|事沃|人工|债券|储理|公司|关系|其中|出现|券出|勒如|及的|司债|回调|域通|失是|如果|工智|或公|损失|是资|智能|本主|果人|沃勒|没关|涉及|现回|理事|的一|的损|票或|系其|美联|联储|股票|能领|调那|资本|过股|通过|那也|部分|领域"
@@ -11209,14 +11205,13 @@
   [
    1797380779.344034,
    "00|03|04|0指|10|4标|50|下跌|克1|小幅|幅下|指数|数期|斯达|普5|期货|标普|纳斯|美股|股期|货下|货小|跌0|跌纳|达克"
+  ],
+  [
+   1797380811.7315211,
+   "一起|了一|使巴|关税|到了|加拿|卢拉|和墨|哥走|墨西|大和|巴西|总统|拉特|拿大|政策|普的|朗普|特朗|的关|税政|策使|统卢|西加|西哥|西总|走到"
   ]
  ],
  "futu": [
-  "futu:1007373837",
-  "futu:1007373806",
-  "futu:1007373767",
-  "futu:1007373762",
-  "futu:1007373746",
   "futu:1007373720",
   "futu:1007373704",
   "futu:1007373695",
@@ -12011,17 +12006,14 @@
   "futu:1007467608",
   "futu:1007467495",
   "futu:1007467013",
-  "futu:1007466925"
+  "futu:1007466925",
+  "futu:1007468454",
+  "futu:1007468411",
+  "futu:1007467825",
+  "futu:1007467776",
+  "futu:1007467672"
  ],
  "news_recent": [
-  [
-   1796663232.408527,
-   "$nvda chief compliance find nvidia officer reynolds russell taps"
-  ],
-  [
-   1796663611.5069997,
-   "$nvda 2020 agreement buy bypass cbs chinese chips controlled controls export filings firms government helped made news nvidia secret show state thousands"
-  ],
   [
    1796663910.79575,
    "0bk68gau7r affair asset being board ceo chinese disclose here his https huang intelligence jensen nvidia read rehiring reported sued www"
@@ -15213,6 +15205,14 @@
   [
    1797380294.9754407,
    "$nvda admits affairs ceo foreign having huang jensen nvidia nyt women"
+  ],
+  [
+   1797381058.7411392,
+   "argentina bessent confirms extension line swap treasury"
+  ],
+  [
+   1797381113.3513715,
+   "december flash global japan manufacturing november pmi"
   ]
  ],
  "opt_daily_embed": {
