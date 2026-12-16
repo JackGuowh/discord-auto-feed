@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797422365.8918633,
+ "congress_last_check": 1797424177.294462,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797423662.5045686,
+ "earnings_last_check": 1797424539.8873365,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4030,9 +4030,10 @@
   "er:2026-12-15:HEI",
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN",
-  "er:2026-12-16:ABM"
+  "er:2026-12-16:ABM",
+  "er:2026-12-16:JBL"
  ],
- "gas_last_check": 1797423120.9709382,
+ "gas_last_check": 1797424366.180956,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6276,7 +6277,6 @@
   "tg:disclosetv/22424"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45695",
   "tg:insiderpaper/45698",
   "tg:insiderpaper/45699",
   "tg:insiderpaper/45700",
@@ -7075,7 +7075,8 @@
   "tg:insiderpaper/46553",
   "tg:insiderpaper/46554",
   "tg:insiderpaper/46555",
-  "tg:insiderpaper/46556"
+  "tg:insiderpaper/46556",
+  "tg:insiderpaper/46557"
  ],
  "opt_daily": "2026-12-15",
  "opt_flow_last": 1793045302.4056692,
@@ -7210,7 +7211,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153051",
   "tg:FinancialJuice/153050",
   "tg:FinancialJuice/153052",
   "tg:FinancialJuice/153053",
@@ -8009,7 +8009,8 @@
   "tg:FinancialJuice/153848",
   "tg:FinancialJuice/153847",
   "tg:FinancialJuice/153846",
-  "tg:FinancialJuice/153849"
+  "tg:FinancialJuice/153849",
+  "tg:FinancialJuice/153850"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11215,12 +11216,6 @@
   ]
  ],
  "futu": [
-  "futu:1007433588",
-  "futu:1007433517",
-  "futu:1007433165",
-  "futu:1007433166",
-  "futu:1007435393",
-  "futu:1007435076",
   "futu:1007434809",
   "futu:1007434761",
   "futu:1007434724",
@@ -12014,13 +12009,15 @@
   "futu:1007545995",
   "futu:1007545838",
   "futu:1007545564",
-  "futu:1007545307"
+  "futu:1007545307",
+  "futu:1007547543",
+  "futu:1007547223",
+  "futu:1007546970",
+  "futu:1007546901",
+  "futu:1007546854",
+  "futu:1007546790"
  ],
  "news_recent": [
-  [
-   1796698516.9200447,
-   "fed hikes rates respond trump unhappily"
-  ],
   [
    1796698518.6129856,
    "agreements center data ends meta nyt projects secrecy"
@@ -15216,6 +15213,10 @@
   [
    1797423719.6753721,
    "huang idea irreplaceable nvidia problem sen tillis"
+  ],
+  [
+   1797423817.163393,
+   "bessent implicate lutnick sen tillis tried"
   ]
  ],
  "opt_daily_embed": {
@@ -15226,5 +15227,5 @@
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
  },
- "opt_daily_posted": "2026-12-15"
+ "opt_daily_posted": "2026-12-16"
 }
