@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213589",
-  "wscn:3213587",
-  "wscn:3213601",
-  "wscn:3213600",
-  "wscn:3213599",
   "wscn:3213598",
   "wscn:3213597",
   "wscn:3213596",
@@ -1709,7 +1704,12 @@
   "wscn:3216437",
   "wscn:3216444",
   "wscn:3216442",
-  "wscn:3216447"
+  "wscn:3216447",
+  "wscn:3216457",
+  "wscn:3216455",
+  "wscn:3216454",
+  "wscn:3216453",
+  "wscn:3216451"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15695",
   "tg:WatcherGuru/15697",
   "tg:WatcherGuru/15698",
   "tg:WatcherGuru/15699",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16827",
   "tg:WatcherGuru/16828",
   "tg:WatcherGuru/16830",
-  "tg:WatcherGuru/16831"
+  "tg:WatcherGuru/16831",
+  "tg:WatcherGuru/16832"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797453402.4462984,
+ "congress_last_check": 1797455259.0226936,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3606,7 +3606,7 @@
   "market_fg:2026-12-16",
   "movers_pre:2026-12-16"
  ],
- "earnings_last_check": 1797454449.5278735,
+ "earnings_last_check": 1797455259.3116083,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4035,7 +4035,7 @@
   "er:2026-12-16:ABM",
   "er:2026-12-16:JBL"
  ],
- "gas_last_check": 1797454026.046755,
+ "gas_last_check": 1797455259.4923377,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4142,7 +4142,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi6wFBVV95cUxPUkpGcEpQaktsM0ZZanREbWpsX19DN29YOFVZWlNTaUtDZkliZjFJU21TN3FLQmlSYTlrUXZGcnFWQk4tUWFqVkxMWWs5SUJIU1dpanB2WEZnRExzUU0xdWdiaUFxcVNKeVZqb1lvOXJRM250THN1S1ZEdENYNWUyeHNPNWl6d0pfRHJiRi1KMWY3ZWRtRjFfWnlIRUpyR2ZRd3dPZ0d6UGIweTZ0S1pFS1NBM1dtSl9QSkpETEpLTVJJUWh2NU5WR1A1eWJ0OWg3NDRBZnBLVlJFZG9fOEo3T2cwbUxCVDlNZl9r",
   "gas:CBMiU0FVX3lxTE5wVklyTnZUOUR4OG9LVmNJbG45UXhPR1lWU2xoUmRIVEZKRTdOU1NucmxBdjZzR0wyMXM0NFA3LTNySDZ1RlU0TjNlSmcxYkEyMXZR",
   "gas:CBMiVkFVX3lxTFBZRlZfc0lKS3NZQTl5cWdWLVVhMENWX0dFY3RCMTRxb0d2S0JCeWVNbTNqdlFESkE2aWdNcGdJVWxrRmYzazhnd2FhN3JUeWxGYWlvX0VR",
   "gas:CBMiuwFBVV95cUxPbjRxYTJVU2VyVzRXSUJCbHg1NENfUDNjZjJoeFhBRVFaT2lkY1hiVmJkVDdtT2h2TVV5SHI1R3M2UHV0VFpDd3ZHbkdSY1p4UzJBbERlYkJkRGxZTi00dUdPYllqWURseERXT1Z2MWpjbU5HUVFKQnRjQmtWRHBuU3EtbnpGR2RzWk04ZVUwLTMzX0xyWkxyQmljUXN6dVVfRXhaOXVlQTFTa2VfLW5Rc0Ftczd6U2xPOUVz",
@@ -4941,7 +4940,8 @@
   "gas:CBMipgFBVV95cUxPTGZNZ0hfMTJMZjdHVEthVkVnbzJVNDFyRy1NVElfd0JqX3B1d3hKTU5pTDU0UmQ1a3YxMzBUM2g2NGIzT3c4YjZYem42MXJCUlJ4dFdzUTdmcGZEdlhuNWVRTGRxaXJJbXc4Z2Zza2FlNWVzZGE2aVQ1V3BhdlpjREFkWG9XQjhlX2hidzhoNFhLZWRFLWItRWpkS0RQYnd5OFB5czFn",
   "gas:CBMizAFBVV95cUxNbUEwb1NfcUFNMUlGeW0zNVQtX0trNnU2YVFLT1ZfMXVweXdhY3lqYWdZM0RBdm9sMzh4N2hmVWxVMmhVeFhHeTZrMFN1UGNWMXloeEQ2VjZnVTFyNVNLcWVCMS1lcHJoWGNvSHpweGY1aFBJVG1ySTlKNE45cG1yeFZWYXFCNTFRUGg2aU5kUERxc0N0X0pyVzhzWlpqUEtxeEgzRnBjQ1BiQ0ZKZ2xnUFowaWd5cnBZVGNaWVpmb0QteWQ0aHRoY2tLeTQ",
   "gas:CBMi2AFBVV95cUxPaE0xUDFQeTRZbGhBZ1JJenNpMHNNR1FGUTRvUGxJaTd3djRnYUcxUUZxdkVDaVlkOEFaT25BSTZ6aHl2NlRYaU8zaWVkX01ybTU5OGE4QjF6WE9RdC1JQ2FSaFRjZ1A3ZGZWTUgwdHRGdW1CUF9ZblgwcjduS1JYLTJDX0FNY2F6SmlUX01VN2drQzFyR3dycVpvWnU1dWY1Wk10dVJpZG9ibERsVF9MZFY3OG5YTTM0WWpfejN1cVdSSklHSXVjZ05henhVV09vRklNMVBaNk4",
-  "gas:CBMidkFVX3lxTE5PbGJNcnVuel9zdVl6R3hVbVZHN0NCd1ZvTXhNa0dlcUhTVHN5X0RtaEtsWjVUMnQzS2szZTlGbW51ak5keF9FRGRuX1JLZ1lHS1gxV3lYbGxXRHo2TWdPcWZoeE9QUEhERXVBS3B1NzZwVGpKcXc"
+  "gas:CBMidkFVX3lxTE5PbGJNcnVuel9zdVl6R3hVbVZHN0NCd1ZvTXhNa0dlcUhTVHN5X0RtaEtsWjVUMnQzS2szZTlGbW51ak5keF9FRGRuX1JLZ1lHS1gxV3lYbGxXRHo2TWdPcWZoeE9QUEhERXVBS3B1NzZwVGpKcXc",
+  "gas:CBMiuAFBVV95cUxOY2pSOVVhVjBPeE1Lc3NWUlR0RFVwMnlDLVozenloUDJnRkRfQnp5SmNqU0l0SUdsOWVyMDU2djZuQnA5V2FVVm9LVGtvMi1MTWpHUWZfaXl3Z3dJSERJY1Z0WDZxclIxZjIzMUg1UlV2eDdBY0tVZ2xBc0xyY3lZX18tQ1pmc1dOZnVPQ2o0UWlwZDgwS2pHNDI4R2xoZERTRllBQll5dG1ISHEwbnhPc0ZXUzZkc3J2"
  ],
  "shows_last_day": "2026-12-16",
  "shows_init": "2026-10-22",
@@ -7216,13 +7216,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153229",
-  "tg:FinancialJuice/153228",
-  "tg:FinancialJuice/153227",
-  "tg:FinancialJuice/153251",
-  "tg:FinancialJuice/153250",
-  "tg:FinancialJuice/153249",
-  "tg:FinancialJuice/153248",
   "tg:FinancialJuice/153247",
   "tg:FinancialJuice/153246",
   "tg:FinancialJuice/153245",
@@ -8015,34 +8008,17 @@
   "tg:FinancialJuice/154034",
   "tg:FinancialJuice/154037",
   "tg:FinancialJuice/154036",
-  "tg:FinancialJuice/154035"
+  "tg:FinancialJuice/154035",
+  "tg:FinancialJuice/154044",
+  "tg:FinancialJuice/154043",
+  "tg:FinancialJuice/154042",
+  "tg:FinancialJuice/154041",
+  "tg:FinancialJuice/154040",
+  "tg:FinancialJuice/154039",
+  "tg:FinancialJuice/154038"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797264700.7360177,
-   "00|0美|50|75|80|AN|MA|N目|万事|上调|事达|从7|价从|元上|团将|将万|标价|瑞银|目标|美元|至8|调至|达M|银集|集团"
-  ],
-  [
-   1797264878.9205108,
-   "02|20|27|7年|AA|AP|Bo|D屏|ED|LE|LO|Ma|Mi|O可|PL|Pr|ac|cB|iL|in|kP|ni|ok|oo|o机|ro|产配|停止|可能|在2|场消|备M|屏幕|市场|幕的|年停|息苹|机型|果A|止生|消息|生产|的M|能在|苹果|配备"
-  ],
-  [
-   1797264911.6854434,
-   "24|35|3亿|43|48|5战|8架|F3|LM|MT|N就|TN|丁L|与洛|与美|买最|亿美|价值|伯与|值约|元的|克希|合同|同意|同进|国已|多4|始与|将开|就价|已同|希德|开始|德马|意购|战机|拉伯|最多|机将|架F|沙特|洛克|特阿|的合|约2|美元|美国|行谈|谈判|购买|进行|阿拉|马丁"
-  ],
-  [
-   1797264971.4396143,
-   "0个|80|AI|AS|A能|II|IS|I的|I黑|NA|SA|S软|一个|一轮|专利|严重|个漏|个联|中一|中最|了受|了微|于人|互联|人工|他在|他近|以及|件中|件负|使用|侵的|信息|光的|入侵|其他|击利|击已|击机|利局|利机|利用|务I|单此|即确|及其|及美|受攻|名单|后新|和专|和其|和地|国国|国家|国航|在微|在线|地方|基于|天局|天能|定此|客攻|客新|家航|尚无|局N|局以|州和|工智|已波|广泛|府机|度本|微软|息服|披露|据显|攻击|政府|数据|文首|新一|新袭|方政|无法|显示|智能|曝光|最近|服务|本文|机构|构尚|构的|构遭|查阅|次入|次披|次黑|此次|法立|泛使|波及|洞被|洞该|源专|源部|漏洞|用了|用的|的一|的严|的互|的名|的数|的黑|确定|示在|示美|社查|程度|空航|立即|站和|线服|网信|网站|美国|联网|联邦|能A|能源|航天|航空|行网|被披|袭路|该软|负责|责运|路透|轮基|软件|软广|软软|运行|近8|近曝|透社|遭A|邦州|部和|重程|阅的|露了|露后|首次|黑客"
-  ],
-  [
-   1797265149.0679042,
-   "00|0倍|10|AI|Hu|II|IS|I的|On|Ra|So|S上|ad|al|ar|cR|da|eO|ey|fe|l表|na|oc|r首|uz|yf|ze|一个|一他|一场|一漏|上的|上运|专家|个在|中发|为一|之一|了1|了前|于特|人工|他表|以往|们对|件中|位于|使攻|倍位|全公|全球|公司|击活|击者|利用|到了|到震|前所|加上|动的|动速|华州|单一|发现|发的|变为|司S|司是|味着|和速|在I|在广|地演|场全|多家|大意|奥纳|如此|安全|官奥|家们|家对|家机|对一|对单|尔H|州的|工智|席执|广泛|应用|庞大|度比|度都|引发|往快|微软|快了|性的|惊专|惊人|意味|感到|所未|执行|拉华|攻击|数量|是追|智能|有的|未有|机构|构之|模和|次攻|此次|此迅|比以|泛部|洞利|洞引|洞竟|活动|浪潮|漏洞|演变|潮感|潮表|特拉|犯罪|现的|球性|用加|用的|的单|的多|的应|的微|的程|的系|的网|的行|的规|着漏|示人|示该|示震|程度|竟能|系统|纳尔|络安|络犯|统数|网络|罪浪|署的|者的|能A|能使|能如|行动|行在|行官|表示|规模|该公|踪此|软件|软软|达到|迅速|运行|追踪|速地|速度|部署|都达|量庞|震惊|首席"
-  ],
-  [
-   1797265150.5121517,
-   "0峰|20|G2|二十|人们|们参|加二|十国|参加|团G|国总|国集|客人|峰会|总统|普欢|朗普|欢迎|特朗|统特|美国|迎客|集团"
-  ],
   [
    1797265152.825659,
    "不到|作不|储工|到位|国总|工作|总统|普美|朗普|特朗|统特|美国|美联|联储"
@@ -11218,15 +11194,33 @@
   [
    1797454508.1674283,
    "CX|MN|N制|O计|PC|SM|SP|Sp|TS|XO|XS|ac|ce|eX|pa|人士|使用|划使|制造|台积|士称|息人|消息|用台|电T|积电|称S|芯片|计划|该芯|造该"
+  ],
+  [
+   1797454833.2930844,
+   "00|09|0指|10|11|12|14|15|17|1S|1T|1存|1汤|1科|23|27|29|2A|2成|3标|48|50|51|56|59|5纳|61|7希|7电|8半|8闪|99|9R|9光|9科|9超|AB|AL|B涨|B跌|Co|KL|LA|LB|Mo|O跌|RK|Sp|St|TM|TT|TW|WO|We|X拼|ac|at|av|bi|ce|eS|eW|eX|ea|eg|e初|gy|il|le|ob|or|pa|ra|re|te|tr|ve|y跌|七巨|中C|体指|体设|信板|信网|值科|储芯|光通|克1|分股|初步|半导|块涨|城半|备指|多多|多跌|大市|头指|存储|导体|巨头|市值|希捷|成分|技板|技涨|技股|拼多|指数|捷科|收涨|数初|数涨|斯达|普5|板块|标普|森路|步收|汤森|涨0|涨1|涨2|涨5|涨6|涨8|涨9|片指|电信|科技|约1|纳斯|络指|网络|美股|股七|股中|股指|股费|芯片|设备|费城|超大|跌2|跌5|跌约|路透|达克|迪涨|透T|通信|闪迪"
+  ],
+  [
+   1797454835.6107004,
+   "02|04|09|1阿|2联|3E|3网|4A|4C|4小|4热|67|7日|83|AS|B跌|CQ|EB|ET|F中|HR|KW|QQ|Q涨|R涨|SH|TF|WE|中K|中国|中概|亚迪|体涨|光半|克金|初步|半导|团拼|国指|多多|多至|导体|小鹏|少跌|度美|想初|想涨|拼多|指数|收跌|数初|斯达|日月|易百|月光|概股|步收|比亚|涨0|涨6|涨8|热门|理想|百度|纳斯|网易|美团|联想|股里|至少|超3|跌0|跌1|跌4|跌超|达克|迪跌|里涨|里理|金龙|门中|阿里|鹏比|龙中"
+  ],
+  [
+   1797454952.7879746,
+   "1月|AI|IT|In|Me|Pl|Th|To|aP|at|eI|en|et|fo|he|io|ke|la|ma|ms|nf|n预|ok|on|or|rm|s将|ta|tf|ti|于1|份推|元宇|公司|出A|司M|司将|宇宙|宙公|定预|将于|将根|据角|推出|月份|根据|算T|算该|色设|角色|设定|该公|预算"
+  ],
+  [
+   1797455013.9779563,
+   "1月|AO|ET|In|ME|Me|O将|Pl|TA|Th|aP|at|eI|et|fo|he|io|la|ma|ms|nM|nf|on|or|rm|sM|ta|tf|ti|于1|人工|以控|元预|出人|制以|制成|将于|工智|成本|据T|控制|推出|智能|月推|机制|算机|能词|词元|预算"
+  ],
+  [
+   1797455073.1261177,
+   "00|02|04|06|07|0指|0点|11|12|14|16|17|1点|20|23|29|2月|2点|34|3报|40|42|43|44|47|48|50|60|64|69|6日|6点|74|79|7报|7点|80|85|8报|91|97|三收|上涨|克综|合指|周三|幅0|幅1|报2|报4|报6|指数|收盘|数1|斯指|斯达|日周|普5|月1|标普|涨2|涨3|涨8|涨幅|点标|点涨|点纳|琼斯|盘上|纳斯|综合|达克|道琼"
+  ],
+  [
+   1797455192.1542048,
+   "AE|ET|TA|Te|ch|ec|es|gi|hn|ie|lo|no|og|ol|s完|与T|与科|体与|合并|团与|媒体|完成|成合|技集|普媒|朗普|特朗|科技|集团"
   ]
  ],
  "futu": [
-  "futu:1007473968",
-  "futu:1007473830",
-  "futu:1007473810",
-  "futu:1007476530",
-  "futu:1007476487",
-  "futu:1007475148",
   "futu:1007478076",
   "futu:1007477272",
   "futu:1007477264",
@@ -12020,25 +12014,15 @@
   "futu:1007584056",
   "futu:1007583494",
   "futu:1007583490",
-  "futu:1007583424"
+  "futu:1007583424",
+  "futu:1007584674",
+  "futu:1007584647",
+  "futu:1007584559",
+  "futu:1007584537",
+  "futu:1007584534",
+  "futu:1007584516"
  ],
  "news_recent": [
-  [
-   1796797267.1251237,
-   "advance boj can governor payments say treasury ueda what"
-  ],
-  [
-   1796798820.8438492,
-   "$1000 $1500 cuts micron price rbc target"
-  ],
-  [
-   1796807685.8328714,
-   "5357 allocation auction bids bill day partial rbi treasury"
-  ],
-  [
-   1796811072.082515,
-   "aa3 bonds caa2 center county dallas downgrades mhmr moody negative outlook revenue"
-  ],
   [
    1796811074.1022747,
    "2036 388 austria average bond eu517 million sells"
@@ -15222,6 +15206,22 @@
   [
    1797454446.8066292,
    "$avgo $spcx $tsm broadcom chip developing house manufacture plans sources spacex tsmc use"
+  ],
+  [
+   1797454653.8228352,
+   "$avgo $spcx broadcom chip developing elon musk news own reuters source spacex terminal"
+  ],
+  [
+   1797455256.4934325,
+   "china dinner discussed during guardrails interview night trump tuesday"
+  ],
+  [
+   1797455314.8834517,
+   "decision guardrails inclined make separately something them together trump"
+  ],
+  [
+   1797455375.1275616,
+   "china chips cooperate elite non trump willing"
   ]
  ],
  "opt_daily_embed": {
