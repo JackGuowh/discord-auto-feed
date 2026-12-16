@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213048",
-  "wscn:3213047",
   "wscn:3213044",
   "wscn:3213055",
   "wscn:3213053",
@@ -1709,7 +1707,9 @@
   "wscn:3216206",
   "wscn:3216211",
   "wscn:3216216",
-  "wscn:3216229"
+  "wscn:3216229",
+  "wscn:3216240",
+  "wscn:3216234"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797420517.3471558,
+ "congress_last_check": 1797422365.8918633,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797421981.6160164,
+ "earnings_last_check": 1797422784.463726,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4029,7 +4029,8 @@
   "er:2026-12-15:EH",
   "er:2026-12-15:HEI",
   "er:2026-12-15:WOR",
-  "er:2026-12-15:NDSN"
+  "er:2026-12-15:NDSN",
+  "er:2026-12-16:ABM"
  ],
  "gas_last_check": 1797421917.100092,
  "gas:GAWDA Media": [
@@ -7208,9 +7209,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153047",
-  "tg:FinancialJuice/153046",
-  "tg:FinancialJuice/153048",
   "tg:FinancialJuice/153049",
   "tg:FinancialJuice/153051",
   "tg:FinancialJuice/153050",
@@ -8007,18 +8005,13 @@
   "tg:FinancialJuice/153842",
   "tg:FinancialJuice/153844",
   "tg:FinancialJuice/153843",
-  "tg:FinancialJuice/153845"
+  "tg:FinancialJuice/153845",
+  "tg:FinancialJuice/153848",
+  "tg:FinancialJuice/153847",
+  "tg:FinancialJuice/153846"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797026854.4535446,
-   "11|12|1日|2月|业保|业救|个因|个州|为美|也成|事展|付系|以应|保险|入紧|兰州|关部|关闭|击美|击而|击马|到影|到的|前美|十多|受到|受网|响马|因政|国已|国首|国马|多个|央视|失业|宣布|对此|对近|尔宣|展开|州也|州州|州的|州目|州进|州长|已对|已有|已被|布该|应对|府机|开调|影响|态1|态以|态的|急状|悉有|成为|或支|户网|据悉|摩尔|支付|攻击|政府|救济|斯摩|日美|月1|有关|有十|期政|机构|构遭|查央|此事|济系|状态|的失|的州|的网|目前|站已|系统|紧急|络攻|统受|统或|网站|网络|美国|而进|被关|该州|调查|近期|进入|遭到|遭受|遭网|部门|里兰|长韦|门已|门户|闭据|险门|韦斯|首个|马里"
-  ],
-  [
-   1797027284.0325427,
-   "C发|EC|Ga|SE|St|am|eS|me|op|p后|p迷|to|些规|交易|会S|修订|做法|出台|则是|则美|则进|券交|华尔|卖空|发布|台的|后出|后卖|员会|因股|国证|在提|在游|声明|委员|对拜|尔街|布声|府时|戏驿|披露|拜登|拟对|提高|政府|整G|旨在|时期|明度|明称|易委|易风|是在|期的|机构|构拟|构调|法的|波后|游戏|登政|的卖|的旨|的透|监管|种做|称该|空披|空规|站G|管机|美国|股交|行修|街监|街这|规则|订这|证券|该机|调整|这些|这种|进行|迷因|透明|露规|风波|驿站|高华"
-  ],
   [
    1797027395.937447,
    "Jo|Me|NV|St|V恢|an|eJ|el|ie|is|la|ll|ly|ni|nt|ol|sN|te|ti|y斯|业部|为加|伦多|兰蒂|制造|加拿|动汽|协议|厂的|周边|复多|多伦|多周|大制|大工|工业|工厂|平道|恢复|拿大|斯S|斯泰|汽车|泰兰|电动|的协|置工|蒂斯|议为|车铺|边闲|造电|道路|部长|铺平|长M|闲置"
@@ -11210,23 +11203,17 @@
   [
    1797421795.5242257,
    "66|96|一年|一日|位9|元兑|兑英|决议|前升|动率|升至|和英|国央|在欧|央行|年高|日波|欧元|欧洲|波动|洲央|率在|至一|英国|英镑|行决|行和|议前|镑一|高位"
+  ],
+  [
+   1797422426.7355769,
+   "08|09|11|12|1日|2月|9前|A抵|BA|MB|值0|前值|动指|周M|周环|国1|当周|抵押|押贷|指数|数周|日当|月1|款申|比0|活动|环比|申请|美国|请活|贷款"
+  ],
+  [
+   1797422902.7410064,
+   "00|02|0指|0月|10|20|27|50|6月|7年|AI|Ba|Bh|I交|an|aw|a表|ej|ha|ja|nu|uB|we|一旦|下调|与标|两年|于美|交易|人工|以来|价扩|会尤|似的|体领|储的|入场|其是|具吸|内将|内结|冲击|击最|初是|利率|利预|到流|力的|动性|动的|动量|动随|势与|半导|发美|受到|后自|吸引|周内|售在|售结|团首|国两|在半|在数|场下|场引|场点|域B|大盘|对2|导体|将迎|尤其|局人|工智|市场|布局|师B|师称|席策|年期|年的|引力|引发|待动|性冲|扩大|投资|抛售|指数|数周|数大|新布|旦算|易数|易的|易自|是在|是由|普5|智能|最初|月以|期利|期风|机会|束A|束投|来受|来重|来随|来颇|标普|法驱|波动|派立|流动|溢价|点瑞|率波|瑞银|由于|略师|的入|的动|的机|的盈|的颇|的鹰|盈利|盘相|相似|着市|示一|示走|称待|立场|策略|算法|结束|美国|美联|者将|联储|能A|自1|自6|表示|调对|资者|走势|迎来|重新|量交|量抛|银策|银集|险溢|随后|随着|集团|预期|领域|颇具|风险|首席|驱动|鹰派"
   ]
  ],
  "futu": [
-  "futu:1007428190",
-  "futu:1007428065",
-  "futu:1007428058",
-  "futu:1007431224",
-  "futu:1007430956",
-  "futu:1007430909",
-  "futu:1007430731",
-  "futu:1007430519",
-  "futu:1007430411",
-  "futu:1007430399",
-  "futu:1007430380",
-  "futu:1007429560",
-  "futu:1007429447",
-  "futu:1007432631",
   "futu:1007432628",
   "futu:1007432606",
   "futu:1007432147",
@@ -12012,17 +11999,23 @@
   "futu:1007542868",
   "futu:1007542745",
   "futu:1007542688",
-  "futu:1007542671"
+  "futu:1007542671",
+  "futu:1007545181",
+  "futu:1007545135",
+  "futu:1007545121",
+  "futu:1007545102",
+  "futu:1007545065",
+  "futu:1007544952",
+  "futu:1007544862",
+  "futu:1007544695",
+  "futu:1007544320",
+  "futu:1007544251",
+  "futu:1007544249",
+  "futu:1007544074",
+  "futu:1007544038",
+  "futu:1007543970"
  ],
  "news_recent": [
-  [
-   1796670155.3388643,
-   "$nvda being ceo huang investigated jensen not nvidia president vance vice"
-  ],
-  [
-   1796698512.172874,
-   "$nvda again board concerns consider delaying filing financial members nvidia quarterly reporting semafor"
-  ],
   [
    1796698514.6178994,
    "ago breaches c6t1o16u4z days department disclose farmer fincen hacked here https money payment read say sends sources state system treasury two usda weeks within worldwide www"
@@ -15214,6 +15207,14 @@
   [
    1797419570.995056,
    "2027 access ahead availability cloud dedicated early entered general google initiating operational operations phase transition"
+  ],
+  [
+   1797422485.7261589,
+   "$macro actual forecast mba mortgage previous rate"
+  ],
+  [
+   1797422666.493587,
+   "anthropic axios google halt openai state sue training"
   ]
  ],
  "opt_daily_embed": {
