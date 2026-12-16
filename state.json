@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213623",
-  "wscn:3213627",
-  "wscn:3213626",
-  "wscn:3213628",
   "wscn:3213633",
   "wscn:3213632",
   "wscn:3213631",
@@ -1709,7 +1705,11 @@
   "wscn:3216481",
   "wscn:3216480",
   "wscn:3216479",
-  "wscn:3216477"
+  "wscn:3216477",
+  "wscn:3216485",
+  "wscn:3216484",
+  "wscn:3216483",
+  "wscn:3216476"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797459241.02531,
+ "earnings_last_check": 1797460099.7305496,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4039,7 +4039,7 @@
   "er:2026-12-16:MLKN",
   "er:2026-12-16:LEN"
  ],
- "gas_last_check": 1797458996.7481349,
+ "gas_last_check": 1797460222.2184403,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4146,7 +4146,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiU0FVX3lxTE5wVklyTnZUOUR4OG9LVmNJbG45UXhPR1lWU2xoUmRIVEZKRTdOU1NucmxBdjZzR0wyMXM0NFA3LTNySDZ1RlU0TjNlSmcxYkEyMXZR",
   "gas:CBMiVkFVX3lxTFBZRlZfc0lKS3NZQTl5cWdWLVVhMENWX0dFY3RCMTRxb0d2S0JCeWVNbTNqdlFESkE2aWdNcGdJVWxrRmYzazhnd2FhN3JUeWxGYWlvX0VR",
   "gas:CBMiuwFBVV95cUxPbjRxYTJVU2VyVzRXSUJCbHg1NENfUDNjZjJoeFhBRVFaT2lkY1hiVmJkVDdtT2h2TVV5SHI1R3M2UHV0VFpDd3ZHbkdSY1p4UzJBbERlYkJkRGxZTi00dUdPYllqWURseERXT1Z2MWpjbU5HUVFKQnRjQmtWRHBuU3EtbnpGR2RzWk04ZVUwLTMzX0xyWkxyQmljUXN6dVVfRXhaOXVlQTFTa2VfLW5Rc0Ftczd6U2xPOUVz",
   "gas:CBMingJBVV95cUxPUFNxcmdka2lvMUUzeDZMWDRSTzAzRDh3MTVNVEVzVWc4S2NlN2daRVBvcmZ2NmpHa3NpNDFDcnAwNks0MFlMM0wxM0UxeFZLNXozWVNVM0FKZDNINk9mU0c3Zzc3TWlKb3dVbEMzclNxM1RZeVFfbm5wQjI2dGJZTzlNaUVPUTVoZVItQ183LURwRGdOMjdpVnJYaVBIb2ZKWXItdFAxa2V0NVhkd3NKbkNYaFJuNERaRXZ3Rzh5aU9EeUlhVDhBclNOa3pRUGwxNWtfQnBlZ1pERWVlS1BETlpDbnZ2Z1l5Ty05WlZZQ25Dczl0cUs2RlVJYnk3MUgyTE1iV0FCaHhQWXB4aDJtVEdhLXczQTlQMDhWLWNn",
@@ -4945,7 +4944,8 @@
   "gas:CBMizAFBVV95cUxNbUEwb1NfcUFNMUlGeW0zNVQtX0trNnU2YVFLT1ZfMXVweXdhY3lqYWdZM0RBdm9sMzh4N2hmVWxVMmhVeFhHeTZrMFN1UGNWMXloeEQ2VjZnVTFyNVNLcWVCMS1lcHJoWGNvSHpweGY1aFBJVG1ySTlKNE45cG1yeFZWYXFCNTFRUGg2aU5kUERxc0N0X0pyVzhzWlpqUEtxeEgzRnBjQ1BiQ0ZKZ2xnUFowaWd5cnBZVGNaWVpmb0QteWQ0aHRoY2tLeTQ",
   "gas:CBMi2AFBVV95cUxPaE0xUDFQeTRZbGhBZ1JJenNpMHNNR1FGUTRvUGxJaTd3djRnYUcxUUZxdkVDaVlkOEFaT25BSTZ6aHl2NlRYaU8zaWVkX01ybTU5OGE4QjF6WE9RdC1JQ2FSaFRjZ1A3ZGZWTUgwdHRGdW1CUF9ZblgwcjduS1JYLTJDX0FNY2F6SmlUX01VN2drQzFyR3dycVpvWnU1dWY1Wk10dVJpZG9ibERsVF9MZFY3OG5YTTM0WWpfejN1cVdSSklHSXVjZ05henhVV09vRklNMVBaNk4",
   "gas:CBMidkFVX3lxTE5PbGJNcnVuel9zdVl6R3hVbVZHN0NCd1ZvTXhNa0dlcUhTVHN5X0RtaEtsWjVUMnQzS2szZTlGbW51ak5keF9FRGRuX1JLZ1lHS1gxV3lYbGxXRHo2TWdPcWZoeE9QUEhERXVBS3B1NzZwVGpKcXc",
-  "gas:CBMiuAFBVV95cUxOY2pSOVVhVjBPeE1Lc3NWUlR0RFVwMnlDLVozenloUDJnRkRfQnp5SmNqU0l0SUdsOWVyMDU2djZuQnA5V2FVVm9LVGtvMi1MTWpHUWZfaXl3Z3dJSERJY1Z0WDZxclIxZjIzMUg1UlV2eDdBY0tVZ2xBc0xyY3lZX18tQ1pmc1dOZnVPQ2o0UWlwZDgwS2pHNDI4R2xoZERTRllBQll5dG1ISHEwbnhPc0ZXUzZkc3J2"
+  "gas:CBMiuAFBVV95cUxOY2pSOVVhVjBPeE1Lc3NWUlR0RFVwMnlDLVozenloUDJnRkRfQnp5SmNqU0l0SUdsOWVyMDU2djZuQnA5V2FVVm9LVGtvMi1MTWpHUWZfaXl3Z3dJSERJY1Z0WDZxclIxZjIzMUg1UlV2eDdBY0tVZ2xBc0xyY3lZX18tQ1pmc1dOZnVPQ2o0UWlwZDgwS2pHNDI4R2xoZERTRllBQll5dG1ISHEwbnhPc0ZXUzZkc3J2",
+  "gas:CBMinAFBVV95cUxNN1FpVkJyZHRlbEQ4T2swNjdDUU81ZW4xb0pEcnVsaU1KSjRKbVQzNTdnOElyMGF0WXNXS2ZVV3UyZVVaRTVRVVpsTlEtbDhoeWVSN2FBNzhla28zRExVVHl5eWg0akl2Z09pMkdMN3pweFVaVTczbUN4dTR1cVZVYWh2aXNRbjFfRWpyaXJ1dDJNTzktSnhIdnBoMjE"
  ],
  "shows_last_day": "2026-12-16",
  "shows_init": "2026-10-22",
@@ -7088,7 +7088,7 @@
   "tg:insiderpaper/46571",
   "tg:insiderpaper/46576"
  ],
- "opt_daily": "2026-12-15",
+ "opt_daily": "2026-12-16",
  "opt_flow_last": 1793045302.4056692,
  "opt_flow": [
   "2026-10-23:META:2026-10-26:C:647.5",
@@ -7221,8 +7221,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153259",
-  "tg:FinancialJuice/153258",
   "tg:FinancialJuice/153257",
   "tg:FinancialJuice/153256",
   "tg:FinancialJuice/153260",
@@ -8020,22 +8018,12 @@
   "tg:FinancialJuice/154054",
   "tg:FinancialJuice/154053",
   "tg:FinancialJuice/154052",
-  "tg:FinancialJuice/154051"
+  "tg:FinancialJuice/154051",
+  "tg:FinancialJuice/154057",
+  "tg:FinancialJuice/154056"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797268780.1213658,
-   "00|06|0峰|0指|10|20|50|6美|G2|上讲|会上|克1|国总|在G|大至|峰会|幅扩|总统|扩大|指数|数纳|数跌|斯达|普5|普在|朗普|标普|特朗|纳斯|统特|美国|至0|讲话|跌幅|达克"
-  ],
-  [
-   1797268904.382556,
-   "Ta|as|im|ni|sn|伊朗|体T|六艘|兹海|军方|在霍|媒体|尔木|峡起|方称|朗军|朗媒|木兹|油轮|海峡|火伊|称第|第六|艘油|起火|轮在|霍尔"
-  ],
-  [
-   1797269171.481511,
-   "A在|A首|FI|IN|IP|NR|O警|PO|RA|an|dd|du|mp|nd|pa|pu|p的|um|一份|上市|业监|中表|之前|交易|人在|人等|份报|供尽|保实|信号|公司|关问|凑线|出货|划采|到明|制措|券交|前留|加强|务必|动并|助外|华尔|协助|危险|反洗|发现|发生|取行|受到|变得|只能|号将|司务|司在|各公|后拼|告中|告经|和必|和簿|商和|商必|商美|善的|因此|国小|国证|国金|在一|在拉|在美|在股|在要|场守|型公|型股|外国|妥善|嫌拉|守门|官表|实施|容易|对涉|导致|将导|小型|尔街|就微|尽职|局F|已针|市场|市的|席监|并收|并正|强尽|得容|微型|必提|必要|必须|意相|所上|报告|拉高|拼凑|控制|措施|提供|操纵|收紧|施妥|施监|明显|易受|易商|易所|显操|未能|机构|构只|构就|构已|查和|查并|正在|此各|求经|洗钱|涉嫌|现危|理人|生后|留意|的监|的经|的股|监督|监管|相关|督加|确保|示协|示未|票变|票操|等市|管官|管局|管机|管理|簿记|索因|紧反|纪交|纵之|纵计|线索|经纪|美国|职调|股I|股票|能发|能在|致监|融业|行动|街监|表示|要求|要的|警告|计划|记管|证券|调查|货p|货发|采取|金融|针对|钱控|门人|问题|险信|须确|题F|首席|高出"
-  ],
   [
    1797269920.1995132,
    "36|5服|65|Az|DN|FT|MS|NS|O我|SF|S网|TO|eD|re|ur|zu|们已|到解|务受|受影|响的|多项|导致|已得|已确|影响|得到|微软|我们|服务|欧A|的问|确认|络问|网络|致多|西欧|解决|认西|软3|软M|问题|项微|题导|题已"
@@ -11223,10 +11211,21 @@
   [
    1797459413.5018518,
    "02|0且|14|16|20|27|2美|42|49|4人|50|6名|71|7年|9至|A会|DA|FD|LT|RZ|Re|T表|ZL|de|er|et|ez|e上|e股|e计|g在|lu|od|ol|rs|so|te|tu|ug|ut|zo|一项|上涨|下半|与美|与该|且这|两名|中上|中有|中达|为无|为期|主要|了因|了至|二季|于2|于下|些死|亡与|亡该|交易|交针|人均|人将|今年|以来|价在|价累|会面|低血|停止|元R|入了|全停|八周|公司|关R|关低|其归|其试|准申|减少|分泌|划于|到主|化而|半年|危险|受试|司R|司将|司股|司表|名受|后于|后交|后期|周的|品监|品药|因特|因癌|因肿|国食|在一|在为|在盘|均能|型研|够完|季度|完全|定肿|对因|对肿|寻求|导致|射葡|将其|将静|小型|少5|少了|局F|岛素|年以|年提|年第|应答|度低|度寻|归类|性药|性骤|恶化|患者|或胰|批准|技术|提交|效生|无关|无应|易中|显疗|有1|有两|期八|期研|期间|术公|来该|标该|样物|止静|死亡|求与|求减|治疗|泌过|法无|注射|涨4|涨7|涨低|然后|物e|物技|物质|特定|理局|生物|申请|疗效|疗期|疗法|疗该|症恶|症的|瘤分|瘤导|瘤相|癌症|的主|的后|的患|的批|的需|监督|盘后|目标|相关|督管|研究|示1|示其|示这|究中|究显|究纳|第二|答者|管理|类为|糖危|糖患|糖治|糖症|糖的|糖药|素或|素样|累计|纳入|美元|美国|者中|者因|者在|者的|者该|而导|而死|股价|肿瘤|胰岛|能够|脉注|至4|至少|致血|致重|药品|药小|药物|萄糖|葡萄|血糖|表示|要治|要目|计上|计划|试者|试验|该公|该疗|该研|请今|质而|达到|过量|这1|这些|重度|量胰|针对|间有|降的|险性|需求|静脉|面然|项针|食品|验性|骤降"
+  ],
+  [
+   1797459619.6098986,
+   "00|04|08|0股|10|12|16|20|21|23|2月|3道|48|50|6日|6罗|84|8纳|三1|克1|周三|尾盘|指期|斯达|日纽|普5|最终|月1|期货|标普|涨0|涨1|涨2|盘标|素2|约尾|纳斯|纽约|终涨|罗素|股指|货最|货涨|达克|道指"
+  ],
+  [
+   1797459978.0909705,
+   "02|11|15|18|20|27|5亿|7年|8亿|Am|Ba|Co|Gr|Wo|aB|an|ar|da|dw|el|es|hs|le|ll|lw|l坦|l表|ma|nd|ol|oo|or|ou|p将|p首|rd|ro|rt|sG|th|up|we|wo|上线|严重|临商|临重|为最|主要|乱了|了公|争对|于在|亚零|产品|亿澳|亿美|伍尔|供应|元约|元而|全国|全面|公司|关键|关闭|内肉|农产|几天|击严|击后|击澳|击首|利亚|务将|务打|务至|受毁|受益|司的|司预|合1|后恢|告未|周时|周销|和生|和配|品短|品缺|售巨|售损|售旺|商品|团W|团遭|围内|国范|圣诞|在关|在线|在遭|坦承|复上|复在|复运|大利|大受|大财|天门|失已|头伍|季将|官A|对手|导致|将关|将成|将持|将面|少需|尔沃|巨头|已达|席执|年公|年恢|并警|应链|店将|性网|恢复|成为|手C|打击|执行|扰乱|承全|持续|损失|攻击|数周|数月|斯集|时间|旺季|明年|最大|月时|服务|未来|来几|次网|此次|毁灭|沃斯|洲零|澳元|澳大|澳洲|灭性|物服|生鲜|由于|的供|的圣|益者|短缺|示在|竞争|类和|系统|约合|线服|线澳|线购|络攻|统导|续面|缺此|缺货|网络|美元|而主|肉类|至2|至少|致全|范围|营需|行官|表示|要数|要竞|警告|计在|诞销|财务|货B|购物|达1|运营|送系|遇毁|遭受|遭遇|配送|重大|重扰|链和|销售|键的|门店|闭至|间并|间由|集团|零售|需要|面临|面恢|预计|首周|首席|鲜农"
+  ],
+  [
+   1797460157.6106768,
+   "00|0万|0亿|11|12|13|14|1月|1的|29|2低|31|40|92|9其|9澳|AI|I技|一周|万人|不足|且相|为了|为网|为黑|乏数|乱国|了4|了攻|了效|了网|了超|于1|于其|于日|于澳|于资|亚在|亚成|亚最|亚的|亚资|人的|人目|亿美|仅次|今年|以及|但数|低了|低于|使得|例在|信息|值蒸|元由|充裕|全方|全月|全球|全防|其月|其财|内仅|出由|出预|击数|击者|击门|击面|利亚|前的|升了|及对|发了|取了|后果|周多|咎于|售商|商的|围内|国家|在信|在全|在短|在网|均水|增1|增幅|增长|多的|大利|大幅|大零|字安|字防|安全|客扰|客的|客获|家的|富积|对安|对缺|对薄|对黑|导致|将增|已成|已激|市值|幅在|幅降|平均|平研|年澳|并导|并提|度环|弱已|弱性|归咎|录已|彭博|得本|性归|息安|惩罚|成为|扰乱|技术|投资|护澳|护的|护相|指出|据并|提升|支出|攻击|效率|数字|数据|数量|方面|日本|时间|最大|月全|月度|月澳|月激|月的|本充|本彭|本月|术的|果较|标A|标本|案例|槛并|次于|步大|比增|水平|澳大|激增|率使|环比|球平|球范|由于|的全|的市|的惩|的投|的支|的数|的时|的网|的脆|的警|的记|的诱|的飞|目标|相对|相较|短一|短短|研究|示案|积累|究指|累对|络攻|缺乏|网络|罚后|美元|者的|脆弱|致澳|范围|获取|蒸发|薄弱|裕且|裕但|警示|计将|记录|诱人|财富|资不|资本|超过|足以|轻今|较1|较于|较轻|过1|进步|速进|里黑|量相|量较|长9|门槛|间里|防护|降低|零售|面前|面的|预计|飞速|黑客"
   ]
  ],
  "futu": [
-  "futu:1007485340",
   "futu:1007484505",
   "futu:1007484280",
   "futu:1007483919",
@@ -12025,7 +12024,8 @@
   "futu:1007589521",
   "futu:1007589436",
   "futu:1007588884",
-  "futu:1007588823"
+  "futu:1007588823",
+  "futu:1007590203"
  ],
  "news_recent": [
   [
@@ -15231,8 +15231,8 @@
  ],
  "opt_daily_embed": {
   "color": 8141549,
-  "title": "📊 昨日期权情绪（12月15日收盘）",
-  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.67** → 中性\n全市场 1.01 · 指数期权 1.15\n\n**VIX 恐慌指数** 25.40（+3.2%）\n期限结构：9 天 26.04 → 30 天 25.40 → 3 个月 25.83\n正常（远期高于近期，市场平稳）",
+  "title": "📊 昨日期权情绪（12月16日收盘）",
+  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.66** → 中性\n全市场 1.04 · 指数期权 1.22\n\n**VIX 恐慌指数** 23.77（-6.4%）\n期限结构：9 天 23.25 → 30 天 23.77 → 3 个月 24.51\n正常（远期高于近期，市场平稳）",
   "footer": {
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
