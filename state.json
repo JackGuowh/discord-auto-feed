@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797387934.6255107,
+ "earnings_last_check": 1797388788.1807919,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4031,7 +4031,7 @@
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN"
  ],
- "gas_last_check": 1797387394.4531481,
+ "gas_last_check": 1797388610.6977663,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7207,7 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152989",
   "tg:FinancialJuice/152988",
   "tg:FinancialJuice/152987",
   "tg:FinancialJuice/152986",
@@ -8006,7 +8005,8 @@
   "tg:FinancialJuice/153780",
   "tg:FinancialJuice/153781",
   "tg:FinancialJuice/153782",
-  "tg:FinancialJuice/153783"
+  "tg:FinancialJuice/153783",
+  "tg:FinancialJuice/153784"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11212,12 +11212,6 @@
   ]
  ],
  "futu": [
-  "futu:1007381634",
-  "futu:1007381414",
-  "futu:1007381267",
-  "futu:1007384763",
-  "futu:1007384642",
-  "futu:1007384399",
   "futu:1007384203",
   "futu:1007384045",
   "futu:1007383778",
@@ -12011,13 +12005,15 @@
   "futu:1007480524",
   "futu:1007479966",
   "futu:1007479731",
-  "futu:1007478784"
+  "futu:1007478784",
+  "futu:1007482780",
+  "futu:1007482634",
+  "futu:1007482522",
+  "futu:1007482126",
+  "futu:1007482030",
+  "futu:1007481904"
  ],
  "news_recent": [
-  [
-   1796663910.79575,
-   "0bk68gau7r affair asset being board ceo chinese disclose here his https huang intelligence jensen nvidia read rehiring reported sued www"
-  ],
   [
    1796665857.4938774,
    "$nvda 2020 agreement bypass cbs chinese chip export government made nvidia restrictions secret"
@@ -15213,6 +15209,10 @@
   [
    1797381113.3513715,
    "december flash global japan manufacturing november pmi"
+  ],
+  [
+   1797388427.8366096,
+   "auctions china deposits finance ministry month statement yield"
   ]
  ],
  "opt_daily_embed": {
