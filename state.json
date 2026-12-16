@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213015",
-  "wscn:3213014",
   "wscn:3213013",
   "wscn:3213011",
   "wscn:3213010",
@@ -1709,7 +1707,9 @@
   "wscn:3215884",
   "wscn:3215887",
   "wscn:3215894",
-  "wscn:3215920"
+  "wscn:3215920",
+  "wscn:3215950",
+  "wscn:3215947"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797389663.3398154,
+ "earnings_last_check": 1797390493.6432822,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4031,7 +4031,7 @@
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN"
  ],
- "gas_last_check": 1797388610.6977663,
+ "gas_last_check": 1797389825.306553,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4138,7 +4138,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiVkFVX3lxTE1SVjMyVEVaR2NPV0F0LS1KeXNsa3Ffb0I5cnFmbUdMLVo1ZWtRNHVKMzd3c3FVTmF2cTVwd0Zsb0hiaHZPS2pxMzZnM3FXRkx6UGhqZWJn",
   "gas:CBMixgFBVV95cUxNZS1YLU1YaklYODRNZGlxRmVfMW5YbGlNaWxwaU5lTlV0MUdrREJxMWFFVzdZZXB6aE9RRnk1eDRPbWFZYTBxbElhRHNLdnZGblBXUVc2MV9KQXlfQnFXdlRFcmRHOTd4aTJpdmxuTWVmX3pTNjFZMkFiVEFxZlZVXzc5dlhXX1lrTjN1M0dfZGZUOTV2d2sxbkZpVFUzVHBwNkl1S3Z1T3VYM2p0NGZvSzNDdVVWbDJJUG5jaHV2VnUxaEpRWUE",
   "gas:CBMiswFBVV95cUxQWS1GRi16SGgyTDlaN2NBakZYZjBfeGx2Tkl5azBGMFBKZkRRdnJLTm5wR2l6Z2RyWGNHYUlkNkRlVTZ5dXFZdldPMklNYnFvMXNmOVNhWG5ZVGtZX1JwamlqQ29UaDdaa3AyTnBxYTAycGQ4TXNVeXZOZ3FzcXJ5NW9aeVlwc2pSaFpDS05Ea04tcU9wYTdGajFhdWlVSFpFUjlqdWc0VHAtZVgxaVllTm9wdw",
   "gas:CBMimgFBVV95cUxPV2lMM2s4ZFJIOHZWa3NKS1N3WkdGUEFMOU5TNFRzMjRKeWRjNWJRUE95dWlXUXlLWWxaX0lxWEJfS2hsdkZsWG1nWVlsaHNYbm9aT09iNkExNXlDYjRNNWtFa25GT2RLUFgyNTVOeEc0UGY0X0Nzei1PbjFCQnU0TndyT3ktNmVqbmZiWWhnOVh1c1ZSeHpJb0JR",
@@ -4937,7 +4936,8 @@
   "gas:CBMiygJBVV95cUxPY0tRSWFQTzFfX241R09wYTlacF9TOWhFWExiTmdhYldUUXFjdVFxdDNycWpyY25zMGVGSHZNaS14NlRtTURRcjZfYUNkcVBBNXdiNlNEajJ6R2NyWkhHNHF6Nk1HODBWR1BnZHJKN0QyXzBCU3JUVnMtVUJsMHRBSDdMUXV4WVJ4YUxjajYxekhmT2Q3dENLTW1Hb21fU2VHNVVoNjVMV1F2a0MtX1lRZDZ2eUNBaWJXeUpobWdGMUhKY2RSbnhCdFh6RC1DajBwQjljM2czRERxZnRUZUpkTGJldEk5SHJKdnM0RzhDejFhUzBLY0l6Q3J0SmZVcU1pZkdlYnlZRG1ZRi1vdXVtdnI1eUZuZjBSM2xDa0dFM0M1UlYyeGxzLXk5Q0lGNV8wZUQyVTQzeHhPV09mLXBZX3kxTFRLVjJiOFE",
   "gas:CBMinAFBVV95cUxPVndXU2F4TlQ2Y2R2OUo4RUZZR1B0akl1LUtiTjYxMXNzZ2FYNE9vYmZtVmx6NG96dnk5eGVHUGRCRzJkQzBDSEVBNUYyMUIwUmFtNkE4cXRKbDVfSGVmMzFDZVcwRlVNSGpBX2Y4alk2QVVPVTJIbXZ0UDFVS0k4czdlWTRSMjlpM2lubmtTN2M4RHFGTEtBNXNNS20",
   "gas:CBMivwJBVV95cUxQR2ZzeExJRHVrZExDdWJaZWJlcnJESFN0QjJjRFdRcUF2dllDUnY4TEpPeXNrQW03Mm5DQWtzN09hQ0FnaGQtRHNGVXlVdlhTcDdSOXFULXU2VGxfdXI4Q1UzeF93X0pfSVZIMjI0bWlmaFhobkVZLXh2Rk9DR0NPbkl4UDNmSjVsRGN5TW9NcDR1TWZHTXQtUUpfQ1FBOXRRU2RUa3lFUEJheUl6RmI3Y2wycXMtcDdkQ2JnSjRBOERrblFlWnlSSXh1UXo1WTJmVkh4ZUxWUTVQOVpCUDBkOEFySHVrOV80eGdFOV9uSGhQdTNwenJ1Vmw1Q3J2b2FEVS1wQ1FEUWVCVVRsNGptVTVPSlZIMVRkVkxva3lpeWJpSHJ2Sko2ZG54TEh1V0Q5a01IOXpHNHVteVFodnpV",
-  "gas:CBMiwAFBVV95cUxOY3JtQ1dXQWl4bmlhZkprQmMzUmh5eFgxSWg2Y2p5TTFYQVUxR1ZZTjhZMlk2LTdCX2JjUGRzb2tUTmxRYV9oVXg2MXFpaDJOVFNqU0txN3VPNm5mX05WVWtrdVhKRmk0cldtSDY5eHlQd2dTdm9XeUU1cV9uV1huUXVOXzI4d3lSaGVvd1Jpb0gtODFTR0xiWHFqRXl1OE53NTJBNVVBNHpfQjRHaFYtbVM2ZHRaQVJxVXBvRzVmVjY"
+  "gas:CBMiwAFBVV95cUxOY3JtQ1dXQWl4bmlhZkprQmMzUmh5eFgxSWg2Y2p5TTFYQVUxR1ZZTjhZMlk2LTdCX2JjUGRzb2tUTmxRYV9oVXg2MXFpaDJOVFNqU0txN3VPNm5mX05WVWtrdVhKRmk0cldtSDY5eHlQd2dTdm9XeUU1cV9uV1huUXVOXzI4d3lSaGVvd1Jpb0gtODFTR0xiWHFqRXl1OE53NTJBNVVBNHpfQjRHaFYtbVM2ZHRaQVJxVXBvRzVmVjY",
+  "gas:CBMiU0FVX3lxTE9semxsSzFuVld4UnNJZm5NWWdmSVA4UG5EQVdjU21veWZCUjNtY014bHpMcFh1YjA0TXVMUkdjeDZQZmhOUzU1ZFZ5cTFULVNteWdF"
  ],
  "shows_last_day": "2026-12-15",
  "shows_init": "2026-10-22",
@@ -8010,18 +8010,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797017455.7974808,
-   "00|0及|0客|20|35|47|50|5架|65|72|77|78|7架|7梦|87|A3|主要|于替|人士|今年|估空|体客|体援|体机|体订|其宽|具体|决策|分别|分配|划采|别采|前完|前曾|前正|单分|及扩|及波|及采|向空|国航|在今|在评|垄断|士报|多达|大机|媒体|完成|定美|客A|客及|客机|宽体|对其|尚未|希望|年年|年底|并希|底前|引知|情人|想客|成采|或打|打破|扩大|报道|换4|援引|敲定|断媒|新飞|旧的|时间|曾表|替换|望在|未敲|机主|机具|机及|机或|机目|机队|架宽|架新|架老|梦想|模并|正在|正考|此前|波音|用于|的垄|的波|目前|知情|破波|示计|称美|空客|空正|空此|空考|美国|老旧|考虑|航空|虑向|表示|要用|规模|计划|订单|评估|购决|购多|购宽|购时|达6|道称|道美|配及|采购|间尚|队的|队规|音7|音分|音对|音采|飞机"
-  ],
-  [
-   1797017458.3681605,
-   "一系|事沃|于一|住房|佳途|供应|储理|决于|列地|勒改|取决|可负|善住|善供|地方|应而|径是|性的|性问|房可|担性|改善|方性|是改|最佳|沃勒|理事|的最|系列|美联|而这|联储|负担|这取|途径|问题"
-  ],
-  [
-   1797017515.097085,
-   "0美|10|19|1月|1美|20|21|23|32|35|39|3美|47|56|57|5报|63|71|72|75|77|93|97|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|元跌|加仑|单位|原油|取暖|天然|幅5|报2|报3|报7|收报|收跌|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收|跌4|跌幅"
-  ],
   [
    1797017694.5271091,
    "与美|乌克|克兰|兰总|助手|国总|基与|已经|总统|手总|斯基|普的|朗普|泽连|特朗|的通|经结|结束|统助|统泽|统特|美国|话已|连斯|通话"
@@ -11209,12 +11197,21 @@
   [
    1797386300.4745338,
    "AI|I业|I布|与全|与商|与通|与高|业中|业务|两大|中心|主攻|人与|人才|众号|优势|作在|依托|入加|全球|公众|养和|前沿|加大|加速|务生|势锚|化研|发中|发人|发并|发投|发枢|号消|合作|向主|向全|和汇|商业|器人|团正|国际|在香|培养|基础|大国|大基|大方|定全|将持|小鹏|尖高|局香|布局|并与|建面|式在|式成|心优|心目|心聚|息小|成立|才小|打造|托香|技术|投入|持续|攻前|方向|智能|最大|术研|机器|构建|枢纽|标打|校合|正式|汇聚|汽车|沿基|法研|消息|港国|港培|港成|港研|焦机|物理|球物|球的|球顶|理A|生态|用智|的物|目标|研与|研发|研究|础技|础研|科研|究与|立研|立香|端算|算法|纽依|纽小|续加|聚国|聚焦|能两|车公|通用|速构|造小|锚定|际化|际研|际科|集团|面向|顶尖|香港|高校|高端|鹏将|鹏最|鹏汽|鹏集"
+  ],
+  [
+   1797389820.98218,
+   "CX|Ma|O今|PC|SP|Sp|XO|XS|ac|as|ce|eX|ey|pa|se|ss|s测|ys|一起|与星|也未|了一|事件|于星|人员|今晚|件与|件未|任何|众构|伤也|位于|何危|公众|关星|到现|危险|及布|发生|受伤|员受|器或|在进|地及|地的|场并|基地|对公|将火|小规|尔的|布朗|并将|当时|成人|成任|或当|扑灭|斯维|无关|时正|星舰|星际|晚位|朗斯|未对|未造|构成|模火|正在|测试|消防|火扑|火灾|灭事|灾该|点发|现场|生了|的M|的测|的消|维尔|舰飞|行器|行的|规模|试无|试点|该事|赶到|起小|迅速|进行|速赶|造成|部门|门迅|防部|际基|飞行"
+  ],
+  [
+   1797390125.3271062,
+   "Sp|X今|ac|ce|eX|pa|一起|不构|与星|也不|了一|事件|人受|今晚|们在|件与|众也|伤对|公众|关没|危险|发生|受伤|器或|在星|在进|地的|场发|基地|天器|对公|小火|成危|我们|或正|无关|星舰|晚我|有人|构成|正在|没有|测试|火灾|灾该|生了|的测|的马|航天|舰基|舰航|行的|西测|试场|试无|该事|起小|进行|马西"
+  ],
+  [
+   1797390126.8437054,
+   "29|An|c股|hr|ic|nt|op|pi|ro|th|上涨|中上|交易|价在|在夜|夜盘|易中|涨2|盘交|股价"
   ]
  ],
  "futu": [
-  "futu:1007383683",
-  "futu:1007383474",
-  "futu:1007387714",
   "futu:1007387318",
   "futu:1007386983",
   "futu:1007386929",
@@ -12011,7 +12008,10 @@
   "futu:1007485340",
   "futu:1007484505",
   "futu:1007484280",
-  "futu:1007483919"
+  "futu:1007483919",
+  "futu:1007486632",
+  "futu:1007486354",
+  "futu:1007485494"
  ],
  "news_recent": [
   [
