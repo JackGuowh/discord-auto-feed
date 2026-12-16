@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213029",
-  "wscn:3213033",
   "wscn:3213032",
   "wscn:3213030",
   "wscn:3213038",
@@ -1709,7 +1707,9 @@
   "wscn:3215982",
   "wscn:3215978",
   "wscn:3215977",
-  "wscn:3215976"
+  "wscn:3215976",
+  "wscn:3215991",
+  "wscn:3215990"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3604,7 +3604,7 @@
   "market_close:2026-12-15",
   "movers_post:2026-12-15"
  ],
- "earnings_last_check": 1797395336.9324706,
+ "earnings_last_check": 1797396210.266693,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4031,7 +4031,7 @@
   "er:2026-12-15:WOR",
   "er:2026-12-15:NDSN"
  ],
- "gas_last_check": 1797394795.6346338,
+ "gas_last_check": 1797396032.157766,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4138,7 +4138,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMimgFBVV95cUxPV2lMM2s4ZFJIOHZWa3NKS1N3WkdGUEFMOU5TNFRzMjRKeWRjNWJRUE95dWlXUXlLWWxaX0lxWEJfS2hsdkZsWG1nWVlsaHNYbm9aT09iNkExNXlDYjRNNWtFa25GT2RLUFgyNTVOeEc0UGY0X0Nzei1PbjFCQnU0TndyT3ktNmVqbmZiWWhnOVh1c1ZSeHpJb0JR",
   "gas:CBMi6wFBVV95cUxQYzQ4eWtMdk45LWxWZEJnekRrLXJlWGlueHNmNDVxMVplcVVmRW9PZnBFamRpX3F0Rk5PTkl4d0otdnJNU3BfdkZYZVRkRUZnRnFQTUdUTVEzSE9wWTdIa3lTaUJISUNqcnVNQ3ZSdWZJTkpuamhBRUpnLU05ZUl3OHNhZllCOTNWNjFMd0tteHg3MmpENEdCbHFXaUlhSUJfSVo5NlU5TU9MSWcycHNiejEwSDBaUWZfTHlMM1dPdmRnVkZxYzBWRmR6WDczUHpwRmhNRU9pSXlXd19wQnJiTzdjWUlCdFB2Uk1V",
   "gas:CBMipAFBVV95cUxQdXFVX0VhU3FzQk9NMlkwWkpFaTduSlZESE1RTnZ4MFpvaWdDcW0yWGNRUS0taEgtemxUVy0teWVjaDRQMk1iVWtmTERRc1NwWEJYczl3N0JPWTA4WU9SUkpOenJRbTcyVTRuUjNFcWdYRHBVNUoxVEhtNVpFeEdvWTdDRnBMQWhDc3hhajJJV3VMaVBJSXJVUnVNSWJsRF9hQXBWRQ",
   "gas:CBMijAFBVV95cUxQMWRsOTZCMGJTTHNuSjB5enZIakNTZUtnQWs4cGVXcV9OQWljajlZRTMwNkotUmJNZ1doQ3lNNkQ3VUNkOTFhNTNoM2xVbDNVNXAxQTRTbFN0TkNETUt6WUdFSnRqMHE5WHBicFYzS2tFenB4LTh1MjZuek1VZ2ZTZkJfa2V6RE9wZDFoZA",
@@ -4937,7 +4936,8 @@
   "gas:CBMiwAFBVV95cUxOY3JtQ1dXQWl4bmlhZkprQmMzUmh5eFgxSWg2Y2p5TTFYQVUxR1ZZTjhZMlk2LTdCX2JjUGRzb2tUTmxRYV9oVXg2MXFpaDJOVFNqU0txN3VPNm5mX05WVWtrdVhKRmk0cldtSDY5eHlQd2dTdm9XeUU1cV9uV1huUXVOXzI4d3lSaGVvd1Jpb0gtODFTR0xiWHFqRXl1OE53NTJBNVVBNHpfQjRHaFYtbVM2ZHRaQVJxVXBvRzVmVjY",
   "gas:CBMiU0FVX3lxTE9semxsSzFuVld4UnNJZm5NWWdmSVA4UG5EQVdjU21veWZCUjNtY014bHpMcFh1YjA0TXVMUkdjeDZQZmhOUzU1ZFZ5cTFULVNteWdF",
   "gas:CBMiugFBVV95cUxNYW1JTjUtZFlNYWRKVzBUemtxMDBLVUFhQTFFbHYyTmVMVTBiazJOSE9xQ0s1cGN2eDhTejVwSVgwMzlkWDRkWEJsSVZhYjZxZlAyXzg3amtQTGlkcFRoaFZ6dXNOOU5PYV84dEc2QVRuRFlFdllfMEo1Q29sQ2VlR2ItS09fZm80SWRjTTZXN0RKbTdQS25jODJPU25qSjhWSkw2Umlia24tdEIzQ3BxUUxxQkhMTUpmSlE",
-  "gas:CBMiuwFBVV95cUxNYkJBUWlyM3ZsSnh1M25jU2duTzhocDg5YTFiVWFJenljdEZ4THkyY1YzQUdNRDg5T29RbHB3YXFycnlhZklVVUZDTGtiU1JReDFXX1BwalFnbnl5YVNBMlJSOVp5dVBEekVGclAwTkpmNUF3eE1VMktJeTdNQWFnZndKUXVUdXI0dEdQcnRSdHpMc3hmTnJRZzY4WHdvU29meVV6RVZucGE4blZ6S1lva0JCdFQtRC1HNXNV"
+  "gas:CBMiuwFBVV95cUxNYkJBUWlyM3ZsSnh1M25jU2duTzhocDg5YTFiVWFJenljdEZ4THkyY1YzQUdNRDg5T29RbHB3YXFycnlhZklVVUZDTGtiU1JReDFXX1BwalFnbnl5YVNBMlJSOVp5dVBEekVGclAwTkpmNUF3eE1VMktJeTdNQWFnZndKUXVUdXI0dEdQcnRSdHpMc3hmTnJRZzY4WHdvU29meVV6RVZucGE4blZ6S1lva0JCdFQtRC1HNXNV",
+  "gas:CBMiowFBVV95cUxNMjdZSzRZYjdONFVPMzFaTUtjWVZFeW1HbWdDQzhMUThoRDlXZWhiSEgxRXFBcEJrbGFaS0hhN2p3eWJOcnJHblZaWHVZRThQa3c0RWdMWmJha21hZEdxZWk4ME5hMlhfUmtQRnlmS1BRSnk0dHRwOURSX3lXM0JtNFo3REVOeXJ4d09xMl9ZekVTcE1zbFdoSHRqb19WZGtoYkI0"
  ],
  "shows_last_day": "2026-12-15",
  "shows_init": "2026-10-22",
@@ -7207,7 +7207,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/152993",
   "tg:FinancialJuice/152992",
   "tg:FinancialJuice/153006",
   "tg:FinancialJuice/153005",
@@ -8006,18 +8005,11 @@
   "tg:FinancialJuice/153795",
   "tg:FinancialJuice/153794",
   "tg:FinancialJuice/153793",
-  "tg:FinancialJuice/153792"
+  "tg:FinancialJuice/153792",
+  "tg:FinancialJuice/153801"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797018020.2495632,
-   "02|1日|20|21|27|5月|7年|AI|I基|与金|丽莎|事丽|于2|人工|仍具|以及|以支|会议|估现|但美|体系|储将|储理|储需|克称|克表|全问|其是|具韧|决策|分析|加以|化风|华尔|参与|及人|及网|及金|发展|变化|召开|否足|国金|场的|基础|增加|安全|定会|定风|家庭|将于|尔街|尤其|展带|工智|市场|带来|年5|库克|应用|庭参|开金|性但|性变|承担|投资|担增|持政|持续|支持|政策|施投|日召|是A|是否|智能|月2|有经|来的|构性|析框|架是|框架|济及|点讨|现有|理事|用及|的结|的金|础设|示美|称美|稳定|策决|系仍|系分|经济|结构|络安|续评|网络|美国|美联|联储|能发|莎库|融体|融市|融稳|街应|表示|要持|讨论|议重|论家|设施|评估|资华|足以|重点|金融|问题|险尤|险承|需要|韧性|题库|风险"
-  ],
-  [
-   1797018021.6705348,
-   "不是|乏足|事沃|但这|储理|决的|力市|动但|动力|劳动|勒担|场缺|够的|够解|币政|市场|心劳|担心|政策|是货|沃勒|流动|理事|的流|的问|策能|缺乏|美联|联储|能够|解决|货币|足够|这不|问题"
-  ],
   [
    1797018023.0945733,
    "0至|5万|万人|业增|之间|事沃|人之|储理|勒每|在0|增长|就业|就是|常态|或许|新常|是新|月就|每月|沃勒|理事|美联|联储|至5|许就|这或|长在|间这"
@@ -11209,15 +11201,17 @@
   [
    1797394244.8102489,
    "12|15|2月|5日|两国|中美|主席|举行|习近|交换|元首|入交|共同|共识|关心|关系|出席|华社|及共|同关|园应|国元|国家|国总|在迈|地时|多拉|宴两|宴据|家主|密多|尔庄|就中|席习|席美|平出|平在|庄园|应邀|当地|心的|总统|意见|成重|拉尔|换意|据新|新华|日晚|时间|晚国|晚宴|普举|月1|朗普|深入|特朗|的晚|的问|社当|系及|统特|美关|美国|行的|要共|见达|达成|迈阿|近平|邀出|重要|问题|间1|阿密|题深|首就"
+  ],
+  [
+   1797395487.6642623,
+   "00|05|0印|0德|0欧|0美|0英|11|12|13|15|16|17|1月|20|21|22|23|24|2月|30|33|45|50|54|5新|5法|5美|61|63|70|73|AH|A发|B房|CE|CP|DP|EI|EO|GD|HB|I1|IA|I初|MI|NA|O峰|PI|PM|P微|三季|下均|与监|业制|业服|业综|为北|主席|了解|事兼|事务|产市|京时|以下|会谈|信小|信息|值1|值2|储理|元区|全球|兰三|关注|兼负|内请|初值|制造|副主|务业|务的|北京|区1|印度|历了|原油|发布|合P|周报|售2|售销|国1|国能|在耶|场指|均为|存周|季度|小程|峰会|币政|市场|布政|席鲍|序搜|库存|府版|度1|度G|微信|德国|息署|房产|报次|指数|提醒|搜索|政府|政策|数2|新西|日0|日内|时间|普全|更多|曼在|月C|月N|月制|月标|月零|服务|标普|次日|欧元|油库|法国|注以|源信|点关|版原|球服|理2|理事|的副|监督|监管|督管|程序|策与|管事|管理|索见|综合|署E|美国|美联|耶鲁|联储|能源|英国|融监|西兰|见闻|解更|论货|请重|谈论|负责|责金|货币|造业|醒日|重点|金融|销售|间1|闻历|零售|鲁C|鲍曼"
+  ],
+  [
+   1797396206.39163,
+   "02|0外|10|16|20|25|5年|6个|8月|AU|DU|D周|G1|Iv|SD|St|UD|US|am|an|c表|en|ic|me|nS|no|ov|ta|va|vi|一和|一定|一度|一步|三一|三数|上升|上影|与此|与美|两倍|严重|个月|中央|主管|主要|之间|买入|了市|了疫|二澳|亚与|亚国|亚太|亚私|交易|人工|仍受|仓位|以及|以来|价订|但对|位布|低水|低点|倍澳|储维|储降|元A|元兑|元的|元看|元走|元跌|元需|兑美|入澳|全球|内利|冲基|出现|分化|分歧|利亚|利率|到更|前景|加大|动美|势延|势驱|化了|化以|化在|区G|升并|单簿|历了|及人|受到|变化|可能|同时|周一|周三|周二|和周|响了|响对|商所|国之|国内|国银|在一|场对|场推|基金|外汇|大利|大威|大对|太区|央行|央限|威胁|定程|对冲|对澳|尽管|局美|工智|币政|市场|布局|平芝|年8|年周|并影|广泛|度上|度跌|延续|强化|影响|息的|情以|情绪|所中|扩大|押注|持鹰|据显|推动|收缩|政策|数据|时美|明年|易主|易热|易量|显示|景分|智能|更广|最严|最低|月以|月低|期与|期权|期的|权的|来最|正加|此同|步强|步扩|歧可|水平|求上|求主|汇交|泛的|注澳|洲联|派立|涨期|温迹|潮出|澳元|澳大|澳洲|点对|热潮|率预|现降|球央|疫情|的两|的交|的仓|的变|的情|的收|的看|的美|的需|的预|看涨|看跌|着全|示周|示尽|示澳|私营|程度|立场|策分|策前|管I|管澳|簿数|经历|绪但|续至|维持|缩进|美元|美国|美联|联储|胁澳|能交|能进|至1|至2|至明|芝商|营部|行亚|行政|表示|要仍|订单|象澳|货币|走势|超过|跌势|跌押|跌期|跌至|过看|进一|迹象|部门|重的|量超|金买|金正|金的|银行|门经|间货|降息|降温|限价|随着|需求|预期|驱动|鹰派"
   ]
  ],
  "futu": [
-  "futu:1007393642",
-  "futu:1007393537",
-  "futu:1007393517",
-  "futu:1007393512",
-  "futu:1007393487",
-  "futu:1007393444",
   "futu:1007393348",
   "futu:1007393347",
   "futu:1007393272",
@@ -12011,7 +12005,13 @@
   "futu:1007493571",
   "futu:1007492263",
   "futu:1007493068",
-  "futu:1007493052"
+  "futu:1007493052",
+  "futu:1007494889",
+  "futu:1007494334",
+  "futu:1007494300",
+  "futu:1007494268",
+  "futu:1007493698",
+  "futu:1007493694"
  ],
  "news_recent": [
   [
