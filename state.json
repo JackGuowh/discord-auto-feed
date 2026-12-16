@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213579",
-  "wscn:3213578",
-  "wscn:3213577",
   "wscn:3213576",
   "wscn:3213575",
   "wscn:3213574",
@@ -1709,7 +1706,10 @@
   "wscn:3216424",
   "wscn:3216423",
   "wscn:3216422",
-  "wscn:3216421"
+  "wscn:3216421",
+  "wscn:3216428",
+  "wscn:3216427",
+  "wscn:3216426"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797447928.3898163,
+ "congress_last_check": 1797449730.8385324,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3606,7 +3606,7 @@
   "market_fg:2026-12-16",
   "movers_pre:2026-12-16"
  ],
- "earnings_last_check": 1797448745.043066,
+ "earnings_last_check": 1797449551.3861938,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4035,7 +4035,7 @@
   "er:2026-12-16:ABM",
   "er:2026-12-16:JBL"
  ],
- "gas_last_check": 1797447814.2102432,
+ "gas_last_check": 1797449071.1166894,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4142,7 +4142,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMingJBVV95cUxNX1Bwb0xHZXB0bWpNa09SeUtSZ0F6bkpqTkhlRnhuTU5JQkJiekdDYXNrVmp0b01hQkI4OWFFQUJNdzU5eEI2MmN6ckxub2NOUzJ1SzhfZnZkaEJEUzRHaXFENFhuU3NUd0ttd0pueUJHMHl0bGhPdXNJaG5VNFllVktMbkNHODJEUDVFLUpUeFR1djVKMjdBQ1B2aDFicDVPTnYzWWpVQmlrbDM4RG5JcGQ4bk9VSW9rcjhxY0J2bndvMVlrZXNRelFsOWJCY0JjbTdxX0g3ZnBjVUNHODJpZUFSSFZ1Q3VDTHRGZng5NlZtWjVfbUl0cEdISUtoU3VERS1ma01HTG9PWXl1Mkl5QnFMbjBfTjF3OS10d19n",
   "gas:CBMikAFBVV95cUxOM1RQSGdCUkJ4ODJ0S1dHdnU3XzdveVJMWjBfNkdSSV9oc2N4aDNxRnNiSW81M1dZZU80eGVSQzJLRXJjZXdjeTdwbXZ4MUI3dG9JZFR1NC1UbDJRNFZ6aXl5aHl3N3dUZ2t2VlM3MlBoMWZvd3BRcUxGVDU4b3h1NmZzeURjajRtb2VzYU5uaEk",
   "gas:CBMi6wFBVV95cUxPUkpGcEpQaktsM0ZZanREbWpsX19DN29YOFVZWlNTaUtDZkliZjFJU21TN3FLQmlSYTlrUXZGcnFWQk4tUWFqVkxMWWs5SUJIU1dpanB2WEZnRExzUU0xdWdiaUFxcVNKeVZqb1lvOXJRM250THN1S1ZEdENYNWUyeHNPNWl6d0pfRHJiRi1KMWY3ZWRtRjFfWnlIRUpyR2ZRd3dPZ0d6UGIweTZ0S1pFS1NBM1dtSl9QSkpETEpLTVJJUWh2NU5WR1A1eWJ0OWg3NDRBZnBLVlJFZG9fOEo3T2cwbUxCVDlNZl9r",
   "gas:CBMiU0FVX3lxTE5wVklyTnZUOUR4OG9LVmNJbG45UXhPR1lWU2xoUmRIVEZKRTdOU1NucmxBdjZzR0wyMXM0NFA3LTNySDZ1RlU0TjNlSmcxYkEyMXZR",
@@ -4941,7 +4940,8 @@
   "gas:CBMitwFBVV95cUxQU3prQkdnei0xS1JfS0J0QTdUdDRXNW11b3NNVXV3YWt2Q3FpblVRTVZ6U0cwcllLYlg4ZWhsNzY3N3VHdGpBM2RWVkh3NGxwbmdUQ2p6cWRJNzRuRlBJXzZpNno3eTl5TnlndFF4clJEcmgzVTNnZXZyOV9uQWl0UDNyczJlZXB1RkJxc2NSTERxNzlaTHFEb2hERGprZ2xuVXhFUGVOSkZ3WTdQem5HZHM0NWhIODQ",
   "gas:CBMid0FVX3lxTE10WGtVc3VFZXRUTUdXa0pITm1KVnh2MFJxM3Z4YlJpSU5KUzNhRE1oZFVvcVRGWjFNR0lVQlVZRHFhcVRuX0loMTdmU1dtSDFsdU04MGZrYUx5Q2lYc05TeGFaSE9jSEhxZmcwUVU1aE1YOXlUZXc4",
   "gas:CBMipgFBVV95cUxPTGZNZ0hfMTJMZjdHVEthVkVnbzJVNDFyRy1NVElfd0JqX3B1d3hKTU5pTDU0UmQ1a3YxMzBUM2g2NGIzT3c4YjZYem42MXJCUlJ4dFdzUTdmcGZEdlhuNWVRTGRxaXJJbXc4Z2Zza2FlNWVzZGE2aVQ1V3BhdlpjREFkWG9XQjhlX2hidzhoNFhLZWRFLWItRWpkS0RQYnd5OFB5czFn",
-  "gas:CBMizAFBVV95cUxNbUEwb1NfcUFNMUlGeW0zNVQtX0trNnU2YVFLT1ZfMXVweXdhY3lqYWdZM0RBdm9sMzh4N2hmVWxVMmhVeFhHeTZrMFN1UGNWMXloeEQ2VjZnVTFyNVNLcWVCMS1lcHJoWGNvSHpweGY1aFBJVG1ySTlKNE45cG1yeFZWYXFCNTFRUGg2aU5kUERxc0N0X0pyVzhzWlpqUEtxeEgzRnBjQ1BiQ0ZKZ2xnUFowaWd5cnBZVGNaWVpmb0QteWQ0aHRoY2tLeTQ"
+  "gas:CBMizAFBVV95cUxNbUEwb1NfcUFNMUlGeW0zNVQtX0trNnU2YVFLT1ZfMXVweXdhY3lqYWdZM0RBdm9sMzh4N2hmVWxVMmhVeFhHeTZrMFN1UGNWMXloeEQ2VjZnVTFyNVNLcWVCMS1lcHJoWGNvSHpweGY1aFBJVG1ySTlKNE45cG1yeFZWYXFCNTFRUGg2aU5kUERxc0N0X0pyVzhzWlpqUEtxeEgzRnBjQ1BiQ0ZKZ2xnUFowaWd5cnBZVGNaWVpmb0QteWQ0aHRoY2tLeTQ",
+  "gas:CBMi2AFBVV95cUxPaE0xUDFQeTRZbGhBZ1JJenNpMHNNR1FGUTRvUGxJaTd3djRnYUcxUUZxdkVDaVlkOEFaT25BSTZ6aHl2NlRYaU8zaWVkX01ybTU5OGE4QjF6WE9RdC1JQ2FSaFRjZ1A3ZGZWTUgwdHRGdW1CUF9ZblgwcjduS1JYLTJDX0FNY2F6SmlUX01VN2drQzFyR3dycVpvWnU1dWY1Wk10dVJpZG9ibERsVF9MZFY3OG5YTTM0WWpfejN1cVdSSklHSXVjZ05henhVV09vRklNMVBaNk4"
  ],
  "shows_last_day": "2026-12-16",
  "shows_init": "2026-10-22",
@@ -6282,7 +6282,6 @@
   "tg:disclosetv/22427"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45706",
   "tg:insiderpaper/45710",
   "tg:insiderpaper/45712",
   "tg:insiderpaper/45711",
@@ -7081,7 +7080,8 @@
   "tg:insiderpaper/46566",
   "tg:insiderpaper/46565",
   "tg:insiderpaper/46567",
-  "tg:insiderpaper/46568"
+  "tg:insiderpaper/46568",
+  "tg:insiderpaper/46569"
  ],
  "opt_daily": "2026-12-15",
  "opt_flow_last": 1793045302.4056692,
@@ -7216,14 +7216,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153206",
-  "tg:FinancialJuice/153205",
-  "tg:FinancialJuice/153204",
-  "tg:FinancialJuice/153203",
-  "tg:FinancialJuice/153207",
-  "tg:FinancialJuice/153209",
-  "tg:FinancialJuice/153208",
-  "tg:FinancialJuice/153211",
   "tg:FinancialJuice/153210",
   "tg:FinancialJuice/153217",
   "tg:FinancialJuice/153216",
@@ -8015,22 +8007,18 @@
   "tg:FinancialJuice/154001",
   "tg:FinancialJuice/154000",
   "tg:FinancialJuice/153999",
-  "tg:FinancialJuice/153998"
+  "tg:FinancialJuice/153998",
+  "tg:FinancialJuice/154010",
+  "tg:FinancialJuice/154009",
+  "tg:FinancialJuice/154008",
+  "tg:FinancialJuice/154007",
+  "tg:FinancialJuice/154006",
+  "tg:FinancialJuice/154005",
+  "tg:FinancialJuice/154004",
+  "tg:FinancialJuice/154003"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797259334.969178,
-   "14|4的|AO|Co|DA|LT|La|NC|NV|O收|TN|To|VD|ar|br|e1|en|mp|nT|om|ou|o旗|pu|ro|rs|se|te|ub|ut|下L|伟达|博洛|印度|度拉|拉森|收购|旗下|森特|洛L|特博|的股|股权|英伟|购印|达N"
-  ],
-  [
-   1797259474.0863209,
-   "00|06|0指|1标|50|5谷|6特|AM|DS|MD|Sp|X升|ac|ce|eX|pa|三大|上扬|光科|升0|升1|升逾|大指|扬纳|技升|拉美|指升|指数|数上|数升|斯拉|普5|标普|歌A|特斯|科技|纳指|美光|美股|股三|谷歌|逾2|逾5"
-  ],
-  [
-   1797259475.5314765,
-   "5A|7美|AN|An|DK|KO|MU|ND|NT|O涨|O转|SN|TO|UO|cA|hr|ic|nt|op|pi|ro|th|光科|大闪|幅扩|扩大|技M|涨幅|涨约|涨超|片股|科技|约5|美光|美股|股涨|股芯|芯片|超7|转涨|迪S|闪迪"
-  ],
   [
    1797259876.4562473,
    "AI|Ar|Ca|El|I相|Je|Ma|Op|ag|al|an|ap|br|dE|ed|ek|em|en|er|ge|it|k甲|lM|le|ll|me|nA|na|nt|oe|pe|pi|rb|rg|ro|tC|ta|t投|一程|上反|与O|个水|乎尚|些担|价会|会在|似乎|但似|关的|到这|反映|合经|在某|大虽|尚未|平上|很大|忧但|投资|担忧|文与|映这|未达|某个|水平|然股|理J|甲骨|的风|相关|程度|组合|经理|股价|虽然|资组|达到|这一|这些|险很|风险|骨文"
@@ -11218,19 +11206,21 @@
   [
    1797448732.9640183,
    "02|0万|10|1报|20|21|22|25|26|27|32|37|38|42|57|5亿|63|6报|71|78|7年|7美|85|86|8美|I原|ST|S转|TI|TS|WT|一步|万桶|三反|上周|上涨|不断|不过|业原|业正|东冲|中东|事件|五周|亿桶|以及|以来|件增|价周|价此|伦特|体保|作业|供应|保持|元桶|全球|兹海|冲突|减少|出口|分转|前持|前连|剩影|动部|区原|南部|压本|原油|及市|及重|反弹|受波|口及|向阿|周三|周商|周增|周边|和锡|哈尔|响油|商业|国上|国际|地区|场预|域转|增多|增长|多威|威胁|存减|定以|对船|少2|尔和|尔木|峡周|已录|市场|布伦|年全|库存|应过|弹布|录得|影响|得明|总体|承压|报7|报8|持稳|持续|断霍|斯湾|斯附|明显|显跌|曼湾|曼苏|月以|期2|木兹|本月|束此|来已|桶W|桶不|桶中|桶结|正进|此前|步向|油上|油价|油供|油出|油库|油轮|油运|波斯|活动|海域|海峡|海湾|涨3|湾南|湾原|湾地|特原|球原|的船|移美|稳定|突不|纳斯|结束|续五|续承|美元|美国|胁海|至4|船S|船对|苏哈|袭事|要的|跌幅|转移|转运|轮遇|输总|边油|过剩|过受|运作|运活|运输|近海|进一|连续|遇袭|部分|部阿|重要|锡纳|长降|阿曼|附近|际油|降至|霍尔|预期"
+  ],
+  [
+   1797449179.5534642,
+   "7将|G7|七国|下七|之下|于通|侧重|债务|务问|团G|国财|国集|国领|在美|增长|导之|将继|摆脱|森特|特在|继续|续侧|美国|脱债|贝森|财长|过增|通过|重于|长摆|长贝|问题|集团|领导"
+  ],
+  [
+   1797449483.5869877,
+   "06|0美|17|1月|22|24|26|29|32|34|38|40|41|4美|68|6美|70|78|7报|7美|83|89|8美|97|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元涨|元百|加仑|单位|原油|取暖|天然|幅2|报2|报3|报7|收报|收涨|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|涨2|涨幅|热单|然气|百万|美元|英热|货收"
+  ],
+  [
+   1797449542.0628734,
+   "Wa|ar|en|n共|re|rr|与参|为需|们都|价格|低价|共进|压低|参议|国财|我们|早餐|森特|特与|美国|要压|认为|议院|贝森|财长|进早|都认|长贝|院W|需要|餐我"
   ]
  ],
  "futu": [
-  "futu:1007461599",
-  "futu:1007461427",
-  "futu:1007462943",
-  "futu:1007462939",
-  "futu:1007462937",
-  "futu:1007462491",
-  "futu:1007462272",
-  "futu:1007463643",
-  "futu:1007463603",
-  "futu:1007463599",
   "futu:1007460827",
   "futu:1007463163",
   "futu:1007465041",
@@ -12020,41 +12010,19 @@
   "futu:1007579382",
   "futu:1007579376",
   "futu:1007579317",
-  "futu:1007579244"
+  "futu:1007579244",
+  "futu:1007580326",
+  "futu:1007580320",
+  "futu:1007580104",
+  "futu:1007580061",
+  "futu:1007579986",
+  "futu:1007579960",
+  "futu:1007579890",
+  "futu:1007579863",
+  "futu:1007579825",
+  "futu:1007579797"
  ],
  "news_recent": [
-  [
-   1796761495.012139,
-   "7x2tdz67vl africa allowing apple apps disclose enable financing functionality here https iphones launches lenders managed missed mode participating phones read reduces remote repayment restricted restricts software some south then tool which www"
-  ],
-  [
-   1796762423.4048717,
-   "adding better billionaires elon enable everyone follow goal grok life live musk optimus robotics superintelligence today"
-  ],
-  [
-   1796762752.094083,
-   "401 access accounts america financial following group incident largest long nearly one online outage principal providers restoring retirement security services suffers their timeline unable users week"
-  ],
-  [
-   1796763804.217843,
-   "$95 $ms barrel brent cuts dated forecast morgan stanley"
-  ],
-  [
-   1796763806.4655828,
-   "$smci 2025 blocked charged controlled customer did doj export february indictment locations megaspeed never not parties products restricted sell supermicro superseding"
-  ],
-  [
-   1796763918.9213073,
-   "$smci charged company individuals longer supermicro tied"
-  ],
-  [
-   1796764660.1790395,
-   "500 ahead cautious decision fed keeps market rebounds tech traders volatility wrap"
-  ],
-  [
-   1796766386.2679327,
-   "$macro 191m actual api change crude forecast previous stock"
-  ],
   [
    1796766446.686967,
    "america benefits capex fitch hardware north outlook ratings rising semiconductors technology"
@@ -15222,6 +15190,38 @@
   [
    1797448556.3157744,
    "000 books destroy meta planned train"
+  ],
+  [
+   1797449244.8106754,
+   "bessent debt focus growing keep out secretary treasury under"
+  ],
+  [
+   1797449366.5755968,
+   "bessent edinburgh g20 held next secretary treasury year"
+  ],
+  [
+   1797449494.5588746,
+   "action bessent gain iran long secretary short term treasury war"
+  ],
+  [
+   1797449497.4116824,
+   "2026 bessent economic end growth secretary treasury"
+  ],
+  [
+   1797449548.2818353,
+   "balanced bessent growth not year"
+  ],
+  [
+   1797449607.4917727,
+   "$78 crude futures jan nymex settle wti"
+  ],
+  [
+   1797449725.617951,
+   "4068 futures gallon gasoline jan nymex"
+  ],
+  [
+   1797449727.8073137,
+   "2417 dec diesel futures gallon nymex"
   ]
  ],
  "opt_daily_embed": {
