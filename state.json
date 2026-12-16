@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213636",
-  "wscn:3213635",
-  "wscn:3213634",
   "wscn:3213641",
   "wscn:3213639",
   "wscn:3213637",
@@ -1709,7 +1706,10 @@
   "wscn:3216489",
   "wscn:3216488",
   "wscn:3216495",
-  "wscn:3216494"
+  "wscn:3216494",
+  "wscn:3216501",
+  "wscn:3216500",
+  "wscn:3216497"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797460794.346033,
+ "congress_last_check": 1797462655.011515,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797461722.026264,
+ "earnings_last_check": 1797462591.834251,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7221,11 +7221,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153261",
-  "tg:FinancialJuice/153270",
-  "tg:FinancialJuice/153269",
-  "tg:FinancialJuice/153268",
-  "tg:FinancialJuice/153267",
   "tg:FinancialJuice/153273",
   "tg:FinancialJuice/153272",
   "tg:FinancialJuice/153271",
@@ -8020,18 +8015,15 @@
   "tg:FinancialJuice/154062",
   "tg:FinancialJuice/154061",
   "tg:FinancialJuice/154060",
-  "tg:FinancialJuice/154059"
+  "tg:FinancialJuice/154059",
+  "tg:FinancialJuice/154070",
+  "tg:FinancialJuice/154069",
+  "tg:FinancialJuice/154068",
+  "tg:FinancialJuice/154067",
+  "tg:FinancialJuice/154066"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797270164.2158234,
-   "AN|An|CE|EO|GO|NT|OC|OG|OO|O皮|O阿|TO|cA|hr|ic|nt|op|pi|ro|th|也在|二十|代伊|伊也|伊和|十国|单上|名单|和谷|团晚|国集|在二|场消|客名|宴宾|宾客|市场|息A|晚宴|查伊|歌G|消息|皮查|莫代|谷歌|阿莫|集团"
-  ],
-  [
-   1797270339.57824,
-   "AA|AP|FT|GO|LO|MS|Mo|OG|OO|O康|O微|O苹|PL|SF|TM|TO|bi|e等|il|le|ob|二十|以换|们是|优待|会厅|余家|公司|函谷|十余|卡斯|卢门|厅捐|参议|取优|司询|向美|否向|员布|国参|国总|它们|宫宴|宴会|家公|尔致|布卢|康卡|微软|总统|捐款|换取|撒尔|斯特|是否|普白|朗普|果A|款以|歌G|特T|特朗|白宫|等二|统特|美国|致函|苹果|议员|询问|谷歌|软M|门撒|问它"
-  ],
   [
    1797270787.7312796,
    "00|0兆|10|AM|AW|MZ|NO|O亚|S与|WS|ZN|与新|中心|云服|亚马|兆瓦|加坡|务A|发展|在新|坡建|坡经|备忘|容量|局签|展局|建设|录拟|心容|忘录|拟在|据中|数据|新加|服务|济发|瓦数|签署|经济|署谅|解备|设1|谅解|逊A|逊云|马逊"
@@ -11223,12 +11215,17 @@
   [
    1797461771.293035,
    "与哥|亚完|亚将|产品|伦比|关税|农产|出口|协议|口撤|品出|哥伦|商哥|国与|壁垒|完成|对等|对美|将对|成对|撤销|方农|易协|比亚|磋商|税壁|等贸|美国|美方|议磋|贸易|销非|非关"
+  ],
+  [
+   1797461929.034904,
+   "12|2月|8日|CC|C提|In|Ma|OC|Ro|ar|bi|c已|dM|d客|d申|et|ho|in|ke|nc|nh|ob|od|oo|rk|sI|ts|一份|一位|下成|为R|为国|为宽|为美|了成|交了|交易|交的|产托|人表|令的|以提|件该|份文|位发|供受|供服|信托|公司|关服|制度|券商|加密|务包|务根|包括|及相|发言|受托|司一|司已|向美|商R|国家|国总|国成|国货|国银|在美|客户|家信|宽松|密资|将为|已向|已申|币监|府较|度下|总统|成为|户指|户提|托加|托管|托银|批该|括客|指令|据1|提交|提供|政府|文件|日提|易服|普的|月8|服务|朗普|松的|根据|特朗|理署|申请|的一|的交|的政|的申|的监|监理|监管|相关|示若|管制|管及|红券|统特|网红|署O|美国|若获|获批|行以|行将|行的|行网|表示|言人|该公|该国|请公|请在|货币|资产|较为|银行"
+  ],
+  [
+   1797462227.915032,
+   "00|01|03|0股|10|3标|亚太|克1|初纳|太盘|指期|斯达|普股|期货|标普|涨0|涨超|盘初|纳斯|股指|货涨|超0|达克"
   ]
  ],
  "futu": [
-  "futu:1007487339",
-  "futu:1007486904",
-  "futu:1007489137",
   "futu:1007488460",
   "futu:1007488289",
   "futu:1007488255",
@@ -12025,21 +12022,12 @@
   "futu:1007591920",
   "futu:1007591919",
   "futu:1007591882",
-  "futu:1007591348"
+  "futu:1007591348",
+  "futu:1007592736",
+  "futu:1007592089",
+  "futu:1007592069"
  ],
  "news_recent": [
-  [
-   1796826715.1324515,
-   "$googl business google handle minis recurring tasks teases"
-  ],
-  [
-   1796826717.140252,
-   "$macro 100 500 dow imbalance mag mln moo nasdaq"
-  ],
-  [
-   1796826831.1082995,
-   "$crm $googl cloud geminiforce google launch salesforce"
-  ],
   [
    1796827132.0008068,
    "$nvda deadline file nvidia semafor track"
@@ -15227,6 +15215,18 @@
   [
    1797461837.6235623,
    "agricultural colombia house imports pledges quotas remaining remove tariffs white"
+  ],
+  [
+   1797461871.9006855,
+   "colombian exports favored house nation pledges preferential select states treatment united white"
+  ],
+  [
+   1797461873.919443,
+   "agricultural barriers colombia exports house non pledges prevent remove tariff white"
+  ],
+  [
+   1797461932.4942708,
+   "approvals colombia committed device exports house medical pharma regulatory simplifying white"
   ]
  ],
  "opt_daily_embed": {
