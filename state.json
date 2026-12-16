@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213563",
   "wscn:3213562",
   "wscn:3213561",
   "wscn:3213572",
@@ -1709,7 +1708,8 @@
   "wscn:3216402",
   "wscn:3216409",
   "wscn:3216407",
-  "wscn:3216406"
+  "wscn:3216406",
+  "wscn:3216411"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797444268.3459988,
+ "congress_last_check": 1797446072.0101783,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3606,7 +3606,7 @@
   "market_fg:2026-12-16",
   "movers_pre:2026-12-16"
  ],
- "earnings_last_check": 1797445514.4341156,
+ "earnings_last_check": 1797446313.4682417,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -8020,10 +8020,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797258050.7741473,
-   "AN|LA|N根|ST|St|TL|an|el|is|la|ll|nt|sS|te|ti|也将|产布|况调|减库|削减|北美|场状|将削|局也|市场|布局|库存|据市|整北|根据|状况|生产|美生|调整"
-  ],
-  [
    1797258170.3232646,
    "0亿|25|50|5亿|66|67|Cl|E轮|Ho|ck|e在|ic|kH|li|ou|se|us|一轮|中按|之前|亿美|估值|值较|元估|元募|前一|募集|台C|在E|增长|平台|按2|据平|数据|美元|融资|资中|轮增|轮融|较之|长6|集5"
   ],
@@ -11218,6 +11214,10 @@
   [
    1797445618.6986105,
    "0届|12|20|Sc|Wa|ar|ch|en|er|hu|me|n将|re|rr|r宣|r称|um|主党|主席|人S|人选|任参|会主|会委|党领|参议|员会|国会|国参|委员|宣布|导人|将担|届国|布第|席人|担任|民主|称W|第1|美国|行委|议院|选S|银行|院民|院银|领导"
+  ],
+  [
+   1797446482.790424,
+   "B之|B评|EP|IE|P评|下调|业I|为B|之前|企业|伊坎|前为|坎企|普下|标普|级至|至B|评级|调伊"
   ]
  ],
  "futu": [
