@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3214188",
-  "wscn:3214187",
-  "wscn:3214186",
-  "wscn:3214196",
-  "wscn:3214195",
   "wscn:3214194",
   "wscn:3214193",
   "wscn:3214192",
@@ -1709,7 +1704,12 @@
   "wscn:3217006",
   "wscn:3217005",
   "wscn:3217003",
-  "wscn:3217001"
+  "wscn:3217001",
+  "wscn:3217014",
+  "wscn:3217013",
+  "wscn:3217010",
+  "wscn:3217009",
+  "wscn:3217008"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15708",
   "tg:WatcherGuru/15710",
   "tg:WatcherGuru/15712",
   "tg:WatcherGuru/15713",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16836",
   "tg:WatcherGuru/16837",
   "tg:WatcherGuru/16838",
-  "tg:WatcherGuru/16839"
+  "tg:WatcherGuru/16839",
+  "tg:WatcherGuru/16841"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3610,7 +3610,7 @@
   "market_fg:2026-12-17",
   "movers_pre:2026-12-17"
  ],
- "earnings_last_check": 1797521792.39202,
+ "earnings_last_check": 1797522693.2071586,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4047,7 +4047,7 @@
   "er:2026-12-17:FCEL",
   "er:2026-12-17:CTAS"
  ],
- "gas_last_check": 1797521553.3849962,
+ "gas_last_check": 1797522893.879,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4154,7 +4154,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi1wFBVV95cUxORGlmUl9paFNQNmRmZFc4bXltc2didl9JUGFXX2VsT2xsSlZndXBCcktMb180UnktejM4Z0N1Q0lTSXlwbExVRmJfRmRPdE92RHlJMHM2b3p2WVdhVFlvbDJWakM5NVp4ek5nbXpXMC05RVdXY0kwWFNSV3d6VGxubUFqWGdjeFVQZXFIb2VIbXFSMWpraXo1d1IwUE1TZ01lSVFJNHh3YUJIdHhEVlBsRFo0MGVfZlB1dGJyaTRzNmFyLUFzRmFaWFBCUGRIbXRzU3otajNlWQ",
   "gas:CBMilgFBVV95cUxQOUZFcG0tNXdRMHkzVEotRXp4bUtrMkVTUG1MdDNUcXVfUVNQTU11M2p5S1FpWVBrSEpGekd4MFJrRUZvS2JEVXhScURZV0FLenFWeHZYMVRKYTc0aWF1Z1VpQTRncWZ3T1AxYlBlVXZlTWYtQzkydUUyWF9zc1pCTy1xc0ltWlhvdzA4ZHhBMERxS1J3Q3c",
   "gas:CBMijwFBVV95cUxOZzBsU2dtSjZWeTlXQ3FUU3ZKdEdScFg2QWRZblp6VFNHc05XdVpwOU1jNjFiRnF4Y1Q4U2RfUjBuREF5Y0JsdkZnSmhqdXRaT2dIY2Itdng1aV9RSUd5S3J6MG8teTdaMnNGQXhyNzNWNWJLeGFTbkY4TUtwSGVjUHlkbThnY05QUGZRNGQ2WQ",
   "gas:CBMiW0FVX3lxTE15OWh0MVJWMzRFT0EtSVdDNTlQa01WUTloX2dxSTFuSlpobHY2V0theENDaUV4TmNFWHJ4WW10NjYxeV9sY09oeWpGa3ZUSDBPdW1XRE1mYXVMRkk",
@@ -4953,7 +4952,8 @@
   "gas:CBMiiAFBVV95cUxNWkJEdWJpcG4ta05xQlNLWTJSZndXdmlqR0pTZ0JRYjBoRDl2U1FvRFkybmVtS0hfdUFVc3FrN3RvM2VUbGFtQjlWdnRraHpkWEVvdUhRbklEQzlIWDA0WldRSHMxZDdVcVpnRGZNZElZQ2xwTkE0UEVFUG5GTEREcGp4bVNVVVdV",
   "gas:CBMiyAFBVV95cUxNZlJ3Y2hUSGNLWExnMjFXam9TWTVROHpUUFVwVUUweFl3N05FMkdQbUpzOWF0Vzk1d1B0Q3dPNWlFOGZRa3VTbElPY0JPT0tWQmVjZmxXT1FyaWlTYktDTld5ak5ZNldNWjZWNi1Oc3dYN1FPLVNvYzJFV01lMTBwNENYRl9MdmIxZjliZ1o4MndHQllHUVNHaXY1M01vTVBMVUlfUHNHLWwzMXNwVHJOTUV3b1E5b2RmNmZWQmswTmUtRUFHMUdNLQ",
   "gas:CBMingFBVV95cUxOQmNvdUJackpZdGwzWDlvcmoxZGJrZmVDenJFVW5ORVFSNzYtbFp1WlRycWIzZ2FpalRtTE5yQ1pKNHQ1Z2NxUEFVQVpzQXI0UWhWLVk0cG1NRjdHcEliZHlySllSRDA2dTBPcUk0ZUNjUUk5dnFyQWdZWGtRb0Ffa21KdjVpRFlQbGVzcUd4WEw2aERSVktfNzBnRlFSQQ",
-  "gas:CBMi4gFBVV95cUxPbWtfWDVURmpaT25sVTRyVUtLTHpZTF9kVU1PbDZ4alBEWGxqRlNwdHZBZlI5dzhvcDJzRHc5QzhlYS1PZ0JzeHcxZUdaRWN5S0ZtdXRhbzJ5c0g0eGlwa1BiOGppVmVlb1NrX21vcFNUZVFXVXU4aE5PTGVKQ1dJb3U0UEUtOVdHUVp2cExpdmg1SHJxWUpRQko0RVgtV1A4WEJjcmFLaWhXRG5sd1NJR0tFVWw2d2hSYld3cEE2V2JwX1VIVHRIdHY0NExwME9ES0VlWld4b253bUhrXzNVT0VB"
+  "gas:CBMi4gFBVV95cUxPbWtfWDVURmpaT25sVTRyVUtLTHpZTF9kVU1PbDZ4alBEWGxqRlNwdHZBZlI5dzhvcDJzRHc5QzhlYS1PZ0JzeHcxZUdaRWN5S0ZtdXRhbzJ5c0g0eGlwa1BiOGppVmVlb1NrX21vcFNUZVFXVXU4aE5PTGVKQ1dJb3U0UEUtOVdHUVp2cExpdmg1SHJxWUpRQko0RVgtV1A4WEJjcmFLaWhXRG5sd1NJR0tFVWw2d2hSYld3cEE2V2JwX1VIVHRIdHY0NExwME9ES0VlWld4b253bUhrXzNVT0VB",
+  "gas:CBMipwFBVV95cUxOZllOekhZekJ3UFZ4a2V1Q0VBTndwbUJkSUxYRUwzdkgwV3NlVmUtT0swWFZacVF1clVHUWp2bXVrUmRyTmg3SURjSkxLYVJIS2JES2Nobi0xdGN4Wm9ocUtuU1ZpRmdfSjI5WGdIN0NLR1BjaWdrQ3ZXZkZjWUVBWVZON3ZTNlRtMXpwekRCNmYtTzF2M0ltTkE4S1c3QS05eE4tUGhibw"
  ],
  "shows_last_day": "2026-12-17",
  "shows_init": "2026-10-22",
@@ -6300,10 +6300,10 @@
   "tg:disclosetv/22435",
   "tg:disclosetv/22436",
   "tg:disclosetv/22437",
-  "tg:disclosetv/22438"
+  "tg:disclosetv/22438",
+  "tg:disclosetv/22439"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45718",
   "tg:insiderpaper/45717",
   "tg:insiderpaper/45716",
   "tg:insiderpaper/45715",
@@ -7102,7 +7102,8 @@
   "tg:insiderpaper/46587",
   "tg:insiderpaper/46588",
   "tg:insiderpaper/46589",
-  "tg:insiderpaper/46590"
+  "tg:insiderpaper/46590",
+  "tg:insiderpaper/46591"
  ],
  "opt_daily": "2026-12-16",
  "opt_flow_last": 1793045302.4056692,
@@ -7237,21 +7238,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153561",
-  "tg:FinancialJuice/153560",
-  "tg:FinancialJuice/153559",
-  "tg:FinancialJuice/153562",
-  "tg:FinancialJuice/153564",
-  "tg:FinancialJuice/153563",
-  "tg:FinancialJuice/153565",
-  "tg:FinancialJuice/153567",
-  "tg:FinancialJuice/153566",
-  "tg:FinancialJuice/153570",
-  "tg:FinancialJuice/153569",
-  "tg:FinancialJuice/153568",
-  "tg:FinancialJuice/153572",
-  "tg:FinancialJuice/153571",
-  "tg:FinancialJuice/153575",
   "tg:FinancialJuice/153574",
   "tg:FinancialJuice/153573",
   "tg:FinancialJuice/153577",
@@ -8036,34 +8022,25 @@
   "tg:FinancialJuice/154347",
   "tg:FinancialJuice/154346",
   "tg:FinancialJuice/154345",
-  "tg:FinancialJuice/154344"
+  "tg:FinancialJuice/154344",
+  "tg:FinancialJuice/154373",
+  "tg:FinancialJuice/154372",
+  "tg:FinancialJuice/154371",
+  "tg:FinancialJuice/154370",
+  "tg:FinancialJuice/154369",
+  "tg:FinancialJuice/154368",
+  "tg:FinancialJuice/154367",
+  "tg:FinancialJuice/154366",
+  "tg:FinancialJuice/154365",
+  "tg:FinancialJuice/154364",
+  "tg:FinancialJuice/154363",
+  "tg:FinancialJuice/154362",
+  "tg:FinancialJuice/154361",
+  "tg:FinancialJuice/154360",
+  "tg:FinancialJuice/154359"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797317359.6227434,
-   "买后|亚马|交易|付交|伟达|供芯|先买|后付|向亚|国金|提供|时报|易英|片先|芯片|英伟|英国|融时|达向|逊提|金融|马逊"
-  ],
-  [
-   1797317807.8668299,
-   "02|20|25|27|5个|7年|Fi|Li|So|Th|as|ho|iz|i首|ma|oF|om|s表|s认|zT|一可|一目|不太|两次|两种|个基|中如|为美|也使|从能|他领|价格|但她|使情|债收|储2|储唯|储在|储改|免因|其他|冰而|况同|况更|出现|则美|前市|前景|力从|加复|加息|压力|发经|变鹰|可能|可行|同时|后性|向其|否则|响存|唯一|回落|因此|国债|国国|在实|在滞|地推|场策|场经|场预|域扩|基点|复杂|太可|她表|如履|存在|实现|对经|将加|少还|尽可|尽管|履薄|已经|币政|市场|师L|希望|席市|年至|引发|弱或|影响|性这|息两|息同|情况|慎地|或两|扩散|择是|推进|收益|改变|政策|散美|时出|时希|明显|是尽|显回|景走|更加|望避|杂目|标的|格向|次2|次每|此引|每次|派政|济前|济的|济衰|源价|滞后|点尽|率不|率已|现否|现明|现这|略师|的影|的过|的选|益率|目前|目标|着通|示美|示除|示随|种情|程中|立场|策对|策略|策立|管T|经济|经见|美债|美国|美联|而货|联储|胀压|能出|能源|能谨|至少|薄冰|行的|表示|衰退|见顶|计美|认为|谨慎|货币|走弱|过程|还将|这一|这也|进加|退她|选择|通胀|避免|除非|随着|非美|顶但|预计|领域|首席|鹰派"
-  ],
-  [
-   1797317873.7665522,
-   "0点|10|12|15|2月|5日|AI|Al|Ao|Cu|Do|IA|Ie|If|I旗|I有|KT|Ka|K电|SK|To|T公|ak|ao|be|ct|eu|e和|fo|kD|ka|kt|ll|l在|l服|mC|oc|ok|ol|oo|or|o公|rA|r在|to|ub|um|一致|上午|上线|下多|下的|不久|不同|不是|个话|中K|为这|久便|也出|也受|了搜|了暂|了问|于搜|人将|人工|人表|以及|以确|们认|会因|例如|便遭|保回|允许|全民|公共|公司|共人|关负|兴趣|其中|况K|出现|出用|出的|分服|则出|初期|到限|制1|前者|功能|务全|务在|务正|务进|午1|午也|即出|厚的|及建|反映|受到|受限|可能|司将|司的|司相|同公|后不|后立|后者|否登|和K|回答|因于|因用|国政|在上|在当|在正|在生|增所|增此|外S|多项|天上|如这|媒报|对全|对服|将对|将此|工智|常回|府推|建议|式上|归因|当天|录而|性故|您换|情况|成回|我们|户对|户是|所不|所致|报道|报错|换个|据韩|推出|搜索|改进|政府|故障|旗下|日上|时出|时性|时报|时激|映出|是上|是允|是否|智能|暂时|月1|有所|有着|服务|期访|果可|正常|正式|此外|此归|民A|求量|浓厚|激增|点全|现了|现错|现非|生成|用户|电讯|登录|的A|的I|的T|的一|的公|的兴|的情|的暂|的话|相关|着浓|确保|示回|示我|立即|答例|答时|答的|答结|索功|索请|线其|线初|线后|结果|者则|者在|而有|能也|能会|能受|能服|致性|致这|行改|表示|认为|讨论|议您|讯旗|讯表|许讨|论S|论的|访问|话题|误搜|请求|负责|责人|趣K|这不|这反|这是|进以|进行|遇了|道韩|遭遇|部分|量激|量的|错后|错误|问量|问题|限制|限的|障部|非正|韩国|韩媒|项服|题以|题前|题讨"
-  ],
-  [
-   1797317924.1707458,
-   "0年|10|2年|AM|As|FJ|Is|JA|Ki|MU|Ma|Mi|M美|UF|ag|an|bi|em|en|et|e表|ga|ge|hi|iI|iU|ig|is|it|iy|me|na|ne|nt|os|se|sh|ss|su|tM|ts|t认|ub|yo|一步|上升|下跌|与1|个月|中心|临限|为长|为随|也会|也遭|人工|价下|会进|会逐|但我|体公|使美|倒挂|债收|债美|储可|储收|储继|公司|几个|出市|出现|制人|加息|升的|半导|即使|及经|反映|可能|司也|司执|和半|因数|国债|国国|国经|场对|基金|失彭|始放|对美|导体|导致|将导|将开|工智|币政|市场|席基|平反|年期|年通|建设|开始|彭博|微看|心建|忧因|忧或|息但|我略|我认|或将|执行|担忧|挂M|挂该|据中|收益|收紧|放缓|政策|数据|明年|映出|智能|曲线|月2|期与|期收|期美|未来|来几|步加|油价|济放|消失|涨美|渐消|率上|率可|率曲|现倒|理K|理由|由也|略微|的担|的理|益率|看涨|着油|着美|示近|策及|策我|策未|紧政|紧货|线倒|线趋|经济|经理|继续|续收|缓即|缓担|缓的|美债|美国|美联|联储|胀将|能会|能出|能和|致美|融资|行首|表示|认为|设面|该公|货币|资问|趋平|跌明|近期|进一|逐渐|通胀|遇融|遭遇|金经|长期|问题|限制|随着|面临|题我|首席"
-  ],
-  [
-   1797318168.2745097,
-   "12|28|8美|Ph|Rh|ac|al|ar|ca|ce|eu|ha|hm|hy|ic|ls|mP|ma|rm|s彭|th|ti|ut|yt|付款|以每|元的|利康|将以|康将|彭博|收购|斯利|款收|每股|的首|美元|股1|购R|阿斯|首付"
-  ],
-  [
-   1797318740.2778087,
-   "BB|B评|为稳|定确|将小|小米|展望|整为|普将|望调|标普|确认|稳定|米展|认B|评级|调整"
-  ],
   [
    1797319307.8269367,
    "AI|I作|Me|be|co|di|ec|eo|gA|ib|in|ng|od|oo|o上|o同|o和|o秒|vi|一句|一经|一键|上创|上线|与内|书官|书小|书据|书科|书站|云M|云消|介绍|付费|体系|作上|作出|作品|作并|作支|作的|作类|作者|入小|具创|具并|具据|具点|内付|内容|出小|创作|力在|励与|即可|双方|发布|发能|句话|可创|可进|合作|同步|后续|和小|品一|围绕|在M|型用|官方|容形|将继|小工|小红|展开|工具|布即|布小|布至|并发|开合|形态|态展|息阿|悟和|成合|户用|技薯|持一|据介|据阿|推出|描述|支持|方科|方表|步推|求即|消息|激励|点选|用一|用户|的v|直发|示后|科技|秒悟|站内|类型|系双|红书|线小|绍M|经发|绕创|继续|续围|续将|者激|能力|至小|薯合|薯达|表示|话描|费体|达成|进入|述需|选直|里云|键创|阿里|需求"
@@ -11239,24 +11216,33 @@
   [
    1797521560.834851,
    "0亿|23|30|50|55|A天|EI|IA|亿立|值2|前值|动5|变动|国E|天然|存变|尺前|库存|方英|气库|然气|立方|美国|英尺"
+  ],
+  [
+   1797522025.8937435,
+   "8亿|Mo|Sc|co|or|ot|ou|rs|s部|tM|to|ut|一款|下S|于美|产一|产基|产奥|亿美|伍德|众汽|位于|元产|元在|其位|南卡|卡州|卡罗|厂投|向美|国南|国大|在其|地生|基地|大众|奥迪|将投|州工|州布|工厂|布莱|德国|德的|投8|投资|斯伍|新的|旗下|来纳|款新|汽车|生产|的奥|的生|示将|纳州|罗来|美元|美国|莱斯|表示|资8|车向|车型|车旗|迪大|迪车|部门|门表"
+  ],
+  [
+   1797522027.302353,
+   "不知|交易|伟达|克此|前并|务部|卢特|商务|国商|在交|尼克|并不|总统|易英|晓总|普在|朗普|此前|特尼|特朗|知晓|统特|美国|股票|英伟|达股|部长|长卢"
+  ],
+  [
+   1797522028.8011866,
+   "众议|关问|否决|国众|坦相|对爱|总统|推翻|斯坦|普对|朗普|泼斯|爱泼|特朗|的否|相关|统特|美国|翻总|议院|问题|院推|题的"
+  ],
+  [
+   1797522030.816442,
+   "与安|业与|事务|会传|伟达|传唤|作证|全事|凯斯|副部|务的|务部|勒和|参议|员会|和英|唤美|商务|国参|国商|委员|安全|工业|斯作|斯勒|琼斯|的副|管琼|美国|英伟|行委|议院|负责|责工|达高|部负|部长|银行|长凯|院银|高管"
+  ],
+  [
+   1797522247.663026,
+   "02|0美|20|26|27|6年|7年|80|90|从2|价格|价走|伦特|低预|供应|元降|全球|剧导|剩将|加剧|原油|场供|导致|将从|将加|市场|布伦|年全|年的|应过|惠誉|格将|桶8|桶9|每桶|油价|油市|特原|球石|的每|石油|美元|至2|致油|誉2|计布|走低|过剩|降至|预计"
+  ],
+  [
+   1797522680.8674722,
+   "中心|于外|克即|关于|出台|务部|卢特|即将|台关|商务|国商|国滥|外国|将出|尼克|心的|据中|数据|滥用|特尼|用数|的规|美国|规则|部长|长卢"
   ]
  ],
  "futu": [
-  "futu:1007574632",
-  "futu:1007574617",
-  "futu:1007574520",
-  "futu:1007574497",
-  "futu:1007574498",
-  "futu:1007574452",
-  "futu:1007575613",
-  "futu:1007575598",
-  "futu:1007575590",
-  "futu:1007575547",
-  "futu:1007575481",
-  "futu:1007575413",
-  "futu:1007575217",
-  "futu:1007575173",
-  "futu:1007576492",
   "futu:1007576464",
   "futu:1007576241",
   "futu:1007576122",
@@ -12041,33 +12027,24 @@
   "futu:1007687465",
   "futu:1007687430",
   "futu:1007687195",
-  "futu:1007687171"
+  "futu:1007687171",
+  "futu:1007689375",
+  "futu:1007689299",
+  "futu:1007689317",
+  "futu:1007689235",
+  "futu:1007689196",
+  "futu:1007689197",
+  "futu:1007689122",
+  "futu:1007689091",
+  "futu:1007689066",
+  "futu:1007688899",
+  "futu:1007688743",
+  "futu:1007688607",
+  "futu:1007688384",
+  "futu:1007688361",
+  "futu:1007688357"
  ],
  "news_recent": [
-  [
-   1796845429.6317809,
-   "chair decisive deliberative fed must serious steady warsh"
-  ],
-  [
-   1796845432.4941394,
-   "chair clearly confident fed inflation moving objective speed sufficient underlying warsh"
-  ],
-  [
-   1796845435.6914644,
-   "action chair fed further going meeting needed showed today trends warsh"
-  ],
-  [
-   1796845439.946144,
-   "aim chair durable expansion far fed longer make our period reaching warsh"
-  ],
-  [
-   1796845443.1466372,
-   "accommodation chair dose fed removed second today warsh"
-  ],
-  [
-   1796845445.3061924,
-   "banks central chair confined expected fed inflation judgments making not other problem similar synchronous tightening warsh"
-  ],
   [
    1796845482.4574492,
    "chair coming fed findings force receiving start task warsh weeks"
@@ -15243,6 +15220,30 @@
   [
    1797521788.861287,
    "bessent blames china commerce entity greer list lutnick secretary"
+  ],
+  [
+   1797522034.1159987,
+   "banks coming jpmorgan like news recession source terminal trading"
+  ],
+  [
+   1797522038.3815365,
+   "banking conduct control export necessary oversight probe senate subpoena"
+  ],
+  [
+   1797522472.7933164,
+   "able check china chips commerce licensed location lutnick secretary"
+  ],
+  [
+   1797522474.7304788,
+   "$nvda 29th banking before board committee january nvidia requests senate testimony"
+  ],
+  [
+   1797522687.381139,
+   "$nvda commerce entities know list lutnick not nvidia secretary sell what"
+  ],
+  [
+   1797522689.6973262,
+   "brick china chip chips commerce include lutnick rule secretary seeking software themselves tracker when working"
   ]
  ],
  "opt_daily_embed": {
