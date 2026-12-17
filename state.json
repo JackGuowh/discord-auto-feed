@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42996",
-  "truth:https://www.trumpstruth.org/statuses/42992",
   "truth:https://www.trumpstruth.org/statuses/42993",
   "truth:https://www.trumpstruth.org/statuses/42994",
   "truth:https://www.trumpstruth.org/statuses/42995",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/43970",
   "truth:https://www.trumpstruth.org/statuses/43971",
   "truth:https://www.trumpstruth.org/statuses/43968",
-  "truth:https://www.trumpstruth.org/statuses/43969"
+  "truth:https://www.trumpstruth.org/statuses/43969",
+  "truth:https://www.trumpstruth.org/statuses/43972",
+  "truth:https://www.trumpstruth.org/statuses/43974"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213672",
   "wscn:3213670",
   "wscn:3213678",
   "wscn:3213676",
@@ -1709,7 +1708,8 @@
   "wscn:3216833",
   "wscn:3216831",
   "wscn:3216860",
-  "wscn:3216866"
+  "wscn:3216866",
+  "wscn:3216890"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797510441.4487772,
+ "earnings_last_check": 1797511131.2108333,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4041,9 +4041,10 @@
   "er:2026-12-17:KMX",
   "er:2026-12-17:ACN",
   "er:2026-12-17:GIS",
-  "er:2026-12-17:FDS"
+  "er:2026-12-17:FDS",
+  "er:2026-12-17:FCEL"
  ],
- "gas_last_check": 1797509329.3963082,
+ "gas_last_check": 1797510537.055856,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7231,12 +7232,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153366",
-  "tg:FinancialJuice/153377",
-  "tg:FinancialJuice/153376",
-  "tg:FinancialJuice/153375",
-  "tg:FinancialJuice/153374",
-  "tg:FinancialJuice/153382",
   "tg:FinancialJuice/153381",
   "tg:FinancialJuice/153380",
   "tg:FinancialJuice/153379",
@@ -8030,14 +8025,16 @@
   "tg:FinancialJuice/154154",
   "tg:FinancialJuice/154153",
   "tg:FinancialJuice/154152",
-  "tg:FinancialJuice/154172"
+  "tg:FinancialJuice/154172",
+  "tg:FinancialJuice/154178",
+  "tg:FinancialJuice/154177",
+  "tg:FinancialJuice/154176",
+  "tg:FinancialJuice/154175",
+  "tg:FinancialJuice/154174",
+  "tg:FinancialJuice/154173"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797282767.4074225,
-   "与印|两国|代表|协议|印度|国与|国间|度代|易协|签署|署两|美国|表签|贸易|间贸"
-  ],
   [
    1797282859.3093498,
    "AN|BA|N飞|买波|协议|印度|及飞|国总|将购|度将|度贸|总统|易协|普印|朗普|机印|波音|涉及|特朗|统特|美国|议涉|购买|贸易|音B|飞机"
@@ -11233,19 +11230,13 @@
   [
    1797510436.5473845,
    "10|AR|Ar|MO|O盘|RM|mA|rm|前涨|涨超|盘前|超1"
+  ],
+  [
+   1797511004.5633981,
+   "02|20|27|7年|Ha|ac|am|ck|k2|ma|mm|一直|且持|主席|于高|任务|低通|储主|克利|兰联|具有|再加|几次|利夫|加息|务通|国克|基础|处于|夫兰|席H|年还|广泛|息几|我的|持续|是我|有广|次降|泛基|的首|直具|础且|续处|美国|联储|胀一|胀是|要任|要再|还需|通胀|降低|需要|首要|高位"
   ]
  ],
  "futu": [
-  "futu:1007554096",
-  "futu:1007553845",
-  "futu:1007553841",
-  "futu:1007553598",
-  "futu:1007553599",
-  "futu:1007553547",
-  "futu:1007553234",
-  "futu:1007553030",
-  "futu:1007552970",
-  "futu:1007552916",
   "futu:1007552810",
   "futu:1007552808",
   "futu:1007552811",
@@ -12035,29 +12026,19 @@
   "futu:1007668739",
   "futu:1007668714",
   "futu:1007668516",
-  "futu:1007668458"
+  "futu:1007668458",
+  "futu:1007670586",
+  "futu:1007670254",
+  "futu:1007670240",
+  "futu:1007670235",
+  "futu:1007670125",
+  "futu:1007669984",
+  "futu:1007669567",
+  "futu:1007669506",
+  "futu:1007669507",
+  "futu:1007669494"
  ],
  "news_recent": [
-  [
-   1796835775.8562257,
-   "action actively asp attackers centre critical cyber disclose exploiting flaw hackers here https immediate letting logging microsoft national net read remotely running security servers take urges web without www yrgpm9h1nv"
-  ],
-  [
-   1796838442.6359189,
-   "advanced chips controls enforced export need rubio secretary state"
-  ],
-  [
-   1796838682.8544583,
-   "china chips full fulsome hope investigation rubio secretary should state"
-  ],
-  [
-   1796839646.3128262,
-   "$bac approx banking bofa ceo down expected flat investment markets moynihan revenue"
-  ],
-  [
-   1796839767.4188554,
-   "$jpm arrived ceo cnbc dimon house jamie jpmorgan roundtable white"
-  ],
   [
    1796840940.679584,
    "gas greer not oil rep tariffs trade works"
@@ -15237,6 +15218,26 @@
   [
    1797507088.4414914,
    "aide commerce committee controls counsel directors export general jeffrey kessler national nvidia overseeing panel public security seek senate testimony teter three tim"
+  ],
+  [
+   1797510889.0154107,
+   "2027 fed few hammack need raise rates times"
+  ],
+  [
+   1797510891.4722097,
+   "bringing down fed hammack inflation priority top"
+  ],
+  [
+   1797510954.1817982,
+   "day elevated every fed hammack inflation mindset pricing rises risks stays"
+  ],
+  [
+   1797511069.4305694,
+   "based broad elevated fed hammack inflation persistently"
+  ],
+  [
+   1797511127.313137,
+   "fed hammack rate relatively remained stable unemployment"
   ]
  ],
  "opt_daily_embed": {
@@ -15247,5 +15248,5 @@
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
  },
- "opt_daily_posted": "2026-12-16"
+ "opt_daily_posted": "2026-12-17"
 }
