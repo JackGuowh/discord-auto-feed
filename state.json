@@ -910,14 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3214198",
-  "wscn:3214197",
-  "wscn:3214210",
-  "wscn:3214208",
-  "wscn:3214207",
-  "wscn:3214206",
-  "wscn:3214205",
-  "wscn:3214204",
   "wscn:3214214",
   "wscn:3214213",
   "wscn:3214212",
@@ -1709,7 +1701,15 @@
   "wscn:3217016",
   "wscn:3217015",
   "wscn:3217024",
-  "wscn:3217022"
+  "wscn:3217022",
+  "wscn:3217032",
+  "wscn:3217031",
+  "wscn:3217030",
+  "wscn:3217029",
+  "wscn:3217028",
+  "wscn:3217027",
+  "wscn:3217026",
+  "wscn:3217025"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797523169.635121,
+ "congress_last_check": 1797525176.8977184,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3610,7 +3610,7 @@
   "market_fg:2026-12-17",
   "movers_pre:2026-12-17"
  ],
- "earnings_last_check": 1797524498.917646,
+ "earnings_last_check": 1797525401.3506033,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4047,7 +4047,7 @@
   "er:2026-12-17:FCEL",
   "er:2026-12-17:CTAS"
  ],
- "gas_last_check": 1797524251.666169,
+ "gas_last_check": 1797525602.607934,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4154,7 +4154,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiW0FVX3lxTE15OWh0MVJWMzRFT0EtSVdDNTlQa01WUTloX2dxSTFuSlpobHY2V0theENDaUV4TmNFWHJ4WW10NjYxeV9sY09oeWpGa3ZUSDBPdW1XRE1mYXVMRkk",
   "gas:CBMiggFBVV95cUxQOERMSkZTZjgxMEhoYUc1cFd5VGhNemdqOFhkMlBzdmFabGVPQjlhWnhJaXN0d21mdDZKbFJ1V0FCbnUtY2hINTM0eWpKY090WXI4T1BrdXp3bTc5ZU9QT1hiWkY5WDdOazJuU2J2dnJMZlU3MWNsaWh6Q01FWTk5aTB3",
   "gas:CBMizgFBVV95cUxOMFBCMGxPV19OMjl5aUtQeVdzYUhsb3hHdzg3QUE5QjkwdzB3OGlXTlBhREdBNVp6SjJqdWRkVnlSRThlSHc3RFRkVDRRX1dWekt5SUVyaWhIZ2I1d0dJQmlDQk5hOEFibmRFbFZlMHF4bHg5TDJ1RTNqM0kwYkdzVm9YaUlOTHVjN0J4d2hTQzZSNzZ6REthOWlndmREZWttVzE0MzVXaGE1WGRGdE8xaEM3Wk82aURJYzVZSWQ3b2wwSVdHUnNodW5NS2gzZw",
   "gas:CBMi5AFBVV95cUxQLVFVaU1RcXRSamVtWmF2US1aNHlHbUtsZ3o1RWZ5Y2E3dVhpemhHQUFEVHZTT19GbUh1c1IzSktEa2o5OENfTkN6MFBXREdTSjFHclBSVmFTdlRPR1ZjOVh2ZmVHWFRKT1A2RUxoRlBGOUtPdjJ1NzB6VERQQlJUT1BURVFna1BIb2RSTjRYWnFlQ2wxTlZOQ1dFemdWWWJtOExxdTBjOFRFaTBXNkJOaEFORzZmTWprYmx3ZEpOTXUxWWdGRjhrR0cwdkhheGVzRUstY1JwcVdyV3ZqOEUySzByMGQ",
@@ -4953,7 +4952,8 @@
   "gas:CBMi4gFBVV95cUxPbWtfWDVURmpaT25sVTRyVUtLTHpZTF9kVU1PbDZ4alBEWGxqRlNwdHZBZlI5dzhvcDJzRHc5QzhlYS1PZ0JzeHcxZUdaRWN5S0ZtdXRhbzJ5c0g0eGlwa1BiOGppVmVlb1NrX21vcFNUZVFXVXU4aE5PTGVKQ1dJb3U0UEUtOVdHUVp2cExpdmg1SHJxWUpRQko0RVgtV1A4WEJjcmFLaWhXRG5sd1NJR0tFVWw2d2hSYld3cEE2V2JwX1VIVHRIdHY0NExwME9ES0VlWld4b253bUhrXzNVT0VB",
   "gas:CBMipwFBVV95cUxOZllOekhZekJ3UFZ4a2V1Q0VBTndwbUJkSUxYRUwzdkgwV3NlVmUtT0swWFZacVF1clVHUWp2bXVrUmRyTmg3SURjSkxLYVJIS2JES2Nobi0xdGN4Wm9ocUtuU1ZpRmdfSjI5WGdIN0NLR1BjaWdrQ3ZXZkZjWUVBWVZON3ZTNlRtMXpwekRCNmYtTzF2M0ltTkE4S1c3QS05eE4tUGhibw",
   "gas:CBMiogFBVV95cUxPTmJWb3hyOGFFQTJMZDB5MGhZRmxZaXF3X2FmMnFpVVkzeDNtNVAyeWQxS1FYQXE5Xzh5bGtGN3ZSRGU5cG5SSDVCSWs2T3haMHBmbHg3QktaUDAycHZpQXkyOGdETFV2Rk1LRDZvcWFybVZuSlhwYndkZzRLMFFPOS1EczJqbzdPYVF3MW1QbE1qbEd4clRCcE1KMHlnRXNId1E",
-  "gas:CBMingFBVV95cUxOczdLRGxoMVdnV295R01DdGtTVzJtTXljcEtoMndIS2I0YW1nZXBmSno1TTMtQ2ZueDVjTDBKa3k1N0M5TXZUZTJXWXJnREdGQ1F2WUlpb25rVzltRkt4MDhQVVFiWUpfd0F5QjlncXQyYlY4Z1hVQ0FrYUJmWVBuSXFOekxRM19TY0xoMkZEZGZETjNnNmphelREUzNoZw"
+  "gas:CBMingFBVV95cUxOczdLRGxoMVdnV295R01DdGtTVzJtTXljcEtoMndIS2I0YW1nZXBmSno1TTMtQ2ZueDVjTDBKa3k1N0M5TXZUZTJXWXJnREdGQ1F2WUlpb25rVzltRkt4MDhQVVFiWUpfd0F5QjlncXQyYlY4Z1hVQ0FrYUJmWVBuSXFOekxRM19TY0xoMkZEZGZETjNnNmphelREUzNoZw",
+  "gas:CBMikwFBVV95cUxNbjZrUktOWE5qM0NsT2laMDVDdHNvWEdzdE4wSDhkMGd1NHBMMTA4eExSeGlMZmI3QmMtTXJJSU1fY1Y0Wmg2OUhpcHNTbHIzWllqN2ZXX3FfdXJpOURkdGpQNUNkVnV3bnFYMFVUaDBOX19VYllja3NpWkNrXzFfN3YtVXRWWnFjdXFvM2stanNucEU"
  ],
  "shows_last_day": "2026-12-17",
  "shows_init": "2026-10-22",
@@ -6305,7 +6305,6 @@
   "tg:disclosetv/22440"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45715",
   "tg:insiderpaper/45714",
   "tg:insiderpaper/45736",
   "tg:insiderpaper/45735",
@@ -7104,7 +7103,8 @@
   "tg:insiderpaper/46590",
   "tg:insiderpaper/46591",
   "tg:insiderpaper/46593",
-  "tg:insiderpaper/46592"
+  "tg:insiderpaper/46592",
+  "tg:insiderpaper/46594"
  ],
  "opt_daily": "2026-12-16",
  "opt_flow_last": 1793045302.4056692,
@@ -7239,15 +7239,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153595",
-  "tg:FinancialJuice/153594",
-  "tg:FinancialJuice/153593",
-  "tg:FinancialJuice/153592",
-  "tg:FinancialJuice/153607",
-  "tg:FinancialJuice/153606",
-  "tg:FinancialJuice/153605",
-  "tg:FinancialJuice/153604",
-  "tg:FinancialJuice/153603",
   "tg:FinancialJuice/153602",
   "tg:FinancialJuice/153601",
   "tg:FinancialJuice/153600",
@@ -8038,46 +8029,19 @@
   "tg:FinancialJuice/154391",
   "tg:FinancialJuice/154390",
   "tg:FinancialJuice/154389",
-  "tg:FinancialJuice/154388"
+  "tg:FinancialJuice/154388",
+  "tg:FinancialJuice/154402",
+  "tg:FinancialJuice/154401",
+  "tg:FinancialJuice/154400",
+  "tg:FinancialJuice/154399",
+  "tg:FinancialJuice/154398",
+  "tg:FinancialJuice/154397",
+  "tg:FinancialJuice/154396",
+  "tg:FinancialJuice/154395",
+  "tg:FinancialJuice/154394"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797324377.78678,
-   "33|3公|三季|于预|价盘|公司|前涨|司第|季度|度营|引高|指引|收指|文股|涨3|甲骨|盘前|第三|股价|营收|预期|骨文|高于"
-  ],
-  [
-   1797324801.4524035,
-   "02|20|27|59|5认|7年|7月|85|9的|一季|为将|为美|于2|储加|前结|加息|受访|周期|国银|在7|季度|将于|将在|年第|度结|息周|月前|期将|束8|查5|的受|第一|结束|美国|美联|者认|联储|行调|认为|访者|调查|银行"
-  ],
-  [
-   1797325304.6334205,
-   "0四|15|1亚|3公|3英|50|AI|An|I投|c涨|hr|ic|nt|op|pi|ro|th|上季|上涨|云基|亚马|保障|公司|前甲|司上|四年|型科|基建|增近|多数|大型|季云|尔涨|年A|建营|技股|投资|收增|数上|文涨|涨A|涨约|特尔|甲骨|盘前|科技|约1|约2|约3|美股|股多|股盘|英特|获资|营收|资获|资金|近1|逊涨|金保|障大|马逊|骨文"
-  ],
-  [
-   1797325360.7690995,
-   "00|06|07|0指|50|7道|Em|in|i期|mi|ni|上涨|克指|均上|指数|数E|数期|斯指|斯达|普5|期货|标普|涨0|琼斯|纳斯|货上|货均|货纳|达克|道琼"
-  ],
-  [
-   1797325481.0663197,
-   "00|0欧|18|24|40|80|下调|从2|价从|元下|团将|将阿|斯麦|标价|欧元|瑞银|目标|至1|调至|银集|阿斯|集团|麦目"
-  ],
-  [
-   1797325600.5907874,
-   "0资|15|3上|50|6亿|6签|86|AI|Cl|I智|Lu|ar|df|en|e升|fl|la|lo|me|m博|nt|ou|re|tu|ud|um|上季|云基|亿美|体基|元协|光闪|创纪|前升|加码|升2|升逾|协议|博通|基建|基础|增近|威尔|季云|尔L|局美|布局|建营|开支|录C|支创|收增|文盘|施布|智能|本开|甲骨|盘前|码A|础设|签署|纪录|署8|美元|美光|能体|营收|议加|设施|资本|迈威|近1|迪迈|通升|逾3|逾6|闪迪|骨文"
-  ],
-  [
-   1797325681.8654807,
-   "58|6亿|86|8此|Cl|ET|NE|N股|TN|ar|df|eN|fl|la|lo|ou|re|ud|上涨|上调|人工|亿美|价盘|元人|全年|公司|前上|前该|协议|及第|司签|四季|季度|工智|年及|并上|度营|收预|智能|此前|涨5|盘前|第四|签署|署8|美元|股价|能协|营收|议并|该公|调全|预期"
-  ],
-  [
-   1797326221.7319229,
-   "00|02|03|0E|0起|10|12|16|20|26|2月|30|50|6年|6日|ET|F华|TF|于2|停牌|华夏|基金|复牌|夏本|将于|市起|年1|开市|当日|日1|日开|普5|月1|本基|标普|牌自|自当|起停|起复|金将"
-  ],
-  [
-   1797326340.6718876,
-   "0p|12|15|1秒|20|2月|3分|5快|5支|5新|5日|72|Ha|Oy|ap|er|pp|py|p视|r1|st|te|yO|ys|一代|一财|一边|上的|与动|世界|为剧|乐生|了实|代世|令功|令改|以一|以上|以及|像和|入模|出一|分钟|剧情|力同|功能|动态|升了|及长|发布|变角|可以|可持|同出|同时|和语|响应|图像|场景|型H|型可|增实|字世|实时|巴发|巴巴|布新|应用|忆能|快乐|态表|情或|成3|成一|成视|或场|户可|持文|持续|指令|提升|支持|改变|数字|文本|新一|新增|新版|日阿|时文|时新|时生|景H|月1|本图|本指|本提|模型|版本|现以|生成|生蚝|用户|用文|画同|画质|画面|界模|界生|的7|的画|看数|秒响|程空|空间|续实|能力|能画|色行|蚝1|行为|表现|观看|视频|角色|记忆|语音|质与|输入|边用|边观|里巴|钟以|长程|间记|阿里|面1|音画|音输|频的|频音"
-  ],
   [
    1797327085.0706086,
    "Bl|DO|De|Ne|ON|Op|O可|O移|Sn|ab|al|ap|at|bl|ch|de|eD|eO|ef|en|er|eu|fo|ha|im|iz|lD|le|ma|mi|na|nd|or|pc|pt|ra|rm|r游|r项|ti|t等|ur|ze|个领|中长|为实|了新|了通|于数|互式|互等|交互|介绍|件据|仿真|伟达|体交|体仿|供了|俊杰|入B|共同|内外|准柔|到英|动画|动设|及软|发布|发者|可广|台并|合英|同发|和S|和移|器N|团队|在的|域辽|增强|备等|外开|多个|大学|大连|字服|存在|学学|学数|学科|学院|宁日|定逼|实及|实时|将N|工大|已将|布了|平台|并接|广泛|应用|开发|式仿|引擎|强现|思路|性物|戏引|戏物|技术|据介|接入|提供|擎和|效实|数字|数学|新的|日大|日报|时增|时稳|曹俊|服装|期存|术思|杰团|果和|柔性|植到|模难|求解|泛应|海内|游戏|物体|物理|特效|现实|理工|理特|用于|用神|画游|的交|的技|的穿|目瞄|目该|真中|真提|真的|瞄准|神经|科学|移动|移植|稳定|穿模|等多|等平|等软|绍N|经求|者已|联合|色动|英伟|苹果|装角|角色|解器|设备|该项|路海|软件|软体|辽宁|达共|达苹|近日|连理|通用|逼真|长期|队联|院曹|难题|项目|领域|题为"
@@ -11241,23 +11205,45 @@
   [
    1797524479.7565029,
    "00|0美|3月|40|一个|一项|万小|上涨|下自|与欧|业证|两个|严格|个合|个警|个通|临近|主要|久的|之前|之间|于依|于运|些时|交付|交易|付至|以来|们并|价格|价飙|任务|企业|伦敦|作物|供应|依赖|信号|候推|元吨|克力|入该|全球|关键|其交|其是|农户|出之|出近|分歧|分阶|创下|前的|前该|力消|动的|区即|区这|升与|即将|去年|发生|可交|可供|可可|可对|可期|号追|合约|同步|同种|同等|吨创|告信|品带|商品|团的|国的|在推|在最|地区|场之|场挂|大可|大巧|大的|始交|它们|实施|对于|对美|将主|将分|将要|小农|尤其|巧克|巨的|已久|市场|带入|常同|年这|并非|应量|应链|庞大|度远|开始|录这|往美|快于|户的|扩大|挂钩|推出|推迟|政策|敦3|数百|施严|日益|时候|明它|易以|易价|是一|是全|晚些|最大|最近|最高|月可|月晚|期货|本月|来的|来说|林政|林法|林的|格上|格毁|格比|森林|植在|欧洲|欧盟|步波|歧发|段实|毁林|比纽|求将|法规|波动|洲可|洲市|洲的|消费|涨速|溢价|物这|球最|生在|百万|的一|的任|的企|的伦|的供|的分|的可|的同|的地|的市|的庞|的最|的欧|的溢|益扩|盟零|着关|种作|种植|等合|策临|策前|策将|约开|约的|约高|纪录|纽约|美元|美国|自去|至欧|艰巨|被毁|要商|要求|规本|警告|证明|该政|该集|说尤|货价|货其|费地|赖数|踪可|运往|近4|近欧|近被|这两|这对|这是|远快|迟已|追踪|通常|速度|量的|钩的|链来|键森|间日|阶段|随着|集团|零毁|非种|项艰|飙升|高出|高纪"
+  ],
+  [
+   1797524937.751954,
+   "0美|10|买入|了其|仓了|会大|会山|伟达|伯里|值看|克正|入期|其持|内涨|出席|务部|卢特|发帖|听证|商务|国会|国商|在国|大空|大至|头伯|头寸|寸买|尼克|山出|已平|帖称|席听|幅扩|平仓|并转|建立|扩大|持有|日内|有的|期权|期限|权并|正在|涨头|涨幅|涨期|特尼|的英|的虚|看涨|看跌|称已|空头|立看|美国|而建|至1|英伟|虚值|证会|跌期|转而|较长|达日|达看|部长|里发|长卢|长的|限较"
+  ],
+  [
+   1797524939.3065174,
+   "00|0万|28|30|80|Hy|Wa|ac|cz|dr|o周|ro|yd|z一|一家|万欧|万美|交2|价3|价拟|元3|元的|元竞|公司|兰瓦|兰铝|出价|加工|厂挪|厂的|压工|司H|周四|四表|奇W|威海|家铝|尔奇|工厂|已提|德鲁|报价|拟收|挤压|挪威|提交|收购|欧元|波兰|海德|瓦尔|的报|的资|示已|竞购|美元|表示|购波|资产|铝加|铝挤|鲁公|鲁出"
+  ],
+  [
+   1797524941.4812942,
+   "0英|10|AO|CO|DA|IN|NT|NV|O扩|O涨|TC|VD|伟达|大涨|尔I|幅至|扩大|涨幅|涨超|特尔|至1|英伟|英特|超8|达N"
+  ],
+  [
+   1797524942.9117115,
+   "00|0万|59|90|AT|N就|TN|TT|万美|付5|和解|国新|多州|察长|就多|州总|州数|总检|成和|据泄|支付|数据|新泽|查达|检察|泄露|泽西|美元|美国|西州|解支|调查|达成|长A|露调"
+  ],
+  [
+   1797525159.923766,
+   "13|24|28|29|35|41|42|45|4拍|5投|81|94|三个|个月|倍数|债得|六个|利率|卖三|卖六|国债|国财|得标|投标|拍卖|政部|数2|月期|期国|标倍|标利|率4|美国|财政|部拍"
+  ],
+  [
+   1797525161.3192809,
+   "06|0报|10|40|6美|81|I原|TI|WT|元桶|内涨|原油|幅达|报8|日内|油日|涨幅|美元|达4"
+  ],
+  [
+   1797525164.313704,
+   "0总|10|26|32|35|5成|6万|万亿|中英|亿美|伟达|值3|元英|内涨|分股|大至|尔涨|市值|幅扩|总市|成分|扩大|指涨|日内|涨8|涨幅|特尔|纳指|美元|股中|至1|至3|英伟|英特|达日"
+  ],
+  [
+   1797525380.6199453,
+   "00|0万|10|AS|Ar|IT|SA|S成|T系|Wh|an|ar|co|dc|di|ea|en|fu|hi|ia|it|me|mi|mm|mo|nS|nd|nt|n在|n确|n称|n窃|om|or|rd|rm|r的|s在|te|tm|ts|un|一个|一份|一家|一起|万美|上发|不将|与相|个名|中表|为W|为一|为最|为重|了其|了包|了该|事件|从A|以换|们已|们投|们的|件发|件和|件并|件彭|件影|件的|任务|份通|伙伴|伴的|作伙|保护|信息|元比|元的|全事|公司|关当|其成|其网|其部|内的|内部|出资|击的|分内|到网|务我|募股|包括|博新|即采|发布|发帖|发送|取不|取了|取必|取的|受I|受害|司A|合作|名为|和合|和基|响了|国私|在一|在与|在其|在内|基金|增投|声明|声称|大网|大量|头A|子该|子邮|安全|客组|害者|家遭|对此|将窃|局联|巨头|已从|已立|币以|币随|布到|帖声|帖子|并正|应对|当局|彭博|影响|必要|息发|成为|我们|承诺|投资|护我|括电|换取|据是|措施|攻击|数据|文件|新一|新闻|施应|明中|是我|最新|权巨|查看|正在|正索|此事|比特|泄露|法国|激增|特币|犯罪|电子|的信|的公|的受|的声|的大|的数|的比|的激|的犯|的首|相关|看了|着网|确认|示A|示正|社查|私募|称其|称已|窃取|立即|站上|系一|系统|索要|组织|织在|织表|络安|络攻|统保|统泄|网上|网站|网络|罪黑|美元|者和|者被|者该|联系|股权|表示|被索|要1|要任|要措|认其|该事|该帖|该组|诺f|资公|资承|资者|起重|过电|送的|通过|遭受|邮件|部分|部文|部系|采取|重大|量内|金出|闻社|随着|露的|首要|黑客"
+  ],
+  [
+   1797525385.4377298,
+   "AO|DA|NV|O未|VD|临民|义务|了解|事责|伟达|你的|克如|务将|务部|卢特|商务|国商|如果|客户|将面|尼克|履行|户义|未能|果英|民事|特尼|的客|美国|能履|英伟|行了|解你|责任|达N|部长|长卢|面临"
   ]
  ],
  "futu": [
-  "futu:1007577905",
-  "futu:1007577866",
-  "futu:1007577767",
-  "futu:1007578870",
-  "futu:1007578860",
-  "futu:1007578835",
-  "futu:1007578830",
-  "futu:1007578831",
-  "futu:1007578825",
-  "futu:1007579501",
-  "futu:1007579489",
-  "futu:1007579392",
-  "futu:1007579382",
-  "futu:1007579376",
   "futu:1007579317",
   "futu:1007579244",
   "futu:1007580326",
@@ -12043,17 +12029,23 @@
   "futu:1007691579",
   "futu:1007691355",
   "futu:1007691167",
-  "futu:1007691102"
+  "futu:1007691102",
+  "futu:1007692626",
+  "futu:1007692607",
+  "futu:1007692582",
+  "futu:1007692571",
+  "futu:1007692545",
+  "futu:1007692544",
+  "futu:1007692512",
+  "futu:1007692264",
+  "futu:1007692255",
+  "futu:1007692188",
+  "futu:1007692175",
+  "futu:1007692122",
+  "futu:1007692117",
+  "futu:1007692089"
  ],
  "news_recent": [
-  [
-   1796845840.4715652,
-   "chair fed information last out pretty rich six turned warsh weeks"
-  ],
-  [
-   1796845951.3783438,
-   "boj chair confidence fed judgment lot ueda warsh"
-  ],
   [
    1796846034.3466682,
    "fomc killing languages multilanguage now presser test voice"
@@ -15245,6 +15237,14 @@
   [
    1797524495.3995535,
    "$nvda blocked border china commerce h200s lutnick secretary think"
+  ],
+  [
+   1797525396.134588,
+   "$macro 105 135 actual bill forecast high previous week yield"
+  ],
+  [
+   1797525398.570753,
+   "$100 135 auction awards bid bids bill bln cover high sells week yield"
   ]
  ],
  "opt_daily_embed": {
