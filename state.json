@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213651",
   "wscn:3213659",
   "wscn:3213664",
   "wscn:3213660",
@@ -1709,7 +1708,8 @@
   "wscn:3216610",
   "wscn:3216609",
   "wscn:3216685",
-  "wscn:3216719"
+  "wscn:3216719",
+  "wscn:3216729"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797495643.1070454,
+ "congress_last_check": 1797497464.188632,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797497374.3785532,
+ "earnings_last_check": 1797498242.5051534,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6291,7 +6291,6 @@
   "tg:disclosetv/22434"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45726",
   "tg:insiderpaper/45725",
   "tg:insiderpaper/45724",
   "tg:insiderpaper/45723",
@@ -7090,7 +7089,8 @@
   "tg:insiderpaper/46579",
   "tg:insiderpaper/46581",
   "tg:insiderpaper/46580",
-  "tg:insiderpaper/46582"
+  "tg:insiderpaper/46582",
+  "tg:insiderpaper/46583"
  ],
  "opt_daily": "2026-12-16",
  "opt_flow_last": 1793045302.4056692,
@@ -7225,11 +7225,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153321",
-  "tg:FinancialJuice/153332",
-  "tg:FinancialJuice/153331",
-  "tg:FinancialJuice/153330",
-  "tg:FinancialJuice/153329",
   "tg:FinancialJuice/153335",
   "tg:FinancialJuice/153334",
   "tg:FinancialJuice/153333",
@@ -8024,18 +8019,15 @@
   "tg:FinancialJuice/154125",
   "tg:FinancialJuice/154124",
   "tg:FinancialJuice/154127",
-  "tg:FinancialJuice/154126"
+  "tg:FinancialJuice/154126",
+  "tg:FinancialJuice/154132",
+  "tg:FinancialJuice/154131",
+  "tg:FinancialJuice/154130",
+  "tg:FinancialJuice/154129",
+  "tg:FinancialJuice/154128"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797280528.6985087,
-   "与越|会消|南的|国总|就会|很快|快就|总统|易赤|普很|朗普|消除|特朗|的贸|统特|美国|贸易|赤字|越南|除与"
-  ],
-  [
-   1797281006.0986373,
-   "0峰|20|Cl|G2|N采|Sh|aS|au|ba|di|ei|he|ia|in|la|m表|nb|ud|um|上下|上周|上签|下周|不会|不能|与美|业做|举行|事实|二十|于迈|五就|们上|会上|会在|会期|会签|会继|会谈|但会|但双|体N|体表|作事|做法|共识|关工|利益|到双|制造|前双|十国|协议|原本|双方|双边|发生|受墨|可不|同意|周于|周五|周末|周还|和墨|和美|哥和|哥当|哥总|哥的|团G|围绕|国不|国和|国总|国集|在G|在接|在本|在此|地媒|墨方|墨西|她原|姆C|姆在|姆对|媒体|定协|实上|害墨|密举|对该|将举|就已|峰会|工作|已同|已达|希望|当地|得到|必须|总统|意推|成共|我们|损害|接受|推进|推迟|摩擦|擦辛|敲定|新的|方不|方周|方已|方认|时不|时表|易协|普敲|暂时|朗普|望在|期间|末围|本周|本希|次访|此前|此次|法发|然她|特朗|生摩|的二|的会|的利|相关|示墨|示我|示虽|签署|绕制|统特|统美|统辛|继续|续推|署协|署双|署辛|美国|能损|虽然|行新|行的|表示|西哥|认可|议但|议墨|议必|议此|访时|访问|识暂|该媒|谈协|贸易|辛鲍|边贸|达成|迈阿|还将|进相|迟签|造业|采访|问期|间与|间签|阿密|集团|须得|鲍姆"
-  ],
   [
    1797281126.3469522,
    "0晚|20|CE|EO|G2|O黄|仁勋|今晚|会出|伟达|克今|出席|勋是|否会|国总|宴需|将出|席G|总统|斯克|是否|晚宴|晚将|普马|朗普|特朗|确认|统特|美国|英伟|要确|认英|达C|需要|马斯|黄仁"
@@ -11227,16 +11219,17 @@
   [
    1797495823.8213437,
    "AO|DA|NV|O夜|VD|伟达|夜盘|涨近|盘涨|英伟|达N|近4"
+  ],
+  [
+   1797497995.8021946,
+   "36|5应|65|个微|可能|在调|多个|导致|应用|录多|微软|或登|户无|无法|查可|正在|法访|用户|用的|登录|的问|能导|致用|访问|调查|软3|软正|问或|问题"
+  ],
+  [
+   1797498237.3472657,
+   "28|2公|2美|4A|8C|An|Co|We|av|c涨|eW|ea|e涨|hr|ic|nt|op|or|pi|re|ro|th|ve|业绩|伟达|光科|公司|前科|发布|司盘|后将|将发|布业|技涨|技股|报告|普涨|涨英|涨超|涨近|盘前|盘后|科技|绩报|美光|美股|股普|股盘|英伟|超2|达涨|近2|近4"
   ]
  ],
  "futu": [
-  "futu:1007526105",
-  "futu:1007526081",
-  "futu:1007525644",
-  "futu:1007525280",
-  "futu:1007525220",
-  "futu:1007525073",
-  "futu:1007525006",
   "futu:1007524911",
   "futu:1007524886",
   "futu:1007524524",
@@ -12029,7 +12022,14 @@
   "futu:1007642883",
   "futu:1007642026",
   "futu:1007641755",
-  "futu:1007644533"
+  "futu:1007644533",
+  "futu:1007646559",
+  "futu:1007646561",
+  "futu:1007646428",
+  "futu:1007646361",
+  "futu:1007646348",
+  "futu:1007646323",
+  "futu:1007645960"
  ],
  "news_recent": [
   [
