@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213762",
-  "wscn:3213776",
-  "wscn:3213781",
-  "wscn:3213779",
   "wscn:3213805",
   "wscn:3213803",
   "wscn:3213802",
@@ -1709,7 +1705,11 @@
   "wscn:3216920",
   "wscn:3216919",
   "wscn:3216918",
-  "wscn:3216916"
+  "wscn:3216916",
+  "wscn:3216947",
+  "wscn:3216946",
+  "wscn:3216945",
+  "wscn:3216944"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3609,7 +3609,7 @@
   "movers_post:2026-12-16",
   "market_fg:2026-12-17"
  ],
- "earnings_last_check": 1797514456.1834767,
+ "earnings_last_check": 1797515270.567719,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7235,22 +7235,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153422",
-  "tg:FinancialJuice/153421",
-  "tg:FinancialJuice/153420",
-  "tg:FinancialJuice/153419",
-  "tg:FinancialJuice/153418",
-  "tg:FinancialJuice/153417",
-  "tg:FinancialJuice/153416",
-  "tg:FinancialJuice/153415",
-  "tg:FinancialJuice/153414",
-  "tg:FinancialJuice/153413",
-  "tg:FinancialJuice/153412",
-  "tg:FinancialJuice/153411",
-  "tg:FinancialJuice/153410",
-  "tg:FinancialJuice/153433",
-  "tg:FinancialJuice/153432",
-  "tg:FinancialJuice/153431",
   "tg:FinancialJuice/153430",
   "tg:FinancialJuice/153429",
   "tg:FinancialJuice/153428",
@@ -8034,62 +8018,26 @@
   "tg:FinancialJuice/154202",
   "tg:FinancialJuice/154201",
   "tg:FinancialJuice/154200",
-  "tg:FinancialJuice/154199"
+  "tg:FinancialJuice/154199",
+  "tg:FinancialJuice/154225",
+  "tg:FinancialJuice/154224",
+  "tg:FinancialJuice/154223",
+  "tg:FinancialJuice/154222",
+  "tg:FinancialJuice/154221",
+  "tg:FinancialJuice/154220",
+  "tg:FinancialJuice/154219",
+  "tg:FinancialJuice/154218",
+  "tg:FinancialJuice/154217",
+  "tg:FinancialJuice/154216",
+  "tg:FinancialJuice/154215",
+  "tg:FinancialJuice/154214",
+  "tg:FinancialJuice/154213",
+  "tg:FinancialJuice/154212",
+  "tg:FinancialJuice/154211",
+  "tg:FinancialJuice/154210"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797286251.86983,
-   "23|3亿|AI|Cl|I公|ar|df|e预|fl|la|lo|ou|re|ud|与某|产生|亿美|元资|公司|协议|司的|大约|家A|将产|开支|本开|某家|生大|的计|算协|约2|美元|计与|计算|议将|资本|预计"
-  ],
-  [
-   1797286309.0247397,
-   "Bl|an|ch|e我|he|la|nc|不会|们不|们已|会停|伟达|停止|司法|国司|多种|对英|展开|已经|开多|我们|查我|样做|止这|法部|种调|经对|美国|英伟|调查|达展|这样|部长|长B"
-  ],
-  [
-   1797286371.2655191,
-   "CF|CL|FO|LN|NC|OR|O受|RC|三第|下降|业利|克尔|公司|利润|加速|受沙|司预|响公|四季|季度|将略|尔福|度营|影响|德项|推进|文O|有下|沙克|润率|率将|甲骨|略有|目加|福德|第三|第四|营业|计第|进影|速推|项目|预计|骨文"
-  ],
-  [
-   1797286372.7476752,
-   "CF|CL|FO|LN|NC|OR|O产|RC|业务|二季|云业|交付|产能|付提|入增|前推|务收|动第|增长|季度|度云|推动|提前|收入|文O|甲骨|第二|能交|骨文"
-  ],
-  [
-   1797286489.086838,
-   "00|06|07|08|0股|10|12|14|20|2月|2纳|4日|50|63|72|88|8罗|8道|一1|克1|周一|尾盘|指期|斯达|日纽|普5|最终|月1|期货|标普|盘标|素2|约尾|纳斯|纽约|终跌|罗素|股指|货最|货跌|跌0|达克|道指"
-  ],
-  [
-   1797286491.103709,
-   "CF|CL|FO|LN|NC|OR|O因|RC|业法|些合|公司|原因|司已|合同|商业|因公|因商|已移|文O|某些|法规|甲骨|移除|规原|除某|骨文"
-  ],
-  [
-   1797286492.6478517,
-   "CF|CL|FO|LN|NC|OR|O第|RC|二季|以相|优条|似或|分已|合同|同大|大部|季度|已以|度被|或更|文O|更优|替换|条款|款被|甲骨|的合|相似|移除|第二|被替|被移|部分|除的|骨文"
-  ],
-  [
-   1797286494.1689312,
-   "0亿|10|11|CF|CL|FO|LN|NC|OR|O公|RC|一季|不均|二季|亿美|付款|元定|公司|制化|化预|取大|司第|合同|同的|呈现|回款|均衡|大额|季度|定制|将呈|度未|度预|态势|收取|文O|未收|款合|款将|款而|款超|现不|甲骨|的回|第一|第二|美元|而第|衡态|超过|过1|预付|额预|骨文"
-  ],
-  [
-   1797286495.8374608,
-   "CF|CL|FO|LN|NC|OR|O在|RC|三第|二季|出加|出将|加速|后预|四季|在第|季度|将有|度资|所放|支出|放缓|文O|有所|本支|甲骨|第三|第二|第四|计第|资本|速后|预计|骨文"
-  ],
-  [
-   1797286551.0147223,
-   "CF|CL|FO|LN|NC|OR|O预|RC|与资|付款|使自|出时|加使|叠加|因素|支出|文O|时点|更难|本支|款与|流更|点因|现金|由现|甲骨|素叠|自由|资本|金流|难预|预付|预测|骨文"
-  ],
-  [
-   1797286552.4761775,
-   "CF|CL|FO|LN|NC|OR|O庞|RC|云迁|仍是|动力|增长|大存|存量|客户|庞大|户群|文O|是增|甲骨|的云|移仍|群的|迁移|量客|长驱|驱动|骨文"
-  ],
-  [
-   1797286789.2586617,
-   "0来|35|5天|70|GP|PU|U数|不到|中7|中心|二财|交付|产生|产能|从数|付的|以外|入平|六周|划提|到3|到产|前六|力可|可用|周从|地区|均用|外的|多比|大数|天第|季交|季度|平均|年本|度交|心以|心电|据中|提前|收入|数据|数量|文财|时不|最多|最大|本季|来自|比计|生收|用到|用时|甲骨|电力|的G|的产|的地|第二|能中|自最|计划|财季|财年|量最|骨文"
-  ],
-  [
-   1797286940.8691103,
-   "与美|会面|体特|印度|国总|在迈|密与|富有|常富|度总|总体|总理|成效|普的|有成|朗普|特朗|理莫|的会|美国|莫迪|迈阿|迪在|阿密|非常|面非"
-  ],
   [
    1797287245.9498553,
    "CE|CL|EO|LN|N联|OR|O沙|RC|中心|争取|克尔|全部|力争|努力|取威|可正|威斯|尔福|州数|已获|席C|康星|德萨|心项|批准|据中|数据|文O|斯康|星州|最终|林数|正努|沙克|甲骨|的最|目已|目的|福德|终批|联席|获全|萨林|许可|部许|项目|骨文"
@@ -11237,27 +11185,61 @@
   [
    1797514510.4413853,
    "1一|MU|O盘|UO|一线|光科|前跳|幅收|技M|收窄|水涨|涨幅|盘前|科技|窄至|美光|至1|跳水"
+  ],
+  [
+   1797514894.1791549,
+   "Go|be|ee|e就|ls|ol|oo|sb|业市|主席|储主|加哥|哥联|国芝|场看|就业|市场|席G|当稳|来相|相当|看起|稳定|美国|联储|芝加|起来"
+  ],
+  [
+   1797514896.0659544,
+   "业市|乎相|似乎|储古|古尔|场似|尔斯|就业|市场|当稳|斯比|比就|相当|稳定|美联|联储"
+  ],
+  [
+   1797514952.4162707,
+   "之前|人工|低招|低裁|储古|出现|前就|古尔|员现|在人|增之|尔斯|就已|工智|已出|投资|招聘|斯比|智能|比低|激增|现象|美联|联储|聘低|能投|裁员|象在|资激"
+  ],
+  [
+   1797515011.4325657,
+   "不乐|乐观|储古|势并|古尔|尔斯|并不|形势|斯比|比通|美联|联储|胀形|通胀"
+  ],
+  [
+   1797515071.995268,
+   "上涨|产品|人工|价格|储古|古尔|品价|尔斯|工智|影响|技产|投资|斯比|显示|智能|格上|比科|涨显|的影|示人|科技|美联|联储|能投|资的"
+  ],
+  [
+   1797515073.5751119,
+   "人工|储古|力正|压力|古尔|在蔓|尔斯|工智|带来|成本|斯比|智能|本压|来的|正在|比人|的成|美联|联储|能带|蔓延"
+  ],
+  [
+   1797515132.0708194,
+   "12|16|18|20|2月|41|42|6日|8之|FR|OF|R报|SO|一天|上个|个交|之前|交易|保隔|储数|利率|前一|国纽|夜融|天报|报4|担保|据上|据美|数据|日1|日担|易日|月1|率S|约联|纽约|美国|联储|融资|资利|隔夜"
+  ],
+  [
+   1797515134.5424063,
+   "与人|人工|价格|储古|关的|力过|压力|古尔|尔斯|工智|必须|惕与|斯比|智能|格压|比必|的价|相关|美联|联储|能相|警惕|过热|须警"
+  ],
+  [
+   1797515252.3861206,
+   "Go|be|ee|e担|ls|ol|oo|sb|从供|供应|储G|冲击|击转|动因|向需|因素|应冲|心通|担心|求过|素从|美联|联储|胀驱|转向|过热|通胀|需求|驱动"
+  ],
+  [
+   1797515254.3042636,
+   "从供|供给|储古|冲击|击转|动因|古尔|向需|因素|尔斯|忧通|担忧|斯比|正从|比担|求过|素正|给冲|美联|联储|胀驱|转向|过热|通胀|需求|驱动"
+  ],
+  [
+   1797515256.0438247,
+   "储古|具持|动型|古尔|型通|尔斯|往往|往更|持续|斯比|更具|比需|求驱|续性|美联|联储|胀往|通胀|需求|驱动"
+  ],
+  [
+   1797515257.4448166,
+   "储古|决定|加息|古尔|因素|将由|尔斯|峭程|度将|径的|息路|斯比|比加|由通|的陡|程度|素决|美联|联储|胀因|路径|通胀|陡峭"
+  ],
+  [
+   1797515311.5983455,
+   "不应|专注|于数|储不|储古|利率|古尔|尔斯|应专|应承|径而|承诺|数据|斯比|比美|注于|率路|美联|而应|联储|诺利|路径"
   ]
  ],
  "futu": [
-  "futu:1007559507",
-  "futu:1007559256",
-  "futu:1007559173",
-  "futu:1007559002",
-  "futu:1007559003",
-  "futu:1007558983",
-  "futu:1007558960",
-  "futu:1007558939",
-  "futu:1007558903",
-  "futu:1007558904",
-  "futu:1007558885",
-  "futu:1007558862",
-  "futu:1007561317",
-  "futu:1007561308",
-  "futu:1007561291",
-  "futu:1007561279",
-  "futu:1007561196",
-  "futu:1007561195",
   "futu:1007561193",
   "futu:1007561119",
   "futu:1007561066",
@@ -12039,57 +12021,27 @@
   "futu:1007674510",
   "futu:1007674502",
   "futu:1007674483",
-  "futu:1007674463"
+  "futu:1007674463",
+  "futu:1007676691",
+  "futu:1007676681",
+  "futu:1007676658",
+  "futu:1007676607",
+  "futu:1007676597",
+  "futu:1007676589",
+  "futu:1007676580",
+  "futu:1007676487",
+  "futu:1007676411",
+  "futu:1007676398",
+  "futu:1007676339",
+  "futu:1007676285",
+  "futu:1007676221",
+  "futu:1007676125",
+  "futu:1007676070",
+  "futu:1007676025",
+  "futu:1007675854",
+  "futu:1007675764"
  ],
  "news_recent": [
-  [
-   1796841946.5908751,
-   "disappointed dot jpmorgan market michele next one year"
-  ],
-  [
-   1796842394.0584662,
-   "economy healthy jpmorgan looks michele pretty underlying"
-  ],
-  [
-   1796842396.242442,
-   "jpmorgan michele pipeline pressures price there"
-  ],
-  [
-   1796842469.567215,
-   "broader concern generale head high inflation rajappa research societe sticky"
-  ],
-  [
-   1796842471.4920423,
-   "generale going head higher keep longer lot rajappa rates research societe"
-  ],
-  [
-   1796842574.678849,
-   "end front generale head long pegged rajappa rally research societe somewhat"
-  ],
-  [
-   1796842871.6567428,
-   "25bps breaking federal interest raises rates reserve"
-  ],
-  [
-   1796842875.0607698,
-   "$macro actual breaking decision forecast interest previous rate"
-  ],
-  [
-   1796842877.5874584,
-   "$macro 125 actual current fed forecast median previous rate"
-  ],
-  [
-   1796842988.3232772,
-   "2027 fed gdp growth longer policymakers run see september versus"
-  ],
-  [
-   1796842990.5803313,
-   "2027 basis bps federal hikes interest key overnight points policymakers project raises range rate reserve"
-  ],
-  [
-   1796843035.0014153,
-   "decision favour fed policy unanimous vote"
-  ],
   [
    1796843037.8182786,
    "ample banking continuing fed policy reserves system"
@@ -15241,6 +15193,54 @@
   [
    1797514518.2707002,
    "$msft determined fully functionality microsoft restored service"
+  ],
+  [
+   1797514899.0691414,
+   "cnbc fed feels goolsbee job like market pretty stable"
+  ],
+  [
+   1797514958.4355037,
+   "business december fed index philly"
+  ],
+  [
+   1797514960.8363872,
+   "but cnbc doesn fed feels given goolsbee great hiring job low market mean pretty sector stability stable"
+  ],
+  [
+   1797514962.8019655,
+   "before fed fire goolsbee happening hire investment low started surge"
+  ],
+  [
+   1797515018.3815742,
+   "fed goolsbee great inflation not situation"
+  ],
+  [
+   1797515080.2190533,
+   "cost fed goolsbee pressures spreading"
+  ],
+  [
+   1797515142.9366915,
+   "fed good goolsbee impact investment prices rise shows tech"
+  ],
+  [
+   1797515144.8286915,
+   "fed goolsbee must overheating pressure price related watched"
+  ],
+  [
+   1797515262.530538,
+   "concerned demand drivers fed goolsbee inflation moving overheating shocks supply"
+  ],
+  [
+   1797515264.6997056,
+   "demand driven fed goolsbee inflation persistent tends"
+  ],
+  [
+   1797515266.6524973,
+   "driven factors fed goolsbee hike inflation path rate steepness"
+  ],
+  [
+   1797515373.8801315,
+   "committing data fed focused goolsbee not path rate should"
   ]
  ],
  "opt_daily_embed": {
