@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797488284.9561255,
+ "congress_last_check": 1797490085.0305226,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797489217.1887097,
+ "earnings_last_check": 1797490085.4724638,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4039,7 +4039,7 @@
   "er:2026-12-16:MLKN",
   "er:2026-12-16:LEN"
  ],
- "gas_last_check": 1797488469.0988047,
+ "gas_last_check": 1797489723.5139499,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6291,8 +6291,6 @@
   "tg:disclosetv/22434"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45729",
-  "tg:insiderpaper/45728",
   "tg:insiderpaper/45727",
   "tg:insiderpaper/45726",
   "tg:insiderpaper/45725",
@@ -7090,7 +7088,9 @@
   "tg:insiderpaper/46576",
   "tg:insiderpaper/46577",
   "tg:insiderpaper/46578",
-  "tg:insiderpaper/46579"
+  "tg:insiderpaper/46579",
+  "tg:insiderpaper/46581",
+  "tg:insiderpaper/46580"
  ],
  "opt_daily": "2026-12-16",
  "opt_flow_last": 1793045302.4056692,
@@ -8028,10 +8028,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797278556.7170522,
-   "01|03|04|05|06|09|10|11|12|13|14|24|29|2C|2月|39|3点|45|49|4日|5报|5豆|62|90|99|9C|9报|9美|BO|CB|OT|T大|T小|T玉|一1|元蒲|分类|博谷|周一|大豆|小麦|尾盘|式耳|彭博|报1|报2|指数|数跌|日纽|月1|期货|油期|涨0|点C|物分|玉米|盘彭|米期|类指|粕期|约尾|纽约|美元|耳豆|蒲式|谷物|豆期|豆油|豆粕|货涨|货跌|跌0|跌1|麦期"
-  ],
   [
    1797278559.5907676,
    "0峰|20|AO|CE|DA|EO|G2|NV|OC|O黄|VD|一G|不会|人士|仁勋|会参|会期|伟达|但不|体消|出席|划在|前另|勋受|勋计|参加|受邀|另有|周一|在周|士透|媒体|宴此|峰会|席特|息称|情人|晚宴|普的|有媒|朗普|期间|此前|消息|特朗|的晚|知情|称黄|英伟|计划|达N|透露|邀但|间出|露英|黄仁"
@@ -11227,15 +11223,13 @@
   [
    1797488400.219345,
    "Ba|Vi|al|an|as|ik|ka|l已|ns|sB|sa|亚马|付印|公司|决定|卡斯|印度|发展|司外|外部|官维|定寻|寻求|尔V|展机|已决|席执|度的|执行|支付|斯班|机会|求公|班萨|的发|的首|维卡|萨尔|行官|逊支|部的|首席|马逊"
+  ],
+  [
+   1797490142.1842852,
+   "24|36|42|43|4美|6美|下调|从4|价从|健康|元下|合健|富瑞|将联|康目|杰富|标价|瑞将|目标|美元|联合|至4|调至"
   ]
  ],
  "futu": [
-  "futu:1007511686",
-  "futu:1007511646",
-  "futu:1007514915",
-  "futu:1007514874",
-  "futu:1007514770",
-  "futu:1007514622",
   "futu:1007514351",
   "futu:1007514350",
   "futu:1007514027",
@@ -12029,7 +12023,13 @@
   "futu:1007628248",
   "futu:1007628192",
   "futu:1007627707",
-  "futu:1007627496"
+  "futu:1007627496",
+  "futu:1007629374",
+  "futu:1007629375",
+  "futu:1007629200",
+  "futu:1007628786",
+  "futu:1007628667",
+  "futu:1007628551"
  ],
  "news_recent": [
   [
