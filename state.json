@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213665",
-  "wscn:3213669",
   "wscn:3213668",
   "wscn:3213667",
   "wscn:3213672",
@@ -1709,7 +1707,9 @@
   "wscn:3216755",
   "wscn:3216777",
   "wscn:3216785",
-  "wscn:3216810"
+  "wscn:3216810",
+  "wscn:3216833",
+  "wscn:3216831"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797502990.511008,
+ "congress_last_check": 1797504838.4376078,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797504737.0420337,
+ "earnings_last_check": 1797505381.5572538,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6293,7 +6293,6 @@
   "tg:disclosetv/22435"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45724",
   "tg:insiderpaper/45723",
   "tg:insiderpaper/45722",
   "tg:insiderpaper/45721",
@@ -7092,7 +7091,8 @@
   "tg:insiderpaper/46580",
   "tg:insiderpaper/46582",
   "tg:insiderpaper/46583",
-  "tg:insiderpaper/46584"
+  "tg:insiderpaper/46584",
+  "tg:insiderpaper/46585"
  ],
  "opt_daily": "2026-12-16",
  "opt_flow_last": 1793045302.4056692,
@@ -7227,7 +7227,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153345",
   "tg:FinancialJuice/153344",
   "tg:FinancialJuice/153343",
   "tg:FinancialJuice/153357",
@@ -8026,26 +8025,11 @@
   "tg:FinancialJuice/154142",
   "tg:FinancialJuice/154141",
   "tg:FinancialJuice/154140",
-  "tg:FinancialJuice/154143"
+  "tg:FinancialJuice/154143",
+  "tg:FinancialJuice/154144"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797282115.5627854,
-   "一项|事鲍|五年|储理|动调|包含|含一|年自|提案|整门|曼该|机制|案包|槛的|每五|理事|的机|美联|联储|自动|该提|调整|门槛|项每|鲍曼"
-  ],
-  [
-   1797282117.0824225,
-   "与企|业和|事鲍|人员|人工|企业|体工|供商|储理|关网|具及|前沿|务提|及相|员正|和智|和服|商进|型和|威胁|就人|工具|工智|提供|智能|曼监|服务|模型|正就|沟通|沿模|理事|监管|相关|管人|系统|络威|统前|网络|美联|联储|胁与|能体|能系|行沟|进行|鲍曼"
-  ],
-  [
-   1797282118.9763134,
-   "中未|事鲍|会证|储理|前景|和经|国会|在国|就货|币政|政策|景置|曼在|未就|济前|理事|策和|经济|置评|美联|联储|证词|词中|货币|鲍曼"
-  ],
-  [
-   1797282168.8682044,
-   "00|01|07|0指|10|11|16|18|1S|1标|36|38|3A|50|6纳|7蔚|8特|8英|AN|AO|An|DA|HY|IO|KH|K海|LA|NI|NT|NV|N涨|ON|O涨|O跌|SK|SL|TO|TS|VD|YO|cA|hr|ic|nt|op|pi|ro|th|一收|中国|伟达|克中|初步|力士|周一|国金|士S|微跌|拉T|指初|指数|指跌|收盘|收跌|数微|数跌|斯拉|斯达|普5|来汽|标普|步收|汽车|海力|涨1|涨3|涨5|特斯|盘道|纳指|纳斯|美股|股周|英伟|蔚来|跌0|跌1|跌3|车N|达N|达克|道指|金龙|龙指"
-  ],
   [
    1797282170.3206286,
    "00|01|0指|10|11|16|18|1标|1盘|50|6纳|8A|An|c涨|hr|ic|nt|op|pi|ro|th|三大|中再|伟达|低走|体收|再创|创新|大指|开低|指数|指跌|收跌|数跌|数集|新高|普5|标普|涨超|盘中|纳指|美股|股高|英伟|走三|超1|超3|跌1|跌超|跌道|达跌|道指|集体|高开|高英"
@@ -11229,16 +11213,25 @@
   [
    1797503737.570721,
    "00|0亿|10|14|40|Ni|Pa|an|ao|gi|gl|ig|ik|ir|ko|la|lo|ni|og|ol|os|ou|rt|sP|tz|u领|zo|一周|一轮|一预|买盘|亿美|仅一|他们|以及|们仅|估计|债券|元大|元的|元股|全球|共同|关头|养老|再平|几天|券抛|前预|力摩|加N|动力|动年|及债|及挪|反弹|合全|合再|同基|后关|后几|周前|和瑞|售较|团队|固定|国固|在最|在本|在的|型共|型养|基金|增加|士央|大幅|大通|天调|央行|头获|威央|季度|季末|定收|导的|将带|市有|师估|师预|带来|幅增|平衡|年末|府养|度投|度最|弹的|得推|投资|抛售|挪威|推动|摩根|收益|政府|整投|料带|日本|最后|有望|望在|末反|末投|本季|本政|来1|来约|根大|测涵|测的|涵盖|潜在|球股|理在|瑞士|略师|的1|的动|的团|的季|的投|的股|益型|盖美|盘及|盘随|着基|示这|票买|策略|约1|组合|经理|美元|美国|老基|老投|股市|股票|获得|行日|行的|行预|衡型|衡将|衡料|表示|计季|计这|计进|调整|资基|资组|轮潜|较他|这一|进行|通策|金以|金和|金平|金经|队表|随着|预测|预计|领导"
+  ],
+  [
+   1797504954.8956401,
+   "Ja|Le|aJ|am|es|et|ia|it|me|s对|ti|伟达|华盛|察长|对英|展开|州总|开调|总检|查华|检察|盛顿|约州|纽约|英伟|调查|达展|邮报|长L|顿邮"
+  ],
+  [
+   1797505311.9053705,
+   "An|Cl|Fe|Fl|Go|an|dF|d推|eC|ed|ex|gl|ia|it|le|lo|ni|n携|og|oo|ou|ti|ud|x服|出F|务彭|彭博|手G|推出|携手|服务"
+  ],
+  [
+   1797505373.6920488,
+   "02|03|0停|10|12|18|20|26|2月|30|6年|8日|ET|F华|TF|于2|停牌|克E|华夏|基金|夏本|将于|市起|年1|开市|当日|斯达|日1|日开|月1|本基|纳斯|至当|起至|达克|金将"
+  ],
+  [
+   1797505492.5066411,
+   "00|0美|40|45|50|Cl|ET|NE|N目|TN|ar|df|eN|fl|la|lo|ou|re|ud|上调|从4|价从|元上|将C|旗将|标价|目标|美元|至4|花旗|调至"
   ]
  ],
  "futu": [
-  "futu:1007541539",
-  "futu:1007541500",
-  "futu:1007541157",
-  "futu:1007540865",
-  "futu:1007540833",
-  "futu:1007540797",
-  "futu:1007543712",
   "futu:1007543121",
   "futu:1007543105",
   "futu:1007543080",
@@ -12031,13 +12024,16 @@
   "futu:1007659406",
   "futu:1007659370",
   "futu:1007659363",
-  "futu:1007658431"
+  "futu:1007658431",
+  "futu:1007661230",
+  "futu:1007661160",
+  "futu:1007661134",
+  "futu:1007661075",
+  "futu:1007661034",
+  "futu:1007660744",
+  "futu:1007660352"
  ],
  "news_recent": [
-  [
-   1796832586.2640476,
-   "account boc deciding first gdp historical macklem quarters rates revisions took two what when"
-  ],
   [
    1796833449.2070186,
    "$msft action active affecting exploitation framework immediate microsoft mitigate ncsc net organisations take urging vulnerability"
@@ -15233,6 +15229,10 @@
   [
    1797503144.2267332,
    "$1400 $860 cuts equal fargo micron overweight price target technology weight wells"
+  ],
+  [
+   1797504898.434929,
+   "james letitia nvidia opens probe wapo york"
   ]
  ],
  "opt_daily_embed": {
