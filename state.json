@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42995",
   "truth:https://www.trumpstruth.org/statuses/42997",
   "truth:https://www.trumpstruth.org/statuses/42998",
   "truth:https://www.trumpstruth.org/statuses/42999",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43972",
   "truth:https://www.trumpstruth.org/statuses/43974",
   "truth:https://www.trumpstruth.org/statuses/43976",
-  "truth:https://www.trumpstruth.org/statuses/43977"
+  "truth:https://www.trumpstruth.org/statuses/43977",
+  "truth:https://www.trumpstruth.org/statuses/43978"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3214285",
   "wscn:3214293",
   "wscn:3214292",
   "wscn:3214291",
@@ -1709,7 +1708,8 @@
   "wscn:3217103",
   "wscn:3217102",
   "wscn:3217100",
-  "wscn:3217098"
+  "wscn:3217098",
+  "wscn:3217106"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3610,7 +3610,7 @@
   "market_fg:2026-12-17",
   "movers_pre:2026-12-17"
  ],
- "earnings_last_check": 1797539539.3727708,
+ "earnings_last_check": 1797540397.3230886,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4047,7 +4047,7 @@
   "er:2026-12-17:FCEL",
   "er:2026-12-17:CTAS"
  ],
- "gas_last_check": 1797538875.0800757,
+ "gas_last_check": 1797540180.1455328,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -8050,10 +8050,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797343550.7606144,
-   "与谷|业人|中小|云的|人工|企业|作加|加速|合作|大与|小企|工智|应用|扩大|智能|歌云|的合|能应|英迈|谷歌|迈扩|速中"
-  ],
-  [
    1797343609.0003154,
    "AM|Al|Am|MZ|NO|OA|Ph|Pr|ZN|az|a现|ex|e会|ho|im|le|ma|me|nP|on|os|ot|ri|s应|to|xa|zo|个照|亚马|份整|会员|储照|免费|入A|可免|员可|备份|存储|已接|应用|接入|整个|无限|照片|片备|片库|现已|用P|费无|逊A|量存|限量|马逊"
   ],
@@ -11248,11 +11244,13 @@
   [
    1797539534.608925,
    "06|0报|10|45|51|64|元日|元美|内涨|品货|商品|币澳|幅达|报0|日内|涨幅|澳元|美元|货币|达1"
+  ],
+  [
+   1797540392.7473674,
+   "4亿|64|96|Ap|Bl|Ca|Do|Ja|ac|as|ck|ey|hA|kD|k已|k提|k涉|lo|oc|or|pp|p维|rs|se|sh|y旗|一项|三年|下的|与政|为9|为C|为期|为配|亿美|付9|付公|任承|保密|元的|元罚|克多|公司|其反|其因|其犯|划涉|划美|协议|反洗|反银|受总|司B|司已|司法|司选|合政|同意|周四|和没|四对|因未|国司|多尔|嫌违|密法|对杰|尔西|已与|已接|年的|并改|府并|府达|延期|总额|意支|成一|承担|承认|担责|择承|持有|指控|据该|接受|控B|控称|提起|支付|收款|改革|政府|效的|旗下|有效|期三|期起|未能|杰克|根据|款美|款项|没收|法B|法部|洗钱|涉反|涉嫌|犯罪|的反|的延|的支|的罚|示该|称其|维持|罚款|罚金|罪行|美元|美司|美国|能为|行为|行保|表示|西J|规同|计划|认其|议根|议该|诉协|该公|该协|责任|起指|起诉|达成|违反|违规|选择|部周|部指|部表|配合|金和|钱计|钱违|银行|革其|项为|额为"
   ]
  ],
  "futu": [
-  "futu:1007602102",
-  "futu:1007601937",
   "futu:1007601938",
   "futu:1007601889",
   "futu:1007601628",
@@ -12050,7 +12048,9 @@
   "futu:1007702777",
   "futu:1007703327",
   "futu:1007703252",
-  "futu:1007703244"
+  "futu:1007703244",
+  "futu:1007704149",
+  "futu:1007704119"
  ],
  "news_recent": [
   [
