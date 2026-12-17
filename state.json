@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213638",
-  "wscn:3213650",
   "wscn:3213649",
   "wscn:3213647",
   "wscn:3213646",
@@ -1709,7 +1707,9 @@
   "wscn:3216497",
   "wscn:3216503",
   "wscn:3216512",
-  "wscn:3216562"
+  "wscn:3216562",
+  "wscn:3216569",
+  "wscn:3216568"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797471725.2728314,
+ "congress_last_check": 1797473581.608392,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797473191.7429926,
+ "earnings_last_check": 1797473884.3426957,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4039,7 +4039,7 @@
   "er:2026-12-16:MLKN",
   "er:2026-12-16:LEN"
  ],
- "gas_last_check": 1797472537.960347,
+ "gas_last_check": 1797473761.8048942,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4146,7 +4146,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiVkFVX3lxTE42Qjc4QWlQSmtYbl9kR1hJM0ZYRGxnN0gtcGxqUElFNFgzeG5pZnFreFZZMmdpU09vOU5KZUNPdjkyZ0ZZUDhtSTN6LWp5SWRDaWs3VllB",
   "gas:CBMiU0FVX3lxTE96M29naW9DUWVVTDRNRlFuQ1hkeGdtTHQ2WnJzT3dSQ084N1JBWVE4TlhIMUxoalp6MENrVlM0Mm5lVG5qNWdJd0tKQjFnQm8wTFkw",
   "gas:CBMiiAFBVV95cUxPU0wzZU1nZEtOTjEtZUxGTDBER3dwLWpEQVpsdUkyY0c0X2RhUl9wb2dZai1hUWV3QTA2YlVtbHF1X3J2bnpDNzlOam5YbUpwM2YyLW9hVXlQUHVyNlA0MU4tT3BNWFdPQ0luODYxamR2WmRTemJma1BGeWhnUnd3bzE0Y0NrUUlZ",
   "gas:CBMilAFBVV95cUxQaW8yRnVFY3RnRE1YNmdkSGp4ZTlieEN0OVFMMXl1LW5kRk9veTVUZm05LUU1YmdaUmticjVQS1VGdVRPcWNxYXgtV1g4a05wc2ZtVTBYZG05NTlvTTQzY05nZ0NhVFhUd2tNZ0ZEV25GMjd0cGlYUVFaLTJ6TGVRN19SaGZTYTl1X2l1Zy1HOUFqeklx",
@@ -4945,7 +4944,8 @@
   "gas:CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw",
   "gas:CBMifkFVX3lxTE1yNWl1VGx1OFZRYThpbTZITUo4TGt5RXRGVzA2VmFfWmxRYVFDVnBkdTJKX2dlV2hldjRZeG1ueGdPaUZLaVVNdE5acENxWEVOMy11RHBLQm9KS1l3ZFBlZFowVmg3RWROYUF6WUdFV2tyZUo4Y3ZlV1JsX29zUQ",
   "gas:CBMibkFVX3lxTE82SDRnNTFMOTdqc1Y0SzV0bThhSzBNb2wzMmpNQ0lOSEF6Y096b0oxOG1rOXE1WmFrODIzOG5vMHdNMWI0U0w5LXpsb2ZhejhOTjMwWEdTTE5ZMXZOUTNMSndCWkRtQjRZWU9udWV3",
-  "gas:CBMi4wFBVV95cUxNQmpjVkY1NUo0R28xYi1JR1ZPYXFMNGpDZDNKalFaSkc2cmNrWjk4bjBTWDVoQ255TDFJOVJsTmZiU2NpZ3VyVkNzYWpNZVNUOXRGWmticFhoWGJBNkZfNW1fS3NPUGhlNFA3SW1jTHNyS2NSLWMyNnpMNTZyaXMxcmE4R1F0dG1OckZzdUdYU2w4X2hTWVFaRkhfeDNzTjQyMHlTejJtTW5kcVBJYjZKQWNpWGJXdkpjNzkxbVNMLUxDYW5rcWxvQjlKWmdtS2I1UVBnVjlEWlhBaGppVjNtbG9RWQ"
+  "gas:CBMi4wFBVV95cUxNQmpjVkY1NUo0R28xYi1JR1ZPYXFMNGpDZDNKalFaSkc2cmNrWjk4bjBTWDVoQ255TDFJOVJsTmZiU2NpZ3VyVkNzYWpNZVNUOXRGWmticFhoWGJBNkZfNW1fS3NPUGhlNFA3SW1jTHNyS2NSLWMyNnpMNTZyaXMxcmE4R1F0dG1OckZzdUdYU2w4X2hTWVFaRkhfeDNzTjQyMHlTejJtTW5kcVBJYjZKQWNpWGJXdkpjNzkxbVNMLUxDYW5rcWxvQjlKWmdtS2I1UVBnVjlEWlhBaGppVjNtbG9RWQ",
+  "gas:CBMinwFBVV95cUxQRkEyeFJKd0R3OG5xVl9mcDVMeEw3U2RlUWM1QU13MDZja3lneDhLR19JSW9WQ3d3ZUh4SVhJZFlhZjBCdnBmTUFhY19wUmF5ak4ySWJnNnNTWHRPd3VrUXBkTHBjcGxBXzhxeHBUWTBQMzE2Z0h4dld5UXlPU1hNbEk4SndNZVB1WW9UQ3M2emZTVkR2QkpOeklrcHdaX28"
  ],
  "shows_last_day": "2026-12-16",
  "shows_init": "2026-10-22",
@@ -8027,22 +8027,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797272192.3530545,
-   "2从|32|53|一任|下一|业承|业税|个档|为下|于5|五个|人勒|介于|从而|们将|任总|企业|低小|候选|公司|出五|制定|勒庞|受的|右翼|司的|国极|外收|大公|如果|定新|对大|将推|小企|并废|庞如|废止|当选|总统|我们|我当|打算|承受|推出|收费|新的|极右|果我|档次|次的|止针|法国|率介|的企|的税|的额|税并|税率|税负|算制|统候|统打|翼总|而降|费我|选为|选人|针对|降低|额外"
-  ],
-  [
-   1797272193.718299,
-   "一与|与伊|主教|交官|伊朗|佩泽|冈最|周一|外交|官帕|希齐|帕罗|总统|扬通|教周|新浪|最高|朗总|机主|林枢|枢机|梵蒂|泽希|电话|统佩|罗林|蒂冈|话新|通电|高外|齐扬"
-  ],
-  [
-   1797272195.0897996,
-   "12|14|29|2月|32|37|4日|5家|6亿|76|9亿|P使|RP|RR|一1|上个|个交|为3|交易|亿美|使用|储隔|元交|协议|周一|回购|夜逆|家上|对手|手5|报3|日报|日美|易对|易日|月1|模为|用规|美元|美联|联储|规模|议R|购协|逆回|隔夜"
-  ],
-  [
-   1797272228.962579,
-   "29|32|5个|9亿|个对|中总|了5|亿美|作中|储在|利率|回购|固定|在固|定利|对手|总计|手方|接纳|操作|方的|率逆|的3|纳了|美元|美联|联储|计接|购操|逆回"
-  ],
   [
    1797272595.2904599,
    "AI|Ch|GP|I宣|Op|PT|T使|Wo|at|en|ha|k功|nA|or|pe|rk|tG|t与|与W|体验|使用|功能|化C|合C|宣布|布整|整合|用体|简化|能简"
@@ -11226,16 +11210,25 @@
   [
    1797473186.6060941,
    "25|An|c股|hr|ic|nt|op|pi|ro|th|上涨|中上|交易|价在|在夜|夜盘|易中|涨2|盘交|股价"
+  ],
+  [
+   1797473398.9716625,
+   "00|0万|50|BS|JB|Pi|Pr|S旗|S此|S美|de|e向|e所|e的|gr|id|il|im|lg|ms|ri|sP|一封|一部|万美|三向|下的|不限|与公|与政|与贵|业P|业务|中表|为了|为其|为美|主党|主席|之间|了与|了调|事务|二大|二次|于为|于关|人以|以及|价格|任众|企业|众议|优待|会主|会将|会计|传统|但不|使其|供价|供的|信中|信函|信是|元是|免P|免受|党众|公司|公民|兰州|关税|关系|其免|其换|其长|典礼|写信|出一|出任|函拉|划对|前表|力于|加工|务并|务负|包括|即将|参与|及美|发出|取了|受特|司P|司向|司法|司获|向J|向总|向特|否使|员会|员杰|周三|品的|响并|商J|国业|国众|国家|国总|国第|在信|大捐|大鸡|委员|子公|官发|实惠|家庭|对美|封信|将出|将核|就职|层接|展开|州民|工企|工商|席执|席的|并为|并致|府高|庭提|开调|影响|待之|得优|总统|惠食|慨捐|慷慨|我写|所提|执行|拉斯|括但|捐款|捐赠|换取|接触|提供|政府|政策|斯金|方J|方展|旗下|易政|是为|是其|是否|是此|普就|普第|普贸|最大|朗普|期参|杰米|查委|查肉|查贵|核查|格实|次就|款5|款与|款方|款是|此前|此次|民主|民事|法委|渠道|特朗|的一|的传|的关|的子|的影|的捐|的最|的渠|的首|的马|示我|示这|礼捐|礼的|税豁|笔捐|第二|策的|米拉|类加|系包|统慷|统特|统的|美元|美国|职典|肉加|肉类|致力|获得|行官|表示|触的|计划|议员|议院|调查|豁免|负责|责人|贵公|贸易|赠方|这笔|道即|部分|里兰|金周|金在|长期|间的|限于|院司|食品|首席|马里|高层|鸡肉"
+  ],
+  [
+   1797473400.598729,
+   "AW|S针|WS|业界|云服|亚马|信息|做好|全新|准备|准现|制定|务A|后量|在业|处理|好广|子密|学制|定的|密码|对后|已做|已在|并已|广泛|应用|息处|新联|服务|标准|泛应|现已|理标|用的|界部|的全|的准|码学|署并|联邦|逊云|邦信|部署|量子|针对|马逊"
+  ],
+  [
+   1797473639.0230436,
+   "00|06|09|0指|10|50|9标|上涨|克1|指数|数期|斯达|普5|期货|标普|涨0|纳斯|货上|达克"
+  ],
+  [
+   1797473999.6687903,
+   "02|11|12|17|1项|20|26|2月|42|6凭|7日|AI|Ag|Co|De|Fo|IC|Pl|Q4|Qo|Th|Wa|at|av|cD|de|di|eA|eF|el|en|er|es|ev|fo|ge|g报|g领|he|ic|in|la|lo|me|ms|ng|nt|od|op|or|pm|rA|rW|re|rm|rr|r发|r获|r领|sQ|st|tP|te|tf|ti|ve|一进|与咨|业报|中国|产品|体平|借智|先的|入全|入该|全球|凭借|分1|力阿|厂商|发布|台Q|告T|告领|咨询|品能|唯一|国厂|国际|域行|导者|布A|平台|报告|斩获|日国|是唯|智能|最高|月1|机构|构F|球领|的中|的产|研究|究与|者斩|者阵|能体|能力|获1|获评|营是|营的|行业|评F|询机|该阵|进入|里Q|里进|阵营|阿里|际研|项最|领先|领域|领导|高分"
   ]
  ],
  "futu": [
-  "futu:1007498855",
-  "futu:1007498421",
-  "futu:1007500073",
-  "futu:1007500039",
-  "futu:1007501484",
-  "futu:1007501449",
-  "futu:1007501445",
   "futu:1007501430",
   "futu:1007501359",
   "futu:1007501098",
@@ -12028,7 +12021,14 @@
   "futu:1007606296",
   "futu:1007606297",
   "futu:1007605959",
-  "futu:1007605526"
+  "futu:1007605526",
+  "futu:1007607985",
+  "futu:1007607583",
+  "futu:1007607513",
+  "futu:1007607013",
+  "futu:1007606894",
+  "futu:1007606896",
+  "futu:1007606755"
  ],
  "news_recent": [
   [
