@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797468116.5948107,
+ "congress_last_check": 1797469918.2937791,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797469032.3936589,
+ "earnings_last_check": 1797469861.8221242,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6285,7 +6285,8 @@
   "tg:disclosetv/22426",
   "tg:disclosetv/22427",
   "tg:disclosetv/22428",
-  "tg:disclosetv/22429"
+  "tg:disclosetv/22429",
+  "tg:disclosetv/22430"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45730",
@@ -7222,9 +7223,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153284",
-  "tg:FinancialJuice/153297",
-  "tg:FinancialJuice/153296",
   "tg:FinancialJuice/153295",
   "tg:FinancialJuice/153294",
   "tg:FinancialJuice/153293",
@@ -8021,14 +8019,13 @@
   "tg:FinancialJuice/154081",
   "tg:FinancialJuice/154080",
   "tg:FinancialJuice/154079",
-  "tg:FinancialJuice/154088"
+  "tg:FinancialJuice/154088",
+  "tg:FinancialJuice/154091",
+  "tg:FinancialJuice/154090",
+  "tg:FinancialJuice/154089"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797270844.2934403,
-   "02|03|09|0美|11|15|16|18|19|25|26|27|31|34|3美|40|42|46|49|50|58|5美|65|68|69|6美|70|7美|85|87|8美|93|95|98|9美|E期|LM|ME|元吨|元报|吨L|平报|报1|报2|报3|报4|收平|收跌|期钴|期铅|期铜|期铝|期锌|期锡|期镍|美元|跌1|跌2|跌4|跌6|跌7|钴收|铅收|铜收|铝收|锌收|锡收|镍收"
-  ],
   [
    1797270846.947679,
    "02|0亿|12|20|24|28|4年|8年|AM|MZ|NO|O2|ZN|云基|亚马|亿新|加坡|加投|在新|坡云|域追|基础|将在|年将|年至|投资|新元|新加|施领|础设|至2|设施|资1|追加|逊A|领域|马逊"
@@ -11224,12 +11221,13 @@
   [
    1797465173.8069365,
    "亚马|人工|协议|和微|宫人|工智|微软|普亚|智能|朗普|特朗|白宫|签署|署白|能协|软签|逊和|马逊"
+  ],
+  [
+   1797469969.6065464,
+   "为该|之一|事长|入白|兴能|兼总|副董|加入|协议|史密|宫超|密斯|布拉|很高|微软|德史|总裁|成为|拉德|斯微|方之|智能|白宫|的签|签署|级智|署方|能加|能协|董事|裁布|议成|议的|该协|超级|软副|软很|长兼|高兴"
   ]
  ],
  "futu": [
-  "futu:1007494889",
-  "futu:1007494334",
-  "futu:1007494300",
   "futu:1007494268",
   "futu:1007493698",
   "futu:1007493694",
@@ -12026,13 +12024,12 @@
   "futu:1007597302",
   "futu:1007598533",
   "futu:1007598382",
-  "futu:1007599641"
+  "futu:1007599641",
+  "futu:1007601335",
+  "futu:1007600179",
+  "futu:1007599900"
  ],
  "news_recent": [
-  [
-   1796827762.7252529,
-   "become boc broadly cost economy hike inflation needed persistent pressures previously rate reduces removes risk spread stimulus"
-  ],
   [
    1796827764.6308565,
    "boc cost economy elevated high inflation pressures proven resilient still too while"
@@ -15228,6 +15225,10 @@
   [
    1797468856.130906,
    "approves costs cover entergy full infrastructure investment louisiana meta power psc"
+  ],
+  [
+   1797469972.8367875,
+   "accord brad house intelligence join microsoft pleased smith super white"
   ]
  ],
  "opt_daily_embed": {
