@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797468249.5262964,
+ "earnings_last_check": 1797469032.3936589,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4039,7 +4039,7 @@
   "er:2026-12-16:MLKN",
   "er:2026-12-16:LEN"
  ],
- "gas_last_check": 1797467630.2542236,
+ "gas_last_check": 1797468860.0411322,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7222,7 +7222,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153285",
   "tg:FinancialJuice/153284",
   "tg:FinancialJuice/153297",
   "tg:FinancialJuice/153296",
@@ -8021,7 +8020,8 @@
   "tg:FinancialJuice/154082",
   "tg:FinancialJuice/154081",
   "tg:FinancialJuice/154080",
-  "tg:FinancialJuice/154079"
+  "tg:FinancialJuice/154079",
+  "tg:FinancialJuice/154088"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11227,7 +11227,6 @@
   ]
  ],
  "futu": [
-  "futu:1007493052",
   "futu:1007494889",
   "futu:1007494334",
   "futu:1007494300",
@@ -12026,13 +12025,10 @@
   "futu:1007597416",
   "futu:1007597302",
   "futu:1007598533",
-  "futu:1007598382"
+  "futu:1007598382",
+  "futu:1007599641"
  ],
  "news_recent": [
-  [
-   1796827760.7685156,
-   "ahead boc consumer elevated expected import inflation months pressure price prices producer put upward"
-  ],
   [
    1796827762.7252529,
    "become boc broadly cost economy hike inflation needed persistent pressures previously rate reduces removes risk spread stimulus"
@@ -15228,6 +15224,10 @@
   [
    1797467544.166257,
    "$macro actual australian forecast previous rate unemployment"
+  ],
+  [
+   1797468856.130906,
+   "approves costs cover entergy full infrastructure investment louisiana meta power psc"
   ]
  ],
  "opt_daily_embed": {
