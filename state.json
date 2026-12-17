@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213666",
   "wscn:3213665",
   "wscn:3213669",
   "wscn:3213668",
@@ -1709,7 +1708,8 @@
   "wscn:3216729",
   "wscn:3216755",
   "wscn:3216777",
-  "wscn:3216785"
+  "wscn:3216785",
+  "wscn:3216810"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797503115.928118,
+ "earnings_last_check": 1797503742.4222507,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4039,7 +4039,7 @@
   "er:2026-12-16:MLKN",
   "er:2026-12-16:LEN"
  ],
- "gas_last_check": 1797501998.0621338,
+ "gas_last_check": 1797503201.7938452,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7226,7 +7226,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153346",
   "tg:FinancialJuice/153345",
   "tg:FinancialJuice/153344",
   "tg:FinancialJuice/153343",
@@ -8025,14 +8024,11 @@
   "tg:FinancialJuice/154136",
   "tg:FinancialJuice/154142",
   "tg:FinancialJuice/154141",
-  "tg:FinancialJuice/154140"
+  "tg:FinancialJuice/154140",
+  "tg:FinancialJuice/154143"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797282113.1126351,
-   "与阿|发布|国白|备忘|宫发|就技|布与|廷就|忘录|成的|技术|术问|根廷|白宫|的谅|美国|解备|谅解|达成|问题|阿根|题达"
-  ],
   [
    1797282115.5627854,
    "一项|事鲍|五年|储理|动调|包含|含一|年自|提案|整门|曼该|机制|案包|槛的|每五|理事|的机|美联|联储|自动|该提|调整|门槛|项每|鲍曼"
@@ -11228,18 +11224,13 @@
   [
    1797503109.4499698,
    "00|0美|14|40|60|86|MU|O评|UO|下调|从1|从超|价从|元下|光科|国银|富国|将美|技M|持股|望目|标价|目标|科技|级下|级从|美元|美光|股观|至8|至持|行将|观望|评级|调至|超配|配评|银行"
+  ],
+  [
+   1797503737.570721,
+   "00|0亿|10|14|40|Ni|Pa|an|ao|gi|gl|ig|ik|ir|ko|la|lo|ni|og|ol|os|ou|rt|sP|tz|u领|zo|一周|一轮|一预|买盘|亿美|仅一|他们|以及|们仅|估计|债券|元大|元的|元股|全球|共同|关头|养老|再平|几天|券抛|前预|力摩|加N|动力|动年|及债|及挪|反弹|合全|合再|同基|后关|后几|周前|和瑞|售较|团队|固定|国固|在最|在本|在的|型共|型养|基金|增加|士央|大幅|大通|天调|央行|头获|威央|季度|季末|定收|导的|将带|市有|师估|师预|带来|幅增|平衡|年末|府养|度投|度最|弹的|得推|投资|抛售|挪威|推动|摩根|收益|政府|整投|料带|日本|最后|有望|望在|末反|末投|本季|本政|来1|来约|根大|测涵|测的|涵盖|潜在|球股|理在|瑞士|略师|的1|的动|的团|的季|的投|的股|益型|盖美|盘及|盘随|着基|示这|票买|策略|约1|组合|经理|美元|美国|老基|老投|股市|股票|获得|行日|行的|行预|衡型|衡将|衡料|表示|计季|计这|计进|调整|资基|资组|轮潜|较他|这一|进行|通策|金以|金和|金平|金经|队表|随着|预测|预计|领导"
   ]
  ],
  "futu": [
-  "futu:1007538475",
-  "futu:1007538380",
-  "futu:1007538029",
-  "futu:1007540703",
-  "futu:1007540642",
-  "futu:1007540500",
-  "futu:1007540072",
-  "futu:1007539895",
-  "futu:1007539815",
   "futu:1007539779",
   "futu:1007539756",
   "futu:1007539713",
@@ -12030,13 +12021,18 @@
   "futu:1007656046",
   "futu:1007655894",
   "futu:1007655855",
-  "futu:1007655767"
+  "futu:1007655767",
+  "futu:1007658216",
+  "futu:1007658154",
+  "futu:1007658128",
+  "futu:1007657513",
+  "futu:1007657383",
+  "futu:1007657344",
+  "futu:1007657213",
+  "futu:1007657156",
+  "futu:1007657083"
  ],
  "news_recent": [
-  [
-   1796832520.7143042,
-   "$nvda deadline expected filing meet nvidia today"
-  ],
   [
    1796832586.2640476,
    "account boc deciding first gdp historical macklem quarters rates revisions took two what when"
@@ -15232,6 +15228,10 @@
   [
    1797500833.1376534,
    "democrat doj fallout fbi house key nvidia probe prompts"
+  ],
+  [
+   1797503144.2267332,
+   "$1400 $860 cuts equal fargo micron overweight price target technology weight wells"
   ]
  ],
  "opt_daily_embed": {
