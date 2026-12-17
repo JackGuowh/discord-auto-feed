@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797469861.8221242,
+ "earnings_last_check": 1797470781.0109897,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4039,7 +4039,7 @@
   "er:2026-12-16:MLKN",
   "er:2026-12-16:LEN"
  ],
- "gas_last_check": 1797468860.0411322,
+ "gas_last_check": 1797470072.1286654,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6286,7 +6286,8 @@
   "tg:disclosetv/22427",
   "tg:disclosetv/22428",
   "tg:disclosetv/22429",
-  "tg:disclosetv/22430"
+  "tg:disclosetv/22430",
+  "tg:disclosetv/22433"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45730",
@@ -7223,8 +7224,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153295",
-  "tg:FinancialJuice/153294",
   "tg:FinancialJuice/153293",
   "tg:FinancialJuice/153292",
   "tg:FinancialJuice/153291",
@@ -8022,14 +8021,12 @@
   "tg:FinancialJuice/154088",
   "tg:FinancialJuice/154091",
   "tg:FinancialJuice/154090",
-  "tg:FinancialJuice/154089"
+  "tg:FinancialJuice/154089",
+  "tg:FinancialJuice/154093",
+  "tg:FinancialJuice/154092"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797270846.947679,
-   "02|0亿|12|20|24|28|4年|8年|AM|MZ|NO|O2|ZN|云基|亚马|亿新|加坡|加投|在新|坡云|域追|基础|将在|年将|年至|投资|新元|新加|施领|础设|至2|设施|资1|追加|逊A|领域|马逊"
-  ],
   [
    1797271223.1162364,
    "AE|DJ|E合|JT|O与|TA|TO|与核|东批|体科|公司|变公|司T|合并|团D|国金|媒体|并获|批准|技集|报特|据英|时报|普媒|朗普|核聚|特朗|科技|聚变|股东|英国|获股|融时|金融|集团"
@@ -11225,18 +11222,13 @@
   [
    1797469969.6065464,
    "为该|之一|事长|入白|兴能|兼总|副董|加入|协议|史密|宫超|密斯|布拉|很高|微软|德史|总裁|成为|拉德|斯微|方之|智能|白宫|的签|签署|级智|署方|能加|能协|董事|裁布|议成|议的|该协|超级|软副|软很|长兼|高兴"
+  ],
+  [
+   1797470056.606574,
+   "12|16|1家|21|2月|6日|上海|与产|与集|业体|业作|业升|业对|业链|业项|业高|中心|为新|义希|书记|事长|于海|于特|产业|享开|人才|代化|代表|企业|优势|优质|会代|会见|体与|体系|作为|作切|入点|共享|兴支|具有|兼总|冯飞|准合|切入|刘小|创新|力构|动更|动科|势的|势聚|化产|升级|半导|协会|南共|南推|南日|南正|南省|卫等|发展|口会|各自|合作|和优|商协|团董|国家|在海|地海|场景|基于|复旦|多优|大家|委书|子集|家半|家立|家集|对于|导体|小明|展机|希望|应用|延链|建具|开放|引育|张卫|强链|微电|心董|总经|意义|成电|才引|找准|技创|推动|支柱|放发|新与|新中|新人|新兴|日报|日海|旦微|明在|景创|更多|月1|有特|有重|望大|机遇|构建|柱产|校商|正着|海南|海口|海复|源优|点推|焦产|特色|现代|理张|用场|用等|电子|电路|的现|目落|省委|省长|着力|示海|科技|立足|等2|等找|系半|级具|经理|聚焦|育用|自资|色和|色应|落地|董事|补链|表冯|表示|要意|见国|记冯|质产|资源|足各|路产|路创|遇海|重要|链企|链基|链延|链强|链补|长上|长兼|长刘|集团|集成|项目|飞省|飞表|高校"
   ]
  ],
  "futu": [
-  "futu:1007494268",
-  "futu:1007493698",
-  "futu:1007493694",
-  "futu:1007495419",
-  "futu:1007495168",
-  "futu:1007494974",
-  "futu:1007496343",
-  "futu:1007496192",
-  "futu:1007495675",
   "futu:1007495673",
   "futu:1007497473",
   "futu:1007497033",
@@ -12027,13 +12019,18 @@
   "futu:1007599641",
   "futu:1007601335",
   "futu:1007600179",
-  "futu:1007599900"
+  "futu:1007599900",
+  "futu:1007602356",
+  "futu:1007602102",
+  "futu:1007601937",
+  "futu:1007601938",
+  "futu:1007601889",
+  "futu:1007601628",
+  "futu:1007601503",
+  "futu:1007601400",
+  "futu:1007601377"
  ],
  "news_recent": [
-  [
-   1796827764.6308565,
-   "boc cost economy elevated high inflation pressures proven resilient still too while"
-  ],
   [
    1796827766.690253,
    "2027 boc down dragged early expected exports growth likely pick slow still tariffs"
@@ -15229,6 +15226,10 @@
   [
    1797469972.8367875,
    "accord brad house intelligence join microsoft pleased smith super white"
+  ],
+  [
+   1797469998.4537284,
+   "accord brad collaborating committed enforcing force members microsoft smith task"
   ]
  ],
  "opt_daily_embed": {
