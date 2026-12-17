@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3214316",
   "wscn:3214314",
   "wscn:3214324",
   "wscn:3214327",
@@ -1709,7 +1708,8 @@
   "wscn:3217135",
   "wscn:3217147",
   "wscn:3217145",
-  "wscn:3217144"
+  "wscn:3217144",
+  "wscn:3217154"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15722",
   "tg:WatcherGuru/15725",
   "tg:WatcherGuru/15724",
   "tg:WatcherGuru/15727",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16849",
   "tg:WatcherGuru/16851",
   "tg:WatcherGuru/16852",
-  "tg:WatcherGuru/16853"
+  "tg:WatcherGuru/16853",
+  "tg:WatcherGuru/16855"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797547173.185733,
+ "congress_last_check": 1797549315.8157701,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797548233.1107733,
+ "earnings_last_check": 1797549316.2692137,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7252,7 +7252,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153692",
   "tg:FinancialJuice/153691",
   "tg:FinancialJuice/153700",
   "tg:FinancialJuice/153699",
@@ -8051,18 +8050,11 @@
   "tg:FinancialJuice/154488",
   "tg:FinancialJuice/154487",
   "tg:FinancialJuice/154490",
-  "tg:FinancialJuice/154489"
+  "tg:FinancialJuice/154489",
+  "tg:FinancialJuice/154491"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797353084.931073,
-   "0亿|10|BP|Li|P相|ce|eB|gh|ht|ig|ou|rc|so|ts|ur|与L|亿美|关的|务官|国石|官与|席财|油首|的融|相关|石油|约1|美元|英国|融资|财务|资约|首席"
-  ],
-  [
-   1797353287.3751714,
-   "AA|AL|LO|O首|五名|作出|出答|参议|名美|员要|和航|团A|国参|国航|官就|就退|席执|延误|执行|款问|求美|班延|空集|答复|美国|航班|航空|行官|要求|议员|误作|退款|问题|集团|题和|首席"
-  ],
   [
    1797353346.6134572,
    "3小|与大|业工|代表|众汽|会首|判代|判持|取得|后结|国金|大众|小时|属工|工业|工会|席谈|得结|德国|持续|时后|未取|束未|汽车|的谈|约3|结束|结果|续约|表与|谈判|车的|金属|首席"
@@ -11254,12 +11246,17 @@
   [
    1797547882.8092709,
    "Fi|Go|OS|S可|an|ce|eF|e应|gl|iO|in|le|na|nc|og|oo|上线|你的|刚上|刚刚|即时|取即|可实|和理|场数|实时|察等|市场|应用|投资|据管|数据|时洞|时跟|歌G|洞察|理和|理解|用刚|的投|等等|管理|线i|获取|解你|谷歌|资获|跟踪|踪市"
+  ],
+  [
+   1797548953.1939294,
+   "00|07|0股|10|五亚|亚太|克1|初纳|周五|太盘|指期|斯达|期货|盘初|纳斯|股指|货跌|跌0|达克"
+  ],
+  [
+   1797549308.841666,
+   "02|0游|0自|10|20|27|7年|DR|Fo|Ge|HD|No|R1|ce|eF|eN|or|ow|rc|w计|三星|上半|与英|于2|伟达|作将|入英|划于|半年|及H|合作|子与|将H|年上|年推|应技|引入|戏及|技术|推出|星电|术引|游戏|电子|自适|英伟|计划|达G|达合|适应"
   ]
  ],
  "futu": [
-  "futu:1007619921",
-  "futu:1007619910",
-  "futu:1007619714",
   "futu:1007621158",
   "futu:1007621120",
   "futu:1007621836",
@@ -12056,17 +12053,12 @@
   "futu:1007711653",
   "futu:1007713795",
   "futu:1007713441",
-  "futu:1007713185"
+  "futu:1007713185",
+  "futu:1007714895",
+  "futu:1007714643",
+  "futu:1007714208"
  ],
  "news_recent": [
-  [
-   1796911323.2156475,
-   "2027 averaging end expects fed hikes iif range sees treasury two upper year yield"
-  ],
-  [
-   1796911564.7289124,
-   "eyewear google intelligent launches now sale"
-  ],
   [
    1796911713.9609425,
    "accelerate collaboration expand lockheed martin national openai productivity security support"
@@ -15258,6 +15250,14 @@
   [
    1797547169.6956964,
    "alkaidsemi global million offering plans shanghai shares technologies"
+  ],
+  [
+   1797548957.2246244,
+   "2027 adaptive electronics gaming geforce hdr10 introduce launching now nvidia partners samsung"
+  ],
+  [
+   1797549311.0026083,
+   "artex breaches chinese cyberattack government hacking news servers source terminal weapon"
   ]
  ],
  "opt_daily_embed": {
