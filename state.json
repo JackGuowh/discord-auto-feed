@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213639",
   "wscn:3213637",
   "wscn:3213638",
   "wscn:3213650",
@@ -1709,7 +1708,8 @@
   "wscn:3216501",
   "wscn:3216500",
   "wscn:3216497",
-  "wscn:3216503"
+  "wscn:3216503",
+  "wscn:3216512"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797464911.57241,
+ "earnings_last_check": 1797465794.9119456,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4039,7 +4039,7 @@
   "er:2026-12-16:MLKN",
   "er:2026-12-16:LEN"
  ],
- "gas_last_check": 1797463933.8622332,
+ "gas_last_check": 1797465178.1841283,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4146,7 +4146,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiuwFBVV95cUxPbjRxYTJVU2VyVzRXSUJCbHg1NENfUDNjZjJoeFhBRVFaT2lkY1hiVmJkVDdtT2h2TVV5SHI1R3M2UHV0VFpDd3ZHbkdSY1p4UzJBbERlYkJkRGxZTi00dUdPYllqWURseERXT1Z2MWpjbU5HUVFKQnRjQmtWRHBuU3EtbnpGR2RzWk04ZVUwLTMzX0xyWkxyQmljUXN6dVVfRXhaOXVlQTFTa2VfLW5Rc0Ftczd6U2xPOUVz",
   "gas:CBMingJBVV95cUxPUFNxcmdka2lvMUUzeDZMWDRSTzAzRDh3MTVNVEVzVWc4S2NlN2daRVBvcmZ2NmpHa3NpNDFDcnAwNks0MFlMM0wxM0UxeFZLNXozWVNVM0FKZDNINk9mU0c3Zzc3TWlKb3dVbEMzclNxM1RZeVFfbm5wQjI2dGJZTzlNaUVPUTVoZVItQ183LURwRGdOMjdpVnJYaVBIb2ZKWXItdFAxa2V0NVhkd3NKbkNYaFJuNERaRXZ3Rzh5aU9EeUlhVDhBclNOa3pRUGwxNWtfQnBlZ1pERWVlS1BETlpDbnZ2Z1l5Ty05WlZZQ25Dczl0cUs2RlVJYnk3MUgyTE1iV0FCaHhQWXB4aDJtVEdhLXczQTlQMDhWLWNn",
   "gas:CBMiVEFVX3lxTE9PYWNrbW0zZG1kSEtmbUNPS2l5VlVBX1NiLUNseGhFbEdDYWdSSDlkLXRxY2dtTE5WZms3Q1JYY096eFdSenhsamRFZTVPNlNRQi01MA",
   "gas:CBMiVkFVX3lxTE42Qjc4QWlQSmtYbl9kR1hJM0ZYRGxnN0gtcGxqUElFNFgzeG5pZnFreFZZMmdpU09vOU5KZUNPdjkyZ0ZZUDhtSTN6LWp5SWRDaWs3VllB",
@@ -4945,7 +4944,8 @@
   "gas:CBMidkFVX3lxTE5PbGJNcnVuel9zdVl6R3hVbVZHN0NCd1ZvTXhNa0dlcUhTVHN5X0RtaEtsWjVUMnQzS2szZTlGbW51ak5keF9FRGRuX1JLZ1lHS1gxV3lYbGxXRHo2TWdPcWZoeE9QUEhERXVBS3B1NzZwVGpKcXc",
   "gas:CBMiuAFBVV95cUxOY2pSOVVhVjBPeE1Lc3NWUlR0RFVwMnlDLVozenloUDJnRkRfQnp5SmNqU0l0SUdsOWVyMDU2djZuQnA5V2FVVm9LVGtvMi1MTWpHUWZfaXl3Z3dJSERJY1Z0WDZxclIxZjIzMUg1UlV2eDdBY0tVZ2xBc0xyY3lZX18tQ1pmc1dOZnVPQ2o0UWlwZDgwS2pHNDI4R2xoZERTRllBQll5dG1ISHEwbnhPc0ZXUzZkc3J2",
   "gas:CBMinAFBVV95cUxNN1FpVkJyZHRlbEQ4T2swNjdDUU81ZW4xb0pEcnVsaU1KSjRKbVQzNTdnOElyMGF0WXNXS2ZVV3UyZVVaRTVRVVpsTlEtbDhoeWVSN2FBNzhla28zRExVVHl5eWg0akl2Z09pMkdMN3pweFVaVTczbUN4dTR1cVZVYWh2aXNRbjFfRWpyaXJ1dDJNTzktSnhIdnBoMjE",
-  "gas:CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw"
+  "gas:CBMitgFBVV95cUxPMHVZTGU1S09EM0dxNVZKX0Y2VU5OejUwbk1RaE1UMnU1d2Y1SnVHZXJmSVc3LWw5Y01vOVh2dkJya05NYW96dml1MXYyREJiVURiUDB6c255eDlVTnZ0MmNwRmRUTkdLUFk1STZyb1FZMDlIWnYwcGV3X2l6aTUzWlNTNkhqQ2MxNzlWN1FLeGRneHpabG45Qm1JX1RJTEdxbUYzdDZIXzV4NEY1SzlIOXRuOWtUZw",
+  "gas:CBMifkFVX3lxTE1yNWl1VGx1OFZRYThpbTZITUo4TGt5RXRGVzA2VmFfWmxRYVFDVnBkdTJKX2dlV2hldjRZeG1ueGdPaUZLaVVNdE5acENxWEVOMy11RHBLQm9KS1l3ZFBlZFowVmg3RWROYUF6WUdFV2tyZUo4Y3ZlV1JsX29zUQ"
  ],
  "shows_last_day": "2026-12-16",
  "shows_init": "2026-10-22",
@@ -6288,7 +6288,6 @@
   "tg:disclosetv/22429"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45731",
   "tg:insiderpaper/45730",
   "tg:insiderpaper/45729",
   "tg:insiderpaper/45728",
@@ -7087,7 +7086,8 @@
   "tg:insiderpaper/46575",
   "tg:insiderpaper/46571",
   "tg:insiderpaper/46576",
-  "tg:insiderpaper/46577"
+  "tg:insiderpaper/46577",
+  "tg:insiderpaper/46578"
  ],
  "opt_daily": "2026-12-16",
  "opt_flow_last": 1793045302.4056692,
@@ -7222,9 +7222,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153275",
-  "tg:FinancialJuice/153274",
-  "tg:FinancialJuice/153278",
   "tg:FinancialJuice/153277",
   "tg:FinancialJuice/153276",
   "tg:FinancialJuice/153279",
@@ -8021,14 +8018,13 @@
   "tg:FinancialJuice/154066",
   "tg:FinancialJuice/154071",
   "tg:FinancialJuice/154073",
-  "tg:FinancialJuice/154072"
+  "tg:FinancialJuice/154072",
+  "tg:FinancialJuice/154076",
+  "tg:FinancialJuice/154075",
+  "tg:FinancialJuice/154074"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797270787.7312796,
-   "00|0兆|10|AM|AW|MZ|NO|O亚|S与|WS|ZN|与新|中心|云服|亚马|兆瓦|加坡|务A|发展|在新|坡建|坡经|备忘|容量|局签|展局|建设|录拟|心容|忘录|拟在|据中|数据|新加|服务|济发|瓦数|签署|经济|署谅|解备|设1|谅解|逊A|逊云|马逊"
-  ],
   [
    1797270844.2934403,
    "02|03|09|0美|11|15|16|18|19|25|26|27|31|34|3美|40|42|46|49|50|58|5美|65|68|69|6美|70|7美|85|87|8美|93|95|98|9美|E期|LM|ME|元吨|元报|吨L|平报|报1|报2|报3|报4|收平|收跌|期钴|期铅|期铜|期铝|期锌|期锡|期镍|美元|跌1|跌2|跌4|跌6|跌7|钴收|铅收|铜收|铝收|锌收|锡收|镍收"
@@ -11224,11 +11220,13 @@
   [
    1797462227.915032,
    "00|01|03|0股|10|3标|亚太|克1|初纳|太盘|指期|斯达|普股|期货|标普|涨0|涨超|盘初|纳斯|股指|货涨|超0|达克"
+  ],
+  [
+   1797465173.8069365,
+   "亚马|人工|协议|和微|宫人|工智|微软|普亚|智能|朗普|特朗|白宫|签署|署白|能协|软签|逊和|马逊"
   ]
  ],
  "futu": [
-  "futu:1007490205",
-  "futu:1007490094",
   "futu:1007489906",
   "futu:1007489432",
   "futu:1007489328",
@@ -12026,17 +12024,11 @@
   "futu:1007595020",
   "futu:1007595019",
   "futu:1007594939",
-  "futu:1007594771"
+  "futu:1007594771",
+  "futu:1007595998",
+  "futu:1007595417"
  ],
  "news_recent": [
-  [
-   1796827132.0008068,
-   "$nvda deadline file nvidia semafor track"
-  ],
-  [
-   1796827583.4260445,
-   "boc improved inflation lower near oil outlook prices term"
-  ],
   [
    1796827642.6017964,
    "boc expected gov growth high inflation macklem rebounded too year"
@@ -15228,6 +15220,14 @@
   [
    1797461932.4942708,
    "approvals colombia committed device exports house medical pharma regulatory simplifying white"
+  ],
+  [
+   1797465118.137598,
+   "accord amazon approved firms house join major microsoft tech trump two white"
+  ],
+  [
+   1797465414.5929437,
+   "accord allowed alongside amazon announces anthropic breaking google house intelligence join meta microsoft nvidia openai president spacexsi super trump white"
   ]
  ],
  "opt_daily_embed": {
