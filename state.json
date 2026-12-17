@@ -86,10 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43015",
-  "truth:https://www.trumpstruth.org/statuses/43001",
-  "truth:https://www.trumpstruth.org/statuses/43002",
-  "truth:https://www.trumpstruth.org/statuses/43000",
   "truth:https://www.trumpstruth.org/statuses/42996",
   "truth:https://www.trumpstruth.org/statuses/42992",
   "truth:https://www.trumpstruth.org/statuses/42993",
@@ -885,7 +881,11 @@
   "truth:https://www.trumpstruth.org/statuses/43964",
   "truth:https://www.trumpstruth.org/statuses/43963",
   "truth:https://www.trumpstruth.org/statuses/43966",
-  "truth:https://www.trumpstruth.org/statuses/43967"
+  "truth:https://www.trumpstruth.org/statuses/43967",
+  "truth:https://www.trumpstruth.org/statuses/43970",
+  "truth:https://www.trumpstruth.org/statuses/43971",
+  "truth:https://www.trumpstruth.org/statuses/43968",
+  "truth:https://www.trumpstruth.org/statuses/43969"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797508472.0835505,
+ "congress_last_check": 1797510323.1323466,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797509637.3613656,
+ "earnings_last_check": 1797510441.4487772,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7231,7 +7231,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153367",
   "tg:FinancialJuice/153366",
   "tg:FinancialJuice/153377",
   "tg:FinancialJuice/153376",
@@ -8030,18 +8029,11 @@
   "tg:FinancialJuice/154155",
   "tg:FinancialJuice/154154",
   "tg:FinancialJuice/154153",
-  "tg:FinancialJuice/154152"
+  "tg:FinancialJuice/154152",
+  "tg:FinancialJuice/154172"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797282648.8521528,
-   "02|0亿|20|27|50|7财|CL|LN|N预|OR|RC|下半|为负|亿美|半年|年下|年自|文O|流约|现金|由现|甲骨|约为|美元|自由|计2|负5|财年|金流|预计|骨文"
-  ],
-  [
-   1797282650.291813,
-   "00|02|0亿|20|29|30|9财|CL|LN|N目|OR|RC|亿美|元的|在2|实现|年实|文O|是在|标是|现超|现金|由现|甲骨|的自|目标|美元|自由|财年|超过|过3|金流|骨文"
-  ],
   [
    1797282767.4074225,
    "与印|两国|代表|协议|印度|国与|国间|度代|易协|签署|署两|美国|表签|贸易|间贸"
@@ -11233,21 +11225,17 @@
   [
    1797508762.6939394,
    "BN|Bi|EB|NT|O盘|SE|TX|Te|XO|ch|ec|hS|io|oN|前涨|涨超|盘前|超8"
+  ],
+  [
+   1797509959.320838,
+   "AW|S能|WS|一一|一份|一系|与以|为争|为以|为满|举措|之一|了云|争取|争期|云工|云端|互联|亚马|以色|件显|份文|份额|作而|使得|供服|保密|允许|公司|具这|军方|列举|列军|列国|到批|制开|前美|加沙|务A|务此|即可|发了|取以|取的|受到|可访|司为|司因|司多|合作|和情|因在|国科|国防|在加|增长|外媒|多年|够为|媒报|定制|客户|密需|工具|年来|开发|得亚|情报|战争|户无|批评|技公|技术|报道|报部|持而|据外|措之|提供|支持|文件|方合|方的|无需|日益|是该|显示|服务|期间|术允|机构|来为|构日|此前|求定|沙战|流量|满足|由流|的一|的份|的保|益增|示这|科技|端使|系列|络服|网络|网路|美国|而受|而采|联网|能够|色列|许客|访问|该公|足以|路由|过互|这是|这项|逊公|逊网|通过|道亚|部门|采取|量即|长的|门支|问云|间与|防和|防机|需求|需通|项技|额提|马逊"
+  ],
+  [
+   1797510436.5473845,
+   "10|AR|Ar|MO|O盘|RM|mA|rm|前涨|涨超|盘前|超1"
   ]
  ],
  "futu": [
-  "futu:1007552508",
-  "futu:1007552500",
-  "futu:1007552474",
-  "futu:1007552451",
-  "futu:1007551856",
-  "futu:1007551846",
-  "futu:1007551785",
-  "futu:1007551698",
-  "futu:1007554697",
-  "futu:1007554647",
-  "futu:1007554414",
-  "futu:1007554341",
   "futu:1007554096",
   "futu:1007553845",
   "futu:1007553841",
@@ -12035,7 +12023,19 @@
   "futu:1007667050",
   "futu:1007666986",
   "futu:1007666818",
-  "futu:1007666696"
+  "futu:1007666696",
+  "futu:1007669471",
+  "futu:1007669328",
+  "futu:1007669314",
+  "futu:1007669286",
+  "futu:1007669097",
+  "futu:1007669061",
+  "futu:1007668757",
+  "futu:1007668741",
+  "futu:1007668739",
+  "futu:1007668714",
+  "futu:1007668516",
+  "futu:1007668458"
  ],
  "news_recent": [
   [
