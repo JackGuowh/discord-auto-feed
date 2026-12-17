@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3214262",
-  "wscn:3214261",
-  "wscn:3214260",
   "wscn:3214259",
   "wscn:3214258",
   "wscn:3214272",
@@ -1709,7 +1706,10 @@
   "wscn:3217078",
   "wscn:3217077",
   "wscn:3217076",
-  "wscn:3217074"
+  "wscn:3217074",
+  "wscn:3217088",
+  "wscn:3217087",
+  "wscn:3217086"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3610,7 +3610,7 @@
   "market_fg:2026-12-17",
   "movers_pre:2026-12-17"
  ],
- "earnings_last_check": 1797535229.0092173,
+ "earnings_last_check": 1797536126.311207,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4047,7 +4047,7 @@
   "er:2026-12-17:FCEL",
   "er:2026-12-17:CTAS"
  ],
- "gas_last_check": 1797534992.7935445,
+ "gas_last_check": 1797536327.038509,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7243,13 +7243,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153643",
-  "tg:FinancialJuice/153642",
-  "tg:FinancialJuice/153641",
-  "tg:FinancialJuice/153640",
-  "tg:FinancialJuice/153639",
-  "tg:FinancialJuice/153638",
-  "tg:FinancialJuice/153637",
   "tg:FinancialJuice/153636",
   "tg:FinancialJuice/153635",
   "tg:FinancialJuice/153634",
@@ -8042,26 +8035,17 @@
   "tg:FinancialJuice/154429",
   "tg:FinancialJuice/154428",
   "tg:FinancialJuice/154427",
-  "tg:FinancialJuice/154431"
+  "tg:FinancialJuice/154431",
+  "tg:FinancialJuice/154438",
+  "tg:FinancialJuice/154437",
+  "tg:FinancialJuice/154436",
+  "tg:FinancialJuice/154435",
+  "tg:FinancialJuice/154434",
+  "tg:FinancialJuice/154433",
+  "tg:FinancialJuice/154432"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797340071.6159496,
-   "02|0亿|19|1年|20|21|26|40|64|6年|6的|76|90|99|三宗|上市|上融|下的|业通|中获|了7|了美|交易|亿美|今年|件的|份额|企业|元创|元纪|克今|克宣|创下|创历|到2|历史|史上|史新|合条|国历|国新|在符|在该|场份|大的|宗上|宣布|市交|市场|市融|市项|布2|年企|年创|年还|录纳|得了|总额|所新|承接|接了|斯达|新上|新高|易在|易所|最大|条件|模最|的1|的三|的市|的美|目中|符合|纪录|纳斯|美元|美国|获得|融资|规模|该交|资总|资规|超过|达克|达到|过2|过在|还承|通过|项目|额达|高超"
-  ],
-  [
-   1797340394.7065353,
-   "02|0亿|20|26|40|64|6年|上市|亿美|元路|克2|创纪|地筹|市创|年通|录地|斯达|新上|筹集|纪录|纳斯|美元|路透|达克|过新|通过|集2"
-  ],
-  [
-   1797340636.8232882,
-   "0人|11|12|1月|25|28|50|8日|AD|DP|P截|业人|人数|加1|周增|周美|四周|国私|均每|增加|就业|平均|截至|数平|日的|月2|每周|的四|私营|美国|至1|营部|部门|门就"
-  ],
-  [
-   1797340638.179845,
-   "共同|划共|力彭|加拿|加的|同应|和墨|响力|哥据|在美|墨西|大和|对特|巴西|应对|彭博|影响|悉计|拿大|据悉|施加|普在|朗普|洲施|特朗|的影|美洲|西加|西哥|计划"
-  ],
   [
    1797340876.0141191,
    "0将|11|13|1月|21|30|PI|PP|京时|公布|北京|国1|将公|布美|提醒|时间|月P|美国|醒北|间2"
@@ -11245,17 +11229,25 @@
   [
    1797534329.6427963,
    "之后|也推|众议|做法|决爱|参议|后参|否决|国众|坦法|总统|推翻|斯坦|普否|朗普|案的|法案|泼斯|爱泼|特朗|的做|统特|继美|美国|翻总|议院|院之|院也"
+  ],
+  [
+   1797535885.9234836,
+   "AI|Gr|I在|I指|I提|Ri|V的|We|ar|bV|bb|ch|dW|eb|ha|ic|k向|k时|k的|k被|ok|rd|ro|xA|上瘾|下G|且易|世R|为和|乎是|习及|了赌|五世|亡诉|产品|人G|他提|任此|似乎|供了|供保|保护|克旗|全机|其涉|其聊|其遭|出的|制家|务崩|助长|包括|博建|博恶|危险|却没|及自|向他|和产|品质|器人|在设|在起|基本|声称|天机|失欺|子赌|安全|家属|对G|对x|导致|属对|属正|崩溃|布五|常死|并最|建议|德韦|性贸|恶习|户的|护用|括过|指控|控其|控助|控包|提供|提出|斯克|旗下|时让|易上|易行|是针|最终|有提|本安|机制|机器|杀理|查德|案似|欺骗|正在|正常|此案|死亡|没有|涉足|溃并|理查|用户|男子|瘾的|的基|的家|的指|的话|的首|称x|终死|聊天|自杀|致其|行为|被控|计G|让其|议导|讼声|设计|诉x|诉讼|话题|财务|责任|质量|贸易|赌博|起诉|起非|足危|过失|遇财|遭遇|量责|针对|长男|险且|非正|韦布|题却|首起|马斯|骗性"
+  ],
+  [
+   1797535887.3349721,
+   "07|0美|15|1月|1美|21|24|33|34|36|3美|43|44|46|51|60|62|70|81|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
+  ],
+  [
+   1797536101.4883764,
+   "02|20|27|7年|In|Me|Mu|Pl|Th|aP|at|eI|et|e助|fo|he|io|la|ma|ms|nf|on|or|rm|se|s打|ta|tf|ti|us|业版|企业|出M|助理|在2|年推|打算|推出|版T|理的|的企|算在"
+  ],
+  [
+   1797536103.7289789,
+   "AO|Ap|ET|In|ME|Me|O计|Pl|TA|Th|Wh|aP|at|eI|et|fo|ha|he|io|la|ma|ms|nM|nf|on|or|pp|p产|rm|sA|sM|ta|tf|ti|ts|产品|划扩|品线|展W|扩展|据T|计划"
   ]
  ],
  "futu": [
-  "futu:1007591919",
-  "futu:1007591882",
-  "futu:1007591348",
-  "futu:1007592736",
-  "futu:1007592089",
-  "futu:1007592069",
-  "futu:1007593165",
-  "futu:1007594278",
   "futu:1007593875",
   "futu:1007595045",
   "futu:1007595046",
@@ -12047,29 +12039,17 @@
   "futu:1007699242",
   "futu:1007700558",
   "futu:1007700230",
-  "futu:1007700139"
+  "futu:1007700139",
+  "futu:1007701393",
+  "futu:1007701366",
+  "futu:1007701169",
+  "futu:1007701072",
+  "futu:1007700941",
+  "futu:1007700905",
+  "futu:1007700889",
+  "futu:1007700686"
  ],
  "news_recent": [
-  [
-   1796847091.0073106,
-   "chair conference ends fed news warsh"
-  ],
-  [
-   1796848591.2193933,
-   "$gm ban barra bill car ceo china letter support wrote"
-  ],
-  [
-   1796849518.5366583,
-   "$macro 100 435 500 559 597 918 dow imbalance mag mln moc nasdaq"
-  ],
-  [
-   1796851527.307916,
-   "american doing economy everything federal interest kill lowest pay possible president rate reserve should trump world"
-  ],
-  [
-   1796852684.4887803,
-   "$nvda files nvidia officially sec"
-  ],
   [
    1796853730.9327168,
    "abolish burchett calls fed rep tim"
@@ -15249,6 +15229,26 @@
   [
    1797534339.1921182,
    "$897m 2031 2033 893b accepts buyback coupons debt eligible issues maturing offers receives targets treasury"
+  ],
+  [
+   1797535895.7251432,
+   "$81 barrel crude futures nymex settle wti"
+  ],
+  [
+   1797536113.9223385,
+   "4621 futures gallon gasoline january nymex settle"
+  ],
+  [
+   1797536115.9577708,
+   "6070 futures gas january mmbtu nat nymex settle"
+  ],
+  [
+   1797536117.8680305,
+   "$meta assistant enterprise information meta muse plans version"
+  ],
+  [
+   1797536119.8047233,
+   "$meta grow information meta offerings plans whatsapp"
   ]
  ],
  "opt_daily_embed": {
