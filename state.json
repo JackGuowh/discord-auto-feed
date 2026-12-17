@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42993",
   "truth:https://www.trumpstruth.org/statuses/42994",
   "truth:https://www.trumpstruth.org/statuses/42995",
   "truth:https://www.trumpstruth.org/statuses/42997",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43968",
   "truth:https://www.trumpstruth.org/statuses/43969",
   "truth:https://www.trumpstruth.org/statuses/43972",
-  "truth:https://www.trumpstruth.org/statuses/43974"
+  "truth:https://www.trumpstruth.org/statuses/43974",
+  "truth:https://www.trumpstruth.org/statuses/43976"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3213678",
   "wscn:3213676",
   "wscn:3213685",
   "wscn:3213684",
@@ -1709,7 +1708,8 @@
   "wscn:3216860",
   "wscn:3216866",
   "wscn:3216890",
-  "wscn:3216885"
+  "wscn:3216885",
+  "wscn:3216864"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3608,7 +3608,7 @@
   "market_close:2026-12-16",
   "movers_post:2026-12-16"
  ],
- "earnings_last_check": 1797512773.2764494,
+ "earnings_last_check": 1797513591.8971725,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4044,7 +4044,7 @@
   "er:2026-12-17:FDS",
   "er:2026-12-17:FCEL"
  ],
- "gas_last_check": 1797511776.404633,
+ "gas_last_check": 1797512992.253821,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4151,7 +4151,6 @@
   "gas:https://www.cganet.com/new-handbook-chapters-coming-soon/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi9wFBVV95cUxNLUdqb3dvSHVNdDVmbERlSEQ2ZThKV1FYeXdBS3lBX3lLTnhkQ2VqaXdIc2NuX0tNdVdDVm80bXdKSkJRaGtMeHQtTGJWanE0UUttZE43UEJUel9fRHdqQ0xMRVBCaG5tQnQtWW9jek5tQUhZTmV2dDdoV3ZPaXJLNUxFcTZoSzZxR1RMS1k0OVRTclJiYWhKZ1NFTDl4SlpaQkNsQjg5NXRrd1NXaGZianpWcDJiMFhtdTM1bWtRUUtDNjBMakp3a29rd1VqeEtWNmNYd0NFVV81cUx6U1lMYjNkRDZQN0poNDc2WDRWaUhacEJQWnBF",
   "gas:CBMijgFBVV95cUxNRERZQUV1dmNhUTdkaTU2VzBITFFQOV82dUE0S19tcFFrWWNDcTRDMV9YRmVXVmNmZ0pXVjUyeFg5LXZ5SWRrU1lVLW5Pdnlua2dNc0RNdTR2QjA0OFhMWE1rTEMyZjY0OW9GS1VYTmVFNDJoLU5WZVNrd0RkV3NLaUhhaEVuZXZsc1NXNEZR",
   "gas:CBMi6gFBVV95cUxPaEZwbXdzNERhWFBZcEd6Tm1YRnZ0YlJwZGUweE1LeWdkZFNwNFBMc1hiRnNkN0tldmgwMV9VTmoxZnBvSXdoQ2lZQ2ZnMG00c2g0MURVX1J1V0M2ckR6SFR3dGl0SVgzZF95cEdhejBhamVxeDlfaVAtaGN2T3JPb2E2SGVCY1JzRklLVzMzQU1RQUYtV1lyWWg3a0Qwc3Fub0JaNUh1VjNMc0ktb3NpMGt1UkwxWkNkU2RXQzR2RGFkWGY1WW11cm1zaFVUdVNVampOR3BMZEhsLVlGWjhDRkdLSnU0MHc5dVHSAe8BQVVfeXFMTmEwUkRRQWwycktDY2Z5cV9vcmRSNkNKdlRDSzRoWVpQYVlEWWo5R0pPYmFKd3N0a0Y2SHE1ck90QUpFbW8weWRWNmVUMS1qaEcwRmNaOXhtdERRX0J5OXE5UTl3Y2ViQ3FXM0VUTEFOb3ZLWDNYVmF0WXNpY2RvQ2xSME9ISzRyTXNqVEc1amE4d1pubk0zRmFTRHdYUDBSeU5hTTMyWnBDZXkyazl4RTUxY0c1Tk1HSWpYZzdOYXJJaFNBTmZIQmxkdEMzZFdQUDdwdmYxUm4tSl96UEdWcS15YVlWQVdLcDMyT3hMMGM",
   "gas:CBMiogFBVV95cUxPZnpySVROQ0ZvMEZrQWVPZ21ib0I5QVg0Q2RkaTUtMmE5NUdSZmJROEhVSURjZm4tajF6dnYwYVZXckp1WXVPT2x0d0hMd3MtNm5wMTRKSnB4M2U1a0cxZUpjRnVfNlpXemdOYUJ3bnptbU5lM1ZrTEpWRERsYjRESkJQLVhLemQzWXVQMzJRUElsanN5TlpjQUpDQUxiWnlIQVE",
@@ -4950,7 +4949,8 @@
   "gas:CBMiqgFBVV95cUxNa3o4THBvNWN0VGRZcERNM09EaDJqUmdsSWRTVzRSajlWemNIUmF2ZVBkSDV1UE4xdGtMbFhQY0VWSXZWMEVIU3NrWlQ0a2xsbkZYcENxOEhYTzY0UGFwVEt2cGEtUV9QXy1mZUoxNzc4bHZYSVpHQjdxdUFqWUZTSXFhbTRldlFRcm1aakJGazREenZiN3U2Zzhoc1ZOODNIWk9CSUhEZjJnQQ",
   "gas:CBMiiAFBVV95cUxQbjh2ajFBSm9ZVG80V2I4Z2xoTWZNMFF5bVpwcDhTTnZkcnlINVl0MUNWTnBtYUFHaTRDb3lmX2hEWlZGck14cjNDYTJaRFdOeGRFR3p4V0FUenl6dWVBclRQV1htbVZKeE0zOHRTcmJld3Y0LXdVY193UGxLWlVYVjZZMFE4VFUw",
   "gas:CBMizgFBVV95cUxOblFWRUIzMlRwODk2Uk9Id3RFSEozX0p0XzBIcWlQQVA2SWxtNmtLZDNNeUR1eWpVMWlleUgxdmNPaHlucE9BaXFlSmZyQkxFR2hWVkQ3aTAxN1dUck1WeWZMZHFraE1xb2hia2RXcl9LVU5udkFfUHZ2WTJzV2dUQnFQSjYwZDNMUExKSHRHb1gtZ2NEQzB2aEZTQkcteHpqSWwxRHd5VnBNdWhVVW45a1lFUFN2YV8wckUtZ0pkUXlSdE5taTA1UHplbEtqZw",
-  "gas:CBMi4wFBVV95cUxQSTN1ekRCN0FEMUR3MHB2N00waG9XS2dJZXVreVRtRTdxWW44aVVNWGQxLXMtM3NEOXF6dGJMcUFNcENyWTJQRG1TVWtHa2JreWk2ZUZxNHl5V05MbDRUNnJDT3ctV3hGTWFjYUV0aTFEQXkta05CZ25LaHZYeEVJVTBlb3c0bmhieDdidGNKekp0c1dmVGFObHFCdGNNOVZ2WC1jTEdtbDVhZUt2cWZhaXdrNVkyQTV4WEtnNUlsMWRydVFSRnNwOTJUVkpESHdacUNXMXlSZDlDR3Zkci1Rdy1MSQ"
+  "gas:CBMi4wFBVV95cUxQSTN1ekRCN0FEMUR3MHB2N00waG9XS2dJZXVreVRtRTdxWW44aVVNWGQxLXMtM3NEOXF6dGJMcUFNcENyWTJQRG1TVWtHa2JreWk2ZUZxNHl5V05MbDRUNnJDT3ctV3hGTWFjYUV0aTFEQXkta05CZ25LaHZYeEVJVTBlb3c0bmhieDdidGNKekp0c1dmVGFObHFCdGNNOVZ2WC1jTEdtbDVhZUt2cWZhaXdrNVkyQTV4WEtnNUlsMWRydVFSRnNwOTJUVkpESHdacUNXMXlSZDlDR3Zkci1Rdy1MSQ",
+  "gas:CBMi1wFBVV95cUxPS19ITnMtUmNwOG9JVkpUOWY5TG1jbkd6a2FaaHJ0UWp5NUMzcWdyUWJia1BGY2xfM01MUV8xUVZvLUdrZjEybjRLT09oOHNERFpMUk9iaGFmSjU0a3VqRFUwT3dtSVdITy01MkNsLVM2SXVlZmVTdS1KdnFXTnBNNkY5RERyRzhuZ0ZzMlFpRnVDMWZPTy1fM1FxSHhMUHNJcWVaQlV4ZDB1a3NUTFVtdkZTN253cExrMjJiQlh0ZlNwMFhrdTZEMk1TeThxWmhhX2JlenFmSQ"
  ],
  "shows_last_day": "2026-12-16",
  "shows_init": "2026-10-22",
@@ -7232,24 +7232,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153379",
-  "tg:FinancialJuice/153378",
-  "tg:FinancialJuice/153386",
-  "tg:FinancialJuice/153385",
-  "tg:FinancialJuice/153384",
-  "tg:FinancialJuice/153383",
-  "tg:FinancialJuice/153392",
-  "tg:FinancialJuice/153391",
-  "tg:FinancialJuice/153390",
-  "tg:FinancialJuice/153389",
-  "tg:FinancialJuice/153388",
-  "tg:FinancialJuice/153387",
-  "tg:FinancialJuice/153409",
-  "tg:FinancialJuice/153408",
-  "tg:FinancialJuice/153407",
-  "tg:FinancialJuice/153406",
-  "tg:FinancialJuice/153405",
-  "tg:FinancialJuice/153404",
   "tg:FinancialJuice/153403",
   "tg:FinancialJuice/153402",
   "tg:FinancialJuice/153401",
@@ -8031,14 +8013,28 @@
   "tg:FinancialJuice/154174",
   "tg:FinancialJuice/154173",
   "tg:FinancialJuice/154180",
-  "tg:FinancialJuice/154179"
+  "tg:FinancialJuice/154179",
+  "tg:FinancialJuice/154198",
+  "tg:FinancialJuice/154197",
+  "tg:FinancialJuice/154196",
+  "tg:FinancialJuice/154195",
+  "tg:FinancialJuice/154194",
+  "tg:FinancialJuice/154193",
+  "tg:FinancialJuice/154192",
+  "tg:FinancialJuice/154191",
+  "tg:FinancialJuice/154190",
+  "tg:FinancialJuice/154189",
+  "tg:FinancialJuice/154188",
+  "tg:FinancialJuice/154187",
+  "tg:FinancialJuice/154186",
+  "tg:FinancialJuice/154185",
+  "tg:FinancialJuice/154184",
+  "tg:FinancialJuice/154183",
+  "tg:FinancialJuice/154182",
+  "tg:FinancialJuice/154181"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797283396.545065,
-   "04|12|14|19|28|2半|2月|32|33|46|4日|50|5全|85|95|ET|F区|F收|F普|F科|F网|F能|F跌|F银|TF|一1|下跌|业E|体E|全球|区域|半导|周一|域银|导体|技股|技行|指数|收跌|数E|日美|普遍|月1|源业|球科|球航|科技|空业|络股|网络|美股|股指|股行|能源|航空|行E|行业|跌1|跌2|跌3|跌全|遍下|银行"
-  ],
   [
    1797283657.2971177,
    "00|08|0指|11|16|17|19|1个|2在|50|6公|77|7原|7金|82|97|BM|CM|EX|E墨|G波|MG|MY|PE|Ta|Tw|XP|Y亿|ak|eT|ke|o互|wo|业板|个板|中信|事业|互动|亿客|件百|信息|信板|公用|则涨|动软|原材|团E|在科|块T|块中|块则|块收|块跌|墨式|宝B|客行|式烤|息技|技术|技板|指数|收跌|数的|料电|施贵|时美|普5|术科|材料|板块|标普|波音|涨0|烤肉|用事|电信|百时|的1|科技|美施|肉C|融板|行集|贵宝|跌1|软件|金融|集团|音领|领跌"
@@ -11234,38 +11230,13 @@
   [
    1797512277.1162298,
    "MS|No|SN|X平|ow|w称|w记|一位|上援|上述|丑闻|中的|为自|了上|事件|于贝|人士|件中|伟达|位知|克试|党议|共和|务部|华德|卢特|参议|取了|台上|后贝|员就|和党|咎于|商务|国财|图将|在X|在商|在英|士的|处理|失误|将英|就自|就英|尼克|己在|己辩|已联|平台|式为|引一|归咎|德卢|情人|护M|报道|援引|政部|斯科|方式|森特|片监|特后|特就|特尼|特已|特贝|特采|理方|的处|的角|的话|监管|知情|科特|称在|称美|管失|系参|美国|者在|联系|自己|色进|芯片|英伟|行动|行辩|角色|议员|议院|记者|试图|话称|误归|贝森|财政|辩护|达丑|达事|达芯|进行|述行|道贝|部长|采取|长斯|长霍|闻中|院共|霍华"
+  ],
+  [
+   1797513159.2269616,
+   "25|5默|Mo|an|a美|de|er|in|is|me|na|nt|n用|n的|od|ra|rn|sm|ti|一份|一定|一步|一种|一项|上加|上述|不意|与莫|东与|两家|中分|中初|中取|中期|中表|临床|为i|为这|了希|于治|他类|份声|会取|估是|借此|公司|关注|其他|其膀|准疗|出治|分析|切关|初显|初步|到试|前景|前涨|力为|功两|功外|加用|发i|发挥|发的|取得|司在|司正|合开|名为|否对|否进|味着|在一|在标|在治|在膀|在评|在进|在黑|型疫|型癌|型的|基础|增添|声明|外界|多类|大针|定会|定的|家公|密切|对其|对肌|层浸|已在|已达|希望|并不|床试|应用|开发|得成|德纳|性膀|患者|意味|成功|成效|扩大|持进|挥疗|支持|效一|效两|新型|方面|明中|是否|显成|显示|景增|更多|最终|望上|望借|期中|期临|来自|析并|果显|果来|标准|槛支|款名|正在|此验|步开|步扩|步显|步结|沙东|治疗|法的|注其|浸润|润性|涨约|添了|潜力|用于|用前|用该|界密|疗一|疗中|疗效|疗更|疗法|疗潜|疫苗|症疗|症疫|瘤发|瘤治|癌临|癌患|癌方|癌治|癌症|的临|的初|的基|的应|的新|的期|的癌|的研|的肿|的门|盘前|着该|研究|础上|示出|示在|示默|种新|种膀|究这|类型|素瘤|约2|纳癌|纳联|终一|结果|美股|者的|联合|肌层|股盘|肿瘤|胱癌|能否|膀胱|自一|色素|苗在|苗已|苗最|苗能|莫德|行的|表示|设定|证该|评估|试验|该疫|达到|这款|这种|进一|进行|述结|针对|门槛|面初|项中|项正|验希|验的|验设|验证|黑色|默沙"
   ]
  ],
  "futu": [
-  "futu:1007557117",
-  "futu:1007557019",
-  "futu:1007557008",
-  "futu:1007556990",
-  "futu:1007556991",
-  "futu:1007556979",
-  "futu:1007556965",
-  "futu:1007556967",
-  "futu:1007556956",
-  "futu:1007556946",
-  "futu:1007556935",
-  "futu:1007556927",
-  "futu:1007556922",
-  "futu:1007556923",
-  "futu:1007556901",
-  "futu:1007556897",
-  "futu:1007556898",
-  "futu:1007556892",
-  "futu:1007556884",
-  "futu:1007556764",
-  "futu:1007556684",
-  "futu:1007556606",
-  "futu:1007556562",
-  "futu:1007556563",
-  "futu:1007556425",
-  "futu:1007556356",
-  "futu:1007556292",
-  "futu:1007556349",
-  "futu:1007556269",
   "futu:1007556249",
   "futu:1007556040",
   "futu:1007556029",
@@ -12036,7 +12007,36 @@
   "futu:1007672228",
   "futu:1007672091",
   "futu:1007672073",
-  "futu:1007672065"
+  "futu:1007672065",
+  "futu:1007674329",
+  "futu:1007674259",
+  "futu:1007674261",
+  "futu:1007674137",
+  "futu:1007674098",
+  "futu:1007674069",
+  "futu:1007674042",
+  "futu:1007674010",
+  "futu:1007674005",
+  "futu:1007674003",
+  "futu:1007673999",
+  "futu:1007674000",
+  "futu:1007673991",
+  "futu:1007673977",
+  "futu:1007673951",
+  "futu:1007673904",
+  "futu:1007673905",
+  "futu:1007673898",
+  "futu:1007673858",
+  "futu:1007673839",
+  "futu:1007673838",
+  "futu:1007673803",
+  "futu:1007673796",
+  "futu:1007673786",
+  "futu:1007673780",
+  "futu:1007673755",
+  "futu:1007673748",
+  "futu:1007673749",
+  "futu:1007673728"
  ],
  "news_recent": [
   [
