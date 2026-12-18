@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215053",
   "wscn:3215052",
   "wscn:3215051",
   "wscn:3215066",
@@ -1709,7 +1708,8 @@
   "wscn:3217798",
   "wscn:3217803",
   "wscn:3217802",
-  "wscn:3217807"
+  "wscn:3217807",
+  "wscn:3217809"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797619535.5685942,
+ "congress_last_check": 1797621359.4498804,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3614,7 +3614,7 @@
   "market_fg:2026-12-18",
   "movers_pre:2026-12-18"
  ],
- "earnings_last_check": 1797621168.853178,
+ "earnings_last_check": 1797622007.2222972,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4057,7 +4057,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797620391.7258303,
+ "gas_last_check": 1797621690.4319274,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4167,8 +4167,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi-gFBVV95cUxNd2pkeEdKOWNQMHFLdzd1b1RXSEQ3ZGs4ck5MeTFJdEVtNlhQLVJOY3A2V1IzLWxsaWZtVTEwMkVqZGctVGhiX2NRZGRjOGx5MnlVVHJWUmRJNzM2NUxxTjdaRk9maGozakFBU3ZaSXlwQlZwNWpXRmswbWZndDBwNGtDZzI2STFTQTBBTFlqWk1VS3p3MzBSanlleWFrbzBiRnk5SmdzXy1kQWxsd0oyNDFuZEd1TW9RWW1SMVhzWHVXMmJZbmFsaW9kQk5Wc25UdHBwcTh4VEVNb3hkcllIdUF0WEhMcWlWS2dOcjl0WW9IRDJYUjZFM0tR",
-  "gas:CBMiwAFBVV95cUxPVVpjT0lJTHRBeU1KNkw5aTZLd2EwUVBydW5nYjQ5LXk2dUdSQWNKYzllcmdHMzFUR0NEY1pvQzZPMHBrU0lQbGotMllGQVlUekRub2lGS0lEZk5keGVFejhsLU1yTzktcGpGY2szOTNSS0oxYWFIbG9yMXZna3QwbXFWQmh6YXY3N3NabkhYdlpqOThhOXc4bEF2ODVYcjFsbDEzWUEtSWFIX2ZPWlo2VzFHOWFnVW84bEdHNjVpTGI",
   "gas:CBMijAFBVV95cUxNWnZmOGZCX182cmtfYjM5bkJteUFnRHhkOS1CN0dQT3paQ09GenA0clJ6cVNyS01GeHFGNmZWTEN0QkNJYXNjM2YwQ1R5WlpDSDRkQ0FwS29pUktZNWh2TVJFblVzWlRiNmRHTlNRMjl2LUN1T1ZoclBhSG5XMkZBZmdYQmVaVndvSzJzZQ",
   "gas:CBMiiAJBVV95cUxONVNEX2xMdEdaczlPTk0tbHhPeFh2OG9GQkFvNWNQYndUSmZvTzVyRzFobUJnLWJTOVV5MUEyWjdIcFZvS1k1dWotZWFvOXF3eXRxVkxOLW5YMTJhdGdMbk1RZzhhM0E4ZkNVZWtSdGZWWFJvLWtza1VEeE8zM3h6SndZbDNsSWNBRzkxYktVV0tINWVWcmhNb3hQLWszYm83eW9CdnFpdTA5QVNnUHRadC1mT01uaEhxekxrQUVMV2dicnAyTUF3Vzd5ZlIyanY2aFQwVTFCeXZkbUFjMVRxeklaSlF4cXRPUi10Q0xFdmFkanN1aXFOZHh4Sk45aG9uMUNoMlRlaTg",
   "gas:CBMimAJBVV95cUxNdE9RNUsxMzM3Rl9fcGFxanlNNmlPb1FWS3BZTFhwTzVydjUyQTR5SElLQ1RDSlhycFBObE1EMHUxTUhTVDQ4VnF0aVNJeTBCdVRIUk9ha0NkQmNZb19fY045Tkp4UmhrbW44MmZZWXhRZ3BlMURkN1ZwY3ZrMXl4VnN1WVhFdDcxLUtGYU4zMDNGa0JGUzBmWGpOZ2o5RG9xY2ZwcnFyM3g2UFdEOFVrSGRLTW82dUVaRnFZLWZTMFh4dXU5LXdRY1JlWWozbmpqaF9OSmRWcmk0TDB1MmpqQXZCSXc5enVoNDE0QmV3TjNyeVJ2QnBFemp1WGVxS01GZTl6UHNLVlQtc0VkaWlaaDNodHBVMkZW0gGeAkFVX3lxTE1xa1JUNHhxWDdQYWhxUWZ3ZGE5VkhjcXJwNklJOVhZT1VONUpVSk14b1JHeWx4UEp3SEoxZGFWZ01DYmtPa1NuVFBidzNjU1U4T2lwanVsbTl1eERlSjhuR2lmUDl1V2FMZ3ZvTDhCYlAyTXRBbFpIaEFON1ZVT3diNUJwYXNaTS1DeTVRMDNfcTItVUpmVXdJeGNUQlpZcmdGd3I4dURfc0FrUDFiYTB4eEtrNmlVWVgwT0RMeG1NLUl1WkhldkM2akdYZXV4d0pFTjVSQ0tWUFd4NzJzT3A0MEQ1TnpOckpWR2JnWWlxazdBSnRHZFlnY3U3Wm5WbFVmdEphWlhOaDN5NWlWbUdZVUt0ZHpmc2k5YVNNV0E",
@@ -4966,7 +4964,9 @@
   "gas:CBMiX0FVX3lxTE5LT2V3TXgwc3VtMzFYTXBhRkhDQnQ0Q0JacU1CRUFJV3cxbFpNSGRWWl9OenFRRFA5NHNTNHlhRGxzQ0lxeVhIRHZ0cFZKZTJ1TERMMGJtV1ZtNm15LUxr",
   "gas:CBMikAFBVV95cUxOczVDZkZkTW1nS2d4WEd3NGNwYTN4MWo2cXRnS204TVc2ZERiOWNRY1kzU0VfOFB0RnFZRGszUmRtZGNPdDdxcEFBQ0hldE5pMWZWSjZJTUozN0dONUh4c2FGYkFTZHFxMGR3M0d1eXNIYVVTU2FDN1FJS1cxQzUxbmlVSGhtRkNzWjdSRkE1VS0",
   "gas:CBMiqgFBVV95cUxObF9BX3FRZU0yV0t0cC14MGVVRlc1ei0xbXh0Uzk4Z2NHaGZfa3BRdnlOWXY1aDQzdlh5QnoxSW5mYXVpMjctRjlOTlR4VGNMTTVMaURoR3QzSGNZc1gxZnpiUXhSSDV3TVkxVk1PQ3l3WU9QdHZ5Y1ZGR19vdGwwUWVndEFIYWdYNEd2NU5Kb19GakMyM200cGt5TmJiTFY5ajBKMHJrWkEydw",
-  "gas:CBMisAFBVV95cUxQVGVzS0dJZGJ0SlROcFZ6MXo4Yi0xcldnMXJHVHB2LUxidHAxRmotbXEyVzUweXhtSnVmNkduVFFhNnhqZGY1cW5vY3dEdXM3VGk1X2F0MTlBZzg1dktMLVp6ekhrYVNGanJBXzNZRTEwWkt1OTRqdVJrc1pUdEdCaTkteUlkeUNia1NZLVgxQk1jeG12X1RkOHdwbUl0WWJkU2E2dm9zV253TEU5TThXWA"
+  "gas:CBMisAFBVV95cUxQVGVzS0dJZGJ0SlROcFZ6MXo4Yi0xcldnMXJHVHB2LUxidHAxRmotbXEyVzUweXhtSnVmNkduVFFhNnhqZGY1cW5vY3dEdXM3VGk1X2F0MTlBZzg1dktMLVp6ekhrYVNGanJBXzNZRTEwWkt1OTRqdVJrc1pUdEdCaTkteUlkeUNia1NZLVgxQk1jeG12X1RkOHdwbUl0WWJkU2E2dm9zV253TEU5TThXWA",
+  "gas:CBMigwFBVV95cUxNeEltQlVVSV9vcFBoNTE4S0FlUEtGd0xOeGVOeDdxbjRONFJPSElibjdweDFYdm1MX0NfTUFKczBScVJ6RzBJZldsLUdqQ0R1ME45RDItTFJCb3RoSHJyNkJjOF95UDdISWZMRWR6RWtlZFFWM2x3S21mVzVIak9jZWdvNA",
+  "gas:CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k"
  ],
  "shows_last_day": "2026-12-18",
  "shows_init": "2026-10-22",
@@ -8067,14 +8067,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797398912.8489819,
-   "0美|13|14|16|19|34|40|4美|67|7美|94|EP|GN|N评|O评|PE|PG|PO|上调|下调|中性|事P|从1|从中|从增|价从|元上|元下|元将|增持|宝洁|将宝|将百|将目|性评|投资|持下|杰投|标价|洁P|派杰|百事|目标|级上|级从|级将|美元|至1|至中|至超|评级|调至|资将|超配|配评"
-  ],
-  [
-   1797400266.5800643,
-   "12|15|2个|2分|52|55|58|5下|5将|8下|DJ|F潜|GP|GT|IF|JP|LG|PI|PY|SD|T私|US|Y六|下调|不对|不过|个月|中表|了日|于推|于较|亚洲|人银|仍处|从1|以及|债收|值不|值风|倾向|储加|元U|元兑|元升|元汇|元的|兑日|六个|具支|养老|内可|分析|加息|动日|势可|化外|升值|及日|反映|可能|向于|告中|周期|回流|因素|国债|国国|在研|在资|基金|处于|外汇|央行|对称|将1|将美|峰值|师在|师表|常化|干预|平短|府养|息周|投资|报告|接近|推动|推进|撑美|撑随|支撑|收益|政府|政策|整反|日元|日本|映了|更具|月预|期内|期接|期走|本央|本政|来越|析师|次调|正常|正越|此次|步推|水平|汇干|汇率|洲分|洲将|流等|测从|潜在|率L|率仍|的长|益率|着美|短期|研究|示日|示此|私人|称以|究报|等因|策正|素正|继续|续支|美元|美国|美联|老投|联储|能更|能继|至1|行亚|行逐|表示|调整|调至|资基|资金|走势|越倾|越来|较高|过美|近峰|进政|逐步|金G|金回|银行|长期|险不|险因|随着|预测|预风|风险|高水"
-  ],
   [
    1797401719.4873004,
    "AI|Fi|I企|I投|LF|LP|PL|al|an|ci|ia|in|l在|l补|na|nc|一份|一步|一项|下跌|不过|业债|业偿|中表|临的|为债|也可|也将|人工|份报|企业|低市|使A|供给|债券|债收|债水|债能|偿债|储进|充称|减轻|出增|出现|利好|券供|券投|力L|力的|力降|加速|即使|压力|发市|只是|可能|告中|因素|国债|国国|在一|在利|场对|增速|大幅|好因|如果|对美|对负|将引|工智|币政|市场|幅度|平较|并缓|度的|引发|成为|投资|报告|担忧|支出|收益|收紧|收缩|放缓|政策|明显|是逐|显的|智能|更大|更明|期并|机构|构表|果A|步收|步放|水平|潜在|率可|现更|的A|的一|的下|的担|的收|的预|益率|示人|示即|称如|策的|素该|紧货|给压|继续|续加|缓也|缓而|缓解|缩美|美国|美联|者面|而非|联储|胀压|能减|能出|能力|能成|能投|补充|表示|解企|该机|负债|货币|资出|资只|资支|资者|跌不|轻通|较高|过这|这也|进一|逐步|通胀|速可|速放|降低|非继|面临|项潜|预期|高的"
@@ -11266,10 +11258,17 @@
   [
    1797620813.4593563,
    "12|2个|8个|AI|AO|BC|CN|C报|DA|I云|NB|NV|O正|VD|一步|下游|业并|业还|两名|个月|中心|为根|云服|交两|交付|人士|付延|件相|企业|伟达|似违|供给|保留|关企|出口|分小|分英|制规|力的|力集|加强|务商|原来|及数|反出|口管|可能|合规|名知|向英|告已|周期|商加|商的|在英|场核|增合|士预|外的|外芯|定的|审查|客户|导致|小规|已由|已知|并向|并在|序可|延迟|强下|录并|心现|情人|或疑|户审|承压|报告|报道|持续|据C|据中|据英|提交|提供|数据|文件|新增|方还|时提|月至|月进|服务|期已|来的|查及|查持|查租|查要|查记|核查|根据|模算|正要|此外|步承|求A|求时|求部|游客|满足|片交|片采|现场|用算|由原|留下|疑似|的8|的企|的合|的客|的行|的采|相关|知情|知或|租用|程序|算力|管制|给云|续核|群的|能导|至1|致部|芯片|英伟|行为|要求|规定|规文|规模|规程|计新|记录|购周|购方|足额|达N|达报|达提|达芯|达要|还需|还须|进一|违反|迟此|道英|部分|采购|集群|需满|须保|预计|额外"
+  ],
+  [
+   1797621699.705662,
+   "12|2个|9个|AI|AM|D和|E惠|HP|I超|Lu|MD|PE|ux|x超|一将|不到|与达|个月|为L|为这|之一|了全|人工|今天|从美|全球|内建|到1|到建|剪彩|加快|协议|发现|台L|台计|和H|国能|在9|大幅|天为|学发|将大|尖的|工智|幅加|并在|建成|彩美|彩这|快科|惠与|成不|成了|成协|智能|月内|月并|机之|机从|机剪|步伐|源部|特表|现的|球顶|的人|的步|示今|科学|算机|级计|美国|能A|能源|表示|计算|议到|赖特|超级|达成|这台|部A|部长|长今|长赖|顶尖"
+  ],
+  [
+   1797621875.746445,
+   "12|1月|1本|27|2料|5与|7同|85|一步|三年|上升|下跌|下逾|与此|临连|为疲|主席|主要|也强|也较|买盘|买黄|二周|五跌|仍是|仍需|他货|令买|价周|价格|信号|债收|假期|储主|储官|储明|储观|储鹰|元有|元走|克利|克表|兰联|关注|其他|具数|内跌|创下|利夫|利率|到抑|制现|加哥|加息|动及|升及|升至|及季|及美|受到|受美|古尔|号克|同时|同样|员接|周五|周录|周累|周线|哈马|响国|哥联|国际|场预|场黄|夫兰|季节|官员|察工|将连|尔斯|工具|币持|币政|市场|席古|席哈|幅美|年1|年来|弱价|强美|强调|录得|录进|影响|得周|性假|息的|息芝|成本|抑制|持有|据显|接连|推高|收益|放鹰|政策|数据|料将|斯比|日内|时美|明年|是货|显示|最长|月加|有望|有者|望创|期令|期影|未来|本主|本周|来仍|来最|样面|格波|概率|此同|步加|步推|比也|求也|波动|注点|派信|派利|涨纪|点美|率上|率升|率预|现货|疲弱|白银|的主|的成|的概|益率|盘受|示市|示未|第二|策的|累计|约2|纪录|线跌|续第|美债|美元|美联|者购|联储|胀仍|至8|节性|芝加|表示|要关|要市|要进|观察|计下|计美|调通|货币|货白|购买|走强|超1|跌1|跌幅|跌约|跌超|较为|进一|连涨|连续|连释|通胀|逾三|释放|金价|金的|金需|银日|长连|际金|需求|需要|面临|预期|预计|马克|高其|鹰派|黄金"
   ]
  ],
  "futu": [
-  "futu:1007701481",
   "futu:1007701440",
   "futu:1007702759",
   "futu:1007702729",
@@ -12068,7 +12067,8 @@
   "futu:1007822523",
   "futu:1007822514",
   "futu:1007822410",
-  "futu:1007822132"
+  "futu:1007822132",
+  "futu:1007823233"
  ],
  "news_recent": [
   [
