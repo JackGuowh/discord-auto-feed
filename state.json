@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15731",
   "tg:WatcherGuru/15732",
   "tg:WatcherGuru/15733",
   "tg:WatcherGuru/15735",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16855",
   "tg:WatcherGuru/16856",
   "tg:WatcherGuru/16857",
-  "tg:WatcherGuru/16858"
+  "tg:WatcherGuru/16858",
+  "tg:WatcherGuru/16859"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797560780.14768,
+ "congress_last_check": 1797562605.1176825,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797562220.5967002,
+ "earnings_last_check": 1797563336.7793844,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4052,7 +4052,7 @@
   "er:2026-12-17:NKE",
   "er:2026-12-17:BB"
  ],
- "gas_last_check": 1797561846.9555764,
+ "gas_last_check": 1797563317.7694418,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4162,7 +4162,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi7wFBVV95cUxOYTBSRFFBbDJyS0NjZnlxX29yZFI2Q0p2VENLNGhZWlBhWURZajlHSk9iYUp3c3RrRjZIcTVyT3RBSkVtbzB5ZFY2ZVQxLWpoRzBGY1o5eG10RFFfQnk5cTlROXdjZWJDcVczRVRMQU5vdktYM1hWYXRZc2ljZG9DbFIwT0hLNHJNc2pURzVqYTh3Wm5uTTNGYVNEd1hQMFJ5TmFNMzJacENleTJrOXhFNTFjRzVOTUdJalhnN05hckloU0FOZkhCbGR0QzNkV1BQN3B2ZjFSbi1KX3pQR1ZxLXlhWVZBV0twMzJPeEwwY9IB7wFBVV95cUxOYTBSRFFBbDJyS0NjZnlxX29yZFI2Q0p2VENLNGhZWlBhWURZajlHSk9iYUp3c3RrRjZIcTVyT3RBSkVtbzB5ZFY2ZVQxLWpoRzBGY1o5eG10RFFfQnk5cTlROXdjZWJDcVczRVRMQU5vdktYM1hWYXRZc2ljZG9DbFIwT0hLNHJNc2pURzVqYTh3Wm5uTTNGYVNEd1hQMFJ5TmFNMzJacENleTJrOXhFNTFjRzVOTUdJalhnN05hckloU0FOZkhCbGR0QzNkV1BQN3B2ZjFSbi1KX3pQR1ZxLXlhWVZBV0twMzJPeEwwYw",
   "gas:CBMipAFBVV95cUxQdlRfbFFLV3dVczdNbXQybzdBNlpZSkJ6N1REZTBaT0RUSFRROTZ4QWE5aFhmX2J0c2tOM2RRMDhOLU5ha0dPMHEtMjdQX2ZnUkZzMDBRNGc2NUNnakZYTGhtbW5Ec19tWXNFT3M2WEwydG56RTFSZU5NR1B6N0NBcTRnX182WVZrVDBBOUNDRDhOeFRMYnA0YnpmTUdVcFYxNVdPNw",
   "gas:CBMiwgFBVV95cUxPUFF4ci1hY0F0TlEyY1dzT3pmS2h2UFA4X0JBeVRtQTNZTjZjUnhqTF9qWVA4T0VMaWxhQ2V2MGZLa0VhSFc1UzZlazFYZG5idXJJRUM1Y1RJRS1HUnRXSkZhT19fRURNZHZfUXZmLVJfQWItdzlKVDFRRHlfdjJEWHpjbUhjNHpCS251dWR4a05GLWJ4LXZZZEgxT19ramlwdGlxSE95eklob1RfYkFfOWp2NnBWQ0ZaLVZJQk1VdTRoQQ",
   "gas:CBMihAFBVV95cUxPaHhRTU91cEFxR3VMRzV3VWJKWnRkUG0zLWJhZDBGYVlQNV9aYVlpeHBOMzlvRzltY1RHQnMta09vUi1ZenJiWDZmLXhtNjhqUFZYWk9MdG4xSGxqTjR4Y0J0NHpKbGM1ZUJ1NEFTN1VRZEc4UzBuSkNMY3kxVHByUG03ejA",
@@ -4961,7 +4960,8 @@
   "gas:CBMifkFVX3lxTE12dEJLMmVXUmVpdzk0ZUFGakhTMmlfMVphQnhZREpsamNRS0RrRjdSeWVVeFdiSzk3ZDk2Y283VVRqQS14MVk4VGhab0xuMV8xRlJHUEgxdHZmMURNTDg2MGdSRkZ5SE80NkE2V2RYZk1hSWc5azA0Q1FidkVPZw",
   "gas:CBMi4AFBVV95cUxQaXloLVA0V0RvenNkUDNlZVB0T1dkTkx2bkFBLTNvT2hQVTFibVA5bGZTTURPZHRaV3dQRWhlblpGVzJCSEdGLVhxdVIwQ1dONXlReEVnQkVqVlJORFk2TlNaYnV6dFFSaWM5WHBrUmVvUWd2VVFHa202UHR6RmZkN1pXVWRIbEY4QkJRUjdvVldScGhSbHk1VzZHd21VczRHZXFRdllOMkdFS1ZQMGN4b1F5NDdzQmVVMWRPQ3JGelozcHB1ZHRabTJMUGhWWEVoUWpWZ0dzZjFKcVZCdlZfNw",
   "gas:CBMixAFBVV95cUxQRkMwSUlaY3Zic0VoUFdDUTNDQ3NmblR0ckJZSUYyeF80bkhqZmM3V0lsMkg1Z1hzVGE1UmV4SDBXSzVtZWhrdnRXMm1BdktRQjU0bGxGaWlSdWpySDhaT3hhY280NmRLeDlwTkd0N19qZXRqUE9sSEN1ZTY2SFdHeDdZZ2RidW95R3NZYldrUG5OcFJLU3JlbkpkS0xmNDNxSXFVcjFraEJaTzBNOWVIWVZGbDVHUW9hRGUtSEFpdEFjUWJD",
-  "gas:CBMiVkFVX3lxTE1BYWVCWHA1M19XbFl3bWdaTkZkZWFkSnhGcmRyLXQzSm1VeEhtMXNvZXoxTm1ZaVBjNDdBMC1wclFrQ0pXWWh0QmVDQlozSDU2ZE9aVXV3"
+  "gas:CBMiVkFVX3lxTE1BYWVCWHA1M19XbFl3bWdaTkZkZWFkSnhGcmRyLXQzSm1VeEhtMXNvZXoxTm1ZaVBjNDdBMC1wclFrQ0pXWWh0QmVDQlozSDU2ZE9aVXV3",
+  "gas:CBMitwFBVV95cUxPYXJ4UHd6Y3QxYzMxc0tEX2ZQU1ZVOVNWcWdUcmNsVjZnajlPU2NDTGtTcTNrVUxHdmRqYnRBTnBzZ2YySEdiYjFxNFVRT1JmcFhiMmo5RGh0TDVoYXNoYUtJdWl1RXdZNW9zdjd5MWl5ZlAwVmNDazRfdWdpOHIxWmUxdGhXZ0ZaSkxfOV9KVHltVk10QlFPWHJpRzc5ZXYxTnFoRC1zeXRwTDlhejYzT1pTMHpMcDA"
  ],
  "shows_last_day": "2026-12-17",
  "shows_init": "2026-10-22",
@@ -7252,34 +7252,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153723",
-  "tg:FinancialJuice/153722",
-  "tg:FinancialJuice/153721",
-  "tg:FinancialJuice/153729",
-  "tg:FinancialJuice/153728",
-  "tg:FinancialJuice/153727",
-  "tg:FinancialJuice/153726",
-  "tg:FinancialJuice/153731",
-  "tg:FinancialJuice/153730",
-  "tg:FinancialJuice/153736",
-  "tg:FinancialJuice/153735",
-  "tg:FinancialJuice/153734",
-  "tg:FinancialJuice/153733",
-  "tg:FinancialJuice/153732",
-  "tg:FinancialJuice/153737",
-  "tg:FinancialJuice/153743",
-  "tg:FinancialJuice/153742",
-  "tg:FinancialJuice/153741",
-  "tg:FinancialJuice/153740",
-  "tg:FinancialJuice/153739",
-  "tg:FinancialJuice/153738",
-  "tg:FinancialJuice/153756",
-  "tg:FinancialJuice/153755",
-  "tg:FinancialJuice/153754",
-  "tg:FinancialJuice/153753",
-  "tg:FinancialJuice/153752",
-  "tg:FinancialJuice/153751",
-  "tg:FinancialJuice/153750",
   "tg:FinancialJuice/153749",
   "tg:FinancialJuice/153748",
   "tg:FinancialJuice/153747",
@@ -8051,7 +8023,35 @@
   "tg:FinancialJuice/154516",
   "tg:FinancialJuice/154520",
   "tg:FinancialJuice/154521",
-  "tg:FinancialJuice/154522"
+  "tg:FinancialJuice/154522",
+  "tg:FinancialJuice/154532",
+  "tg:FinancialJuice/154531",
+  "tg:FinancialJuice/154530",
+  "tg:FinancialJuice/154529",
+  "tg:FinancialJuice/154536",
+  "tg:FinancialJuice/154535",
+  "tg:FinancialJuice/154534",
+  "tg:FinancialJuice/154533",
+  "tg:FinancialJuice/154556",
+  "tg:FinancialJuice/154555",
+  "tg:FinancialJuice/154554",
+  "tg:FinancialJuice/154553",
+  "tg:FinancialJuice/154552",
+  "tg:FinancialJuice/154551",
+  "tg:FinancialJuice/154550",
+  "tg:FinancialJuice/154549",
+  "tg:FinancialJuice/154548",
+  "tg:FinancialJuice/154547",
+  "tg:FinancialJuice/154546",
+  "tg:FinancialJuice/154545",
+  "tg:FinancialJuice/154544",
+  "tg:FinancialJuice/154543",
+  "tg:FinancialJuice/154542",
+  "tg:FinancialJuice/154541",
+  "tg:FinancialJuice/154540",
+  "tg:FinancialJuice/154539",
+  "tg:FinancialJuice/154538",
+  "tg:FinancialJuice/154537"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11257,29 +11257,6 @@
   ]
  ],
  "futu": [
-  "futu:1007632541",
-  "futu:1007632515",
-  "futu:1007632374",
-  "futu:1007632305",
-  "futu:1007631773",
-  "futu:1007631746",
-  "futu:1007634546",
-  "futu:1007633712",
-  "futu:1007633012",
-  "futu:1007636571",
-  "futu:1007636557",
-  "futu:1007635862",
-  "futu:1007635832",
-  "futu:1007635611",
-  "futu:1007635412",
-  "futu:1007635409",
-  "futu:1007635374",
-  "futu:1007635278",
-  "futu:1007638344",
-  "futu:1007638325",
-  "futu:1007638046",
-  "futu:1007638008",
-  "futu:1007637927",
   "futu:1007637848",
   "futu:1007637738",
   "futu:1007637734",
@@ -12056,17 +12033,32 @@
   "futu:1007735256",
   "futu:1007735206",
   "futu:1007734674",
-  "futu:1007733865"
+  "futu:1007733865",
+  "futu:1007737408",
+  "futu:1007736749",
+  "futu:1007736691",
+  "futu:1007736609",
+  "futu:1007736562",
+  "futu:1007736540",
+  "futu:1007736532",
+  "futu:1007736526",
+  "futu:1007736527",
+  "futu:1007736508",
+  "futu:1007736509",
+  "futu:1007736475",
+  "futu:1007736450",
+  "futu:1007736441",
+  "futu:1007736426",
+  "futu:1007736414",
+  "futu:1007736413",
+  "futu:1007736408",
+  "futu:1007736409",
+  "futu:1007736402",
+  "futu:1007736396",
+  "futu:1007736356",
+  "futu:1007736370"
  ],
  "news_recent": [
-  [
-   1796912314.007926,
-   "disappointed interest rates trump"
-  ],
-  [
-   1796912370.6085656,
-   "better expected inflation lower rate should trump"
-  ],
   [
    1796912635.0401144,
    "all shutdown trump working"
@@ -15258,6 +15250,14 @@
   [
    1797553968.864559,
    "banks china cyberattacks face major originate powered suspected wave wsj"
+  ],
+  [
+   1797562601.8426187,
+   "avoid core crucial inflation near overshoot risk stabilising"
+  ],
+  [
+   1797562971.6896088,
+   "expected hold inflation level underlying"
   ]
  ],
  "opt_daily_embed": {
