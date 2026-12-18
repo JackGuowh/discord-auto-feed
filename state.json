@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3214340",
   "wscn:3214336",
   "wscn:3214335",
   "wscn:3214342",
@@ -1709,7 +1708,8 @@
   "wscn:3217262",
   "wscn:3217282",
   "wscn:3217281",
-  "wscn:3217280"
+  "wscn:3217280",
+  "wscn:3217360"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797575478.9139903,
+ "congress_last_check": 1797577280.8550007,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797576879.1409092,
+ "earnings_last_check": 1797577859.792046,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4052,7 +4052,7 @@
   "er:2026-12-17:NKE",
   "er:2026-12-17:BB"
  ],
- "gas_last_check": 1797576574.8343472,
+ "gas_last_check": 1797577802.909493,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7252,20 +7252,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153759",
-  "tg:FinancialJuice/153758",
-  "tg:FinancialJuice/153757",
-  "tg:FinancialJuice/153774",
-  "tg:FinancialJuice/153778",
-  "tg:FinancialJuice/153777",
-  "tg:FinancialJuice/153776",
-  "tg:FinancialJuice/153775",
-  "tg:FinancialJuice/153779",
-  "tg:FinancialJuice/153780",
-  "tg:FinancialJuice/153781",
-  "tg:FinancialJuice/153782",
-  "tg:FinancialJuice/153783",
-  "tg:FinancialJuice/153784",
   "tg:FinancialJuice/153785",
   "tg:FinancialJuice/153789",
   "tg:FinancialJuice/153788",
@@ -8051,22 +8037,24 @@
   "tg:FinancialJuice/154576",
   "tg:FinancialJuice/154575",
   "tg:FinancialJuice/154574",
-  "tg:FinancialJuice/154573"
+  "tg:FinancialJuice/154573",
+  "tg:FinancialJuice/154590",
+  "tg:FinancialJuice/154589",
+  "tg:FinancialJuice/154588",
+  "tg:FinancialJuice/154587",
+  "tg:FinancialJuice/154586",
+  "tg:FinancialJuice/154585",
+  "tg:FinancialJuice/154584",
+  "tg:FinancialJuice/154583",
+  "tg:FinancialJuice/154582",
+  "tg:FinancialJuice/154581",
+  "tg:FinancialJuice/154580",
+  "tg:FinancialJuice/154579",
+  "tg:FinancialJuice/154578",
+  "tg:FinancialJuice/154577"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797357968.6198044,
-   "上市|事项|优先|先事|公司|司首|回报|国石|地点|多回|官迁|市地|席执|并非|执行|报甚|更多|油公|点并|烦更|甚微|石油|移上|英国|行官|迁移|非优|项麻|首席|麻烦"
-  ],
-  [
-   1797358085.1733377,
-   "11|1月|Li|Me|et|e表|fe|if|tL|一天|一系|一起|上月|下线|不到|中的|为近|了额|事件|于纽|人寿|件后|件导|份发|企网|会人|位于|体福|保险|信息|全事|全措|公司|其美|内针|击中|击激|分信|分系|列网|利门|到一|发现|发生|司的|后曾|周内|团体|国团|国大|在发|增大|外泄|外的|大都|天并|头表|安全|实施|家总|对人|导致|寿M|寿保|寿披|寿险|将部|巨头|并实|总部|息外|成为|户中|披露|据泄|措施|攻击|数周|数据|新一|施了|曾将|最新|月份|月在|月数|期数|泄这|泄露|激增|现这|生的|的一|的保|的安|的最|的部|示1|示上|福利|系列|系统|约的|纽约|线不|络安|络攻|统下|网络|美国|致其|表示|起数|起网|起这|近期|这家|这成|这起|部位|部分|都会|针对|门户|险企|险公|险巨|露1|露事|露人|额外"
-  ],
-  [
-   1797358598.1644263,
-   "12|15|29|2亿|2月|32|33|5日|8家|9亿|P使|RP|RR|上个|个交|为3|二1|交易|亿美|使用|储隔|元交|协议|周二|回购|夜逆|家上|对手|手8|报3|日报|日美|易对|易日|月1|模为|用规|美元|美联|联储|规模|议R|购协|逆回|隔夜"
-  ],
   [
    1797358600.4110782,
    "02|20|27|7年|一步|储威|可能|姆斯|威廉|币政|年货|廉姆|收紧|政策|斯2|步收|策可|美联|联储|能进|货币|进一"
@@ -11254,34 +11242,21 @@
   [
    1797576203.7178972,
    "02|0年|10|20|27|5至|7年|Da|Ja|Ra|Wi|ag|am|as|at|av|a表|gh|ha|ia|il|la|li|ll|ms|nW|on|so|s和|tl|vD|一季|一策|三至|上5|下半|两人|个月|中段|临近|为在|为拉|为时|久期|之际|于稳|人认|从而|他们|们表|价值|佳时|债券|债将|值策|做多|储的|充满|六个|关注|券投|前景|前约|前采|加久|加息|动之|动前|助于|半年|即将|取这|口的|可能|合久|后随|向未|启动|周期|和R|在度|在明|在货|场关|增加|多价|季度|定收|宽松|将启|将显|币宽|市场|师J|师认|常在|年临|年期|年第|年结|度后|度过|息前|息周|或迅|战的|投资|拉长|挑战|收益|敞口|旗策|早他|时机|时过|明年|是宽|显现|景从|曲线|最佳|有助|期即|期可|期启|期敞|期的|期美|未来|机是|机通|束市|来的|松周|段的|注焦|满挑|点或|焦点|率两|率曲|现做|略师|略还|的2|的加|的收|的最|的降|益率|目前|着下|示增|示美|稳定|第一|策略|约三|线上|线中|组合|结束|美债|美联|而有|联储|能充|能在|至1|至六|花旗|表示|认为|货币|资组|转向|迅速|过可|过早|近收|还为|这一|通常|速转|采取|长债|际目|降息|随着"
+  ],
+  [
+   1797577272.5381806,
+   "5的|Al|CO|MO|OM|O受|QC|av|aw|e数|ha|lp|ph|ve|wa|中心|全公|公司|内的|受高|司范|员工|员影|响预|围内|将离|工将|影响|心员|据中|数据|的A|的裁|离职|约5|范围|裁员|计约|通Q|通全|预计|高通"
+  ],
+  [
+   1797577376.7746189,
+   "Bi|CO|MO|OM|O进|QC|co|dc|id|o进|一步|不会|与B|会影|员不|响高|基本|影响|收购|本逻|步裁|的基|行收|裁员|购的|进一|进行|通Q|通与|逻辑|高通"
+  ],
+  [
+   1797577798.2944698,
+   "CO|MO|OM|O公|QC|业务|个业|全球|公司|内推|务部|及扩|司正|各个|后的|员涉|围内|在全|扩编|推进|正在|涉及|球范|的各|编后|范围|裁员|进裁|通Q|部门|高通"
   ]
  ],
  "futu": [
-  "futu:1007658128",
-  "futu:1007657513",
-  "futu:1007657383",
-  "futu:1007657344",
-  "futu:1007657213",
-  "futu:1007657156",
-  "futu:1007657083",
-  "futu:1007660110",
-  "futu:1007659805",
-  "futu:1007659726",
-  "futu:1007659610",
-  "futu:1007659522",
-  "futu:1007659406",
-  "futu:1007659370",
-  "futu:1007659363",
-  "futu:1007658431",
-  "futu:1007661230",
-  "futu:1007661160",
-  "futu:1007661134",
-  "futu:1007661075",
-  "futu:1007661034",
-  "futu:1007660744",
-  "futu:1007660352",
-  "futu:1007662579",
-  "futu:1007662540",
   "futu:1007662528",
   "futu:1007662516",
   "futu:1007662476",
@@ -12056,13 +12031,34 @@
   "futu:1007754066",
   "futu:1007754055",
   "futu:1007754003",
-  "futu:1007753955"
+  "futu:1007753955",
+  "futu:1007755964",
+  "futu:1007755900",
+  "futu:1007755885",
+  "futu:1007755801",
+  "futu:1007755777",
+  "futu:1007755664",
+  "futu:1007755644",
+  "futu:1007755636",
+  "futu:1007755613",
+  "futu:1007755523",
+  "futu:1007755497",
+  "futu:1007755463",
+  "futu:1007755234",
+  "futu:1007755235",
+  "futu:1007755168",
+  "futu:1007755169",
+  "futu:1007755170",
+  "futu:1007754974",
+  "futu:1007754973",
+  "futu:1007754979",
+  "futu:1007754978",
+  "futu:1007754977",
+  "futu:1007754975",
+  "futu:1007754906",
+  "futu:1007754845"
  ],
  "news_recent": [
-  [
-   1796912755.308657,
-   "china extend trade truce trump"
-  ],
   [
    1796912812.1363423,
    "avert shutdown think trump"
@@ -15258,6 +15254,10 @@
   [
    1797570169.097823,
    "bank ceos dimon encryption jpmorgan july post quantum readiness say sources targets tells"
+  ],
+  [
+   1797577277.418359,
+   "$macro actual forecast previous rate swedish unemployment"
   ]
  ],
  "opt_daily_embed": {
