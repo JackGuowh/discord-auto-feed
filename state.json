@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3214334",
   "wscn:3214333",
   "wscn:3214332",
   "wscn:3214341",
@@ -1709,7 +1708,8 @@
   "wscn:3217170",
   "wscn:3217238",
   "wscn:3217235",
-  "wscn:3217260"
+  "wscn:3217260",
+  "wscn:3217262"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797564492.849662,
+ "earnings_last_check": 1797565595.4586775,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7252,7 +7252,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153746",
   "tg:FinancialJuice/153745",
   "tg:FinancialJuice/153744",
   "tg:FinancialJuice/153773",
@@ -8051,7 +8050,8 @@
   "tg:FinancialJuice/154537",
   "tg:FinancialJuice/154559",
   "tg:FinancialJuice/154558",
-  "tg:FinancialJuice/154557"
+  "tg:FinancialJuice/154557",
+  "tg:FinancialJuice/154560"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11257,13 +11257,6 @@
   ]
  ],
  "futu": [
-  "futu:1007637703",
-  "futu:1007637649",
-  "futu:1007637379",
-  "futu:1007637255",
-  "futu:1007636897",
-  "futu:1007640530",
-  "futu:1007639454",
   "futu:1007639019",
   "futu:1007638676",
   "futu:1007638361",
@@ -12056,13 +12049,16 @@
   "futu:1007739279",
   "futu:1007739056",
   "futu:1007739048",
-  "futu:1007738327"
+  "futu:1007738327",
+  "futu:1007740731",
+  "futu:1007740113",
+  "futu:1007739959",
+  "futu:1007739900",
+  "futu:1007739874",
+  "futu:1007739875",
+  "futu:1007739364"
  ],
  "news_recent": [
-  [
-   1796912635.0401144,
-   "all shutdown trump working"
-  ],
   [
    1796912637.381121,
    "always huang limits nvidia support there trump"
@@ -15258,6 +15254,10 @@
   [
    1797562971.6896088,
    "expected hold inflation level underlying"
+  ],
+  [
+   1797565227.931826,
+   "0289 bonds china finance ministry offers traders year yield"
   ]
  ],
  "opt_daily_embed": {
