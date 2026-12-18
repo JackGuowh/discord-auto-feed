@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3214358",
   "wscn:3214390",
   "wscn:3214414",
   "wscn:3214428",
@@ -1709,7 +1708,8 @@
   "wscn:3217484",
   "wscn:3217530",
   "wscn:3217539",
-  "wscn:3217536"
+  "wscn:3217536",
+  "wscn:3217557"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797588374.6704395,
+ "congress_last_check": 1797590191.72306,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797589868.2931786,
+ "earnings_last_check": 1797590672.0609245,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4052,7 +4052,7 @@
   "er:2026-12-17:NKE",
   "er:2026-12-17:BB"
  ],
- "gas_last_check": 1797588880.5270402,
+ "gas_last_check": 1797590132.716256,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6319,7 +6319,6 @@
   "tg:disclosetv/22446"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45741",
   "tg:insiderpaper/45740",
   "tg:insiderpaper/45739",
   "tg:insiderpaper/45738",
@@ -7118,7 +7117,8 @@
   "tg:insiderpaper/46596",
   "tg:insiderpaper/46597",
   "tg:insiderpaper/46598",
-  "tg:insiderpaper/46599"
+  "tg:insiderpaper/46599",
+  "tg:insiderpaper/46600"
  ],
  "opt_daily": "2026-12-17",
  "opt_flow_last": 1793045302.4056692,
@@ -7253,7 +7253,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153814",
   "tg:FinancialJuice/153813",
   "tg:FinancialJuice/153812",
   "tg:FinancialJuice/153811",
@@ -8052,14 +8051,11 @@
   "tg:FinancialJuice/154606",
   "tg:FinancialJuice/154614",
   "tg:FinancialJuice/154613",
-  "tg:FinancialJuice/154612"
+  "tg:FinancialJuice/154612",
+  "tg:FinancialJuice/154615"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797360115.2420354,
-   "一大|不明|亏平|储威|前盈|力市|力规|动力|劳动|化目|变化|场的|增长|大变|姆斯|威廉|尚不|市场|平衡|廉姆|斯劳|明确|是劳|模零|点尚|的一|盈亏|目前|美联|联储|衡点|规模|长是|零增"
-  ],
   [
    1797360116.6661837,
    "下降|业中|业增|中就|健的|储威|在稳|增长|姆斯|威廉|定稳|将有|就业|廉姆|所下|据将|数据|斯预|有所|的行|稳健|稳定|美联|联储|行业|计在|长数|预计"
@@ -11255,22 +11251,13 @@
   [
    1797589862.9504385,
    "00|02|03|0台|20|27|2年|30|32|5分|7年|GX|Ro|R正|XR|ax|bo|iG|i下|i左|i部|ob|ot|ta|xi|一台|万台|下线|与吉|与量|业该|中国|为首|乘用|产R|产乘|产右|产满|产状|企业|先落|全球|全覆|公司|共线|分钟|利远|前装|加坡|动驾|发与|台2|台将|右舵|司预|合正|吉利|向开|和中|国香|地新|坡和|增至|实现|宣布|家实|将率|左右|布全|年右|年有|开发|式下|态每|成为|数万|文远|新加|有望|望增|模达|款前|正向|正式|每5|港公|满产|状态|率先|现前|球首|生产|用车|的自|盖的|知行|研究|程研|究院|线一|线成|线文|线生|署规|联合|自动|至数|舵R|舵全|落地|行全|行宣|装量|覆盖|规模|计2|该车|车与|车共|达2|远知|远程|部署|量产|钟下|院联|预计|首家|首款|香港|驶企|驾驶"
+  ],
+  [
+   1797590248.3137782,
+   "An|c美|hr|ic|nt|op|pi|ro|th|前涨|涨超|盘前|美股|股盘|超3"
   ]
  ],
  "futu": [
-  "futu:1007674502",
-  "futu:1007674483",
-  "futu:1007674463",
-  "futu:1007676691",
-  "futu:1007676681",
-  "futu:1007676658",
-  "futu:1007676607",
-  "futu:1007676597",
-  "futu:1007676589",
-  "futu:1007676580",
-  "futu:1007676487",
-  "futu:1007676411",
-  "futu:1007676398",
   "futu:1007676339",
   "futu:1007676285",
   "futu:1007676221",
@@ -12057,13 +12044,22 @@
   "futu:1007782687",
   "futu:1007782688",
   "futu:1007782647",
-  "futu:1007782522"
+  "futu:1007782522",
+  "futu:1007784765",
+  "futu:1007784721",
+  "futu:1007784630",
+  "futu:1007784629",
+  "futu:1007784434",
+  "futu:1007784383",
+  "futu:1007783944",
+  "futu:1007783935",
+  "futu:1007783843",
+  "futu:1007783777",
+  "futu:1007783709",
+  "futu:1007783697",
+  "futu:1007783662"
  ],
  "news_recent": [
-  [
-   1796912812.1363423,
-   "avert shutdown think trump"
-  ],
   [
    1796913120.14842,
    "$macro 100 149 500 dow imbalance mag mln moo nasdaq"
@@ -15259,6 +15255,10 @@
   [
    1797577277.418359,
    "$macro actual forecast previous rate swedish unemployment"
+  ],
+  [
+   1797590799.0400898,
+   "2027 china consumption declining demand fitch global growth key likely markets offset other steel"
   ]
  ],
  "opt_daily_embed": {
