@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42988",
   "truth:https://www.trumpstruth.org/statuses/42987",
   "truth:https://www.trumpstruth.org/statuses/42986",
   "truth:https://www.trumpstruth.org/statuses/43027",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43981",
   "truth:https://www.trumpstruth.org/statuses/43982",
   "truth:https://www.trumpstruth.org/statuses/43983",
-  "truth:https://www.trumpstruth.org/statuses/43984"
+  "truth:https://www.trumpstruth.org/statuses/43984",
+  "truth:https://www.trumpstruth.org/statuses/43985"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215005",
-  "wscn:3215003",
-  "wscn:3215002",
   "wscn:3215014",
   "wscn:3215011",
   "wscn:3215009",
@@ -1709,7 +1706,10 @@
   "wscn:3217751",
   "wscn:3217761",
   "wscn:3217760",
-  "wscn:3217758"
+  "wscn:3217758",
+  "wscn:3217765",
+  "wscn:3217764",
+  "wscn:3217762"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15742",
   "tg:WatcherGuru/15744",
   "tg:WatcherGuru/15745",
   "tg:WatcherGuru/15746",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16864",
   "tg:WatcherGuru/16865",
   "tg:WatcherGuru/16866",
-  "tg:WatcherGuru/16867"
+  "tg:WatcherGuru/16867",
+  "tg:WatcherGuru/16868"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797610332.2958224,
+ "congress_last_check": 1797612207.403949,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3614,7 +3614,7 @@
   "market_fg:2026-12-18",
   "movers_pre:2026-12-18"
  ],
- "earnings_last_check": 1797611670.7877553,
+ "earnings_last_check": 1797612560.4076207,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7261,8 +7261,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153873",
-  "tg:FinancialJuice/153872",
   "tg:FinancialJuice/153876",
   "tg:FinancialJuice/153877",
   "tg:FinancialJuice/153897",
@@ -8060,14 +8058,12 @@
   "tg:FinancialJuice/154678",
   "tg:FinancialJuice/154677",
   "tg:FinancialJuice/154676",
-  "tg:FinancialJuice/154679"
+  "tg:FinancialJuice/154679",
+  "tg:FinancialJuice/154681",
+  "tg:FinancialJuice/154680"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797372465.4701838,
-   "00|06|0股|10|12|15|16|1道|20|21|27|2月|50|5日|5纳|65|69|9罗|二1|克1|周二|尾盘|指期|斯达|日纽|普5|最终|月1|期货|标普|盘标|素2|约尾|纳斯|纽约|终跌|罗素|股指|货最|货跌|跌0|跌1|达克|道指"
-  ],
   [
    1797372523.9046032,
    "业品|关税|印度|取消|同意|品的|国工|国总|国汽|对美|将取|工业|度同|度将|总统|意取|普印|朗普|汽车|消对|消针|特朗|的关|的观|统特|美国|观谁|谁印|车的|针对"
@@ -11263,18 +11259,13 @@
   [
    1797610894.1338851,
    "0T|10|AU|Co|IX|TI|U1|X发|X客|X提|X的|as|ba|e客|e已|e系|in|nb|oi|se|一家|一小|一起|三方|与其|了一|事件|于A|仅限|仍然|他A|付或|以及|件仅|件通|份验|会安|供数|信息|停止|全事|全号|全社|关的|其他|凭证|分C|分客|务商|及与|及客|及登|及部|发生|号码|向A|商A|均未|安全|客户|家第|小部|就一|已停|已就|录凭|息以|或银|户数|户此|户相|户资|据C|据以|提供|支付|数据|方身|服务|未被|次事|止向|此次|涉及|然安|生的|登录|的一|的数|的系|相关|知了|码支|社会|第三|系统|统及|统涉|行信|被访|访问|证均|证服|资金|起安|身份|通知|部分|金仍|银行|问已|限于|验证"
+  ],
+  [
+   1797612035.6333668,
+   "02|1评|20|26|6年|Ba|CF|FC|F生|a1|aa|一步|为负|争激|众汽|保持|其预|内保|出竞|利能|力和|力将|化反|反映|和自|国大|在较|大众|将在|将展|展望|年运|并将|弱大|德国|恶化|成能|持疲|整为|时期|映其|映出|望调|期内|步恶|汽车|流F|激烈|现进|现金|生成|由现|疲弱|的盈|盈利|确认|穆迪|竞争|级并|级确|能力|自由|营表|表现|计大|认德|评级|调整|负面|车2|车B|车的|较长|运营|进一|迪评|金流|长时|面反|面将|预计"
   ]
  ],
  "futu": [
-  "futu:1007695357",
-  "futu:1007695298",
-  "futu:1007695278",
-  "futu:1007695229",
-  "futu:1007695209",
-  "futu:1007695171",
-  "futu:1007695064",
-  "futu:1007696205",
-  "futu:1007696179",
   "futu:1007695967",
   "futu:1007697175",
   "futu:1007697152",
@@ -12065,17 +12056,18 @@
   "futu:1007815887",
   "futu:1007815878",
   "futu:1007815844",
-  "futu:1007815839"
+  "futu:1007815839",
+  "futu:1007816626",
+  "futu:1007816607",
+  "futu:1007816436",
+  "futu:1007816411",
+  "futu:1007816412",
+  "futu:1007816343",
+  "futu:1007816326",
+  "futu:1007816316",
+  "futu:1007816307"
  ],
  "news_recent": [
-  [
-   1796927397.5632722,
-   "driven geopolitics inflation pierrakakis risen"
-  ],
-  [
-   1796927755.9020708,
-   "$nvda doesn hearing his huang reporters talk way"
-  ],
   [
    1796928195.003059,
    "$nvda ceo erase gain huang nvidia returned set since"
@@ -15267,6 +15259,14 @@
   [
    1797611125.9169488,
    "coinbase confirms customer data identity incident involving one party providers security third verification"
+  ],
+  [
+   1797611808.344181,
+   "$googl across antigravity api app gemini google helium out rolling search studio today"
+  ],
+  [
+   1797612040.3147564,
+   "added first hours market stock today trading trillion"
   ]
  ],
  "opt_daily_embed": {
