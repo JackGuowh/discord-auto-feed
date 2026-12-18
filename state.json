@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797590672.0609245,
+ "earnings_last_check": 1797591547.980616,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4052,7 +4052,7 @@
   "er:2026-12-17:NKE",
   "er:2026-12-17:BB"
  ],
- "gas_last_check": 1797590132.716256,
+ "gas_last_check": 1797591373.4645402,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7253,8 +7253,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153813",
-  "tg:FinancialJuice/153812",
   "tg:FinancialJuice/153811",
   "tg:FinancialJuice/153810",
   "tg:FinancialJuice/153809",
@@ -8052,14 +8050,12 @@
   "tg:FinancialJuice/154614",
   "tg:FinancialJuice/154613",
   "tg:FinancialJuice/154612",
-  "tg:FinancialJuice/154615"
+  "tg:FinancialJuice/154615",
+  "tg:FinancialJuice/154617",
+  "tg:FinancialJuice/154616"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797360116.6661837,
-   "下降|业中|业增|中就|健的|储威|在稳|增长|姆斯|威廉|定稳|将有|就业|廉姆|所下|据将|数据|斯预|有所|的行|稳健|稳定|美联|联储|行业|计在|长数|预计"
-  ],
   [
    1797360234.5744262,
    "业率|于4|低于|储威|失业|姆斯|威廉|廉姆|斯自|然失|率略|略低|美联|联储|自然"
@@ -11255,15 +11251,13 @@
   [
    1797590248.3137782,
    "An|c美|hr|ic|nt|op|pi|ro|th|前涨|涨超|盘前|美股|股盘|超3"
+  ],
+  [
+   1797591320.700238,
+   "00|08|0美|10|80|MU|O目|UO|下调|丹利|从1|价从|元下|光科|利将|士丹|将美|技M|摩根|标价|根士|目标|科技|美元|美光|至1|调至"
   ]
  ],
  "futu": [
-  "futu:1007676339",
-  "futu:1007676285",
-  "futu:1007676221",
-  "futu:1007676125",
-  "futu:1007676070",
-  "futu:1007676025",
   "futu:1007675854",
   "futu:1007675764",
   "futu:1007678115",
@@ -12057,17 +12051,15 @@
   "futu:1007783777",
   "futu:1007783709",
   "futu:1007783697",
-  "futu:1007783662"
+  "futu:1007783662",
+  "futu:1007786118",
+  "futu:1007786055",
+  "futu:1007785936",
+  "futu:1007785182",
+  "futu:1007785087",
+  "futu:1007785050"
  ],
  "news_recent": [
-  [
-   1796913120.14842,
-   "$macro 100 149 500 dow imbalance mag mln moo nasdaq"
-  ],
-  [
-   1796913746.8720016,
-   "adopts banks barr basel board capital cook easing fall fed gsib jefferson largest oppose rare rules surcharge vote"
-  ],
   [
    1796914324.5521784,
    "ahead beijing breaking china chinese com days donald expected expects extend extended follow g20 his https insiderpaper jinping leader leaders meeting news president read speaking summit thursday trade truce trump washington"
@@ -15259,6 +15251,14 @@
   [
    1797590799.0400898,
    "2027 china consumption declining demand fitch global growth key likely markets offset other steel"
+  ],
+  [
+   1797590826.211615,
+   "alibaba annualized information products revenue tops"
+  ],
+  [
+   1797591370.2968683,
+   "$1000 $1080 cuts micron morgan price stanley target"
   ]
  ],
  "opt_daily_embed": {
