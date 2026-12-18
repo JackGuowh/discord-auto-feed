@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797568166.657021,
+ "congress_last_check": 1797569988.3032036,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797569696.171584,
+ "earnings_last_check": 1797570469.772602,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4052,7 +4052,7 @@
   "er:2026-12-17:NKE",
   "er:2026-12-17:BB"
  ],
- "gas_last_check": 1797569109.045413,
+ "gas_last_check": 1797570356.165456,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7252,7 +7252,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153745",
   "tg:FinancialJuice/153744",
   "tg:FinancialJuice/153773",
   "tg:FinancialJuice/153772",
@@ -8051,14 +8050,11 @@
   "tg:FinancialJuice/154559",
   "tg:FinancialJuice/154558",
   "tg:FinancialJuice/154557",
-  "tg:FinancialJuice/154560"
+  "tg:FinancialJuice/154560",
+  "tg:FinancialJuice/154561"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797357665.500927,
-   "伊拉|克鲁|公司|司首|国石|复运|官伊|已恢|席执|恢复|执行|拉克|拉油|油公|油田|田已|石油|英国|行官|迈拉|运行|首席|鲁迈"
-  ],
   [
    1797357723.3743422,
    "0万|13|30|万桶|产量|公司|司布|国家|奥斯|家石|巴西|布济|斯油|日产|油公|油田|济奥|田日|石油|破1|突破|西国|量突"
@@ -11254,19 +11250,13 @@
   [
    1797568747.0195634,
    "02|20|26|2收|44|4根|4高|6年|D视|ED|LE|Om|a2|a的|di|ia|md|一定|三季|上缓|了价|价格|依然|像素|入增|入重|全球|出货|分化|则在|力各|区域|压力|及户|各区|同比|呈现|品类|回增|在一|场表|场馆|域市|增长|外显|季度|定程|小像|屏出|屏的|市场|年第|度上|度全|户外|持续|据O|收入|新研|显示|显著|最新|根据|格压|比增|求则|然疲|现持|现显|球L|疲软|的出|的最|的需|研究|示屏|程度|究2|端小|第三|类的|素间|续呈|缓解|而场|著分|表现|视频|解了|货量|距品|软而|重回|量同|量增|长2|长4|长依|长同|间距|需求|频显|馆及|高端"
+  ],
+  [
+   1797570466.146613,
+   "为纽|体工|供融|入这|共同|力银|加入|半导|协力|厂建|同为|国有|国银|国际|大通|家日|导体|将加|州格|工厂|建设|提供|摩根|日本|有贷|本国|机构|构共|根大|格芯|款机|目提|约州|纽约|美国|芯半|融资|行将|行摩|设项|贷款|这家|通美|银行|际协|项目"
   ]
  ],
  "futu": [
-  "futu:1007646361",
-  "futu:1007646348",
-  "futu:1007646323",
-  "futu:1007645960",
-  "futu:1007649231",
-  "futu:1007649213",
-  "futu:1007649171",
-  "futu:1007648961",
-  "futu:1007647966",
-  "futu:1007647689",
   "futu:1007647678",
   "futu:1007647626",
   "futu:1007647507",
@@ -12056,13 +12046,19 @@
   "futu:1007744963",
   "futu:1007744954",
   "futu:1007744887",
-  "futu:1007744884"
+  "futu:1007744884",
+  "futu:1007746233",
+  "futu:1007746204",
+  "futu:1007746166",
+  "futu:1007746162",
+  "futu:1007746126",
+  "futu:1007746071",
+  "futu:1007746067",
+  "futu:1007746062",
+  "futu:1007746012",
+  "futu:1007745501"
  ],
  "news_recent": [
-  [
-   1796912637.381121,
-   "always huang limits nvidia support there trump"
-  ],
   [
    1796912755.308657,
    "china extend trade truce trump"
@@ -15258,6 +15254,10 @@
   [
    1797565227.931826,
    "0289 bonds china finance ministry offers traders year yield"
+  ],
+  [
+   1797570169.097823,
+   "bank ceos dimon encryption jpmorgan july post quantum readiness say sources targets tells"
   ]
  ],
  "opt_daily_embed": {
