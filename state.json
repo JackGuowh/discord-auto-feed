@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15727",
   "tg:WatcherGuru/15731",
   "tg:WatcherGuru/15732",
   "tg:WatcherGuru/15733",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16853",
   "tg:WatcherGuru/16855",
   "tg:WatcherGuru/16856",
-  "tg:WatcherGuru/16857"
+  "tg:WatcherGuru/16857",
+  "tg:WatcherGuru/16858"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797558963.6007955,
+ "congress_last_check": 1797560780.14768,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797560059.2125406,
+ "earnings_last_check": 1797561129.4271257,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7252,7 +7252,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153724",
   "tg:FinancialJuice/153723",
   "tg:FinancialJuice/153722",
   "tg:FinancialJuice/153721",
@@ -8051,14 +8050,11 @@
   "tg:FinancialJuice/154517",
   "tg:FinancialJuice/154516",
   "tg:FinancialJuice/154520",
-  "tg:FinancialJuice/154521"
+  "tg:FinancialJuice/154521",
+  "tg:FinancialJuice/154522"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797357156.525028,
-   "02|0美|11|16|26|29|2美|33|38|48|60|67|6美|77|7美|80|8美|9美|E期|LM|ME|元吨|元报|吨L|报1|报2|报3|收跌|期铜|期铝|期锌|美元|跌1|跌2|跌4|铜收|铝收|锌收"
-  ],
   [
    1797357274.7756422,
    "0峰|20|AI|G2|I的|上各|了在|人工|人讨|会上|停开|分领|利总|发人|各国|国领|在部|域暂|大利|导人|尼G|峰会|工智|开发|总理|意大|提议|智能|暂停|梅洛|洛尼|理梅|的提|能A|讨论|论了|部分|领域|领导"
@@ -11254,15 +11250,13 @@
   [
    1797559698.5382867,
    "一个|一场|个问|中最|主席|之一|争夺|于美|任者|任这|休规|会导|位之|位是|体系|储主|储退|全球|关于|具权|则的|前离|力的|华尔|发一|可能|在明|场比|夏天|天提|夺战|姆斯|威廉|导致|将引|尔街|席威|年夏|廉姆|引发|战而|报关|提前|斯在|日报|早的|明年|是全|更早|最具|期更|权力|比预|球金|的一|的继|的职|离任|系中|约联|纽约|继任|美联|者争|而该|职位|联储|能会|致纽|融体|街日|规则|该职|这将|退休|金融|问题|预期|题可"
+  ],
+  [
+   1797560776.2854567,
+   "CX|O和|PC|SP|Sp|XO|XS|ac|ce|eX|pa|克随|其子|出相|加的|和我|增加|多的|女的|子女|家长|将每|应增|我将|户S|捐出|斯克|普账|月捐|朗普|来越|每月|活其|激活|特朗|的家|的特|的股|相应|着越|股份|账户|越多|越来|长激|随着|马斯"
   ]
  ],
  "futu": [
-  "futu:1007631600",
-  "futu:1007631095",
-  "futu:1007631096",
-  "futu:1007631048",
-  "futu:1007631035",
-  "futu:1007630991",
   "futu:1007630885",
   "futu:1007630800",
   "futu:1007630786",
@@ -12056,7 +12050,13 @@
   "futu:1007729133",
   "futu:1007729116",
   "futu:1007728677",
-  "futu:1007728357"
+  "futu:1007728357",
+  "futu:1007732481",
+  "futu:1007732417",
+  "futu:1007731696",
+  "futu:1007730847",
+  "futu:1007730825",
+  "futu:1007730357"
  ],
  "news_recent": [
   [
