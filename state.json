@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215001",
-  "wscn:3215000",
-  "wscn:3214998",
   "wscn:3215005",
   "wscn:3215003",
   "wscn:3215002",
@@ -1709,7 +1706,10 @@
   "wscn:3217754",
   "wscn:3217753",
   "wscn:3217752",
-  "wscn:3217751"
+  "wscn:3217751",
+  "wscn:3217761",
+  "wscn:3217760",
+  "wscn:3217758"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15741",
   "tg:WatcherGuru/15742",
   "tg:WatcherGuru/15744",
   "tg:WatcherGuru/15745",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16863",
   "tg:WatcherGuru/16864",
   "tg:WatcherGuru/16865",
-  "tg:WatcherGuru/16866"
+  "tg:WatcherGuru/16866",
+  "tg:WatcherGuru/16867"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3614,7 +3614,7 @@
   "market_fg:2026-12-18",
   "movers_pre:2026-12-18"
  ],
- "earnings_last_check": 1797610746.112545,
+ "earnings_last_check": 1797611670.7877553,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4057,7 +4057,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797610245.8775446,
+ "gas_last_check": 1797611527.462027,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4167,10 +4167,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMirAFBVV95cUxNVFRKbmtqaHRpZHFoTDZ4VXdpRmtXUGtUNERCOWYxbWl3ZTVBSG9BU3gwRjZCNUlqS1dPWnRZMXdHYkFacDhiOE9TM2xBd3NTbzBRSHlSTGVpMkdWUUlYa253SEM0X1V6dmZjLS04OXpwNXhTa1NCeHQxaWNtdFB4djBlNlpWQWhrcHhaRHJwMFdYVHE5OHpnYkVZWXJrOEFMR0k5MzFqU01vVXc4",
-  "gas:CBMilgFBVV95cUxPTmMtd1lBZWJGTi11TWJXdXFXZUg4M1B5MGRGQ3Bnd2dkSXpnYWk5R3llVUtrNk5KUkNuX2c4STBaalRaVjlCdlRsWVM4cjJhYl9lRFFsYUpzbndicGlaRHFUX2pKaHJUUHBqcGtlaFhIMFI1WjRhZkVISDBGLWhNREZva3pELTdFRHBMNlYzNlRCRVFyU0E",
-  "gas:CBMiiwFBVV95cUxNd01zVHZLejhfQlZVamI0N3ExMmppcVFHdV9vMXRSTFlyWU94OFlidHN0eGNyQy1ya2lVLXZZUHc3T1Bla0NiUHZPZFZ5Qk9Fb2VCTlpWTEZuM0EzZ3lpQTJLcFo0VDR1VWtTalluNlVEUE1BdHZXS2ZQM2pUWEJaQ2V4aVQ1SjRhck1Z",
-  "gas:CBMi1gFBVV95cUxNUldEWnBMMnYwOUFoVGFhdzJXY2lGZmZZMC01STU3U19ENUZuMG1FVGtRUnFqNjRQYk9oM0FtMjVmTWZhdE5LdjFuenhSdll0ZlYtYmlpeE9Md3hibDVvRzY0Q2daS3VnLThadzB0NEdneFBjUlVUSUsxc2ZOY3ZPeGh2RjM4SDYzdkRJRGs5V2c4Z1FWQmlVN2JhWW1GMnZBcC1GamRSWm11YWd5cmQzLXZQMG5vN2N0b3ZFZnJ4c1paTUJpUXROMkNKM0JXM2V3TnBUeFlB",
   "gas:CBMiwAFBVV95cUxOWGZoQUw2eDR0aDVGSmdKU090SkJyOUF5S1ByN2k1MkdLQW9IRnU3VHBEYUoyTHYyZUNWczJRMGJCczdSMXptMTNBVzF4eFVtdFpBRlYtbXF2TnlwZmUyUHlRQ2VwZjVRYmdadFUwbWF5MGdOLV9UYlFnRFduVVRTZy1pVE4yazFvZjl4NnVwVW03OWduTXB2Y0Vja05fZktnZXVQalZvVkotdUVuRVdscHBFb2duekd6LVRKMVIyN0o",
   "gas:CBMikgJBVV95cUxNVlllemF4ZGRweFpWOTZDR3MtaFN0WlFPQkNKN3kxR1hkc2JNbGFrR1h3bDhrRi1YTmJUSjE5WG11azQwUkJhTHgzSGtiMHZYNW41VEZSUTFxZ0lYMkxEeFZWSk4tT1AzY0trOXNQR0dDaWxtNjJGTWZWZlBubm51Q1pTN01VSnVDY25PdjZGUkhGUW1wRGlld3VPY3JoSHB4eU13ZTI5OTlaR1JKVncySzFSWk43dlk3dGw3ZnVxcGNTTkZvbV9NLVFaYThiTnhXTVRsUmljQ1hzWVdjZDZqREJod2ZtT09aanV0eGlsZXJSb0YxY2ljUTBGV1Y3dTNpemwtTEpHTnR1TkdnRDk2aDNn",
   "gas:CBMi7AFBVV95cUxPNUlkQzZCSGlCVWxwOWYxSVRRQWNaVHBPRzZHSGpxelFyOEhxWDhpSENTbGVwTXdya0lwNWJuVWVrVllfMEJ5ajc1anV2dWhFRS05anpYWGh4LXkyT2tKYzBHb0NSVXU0eFpQVkFHWHB4bDE1MDJpN3VvaVNuZ25RZ2FfMERuaGVxTHpWaDlLTlcwa1pzamVfNWI3RVlrWC1wTWUtMVRTeU0wOURQU2ZqTDY1VVRXLWtXLUJ2MkRvQXU5bjNyTjJvSVNINTlfelhLNnpmc1B6T0ZUUlJWelpBcG9NR0lCSl9Nd2xTSQ",
@@ -4966,7 +4962,11 @@
   "gas:CBMilgFBVV95cUxNZEd0RHhFLUx3SkI3VmE5OTFVcVVwbVdfR0FIMTVUQ1l5T2ptODZ0aEJXTE8xV2F5T0REYzROVjVSUmNsVW1OR29jdFlhVUtwY0VVcTk4WEV5b1AtWk5WQzNxNXJkSzIzQjVtSHpkcVZWVmFhTVBIYkVmVUNsenZQNzNvVXpoaUV3SXVZeDlVSnF6Vy1pWUE",
   "gas:CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE",
   "gas:CBMiXEFVX3lxTE16dHZzZHFUZXFfcjV5M1A2cy1WZWc3V1RmRHVfYWlFaVhQcC1yclBkM0llQWp1eDR3QmZiMVNSUnhVbUtPb1VWdFZ4M2lzSDZ2U2tpcDEyS1REMFpm",
-  "gas:CBMic0FVX3lxTE1nMnl1cHdsMzJRdkRxT2VDbjVvM0dpQW8zcWF0Rmw1cUFHWFNNcEVKS2RhMGhhVS1BOXBweGV2bGNnOWxyTDBaM2ZFN1d3YTk3cExNaFZ2UVliUFNfdDJYTmV5aFdVTGxiSGRjTUR0VDAxaVk"
+  "gas:CBMic0FVX3lxTE1nMnl1cHdsMzJRdkRxT2VDbjVvM0dpQW8zcWF0Rmw1cUFHWFNNcEVKS2RhMGhhVS1BOXBweGV2bGNnOWxyTDBaM2ZFN1d3YTk3cExNaFZ2UVliUFNfdDJYTmV5aFdVTGxiSGRjTUR0VDAxaVk",
+  "gas:CBMiW0FVX3lxTFBrOEhISjVwWklFZkFDM1BBd0lzcmFBQWxuRmp5THNqMGRyT241emQ5S2hsZ2ZoN0h3SFU5WmQwcFp4MU0yTU5Zd1pwSEpOS21GMjRTaW14ZEU1M2M",
+  "gas:CBMihwFBVV95cUxPcnptZE1QVW9UR3F2cWItSVZTcUNiZmowaUpqaHl1bWV6MGlmTlZlNGxfYmhwMk1OWTVxamp3OGpXMDIwdW5lVEduR2pWaGs1WXhBWWZUZHRHd1NrcEVuTHRmZl9QdGdGaS04QW9hNjkxLXR5MEQ4ZzAyck9XamtaTDhGOERQLUE",
+  "gas:CBMickFVX3lxTE9ITDFQeDMzY3JwM2hOa2Iwa0RSRkdWbXdiaHFlYnFjMjZnVE9FZkxYLTVjaDladFVUbkVPN29wenVpZTI0OVkyR09ESHdBZS1qMXNwNHJlT1NlbUg4OVA5SGswMmlhZkMtTGhfSWYzbkFwUQ",
+  "gas:CBMipgFBVV95cUxNSEJRNG5nVDlyRmFWUzBnQkxxbEpIZEROTmRxWVh2VnFlQVAyaWxTUHhvOG5LY3NTQ1Y5M0hSbUpVbndPRFRGM190X0NZUTdvMUl2M0xPNnRYYmpkQkRyLUZocnVqX3BIeEJQY0NEOWZGeDVEU0hKcDNJbjFmS056ak5kcXI5VHNWLVRxQ2cxRGtnZ09zRUstTWxGQVdOQk5oZm13X2xB"
  ],
  "shows_last_day": "2026-12-18",
  "shows_init": "2026-10-22",
@@ -6323,7 +6323,8 @@
   "tg:disclosetv/22444",
   "tg:disclosetv/22446",
   "tg:disclosetv/22447",
-  "tg:disclosetv/22448"
+  "tg:disclosetv/22448",
+  "tg:disclosetv/22449"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45739",
@@ -7260,7 +7261,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153874",
   "tg:FinancialJuice/153873",
   "tg:FinancialJuice/153872",
   "tg:FinancialJuice/153876",
@@ -8059,14 +8059,11 @@
   "tg:FinancialJuice/154674",
   "tg:FinancialJuice/154678",
   "tg:FinancialJuice/154677",
-  "tg:FinancialJuice/154676"
+  "tg:FinancialJuice/154676",
+  "tg:FinancialJuice/154679"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797372283.8624995,
-   "了降|储应|储该|国总|多次|应该|总统|息美|普重|朗普|次降|特朗|申美|统特|美国|美联|联储|该多|该醒|醒了|醒醒|重申|降息"
-  ],
   [
    1797372465.4701838,
    "00|06|0股|10|12|15|16|1道|20|21|27|2月|50|5日|5纳|65|69|9罗|二1|克1|周二|尾盘|指期|斯达|日纽|普5|最终|月1|期货|标普|盘标|素2|约尾|纳斯|纽约|终跌|罗素|股指|货最|货跌|跌0|跌1|达克|道指"
@@ -11262,14 +11259,13 @@
   [
    1797610852.6085289,
    "02|20|26|27|2在|2增|6年|7年|Al|Jo|Va|aq|az|ez|in|lo|nA|ns|oV|oa|on|qu|so|ue|ui|zq|z告|一年|一步|一预|下起|业崩|严重|之后|乐观|了一|了对|了异|事干|于古|于外|五表|今年|停电|克斯|关于|其经|军事|划是|制下|华金|历了|古巴|可能|后2|后这|告诉|周五|和旅|和财|和贸|国特|在2|在严|在经|增长|外部|多今|多次|定2|实施|对古|封锁|将增|将进|崩溃|巴周|巴斯|巴的|巴经|巴设|常艰|干预|年2|年之|年将|年的|年美|并多|府实|异常|得多|政府|政部|料短|斯J|斯克|施了|旅游|易限|是在|普政|暗示|朗普|机构|构关|标远|次暗|步萎|比外|油封|法者|测古|测比|测要|济和|济在|济将|济计|游业|溃之|源金|燃料|特朗|电燃|的2|的停|的石|的经|的能|的预|目标|短缺|石油|示可|示预|立法|索巴|约2|经历|经济|缩的|缺通|美国|者在|胀和|能源|能进|膨胀|艰难|草的|萎缩|融和|行军|表示|要乐|观得|计其|计划|设定|诉立|财政|货膨|贸易|起草|这一|进一|进行|远高|通货|部机|部长|部预|重的|金融|金阿|锁并|长华|长目|长约|阿隆|限制|隆索|难的|预测|预经|预计|高于"
+  ],
+  [
+   1797610894.1338851,
+   "0T|10|AU|Co|IX|TI|U1|X发|X客|X提|X的|as|ba|e客|e已|e系|in|nb|oi|se|一家|一小|一起|三方|与其|了一|事件|于A|仅限|仍然|他A|付或|以及|件仅|件通|份验|会安|供数|信息|停止|全事|全号|全社|关的|其他|凭证|分C|分客|务商|及与|及客|及登|及部|发生|号码|向A|商A|均未|安全|客户|家第|小部|就一|已停|已就|录凭|息以|或银|户数|户此|户相|户资|据C|据以|提供|支付|数据|方身|服务|未被|次事|止向|此次|涉及|然安|生的|登录|的一|的数|的系|相关|知了|码支|社会|第三|系统|统及|统涉|行信|被访|访问|证均|证服|资金|起安|身份|通知|部分|金仍|银行|问已|限于|验证"
   ]
  ],
  "futu": [
-  "futu:1007694189",
-  "futu:1007694123",
-  "futu:1007695720",
-  "futu:1007695717",
-  "futu:1007695715",
   "futu:1007695357",
   "futu:1007695298",
   "futu:1007695278",
@@ -12064,13 +12060,14 @@
   "futu:1007815151",
   "futu:1007815143",
   "futu:1007815134",
-  "futu:1007815129"
+  "futu:1007815129",
+  "futu:1007815911",
+  "futu:1007815887",
+  "futu:1007815878",
+  "futu:1007815844",
+  "futu:1007815839"
  ],
  "news_recent": [
-  [
-   1796927395.4607472,
-   "$nvda arrives ceo closed door house huang jensen nvidia testimony"
-  ],
   [
    1796927397.5632722,
    "driven geopolitics inflation pierrakakis risen"
@@ -15266,6 +15263,10 @@
   [
    1797610327.3918853,
    "can cnbc coding costs cut gemini google helium launches model"
+  ],
+  [
+   1797611125.9169488,
+   "coinbase confirms customer data identity incident involving one party providers security third verification"
   ]
  ],
  "opt_daily_embed": {
