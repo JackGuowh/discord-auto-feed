@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42986",
-  "truth:https://www.trumpstruth.org/statuses/43027",
   "truth:https://www.trumpstruth.org/statuses/43018",
   "truth:https://www.trumpstruth.org/statuses/43019",
   "truth:https://www.trumpstruth.org/statuses/43020",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/43983",
   "truth:https://www.trumpstruth.org/statuses/43984",
   "truth:https://www.trumpstruth.org/statuses/43985",
-  "truth:https://www.trumpstruth.org/statuses/43986"
+  "truth:https://www.trumpstruth.org/statuses/43986",
+  "truth:https://www.trumpstruth.org/statuses/43987",
+  "truth:https://www.trumpstruth.org/statuses/43988"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215049",
-  "wscn:3215047",
-  "wscn:3215046",
   "wscn:3215045",
   "wscn:3215044",
   "wscn:3215043",
@@ -1709,7 +1706,10 @@
   "wscn:3217787",
   "wscn:3217785",
   "wscn:3217784",
-  "wscn:3217772"
+  "wscn:3217772",
+  "wscn:3217792",
+  "wscn:3217791",
+  "wscn:3217790"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797615875.5320952,
+ "congress_last_check": 1797617723.2455747,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3614,7 +3614,7 @@
   "market_fg:2026-12-18",
   "movers_pre:2026-12-18"
  ],
- "earnings_last_check": 1797616910.9712152,
+ "earnings_last_check": 1797617608.0181053,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7262,10 +7262,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153884",
-  "tg:FinancialJuice/153883",
-  "tg:FinancialJuice/153882",
-  "tg:FinancialJuice/153881",
   "tg:FinancialJuice/153880",
   "tg:FinancialJuice/153879",
   "tg:FinancialJuice/153878",
@@ -8061,22 +8057,14 @@
   "tg:FinancialJuice/154692",
   "tg:FinancialJuice/154695",
   "tg:FinancialJuice/154694",
-  "tg:FinancialJuice/154696"
+  "tg:FinancialJuice/154696",
+  "tg:FinancialJuice/154700",
+  "tg:FinancialJuice/154699",
+  "tg:FinancialJuice/154698",
+  "tg:FinancialJuice/154697"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797390125.3271062,
-   "Sp|X今|ac|ce|eX|pa|一起|不构|与星|也不|了一|事件|人受|今晚|们在|件与|众也|伤对|公众|关没|危险|发生|受伤|器或|在星|在进|地的|场发|基地|天器|对公|小火|成危|我们|或正|无关|星舰|晚我|有人|构成|正在|没有|测试|火灾|灾该|生了|的测|的马|航天|舰基|舰航|行的|西测|试场|试无|该事|起小|进行|马西"
-  ],
-  [
-   1797390126.8437054,
-   "29|An|c股|hr|ic|nt|op|pi|ro|th|上涨|中上|交易|价在|在夜|夜盘|易中|涨2|盘交|股价"
-  ],
-  [
-   1797390994.51477,
-   "08|2台|3美|3迈|8S|8此|AM|An|DL|K海|Lu|MD|SK|c涨|en|hr|ic|me|m涨|nt|op|pi|ro|th|tu|um|一度|中拉|光科|前一|力士|升现|台积|士夜|夜盘|威尔|尔科|度跌|技A|拉升|指期|期货|此前|海力|涨0|涨超|涨近|现涨|电涨|盘中|盘涨|科技|积电|纳指|美光|货盘|超2|超3|跌近|迈威|近0|近2|近3"
-  ],
   [
    1797391312.6290474,
    "00|05|08|0指|50|8标|上涨|克指|升纳|国股|拉升|指数|指期|数期|斯达|普5|期货|标普|涨0|纳斯|美国|股指|货上|货拉|达克"
@@ -11264,13 +11252,21 @@
   [
    1797616899.7025337,
    "47|76|井数|国石|数4|油钻|石油|美国|钻井"
+  ],
+  [
+   1797617053.4588625,
+   "Al|Cl|Se|an|ce|dS|eC|er|es|ia|ic|li|ll|lo|nc|ou|rv|s将|s获|ud|vi|下A|中心|人工|克人|公司|准可|动密|可完|司旗|启动|大规|完成|密歇|将启|州设|州道|工智|市政|府批|得市|心项|成密|批准|据中|据公|政府|数据|施通|旗下|智能|根州|模数|歇根|瓦贾|目A|能数|获得|规模|设施|贾克|超大|通电|道瓦|项目"
+  ],
+  [
+   1797617305.8419068,
+   "0兆|14|2兆|32|40|4亿|Da|Do|Hy|ac|ag|al|at|a预|ca|c园|eD|er|gi|ia|le|ow|pe|rs|sc|ta|wa|yp|为1|亿美|元计|兆瓦|关键|划新|力容|区的|和3|园区|增4|容量|总投|投资|新增|瓦关|瓦电|电力|的总|算力|约为|美元|计D|计划|资约|量和|键算|预计"
+  ],
+  [
+   1797617307.914244,
+   "02|0A|0小|1与|20|22|24|25|26|27|28|29|2月|40|41|45|4核|5不|5此|6年|6放|7年|8年|9年|AI|BO|CB|CE|DP|E物|E降|GD|I相|O上|O发|O预|PC|P增|一步|三年|上半|上调|不过|与今|业率|为经|了未|二季|于第|今年|仍将|从2|价指|价格|会预|供支|储将|公室|关投|出仍|利率|力影|办公|加息|升至|半年|压力|发布|受通|后逐|告美|和利|和消|响C|回落|国会|国国|国实|在2|基金|增速|增长|失业|季度|实际|室C|将为|将从|将在|小幅|布的|幅升|年2|年P|年上|年底|年率|年的|年继|年维|年进|底的|度升|影响|心P|息联|投资|报告|持2|指数|据美|提供|撑随|支出|支撑|放缓|数年|新报|最新|月的|未来|来三|核心|根据|格回|此后|步回|步降|比C|测相|济增|济提|消费|源价|物价|率于|率降|率预|的2|的4|的最|的经|的预|相关|相比|着能|第二|算办|经济|继续|续加|维持|缓至|美国|美联|联储|联邦|胀压|胀和|能源|至2|至4|落失|落预|计2|计从|计将|计美|调了|费支|资和|过受|进一|逐步|通胀|速预|邦基|金利|长通|际G|降至|随着|预期|预测|预算|预计"
   ]
  ],
  "futu": [
-  "futu:1007699444",
-  "futu:1007699242",
-  "futu:1007700558",
-  "futu:1007700230",
   "futu:1007700139",
   "futu:1007701393",
   "futu:1007701366",
@@ -12066,13 +12062,13 @@
   "futu:1007819592",
   "futu:1007819589",
   "futu:1007819586",
-  "futu:1007819298"
+  "futu:1007819298",
+  "futu:1007820368",
+  "futu:1007820039",
+  "futu:1007819975",
+  "futu:1007819973"
  ],
  "news_recent": [
-  [
-   1796931198.1550117,
-   "3501 diesel futures gallon january nymex settle"
-  ],
   [
    1796931200.2189558,
    "9740 futures gas january mmbtu nat nymex settle"
@@ -15268,6 +15264,10 @@
   [
    1797614149.8866923,
    "asks banks bond clashes deal hyperscalers prevent quebec"
+  ],
+  [
+   1797617001.213969,
+   "$macro 472 476 actual baker count forecast hughes oil previous rig"
   ]
  ],
  "opt_daily_embed": {
