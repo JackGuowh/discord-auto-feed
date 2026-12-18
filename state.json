@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797595650.448868,
+ "congress_last_check": 1797597486.5718837,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797597256.4261417,
+ "earnings_last_check": 1797598071.5110514,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4054,7 +4054,7 @@
   "er:2026-12-18:DRI",
   "er:2026-12-18:WGO"
  ],
- "gas_last_check": 1797596335.4540899,
+ "gas_last_check": 1797597547.719383,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7255,7 +7255,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153825",
   "tg:FinancialJuice/153824",
   "tg:FinancialJuice/153823",
   "tg:FinancialJuice/153822",
@@ -8054,7 +8053,8 @@
   "tg:FinancialJuice/154624",
   "tg:FinancialJuice/154627",
   "tg:FinancialJuice/154626",
-  "tg:FinancialJuice/154625"
+  "tg:FinancialJuice/154625",
+  "tg:FinancialJuice/154628"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11260,10 +11260,6 @@
   ]
  ],
  "futu": [
-  "futu:1007680462",
-  "futu:1007680443",
-  "futu:1007680429",
-  "futu:1007680430",
   "futu:1007680402",
   "futu:1007680392",
   "futu:1007680258",
@@ -12059,13 +12055,13 @@
   "futu:1007795261",
   "futu:1007795220",
   "futu:1007795059",
-  "futu:1007794967"
+  "futu:1007794967",
+  "futu:1007797097",
+  "futu:1007797030",
+  "futu:1007796861",
+  "futu:1007796093"
  ],
  "news_recent": [
-  [
-   1796915316.188281,
-   "$ant actively amodei anthropic ceo china companies countries dario doubt inside major other plant russia spies trying"
-  ],
   [
    1796915556.1196918,
    "$googl cloud face google hugging next olmo tpus training"
@@ -15261,6 +15257,10 @@
   [
    1797592622.2515876,
    "$650 $680 citigroup cuts microsoft price target"
+  ],
+  [
+   1797597804.946488,
+   "$950 100 bofa global micron objective price raises research"
   ]
  ],
  "opt_daily_embed": {
