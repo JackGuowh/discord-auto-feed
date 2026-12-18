@@ -86,11 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/42997",
-  "truth:https://www.trumpstruth.org/statuses/42998",
-  "truth:https://www.trumpstruth.org/statuses/42999",
-  "truth:https://www.trumpstruth.org/statuses/42989",
-  "truth:https://www.trumpstruth.org/statuses/42990",
   "truth:https://www.trumpstruth.org/statuses/42991",
   "truth:https://www.trumpstruth.org/statuses/42988",
   "truth:https://www.trumpstruth.org/statuses/42987",
@@ -885,7 +880,12 @@
   "truth:https://www.trumpstruth.org/statuses/43974",
   "truth:https://www.trumpstruth.org/statuses/43976",
   "truth:https://www.trumpstruth.org/statuses/43977",
-  "truth:https://www.trumpstruth.org/statuses/43978"
+  "truth:https://www.trumpstruth.org/statuses/43978",
+  "truth:https://www.trumpstruth.org/statuses/43979",
+  "truth:https://www.trumpstruth.org/statuses/43980",
+  "truth:https://www.trumpstruth.org/statuses/43981",
+  "truth:https://www.trumpstruth.org/statuses/43982",
+  "truth:https://www.trumpstruth.org/statuses/43983"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797595470.8432996,
+ "earnings_last_check": 1797596466.4254816,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4054,7 +4054,7 @@
   "er:2026-12-18:DRI",
   "er:2026-12-18:WGO"
  ],
- "gas_last_check": 1797595105.9362943,
+ "gas_last_check": 1797596335.4540899,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11260,16 +11260,6 @@
   ]
  ],
  "futu": [
-  "futu:1007678684",
-  "futu:1007678600",
-  "futu:1007678592",
-  "futu:1007678566",
-  "futu:1007678547",
-  "futu:1007678543",
-  "futu:1007678528",
-  "futu:1007678514",
-  "futu:1007678397",
-  "futu:1007678356",
   "futu:1007678348",
   "futu:1007678291",
   "futu:1007678268",
@@ -12059,7 +12049,17 @@
   "futu:1007793311",
   "futu:1007793202",
   "futu:1007793030",
-  "futu:1007792548"
+  "futu:1007792548",
+  "futu:1007794394",
+  "futu:1007794344",
+  "futu:1007794285",
+  "futu:1007794235",
+  "futu:1007794236",
+  "futu:1007794198",
+  "futu:1007794189",
+  "futu:1007794160",
+  "futu:1007793829",
+  "futu:1007793588"
  ],
  "news_recent": [
   [
