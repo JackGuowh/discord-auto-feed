@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215021",
-  "wscn:3215019",
-  "wscn:3215024",
-  "wscn:3215023",
   "wscn:3215022",
   "wscn:3215028",
   "wscn:3215040",
@@ -1709,7 +1705,11 @@
   "wscn:3217769",
   "wscn:3217768",
   "wscn:3217767",
-  "wscn:3217766"
+  "wscn:3217766",
+  "wscn:3217777",
+  "wscn:3217775",
+  "wscn:3217773",
+  "wscn:3217776"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797612207.403949,
+ "congress_last_check": 1797614017.6388102,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3614,7 +3614,7 @@
   "market_fg:2026-12-18",
   "movers_pre:2026-12-18"
  ],
- "earnings_last_check": 1797613347.3858442,
+ "earnings_last_check": 1797614208.9345772,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4057,7 +4057,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797612851.8860888,
+ "gas_last_check": 1797614118.6939628,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4167,10 +4167,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMinwFBVV95cUxNNHZGYmg2SmpRdlNBQW1uTVBXWHRZZU9POFp3RTlrcmRfZjFSbFZzaE1uOTd3cVUzdnN1ODVlNTZsLVNfN1hpVzdIQWF4M3BaaTNlZmNIbEs4UElHWTJBVHVWNFNpdi04OU5zSTE0MC1yUXVxS3JrVW02Z0wwTHpXODNKbm5FZTZQN1l3U0l2N3lBT3o1RUJ4Q0NzamkzNTg",
-  "gas:CBMiqAFBVV95cUxNdUZtUGo1ZXJVT2JwSndia0o5aW81cUlMSHJqcXcwOTZhZ1Z0ZU1VZkdGMVgzckpraTJxWUVEemg5ZmluTUR3djhEWTZGOTJwV2h6M25YbVVNcDM0V2Q2RXlZeng1bWpZVi1EMnJudzFJLUJVVmIydWRjMmxoazZpVWpvaWJwOWZ6cTk4WDlnSDFBNExkMFpfazFCWDA1dVlZN2Vtb0tVbFM",
-  "gas:CBMiqwFBVV95cUxOaGZ6RG9TY3BlZFFhc0FjSldxZTBmbFZXSk85Tm1TbXNzLTNXdUZlZDhuY2pmb0JFNTNZaWdUOERjRF9kRkE5MUp2VkJpSi1HYzJTWHNaZXNxcDdqYV9vRmRXNDRYWG9fZkcxRGNQR2RKdDU2WFppRlNqYlpMSk9aTkVNY2lfcEM4Q3dIUFF0V1NJd2VWWmVyQ212bndWU0h5M1RIVDdlckRNZms",
-  "gas:CBMixwFBVV95cUxPdFVjZURtaERJRFp2dDFOUU83OXNWbVM3cDBSQVBJNzZnNkFLeEplOWp3OE1YUDdaTVBJTENQMmh1eEp5OHRVbVY0dEcwVFk5T3lCZlZGSFhscEl2RGxwWWc1YU9RWFV4OEJaVGtsa2tBbmdybE5CTEJGeVZ2ckNsdUV3VUowb2l1Nlh0aFp0eGVFQ015bERJclEyaWN2QXBSVXN4c1JOS1V2OHgzQkxoVEtEeHBPSldWZlVOTktjb3ktWEVxVjRV",
   "gas:CBMikwFBVV95cUxNaHQzVHVnWU91aDg5eTBiUUxjbU1CTXpGTDNVZXBISjlkZndKYW9KT0dNSEk1T0ZEZ3BzSi1mMTJjd0theTF4WTM0U3RTZkZjSXlTTGlRN1d5VkFHNVhQMVFqMHhPbHhZcTMySGM3U0dMY1JfVjhfZzBPcUNqb0VjXzhpRVdQQUxvM255WEhBZUVXQkE",
   "gas:CBMitAFBVV95cUxPOWFRNE8xT2lxeUF2bkRvcWYzM1Q1Mm05QVNmQ1RUbEVWTkJPVldYSzdodDV2QVpBZUVzR0hPNFVheXpxOEp4cUs4dXFTQ0RHMTRqTUthNC1kU192eFZqNHo0eW5lWWV3NEgxT0x1LXNlZ3JNNFAxNXVPMmdTTWc3M0tmc3hCRUNPck83N2ZMVFlicGRfYUxuNjJ4UWlGeVN2Y3pOSlctamU3QlIybktpcU43bng",
   "gas:CBMinAFBVV95cUxQYXRtd1FkUnNpNGMzQ2VfRXphYUpZbmpxVFF6ZXVSb2xnSmN5a19Od1YwTjhjYURCVlNJZXltSEtFb21XbzJEZ0hVWWhjZ1d2dHJZeXhzV2ROcmpxTlEwYTRGd29pNU8zNmp5SGRNSmpHUG51V0M4NGpCUGpDMGJLRkJ4dE43M0Y2TVNFVGc1TGJsTnZCVlowWV93THY",
@@ -4966,7 +4962,11 @@
   "gas:CBMikAFBVV95cUxNX1FIWW92TTZpUmVacE5FN21iMW5scVNEc3h2bDNONXJBWEFZbEZjcHA1WktralJvc2h2aGZSa1BNamw0aTVtaEVQQmdvSVJUZHo4b002Z0FnVlgzUzRDVHRhX3hvdVZHTERVeWJmNVRTNm9UOFBjX1RKYXFPcWw5YjBkOEc1RU9zeVQ5c1NFcUY",
   "gas:CBMi0wFBVV95cUxPWHdJQWUxN0E1ekc5VU05cFg0Ums0TjIzVWItVXNIQWVUa2FENnd1bXRRZ0JmQngxMFJuc3h3N3VvZHBuRmpIQkZ5S1JVSmhTaGhBajlKNXc1MVd0ZFg5dmM5OFdNVGNCRkRZR3p5dnVvT3NZamt0SGxBdmp4enJncDlKNFd2VldRRFp5UzhyYldGT0h5cDZZSkMtbTN0Zk9MQmY4YU9lVlRTZW5TeTVOSmlkQS1CeXYtZlVBenVQODFXcVhYbFZ1ekFGZ2laVXFLak9N",
   "gas:CBMid0FVX3lxTFBFOGlubjE2Q0VPMGhnZ0JFckk0ZHQ0TERIdC11NUF1Q3BfOFN3QjA4SnJMWWtRWUNlZUpPaVJkb2pHRjMxMXB2dk4yTko2end3VjVPaHpOMjgtRk1IdE50Yl9GZ2J4YjVPQndaTEJFeTUwUzQ3bk1z",
-  "gas:CBMiywFBVV95cUxORzdpa0tMRkgtazBQN1ZabDZWV3Qtb0t0ZXNVSWxNdEFGSTk5MUFiMThrNjRQUWI3S2k1WVBhRkx3STJ1VUZ2MnhvczNzZGF1SE95RlpVV3hwZVN1NHk2aml3azlVbERCQjdNOC1CVjBnRV9SR2pmb1Bac1dTX1dTM3RKdm9ycVRoSW5QclRYMFpPamszcmxhd2FRRzNDRUhFeFJOdkpyOWk3Ty1RVHlTdDNMSWkyOTgyVF9FSWd2WUpWLTdaRlRUNHo1WQ"
+  "gas:CBMiywFBVV95cUxORzdpa0tMRkgtazBQN1ZabDZWV3Qtb0t0ZXNVSWxNdEFGSTk5MUFiMThrNjRQUWI3S2k1WVBhRkx3STJ1VUZ2MnhvczNzZGF1SE95RlpVV3hwZVN1NHk2aml3azlVbERCQjdNOC1CVjBnRV9SR2pmb1Bac1dTX1dTM3RKdm9ycVRoSW5QclRYMFpPamszcmxhd2FRRzNDRUhFeFJOdkpyOWk3Ty1RVHlTdDNMSWkyOTgyVF9FSWd2WUpWLTdaRlRUNHo1WQ",
+  "gas:CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA",
+  "gas:CBMidEFVX3lxTFBVdHZNWER6WEZRLS1IVFF0eUgyUEJpWUxUWk9kOUV4dmZYYVRYQ1UycnlvSjEzTzZZbUxadU11cHUyOVFuTlROekFUUm1Ba2ZWVWxhZmpUeFVPcTZiVzFXOFlreG0xS2x3UGJJaTJMdHdoc0pE",
+  "gas:CBMiiwFBVV95cUxPRTc5dkowa3BHenlKdHRnNTZXV09nZWREa0FQb1A4SG5lOThaRW42bG14bEVVZTN5elRQLWxyYzJfV2xpMjVVSkM4U0R2MERTMWZyaG9pSC1yb1l0Mi1UQTdWSThZNzRJb2ZZOXdhYmwyZmYza0k0M2xxZmFaVEpkT051RThhcGZUdWpV",
+  "gas:CBMilwFBVV95cUxQdlVlbHNCOGlvdFpPbmdCNWhiWlQ4VjBESUp6c1Bkay1Zc0Z6b01Mc0c5NWtWaWF5d3l4ZWdIUXFqNFM0OWM2Q182TzFTX0UzZm9BSjJHdmZqNkpxbjZtRlVpdmlic3Zua1hMSk9zVjY3b3VRNmZheVphZ2pibTM0blFkcElaQVQ2TDBWY0FtSUJWTXZVZnBj"
  ],
  "shows_last_day": "2026-12-18",
  "shows_init": "2026-10-22",
@@ -7261,9 +7261,6 @@
  "opt_weekly": "2026-12-14",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153892",
-  "tg:FinancialJuice/153891",
-  "tg:FinancialJuice/153890",
   "tg:FinancialJuice/153889",
   "tg:FinancialJuice/153888",
   "tg:FinancialJuice/153887",
@@ -8060,26 +8057,13 @@
   "tg:FinancialJuice/154685",
   "tg:FinancialJuice/154684",
   "tg:FinancialJuice/154683",
-  "tg:FinancialJuice/154682"
+  "tg:FinancialJuice/154682",
+  "tg:FinancialJuice/154691",
+  "tg:FinancialJuice/154690",
+  "tg:FinancialJuice/154689"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797375989.6033442,
-   "CX|O的|PC|SP|Sp|XO|XS|ac|ce|eX|pa|们分|克希|分发|发S|向美|周开|国的|始向|子们|孩子|希望|开始|斯克|望本|本周|的孩|的股|美国|股票|马斯"
-  ],
-  [
-   1797376856.0335445,
-   "02|11|12|1月|24|29|2个|34|3的|4创|4折|9其|CE|CP|E价|E环|I和|I数|Ni|PC|PI|PP|Ti|ao|ck|ic|im|ir|kT|mi|os|ra|s在|三年|上涨|个月|为2|人士|价格|传声|储传|公布|其1|再次|创三|前预|化涨|升至|合年|同比|后大|和P|在C|士目|声筒|多数|大多|如果|将再|将升|布后|幅为|幅将|平如|年化|年来|录得|得接|心P|折合|指数|据公|接近|数将|数据|数预|新高|月同|月核|来新|果1|核心|格指|次录|比上|比涨|水平|测人|涨0|涨幅|环比|的通|目前|筒N|美联|联储|胀水|至3|计核|近3|通胀|预测|预计"
-  ],
-  [
-   1797377338.0103452,
-   "22|26|6亿|业园|为新|产业|亿美|作为|克萨|区所|县作|台积|园区|园项|国得|在地|地台|州州|州长|布拉|建芯|得克|所在|投资|拉索|择布|斯县|斯州|新园|新建|片产|电新|电选|目投|积电|索斯|美元|美国|芯片|萨斯|资额|达2|选择|长台|项目|额达"
-  ],
-  [
-   1797377512.9003937,
-   "12|15|2月|5日|主席|举行|习近|会晤|同美|国家|国总|在迈|地时|央视|家主|密同|席习|平同|平在|当地|总统|新闻|日国|时间|晤央|晤当|普举|月1|朗普|特朗|统特|美国|行会|视新|迈阿|近平|间1|阿密"
-  ],
   [
    1797378617.3348079,
    "02|20|27|7年|于2|初访|国财|将于|年初|根廷|森特|特将|美国|访问|贝森|财长|长贝|问阿|阿根"
@@ -11263,18 +11247,25 @@
   [
    1797613459.8028934,
    "11|12|16|1月|22|2日|6日|AO|CE|DA|EO|NV|O的|O董|VD|一步|万斯|不会|与副|与国|与特|为C|为英|也已|事会|于1|人并|仁勋|仍未|他们|代表|们便|任命|会也|会代|会决|会成|会披|会构|会致|会谈|伟达|便开|信美|充分|先后|克莱|克解|克认|全顾|全风|公司|公开|关键|决定|分回|前接|副总|务参|勋为|勋复|勋将|勋职|勋辞|原因|参议|又与|及财|受公|司当|司未|合适|同日|后与|听证|员会|员在|员布|员接|员科|命黄|响公|回复|回答|因称|国参|国家|在明|复仍|复职|复黄|姆斯|始与|委员|安全|官员|定恢|定美|家安|家情|对方|将影|少黄|已要|布克|年1|并于|并担|底前|府官|开听|开始|当时|影响|忧缺|总监|总统|恢复|情报|成员|成国|或闭|报总|报报|报道|披露|担忧|据纽|接受|接班|接触|政府|斯会|斯的|新任|方表|日他|日期|日至|日董|时报|时没|明年|明显|显合|普政|月1|月2|月底|有明|朗普|期间|未充|未来|来董|构成|森特|次日|步解|求董|求进|没有|特接|特朗|班人|的原|的回|的国|的接|监克|示黄|科里|称公|答关|约时|纽约|统万|缺少|美国|职不|职决|职务|职次|至1|致信|英伟|莱顿|董事|行委|表又|表示|西姆|要求|解释|触1|触并|认为|议员|议院|证或|谈对|贝森|财长|辞职|达N|达的|进一|适的|道英|释复|释重|里布|重新|银行|键问|长贝|门问|闭门|问西|问询|问题|间先|院银|险同|露黄|顾问|顿及|题要|风险|黄仁"
+  ],
+  [
+   1797613545.184448,
+   "02|0分|20|27|30|7年|AM|MZ|NO|O与|ZN|Zi|e签|in|ip|li|ne|pl|与Z|亚马|人机|供3|分钟|协议|年起|提供|无人|服务|机配|签署|署协|自2|议自|起提|送服|逊A|配送|钟无|马逊"
+  ],
+  [
+   1797613664.519857,
+   "00|06|0亿|0家|0指|10|12|14|15|20|22|26|2亿|32|44|4亿|50|51|5若|60|6至|AI|Al|In|I企|I热|I相|Me|Pl|aP|ab|at|a和|be|c和|c完|et|fo|ha|la|lp|ms|nc|or|ph|rm|sI|tI|ta|tf|t所|三季|上谷|上述|下降|业大|业正|业研|业第|两倍|中心|为疫|之际|之首|了股|于美|人工|亿美|以上|份股|企业|伟达|低水|信服|倍以|停了|元M|元为|元居|元而|入创|全暂|公司|关企|减股|出创|出达|出飙|则降|创新|创纪|到1|削减|前景|剔除|力度|加大|务板|升至|压美|发怀|司A|司的|同时|同期|同比|后最|向数|和A|和M|回报|回购|国A|国人|在的|在缩|块之|块资|增长|处于|大幅|大股|季度|完全|家A|对回|居所|工智|幅削|幅更|幅的|度的|度股|录的|心投|心的|怀疑|情后|愈发|成份|所在|所有|承压|投入|投资|报前|指数|据中|据显|支出|数成|数据|新高|时向|是高|显示|普5|景愈|智能|暂停|更是|最低|有板|服务|期标|本支|板块|标普|核心|模则|模同|模增|歌母|正在|母公|比下|水平|流承|潮核|热潮|现金|疑之|疫情|的2|的5|的两|的企|的股|的英|的资|的通|相关|研究|示同|票回|究追|第三|纪录|缩减|美元|美国|者对|而同|而股|股公|股票|能A|至1|至3|至创|若剔|英伟|行业|规模|谷歌|购力|购投|购数|购规|资本|资者|资金|踪的|达上|达到|达降|述降|追踪|通信|金流|金行|长1|际处|降2|降幅|降至|除加|飙升|首而|高现|高达"
+  ],
+  [
+   1797613888.4535773,
+   "13|17|1点|31|49|54|7刷|91|一度|中国|克金|刷新|国指|度涨|指数|数一|斯达|新日|日高|涨约|约1|纳斯|至5|达克|金龙|高至|龙中"
+  ],
+  [
+   1797614135.4038568,
+   "AI|I防|上任|个月|主党|人工|们将|任后|会上|党领|六个|内探|前六|力的|参议|后的|国会|国参|在前|在新|大的|将在|工智|强大|强有|我们|护措|护栏|探索|措施|新国|智能|月内|月探|有力|栏我|民主|的人|的前|索强|美国|能A|能防|舒默|袖舒|议院|防护|院民|领袖|默我"
   ]
  ],
  "futu": [
-  "futu:1007697348",
-  "futu:1007697248",
-  "futu:1007698522",
-  "futu:1007698489",
-  "futu:1007698062",
-  "futu:1007699043",
-  "futu:1007698972",
-  "futu:1007698971",
-  "futu:1007698930",
   "futu:1007698558",
   "futu:1007700060",
   "futu:1007700043",
@@ -12065,21 +12056,18 @@
   "futu:1007817141",
   "futu:1007817044",
   "futu:1007817038",
-  "futu:1007817005"
+  "futu:1007817005",
+  "futu:1007817985",
+  "futu:1007817946",
+  "futu:1007817935",
+  "futu:1007817731",
+  "futu:1007817716",
+  "futu:1007817627",
+  "futu:1007817538",
+  "futu:1007817459",
+  "futu:1007817445"
  ],
  "news_recent": [
-  [
-   1796930234.648218,
-   "crashed federal market president reserve stock trillion trump"
-  ],
-  [
-   1796930754.9074264,
-   "$msft band iis microsoft out releases security update"
-  ],
-  [
-   1796931137.441276,
-   "$81 barrel cents crude down futures nymex settle wti"
-  ],
   [
    1796931198.1550117,
    "3501 diesel futures gallon january nymex settle"
@@ -15267,6 +15255,18 @@
   [
    1797613344.835259,
    "chatgpt introduces marketing openai"
+  ],
+  [
+   1797613556.03061,
+   "$amzn amazon axios delivery drone first partnership taps zipline"
+  ],
+  [
+   1797613955.418341,
+   "democratic explore first guardrails leader months schumer senate strong"
+  ],
+  [
+   1797614149.8866923,
+   "asks banks bond clashes deal hyperscalers prevent quebec"
   ]
  ],
  "opt_daily_embed": {
