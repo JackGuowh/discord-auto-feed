@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15725",
   "tg:WatcherGuru/15724",
   "tg:WatcherGuru/15727",
   "tg:WatcherGuru/15731",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16851",
   "tg:WatcherGuru/16852",
   "tg:WatcherGuru/16853",
-  "tg:WatcherGuru/16855"
+  "tg:WatcherGuru/16855",
+  "tg:WatcherGuru/16856"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3612,7 +3612,7 @@
   "market_close:2026-12-17",
   "movers_post:2026-12-17"
  ],
- "earnings_last_check": 1797553562.6887007,
+ "earnings_last_check": 1797554724.9192595,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4052,7 +4052,7 @@
   "er:2026-12-17:NKE",
   "er:2026-12-17:BB"
  ],
- "gas_last_check": 1797553115.3279624,
+ "gas_last_check": 1797554338.081684,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11257,8 +11257,6 @@
   ]
  ],
  "futu": [
-  "futu:1007625461",
-  "futu:1007627015",
   "futu:1007626991",
   "futu:1007626918",
   "futu:1007626896",
@@ -12056,13 +12054,11 @@
   "futu:1007719416",
   "futu:1007719228",
   "futu:1007718781",
-  "futu:1007718725"
+  "futu:1007718725",
+  "futu:1007720181",
+  "futu:1007720149"
  ],
  "news_recent": [
-  [
-   1796911713.9609425,
-   "accelerate collaboration expand lockheed martin national openai productivity security support"
-  ],
   [
    1796912314.007926,
    "disappointed interest rates trump"
@@ -15258,6 +15254,10 @@
   [
    1797549311.0026083,
    "artex breaches chinese cyberattack government hacking news servers source terminal weapon"
+  ],
+  [
+   1797553968.864559,
+   "banks china cyberattacks face major originate powered suspected wave wsj"
   ]
  ],
  "opt_daily_embed": {
