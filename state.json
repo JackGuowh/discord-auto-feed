@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15751",
   "tg:WatcherGuru/15753",
   "tg:WatcherGuru/15754",
   "tg:WatcherGuru/15756",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16874",
   "tg:WatcherGuru/16873",
   "tg:WatcherGuru/16875",
-  "tg:WatcherGuru/16876"
+  "tg:WatcherGuru/16876",
+  "tg:WatcherGuru/16877"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3616,7 +3616,7 @@
   "market_close:2026-12-18",
   "movers_post:2026-12-18"
  ],
- "earnings_last_check": 1797682323.1199038,
+ "earnings_last_check": 1797683138.1458051,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4059,7 +4059,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797681845.6922824,
+ "gas_last_check": 1797683072.9502048,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4169,7 +4169,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMimwFBVV95cUxQYTJjZ0x6Z0xvS0wyRmxQU1JjM2dFMDZrV3VVSmQxeHFkSE1nMWdDaW5rUHRZUkpNdDlwc0RMUW5TOExqR3NDWFIyb0tvOXRyN0ZXdHBEeDBaZF94RUZwMF9Wa0NKOVdyRnZwRms4NzlNS0h2U0theUJLbDhCTU1PcmFrWjl4WUNEMU5hOENnd0cxQ0JMMVdmYVp4MA",
   "gas:CBMi6gFBVV95cUxOWXZ0WFM5bGFNTWtlQXhKS3hkU2o3OU45RkMwbzd1NEJ1eWpKby1SdXEyZ1FrQkFnX0hCbDVLRDN5dU8xVW0xYUpDemNfcHczamlCTThINE1DWmVTaXJEdHRPd0psZnFaVU5lakU4dFZ2ZU5IMEhiRVBjWW04dlRwdGVGel9ObDRLdFg1T2xvSF9qdDJ4WERDSVBtV2FSZUZlM1djc0lvTXNuM1NWTDJiTWZqczZEdW5CR3IySmFCcGJkeXhpdG5MazJKQzNVWWpsYS1BUHdpNkFUblpqbzR0LTJEWTV0ZTBKblE",
   "gas:CBMiiAJBVV95cUxPNnpQV2pjRjA2cHUzbXdrRjJMdXRvSEY0TTdPb0NnV3dCRFhicXlfNl9Jel9CT3ZLYzhNREF6R0kzVURpUGdNc1k5Yy1LNHZ1UU1zSFo2bHc2YnlwWW90Q2k0cF81MHZfZ2JCaThhWFI3VTU2V3QtSExfRG5HREpHZVZ1TDVlTTMyOE1CVlZrQWo3NkM4QklQTTJUbDFTNFJZNjFGTTRmNEh6bUEyOTFueEVUZklyQVdXY183UVh1cF85S2J5NmZXZ2JlclV4bHF1a3VLSUszQ2JueVZRT2VlZlk1UktuYXFSU2N1NERtYzhvUmJuZ2RPOU9JaEhRUVBSRVFZY21tYUw",
   "gas:CBMiwAFBVV95cUxNSVBDdTFyd3FjNkJER1VGbjE3ckEwbkVpaUFqX1FRMDlZWENJM1RTSkdnRmZXX1dQcHI1eWdqSGFubnJvazZsWXRmWWdidmFTRnF4eHpfNkdDXy1idHpad0ZMcVFwQTN4Rm1zNng3TGNTZmYyTGEtSFg5Ulg0VG5yc0FWc1BDbW1VZGRzc3NqemFZUDZQOGVMb3pVdWd5YXpzaHowdHI4NkFCOVRCMVhBYW1NNWFQN0ppNFB6YUR4TzU",
@@ -4968,7 +4967,8 @@
   "gas:CBMirAFBVV95cUxOOG9Gamp1ekc3UUkzMHlNMF93Tl82blhkOTlVZl9EdHJDMkw2MlhybU10dzAzajZoc0RKOE5CR0F4OWxwZUVydE12cHpEdkFra1dTNFdXbkZLUHRhcUVUVjRXUXN4TFFVNURhVzRMSUk3YUJkMkZtc3psekszcTNJQTRvN3JfbjNTRXhDc1BUaWtCRl83bjJqYkJ0alN5Z0tWOS1Ddmx0bzUxM3BJ",
   "gas:CBMiogFBVV95cUxNd2RPRzRybWxVMV9zVDltc3ZDMHJHTEFhM1h0WWpvb20zenltRGhmcE1ORXNtenJFaENwdW9ZVHRLMDNKTUxuSzJ4ZHpzbXh2dnBFeEJiM1NLQ2wtZUJGcVF6aEw0SzV0ZnZiSFBjWHI3bzI2UXRZcHhoWk1aVFo2Yy13QTd6dmNMNEwxbmo0MHlUX0RESnktVzZLWm5teFhZR2fSAacBQVVfeXFMTmhNSi01azc1SlhVazRGS3lqQUxtVERGMVRwellneWdOdGxzNk4teXRZRDJ1Nzd5Rk8yclNOS0h6VTNDU3hkblQ0cHJsV1JfWVdYT3otLVo5djRmaFpMS3phcHp1ZDNNbkx6bGJXQ2Rpa0lHaWZBUnFYS1FHZ0tCVER0WWJVNDhKT1ByN083YlVwZ3lfWVh0YUtBcmJjdDRDWndyTlJDTkU",
   "gas:CBMikgFBVV95cUxNTUhFYzBsbUNYS3kwUDFrc2ZOMGc4NHNYRm5MaGdBTmMzS0dfX0FWYnFtcWR1YjZESjViSGtqSUxqSlRCRGVKTWgyRjQ4T19kUXkyTVVCSVhGclg2TmVRSjUwQkdzQzlrWE5RSmlvVGVRYnNWVHZvSnZSeVhrZWVjNlE3VmZ0R1BlN2dTMHNDY2xGUQ",
-  "gas:CBMipgFBVV95cUxNcDlUVEpLWjlrUUFNU3NCWTVCMDFKWXhyd2lCamZfeFJXN09waklCRXFfX2hzZ25HQ3VVbEZCa2s0LUQ1bHZPdktBWWw1YlZHWmVJM1RoMXV5QVZscjZFMFdBQzJxNFp5VVQ5T1ZBTTQ1UkNqWV9rdTdLcDBxWWZlLTU0MTNGRzVlX0Z5X0F6NU9VbDZpTDRXSnpLQjVEMno5Ry1YT1JB"
+  "gas:CBMipgFBVV95cUxNcDlUVEpLWjlrUUFNU3NCWTVCMDFKWXhyd2lCamZfeFJXN09waklCRXFfX2hzZ25HQ3VVbEZCa2s0LUQ1bHZPdktBWWw1YlZHWmVJM1RoMXV5QVZscjZFMFdBQzJxNFp5VVQ5T1ZBTTQ1UkNqWV9rdTdLcDBxWWZlLTU0MTNGRzVlX0Z5X0F6NU9VbDZpTDRXSnpLQjVEMno5Ry1YT1JB",
+  "gas:CBMitwFBVV95cUxQc2dQeFlKNkY5SndZaHNxV2pQUml2MFRKVjV5ZFlyVGJaQmpMS2dRQS1QbHV0cEpheC1rdE85MHYxNEkySlEzT3hQOFA0Z0gwMFE1cTF2UDJnRzAtVU1Ca3JIbDBrTjEteXVMMzJSR2pxbjY1cmFFek9WdTlYUFRFSHJkekJsQXliWm1jc2JITVNmeGVDUGF4NVAxRWxhcDF6NWlkb05HT1FMajFvNTE0WHJwU1F5WHPSAbYBQVVfeXFMTVRFRDllei1lTGpUUVJqVktCX3dmU09QV054U01UQmxocjBVZEFhY1ZiQ3k2RTVGUDd0VmtZeG1fWjNiTTMyZWUyNGpFVHlKaEJyQlFJb09XTmxjUFFHZU5Ja1EtcjM2RGNiTmJ1Y0hwanRraGdnTmJxaEVhVWZyMnc1UW5MTHpXRFZ4OGZVaVdaSmt3Z081dVBpSUYwbExIZktXYWhfeE5ZQkNncTBoSTVVZDJWb1E"
  ],
  "shows_last_day": "2026-12-18",
  "shows_init": "2026-10-22",
@@ -8073,10 +8073,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797429829.0699368,
-   "一些|业其|业存|中一|中在|中心|乎集|事鲍|些企|企业|似乎|储理|其中|回报|在少|在治|型企|外风|大型|存在|将带|少数|带来|心投|投资|报似|据中|数大|数据|曼数|来额|治理|理事|理问|美联|联储|资回|这将|问题|集中|题这|额外|风险|鲍曼"
-  ],
   [
    1797429830.4422345,
    "事鲍|储理|准备|备调|如有|对适|当政|径的|政策|整对|曼如|有需|理事|的看|看法|策路|美联|联储|要准|调整|路径|适当|需要|鲍曼"
@@ -11272,12 +11268,13 @@
   [
    1797681955.2727416,
    "3月|CE|Di|EO|OO|On|O时|eD|ey|is|ne|sn|y战|不断|业的|业适|乔什|什达|仇者|今年|价停|任C|企业|体企|体行|停滞|公司|关注|到关|化的|受到|变化|司股|士尼|复仇|媒体|官乔|家百|尼C|尼首|席执|年3|年媒|应不|忧这|成焦|战略|执行|投资|担忧|接任|断变|日让|时公|月接|末日|注达|滞投|点复|焦点|略受|略成|百年|的O|的媒|的能|盟末|罗今|罗的|者担|者联|联盟|股价|能力|行业|行官|让迪|资者|达马|这家|迪士|适应|首席|马罗"
+  ],
+  [
+   1797682407.9761367,
+   "00|02|09|0座|10|12|13|14|19|20|24|26|27|2座|2月|35|3个|40|44|49|4亿|5亿|6上|7年|7座|93|97|9日|AY|DA|IO|NI|OD|Y2|一样|上线|上蔚|个区|中换|主要|举办|五代|亿次|今晚|代蔚|供充|供换|便截|充换|全国|其中|再建|划再|前蔚|办的|加密|加快|加油|加电|务超|区县|区和|县县|县的|县通|后蔚|和1|和加|和高|国主|国布|在今|在全|城区|完成|密城|对全|局1|已经|布局|年蔚|度2|座充|座换|座累|建1|建设|快补|成对|截至|持续|换电|推进|提供|斌表|方便|日蔚|晚举|月1|服务|李斌|来加|来在|来换|来李|来计|样方|次其|次目|油一|电县|电和|电服|电站|电网|的N|的建|的换|的覆|目前|示第|站4|站上|站持|站累|第五|累计|线后|经完|络已|络持|络的|续加|续推|网络|能网|至1|蔚来|补能|表示|要高|覆盖|计划|计提|让加|设速|超1|超2|进换|通让|速和|速度|速的|高速"
   ]
  ],
  "futu": [
-  "futu:1007736450",
-  "futu:1007736441",
-  "futu:1007736426",
   "futu:1007736414",
   "futu:1007736413",
   "futu:1007736408",
@@ -12074,7 +12071,10 @@
   "futu:1007865091",
   "futu:1007865714",
   "futu:1007865700",
-  "futu:1007865493"
+  "futu:1007865493",
+  "futu:1007866340",
+  "futu:1007866323",
+  "futu:1007866016"
  ],
  "news_recent": [
   [
