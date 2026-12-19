@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215158",
   "wscn:3215161",
   "wscn:3215171",
   "wscn:3215168",
@@ -1709,7 +1708,8 @@
   "wscn:3217948",
   "wscn:3217968",
   "wscn:3217967",
-  "wscn:3217969"
+  "wscn:3217969",
+  "wscn:3217973"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3616,7 +3616,7 @@
   "market_close:2026-12-18",
   "movers_post:2026-12-18"
  ],
- "earnings_last_check": 1797678980.9847467,
+ "earnings_last_check": 1797679783.5566537,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4059,7 +4059,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797678114.3796449,
+ "gas_last_check": 1797679365.84666,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4169,7 +4169,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMihgJBVV95cUxQTFRZTGhkeDktUXRuX3ZBQWJ5TG92Sm5XeFJqenVETEJzZElSZjloUkNKNUs5QlBUd01kOG1jbU5BZTBlSkw0Z0Q0MFRZSmxpbUVKUTZ0bFh3blRGYlpRRWxyUGtvRHR0WkxLZ0FsbXZkSXNPcDhWTHA4NXZvTWhqOUNnSXZwSzF6cEIySGNKVkotVUl0TlVtZXRYb1ZlT2puekY2dVR2dXZ0YnZ5bHRidElSNDgxSk5SRUxuQ25kQXE2bzZrdU1GVWxDSDdNLWtwRkhhS2xmWXhJWXp5Q1hOREZSVUM0UDZRS3FaSDZ6b2laNnpacWk5eVFkUHZPVnVYeXA3OFpR",
   "gas:CBMi_wFBVV95cUxNaUxFWmJaM285T0ZQYnBvV253TmxSanF4VERaT0JKNmRFcktHSGdZb1N4dUtENnZKVDN6bnNZaU5HYjh6ZjNlSF9ta1N2TjlnQVZZNXlmakJ4cndoZDJNbHVwbW9UUnQ0c3lwYTV0cFBOa19QdUJEWWlCdlFNRW42WlhnVjZ0SWptVmE3dE9RLWY4RDVHVUNpLXp0NFVSYTV5MVhESDZOdVlEZGlBaHBPSDJXQWd5Tld6T3JuVmFid3hDX1RiVkJUdEphOFpuSEdfNkxVc1BYaHI0djMxMW1WTEVrcEczWUd1Y3h3NG1VOHAzbU5CRTlmMUF0QkF1M0U",
   "gas:CBMimwFBVV95cUxQYTJjZ0x6Z0xvS0wyRmxQU1JjM2dFMDZrV3VVSmQxeHFkSE1nMWdDaW5rUHRZUkpNdDlwc0RMUW5TOExqR3NDWFIyb0tvOXRyN0ZXdHBEeDBaZF94RUZwMF9Wa0NKOVdyRnZwRms4NzlNS0h2U0theUJLbDhCTU1PcmFrWjl4WUNEMU5hOENnd0cxQ0JMMVdmYVp4MA",
   "gas:CBMi6gFBVV95cUxOWXZ0WFM5bGFNTWtlQXhKS3hkU2o3OU45RkMwbzd1NEJ1eWpKby1SdXEyZ1FrQkFnX0hCbDVLRDN5dU8xVW0xYUpDemNfcHczamlCTThINE1DWmVTaXJEdHRPd0psZnFaVU5lakU4dFZ2ZU5IMEhiRVBjWW04dlRwdGVGel9ObDRLdFg1T2xvSF9qdDJ4WERDSVBtV2FSZUZlM1djc0lvTXNuM1NWTDJiTWZqczZEdW5CR3IySmFCcGJkeXhpdG5MazJKQzNVWWpsYS1BUHdpNkFUblpqbzR0LTJEWTV0ZTBKblE",
@@ -4968,7 +4967,8 @@
   "gas:CBMifkFVX3lxTE81TGIwaElmbjItbHEtby1zaHZvdmxic1RFSjdkSThRUE9XM29yOHB5N3Z1VWZ0cmVzc1h5ckxTMGNlNkhJRHpoRFIzZDNFREMtY3RkdGNMY08zV0JCSFl6eDc4ZjZRSkVaOThzaXRwUDhhSmpVdWZoV3NZSUg0QQ",
   "gas:CBMi4wFBVV95cUxObTZ5RXFnOUJTcXdIc2tIb3ZuUjRZZG5JX3ZsRy1seW5Pb1cydFlOcnpQZmVYNnFQUTdGcjRGSDNxUGJtYzhDcDM5dkZKUXpIMWFJN0lHMVBVcGNLVlpOQzJRejNucU0yMmFNWm5YZWZXLTZWUlU0TkFFMXl6cWNZN3ZQWWtGNk82cFZtNEJGT2p5dmxnX2VEc2tSa1pQU3VhTDViNEFjdDZoRlQ2NGhjN3JXbGtiT2VzX1p6bnhHY2NHWUhHa3l3UWFiZ3gzN2FBT01oTVZLTjlBbDEwbUFPYkRwcw",
   "gas:CBMirAFBVV95cUxOOG9Gamp1ekc3UUkzMHlNMF93Tl82blhkOTlVZl9EdHJDMkw2MlhybU10dzAzajZoc0RKOE5CR0F4OWxwZUVydE12cHpEdkFra1dTNFdXbkZLUHRhcUVUVjRXUXN4TFFVNURhVzRMSUk3YUJkMkZtc3psekszcTNJQTRvN3JfbjNTRXhDc1BUaWtCRl83bjJqYkJ0alN5Z0tWOS1Ddmx0bzUxM3BJ",
-  "gas:CBMiogFBVV95cUxNd2RPRzRybWxVMV9zVDltc3ZDMHJHTEFhM1h0WWpvb20zenltRGhmcE1ORXNtenJFaENwdW9ZVHRLMDNKTUxuSzJ4ZHpzbXh2dnBFeEJiM1NLQ2wtZUJGcVF6aEw0SzV0ZnZiSFBjWHI3bzI2UXRZcHhoWk1aVFo2Yy13QTd6dmNMNEwxbmo0MHlUX0RESnktVzZLWm5teFhZR2fSAacBQVVfeXFMTmhNSi01azc1SlhVazRGS3lqQUxtVERGMVRwellneWdOdGxzNk4teXRZRDJ1Nzd5Rk8yclNOS0h6VTNDU3hkblQ0cHJsV1JfWVdYT3otLVo5djRmaFpMS3phcHp1ZDNNbkx6bGJXQ2Rpa0lHaWZBUnFYS1FHZ0tCVER0WWJVNDhKT1ByN083YlVwZ3lfWVh0YUtBcmJjdDRDWndyTlJDTkU"
+  "gas:CBMiogFBVV95cUxNd2RPRzRybWxVMV9zVDltc3ZDMHJHTEFhM1h0WWpvb20zenltRGhmcE1ORXNtenJFaENwdW9ZVHRLMDNKTUxuSzJ4ZHpzbXh2dnBFeEJiM1NLQ2wtZUJGcVF6aEw0SzV0ZnZiSFBjWHI3bzI2UXRZcHhoWk1aVFo2Yy13QTd6dmNMNEwxbmo0MHlUX0RESnktVzZLWm5teFhZR2fSAacBQVVfeXFMTmhNSi01azc1SlhVazRGS3lqQUxtVERGMVRwellneWdOdGxzNk4teXRZRDJ1Nzd5Rk8yclNOS0h6VTNDU3hkblQ0cHJsV1JfWVdYT3otLVo5djRmaFpMS3phcHp1ZDNNbkx6bGJXQ2Rpa0lHaWZBUnFYS1FHZ0tCVER0WWJVNDhKT1ByN083YlVwZ3lfWVh0YUtBcmJjdDRDWndyTlJDTkU",
+  "gas:CBMikgFBVV95cUxNTUhFYzBsbUNYS3kwUDFrc2ZOMGc4NHNYRm5MaGdBTmMzS0dfX0FWYnFtcWR1YjZESjViSGtqSUxqSlRCRGVKTWgyRjQ4T19kUXkyTVVCSVhGclg2TmVRSjUwQkdzQzlrWE5RSmlvVGVRYnNWVHZvSnZSeVhrZWVjNlE3VmZ0R1BlN2dTMHNDY2xGUQ"
  ],
  "shows_last_day": "2026-12-18",
  "shows_init": "2026-10-22",
@@ -8073,10 +8073,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797429708.8479362,
-   "事鲍|储理|境已|已显|收紧|显著|曼近|期金|环境|理事|美联|联储|著收|融环|近期|金融|鲍曼"
-  ],
   [
    1797429768.877243,
    "上升|下降|两年|事鲍|于能|人工|停滞|储理|升源|去两|和人|工智|已停|年通|建设|成本|智能|曼过|期上|本和|源于|源成|滞近|理事|程已|美联|联储|胀下|能建|能源|过去|近期|进程|通胀|降进|鲍曼"
@@ -11272,10 +11268,13 @@
   [
    1797675578.238706,
    "18|8日|AI|I监|I设|一届|为人|主党|事项|人工|优先|会优|会参|会履|会的|先事|先推|克舒|党在|党拟|党计|党领|关立|划在|初期|动A|动相|华社|参议|国会|国国|在新|在美|将是|届国|履职|工智|护栏|拟在|推动|新一|新华|日表|是民|智能|最高|期推|查克|栏将|民主|法新|法美|的最|监管|相关|示为|立法|管护|管立|置监|美国|美新|美民|职初|能A|舒默|表示|袖查|计划|议院|设置|院民|项民|领袖|高优|默1"
+  ],
+  [
+   1797679421.1964211,
+   "00|0亿|0磅|10|12|13|18|20|2月|3笔|4个|5亿|60|75|77|8日|一共|个国|中包|中批|主党|之际|了2|了面|交军|亿美|以军|以及|以色|价值|企图|会强|会推|会议|会通|但没|体的|作出|值1|值约|假期|元但|元的|党籍|共向|具体|军售|准向|出售|出说|列出|务院|包括|单中|单是|即将|参议|及价|发布|向4|向以|向国|启假|员即|员沙|员美|售价|售对|售当|售清|售美|售项|器装|国会|国作|国务|国国|国家|国政|国方|国民|图绕|在国|地弹|地时|声明|备声|天美|央视|头以|家的|对以|对象|将开|就具|布声|府企|府在|府批|开启|弹头|弹等|弹钻|强行|当地|当天|总金|息称|意图|截弹|批准|批评|报了|拦截|括了|推进|提交|政府|新闻|方面|日晚|日美|时间|明中|明称|明美|明说|是意|晚间|月1|有就|有消|期之|本次|次一|次对|欣发|武器|民主|沙欣|没有|消息|清单|炸弹|的1|的军|的拦|的武|目总|磅级|称当|称本|称美|笔军|等央|籍参|约6|级炸|绕过|美元|美国|美政|美议|色列|行推|装备|视新|议员|评称|说明|说本|象国|过国|进对|通报|金额|钻地|间1|间发|际提|院1|面向|面有|项目|额7"
   ]
  ],
  "futu": [
-  "futu:1007736532",
   "futu:1007736526",
   "futu:1007736527",
   "futu:1007736508",
@@ -12074,7 +12073,8 @@
   "futu:1007863354",
   "futu:1007863240",
   "futu:1007863113",
-  "futu:1007864072"
+  "futu:1007864072",
+  "futu:1007864135"
  ],
  "news_recent": [
   [
