@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15753",
   "tg:WatcherGuru/15754",
   "tg:WatcherGuru/15756",
   "tg:WatcherGuru/15757",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16873",
   "tg:WatcherGuru/16875",
   "tg:WatcherGuru/16876",
-  "tg:WatcherGuru/16877"
+  "tg:WatcherGuru/16877",
+  "tg:WatcherGuru/16879"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3616,7 +3616,7 @@
   "market_close:2026-12-18",
   "movers_post:2026-12-18"
  ],
- "earnings_last_check": 1797691853.8765817,
+ "earnings_last_check": 1797692727.2841923,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -11275,11 +11275,6 @@
   ]
  ],
  "futu": [
-  "futu:1007742304",
-  "futu:1007744963",
-  "futu:1007744954",
-  "futu:1007744887",
-  "futu:1007744884",
   "futu:1007746233",
   "futu:1007746204",
   "futu:1007746166",
@@ -12074,13 +12069,14 @@
   "futu:1007870007",
   "futu:1007870001",
   "futu:1007870584",
-  "futu:1007870543"
+  "futu:1007870543",
+  "futu:1007870848",
+  "futu:1007870845",
+  "futu:1007870843",
+  "futu:1007870840",
+  "futu:1007870837"
  ],
  "news_recent": [
-  [
-   1796939798.750252,
-   "ability can chains chips committee democrat especially get himes house intel leaky negligence one protect ranking retrospective supply view"
-  ],
   [
    1796941224.7537785,
    "7wcj4c0eek autonomous developing disclose engineer google here https quits read senior warns weapons www"
@@ -15276,6 +15272,10 @@
   [
    1797645079.3834653,
    "admin arms billion bypasses ce8tx94d32 congress disclose here https israel nearly offensive pushing read sales through trump www"
+  ],
+  [
+   1797692548.5593731,
+   "bank cyberattacks disrupt executives financial hackers may preparing system through warn"
   ]
  ],
  "opt_daily_embed": {
