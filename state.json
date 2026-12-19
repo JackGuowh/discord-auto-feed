@@ -86,9 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43025",
-  "truth:https://www.trumpstruth.org/statuses/43026",
-  "truth:https://www.trumpstruth.org/statuses/43016",
   "truth:https://www.trumpstruth.org/statuses/43017",
   "truth:https://www.trumpstruth.org/statuses/43032",
   "truth:https://www.trumpstruth.org/statuses/43028",
@@ -885,7 +882,10 @@
   "truth:https://www.trumpstruth.org/statuses/43992",
   "truth:https://www.trumpstruth.org/statuses/43993",
   "truth:https://www.trumpstruth.org/statuses/43994",
-  "truth:https://www.trumpstruth.org/statuses/43995"
+  "truth:https://www.trumpstruth.org/statuses/43995",
+  "truth:https://www.trumpstruth.org/statuses/43996",
+  "truth:https://www.trumpstruth.org/statuses/43997",
+  "truth:https://www.trumpstruth.org/statuses/43998"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3616,7 +3616,7 @@
   "market_close:2026-12-18",
   "movers_post:2026-12-18"
  ],
- "earnings_last_check": 1797719363.461511,
+ "earnings_last_check": 1797720042.0266285,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4059,7 +4059,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797718823.1272042,
+ "gas_last_check": 1797720042.290179,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
