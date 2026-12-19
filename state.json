@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43018",
   "truth:https://www.trumpstruth.org/statuses/43019",
   "truth:https://www.trumpstruth.org/statuses/43020",
   "truth:https://www.trumpstruth.org/statuses/43021",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/43985",
   "truth:https://www.trumpstruth.org/statuses/43986",
   "truth:https://www.trumpstruth.org/statuses/43987",
-  "truth:https://www.trumpstruth.org/statuses/43988"
+  "truth:https://www.trumpstruth.org/statuses/43988",
+  "truth:https://www.trumpstruth.org/statuses/43989"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215165",
-  "wscn:3215164",
   "wscn:3215163",
   "wscn:3215167",
   "wscn:3215176",
@@ -1709,7 +1707,9 @@
   "wscn:3217978",
   "wscn:3217977",
   "wscn:3217976",
-  "wscn:3217985"
+  "wscn:3217985",
+  "wscn:3217989",
+  "wscn:3217988"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797680343.9025147,
+ "congress_last_check": 1797682200.2159352,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3616,7 +3616,7 @@
   "market_close:2026-12-18",
   "movers_post:2026-12-18"
  ],
- "earnings_last_check": 1797681457.9553986,
+ "earnings_last_check": 1797682323.1199038,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4059,7 +4059,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797680584.039143,
+ "gas_last_check": 1797681845.6922824,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4169,7 +4169,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi_wFBVV95cUxNaUxFWmJaM285T0ZQYnBvV253TmxSanF4VERaT0JKNmRFcktHSGdZb1N4dUtENnZKVDN6bnNZaU5HYjh6ZjNlSF9ta1N2TjlnQVZZNXlmakJ4cndoZDJNbHVwbW9UUnQ0c3lwYTV0cFBOa19QdUJEWWlCdlFNRW42WlhnVjZ0SWptVmE3dE9RLWY4RDVHVUNpLXp0NFVSYTV5MVhESDZOdVlEZGlBaHBPSDJXQWd5Tld6T3JuVmFid3hDX1RiVkJUdEphOFpuSEdfNkxVc1BYaHI0djMxMW1WTEVrcEczWUd1Y3h3NG1VOHAzbU5CRTlmMUF0QkF1M0U",
   "gas:CBMimwFBVV95cUxQYTJjZ0x6Z0xvS0wyRmxQU1JjM2dFMDZrV3VVSmQxeHFkSE1nMWdDaW5rUHRZUkpNdDlwc0RMUW5TOExqR3NDWFIyb0tvOXRyN0ZXdHBEeDBaZF94RUZwMF9Wa0NKOVdyRnZwRms4NzlNS0h2U0theUJLbDhCTU1PcmFrWjl4WUNEMU5hOENnd0cxQ0JMMVdmYVp4MA",
   "gas:CBMi6gFBVV95cUxOWXZ0WFM5bGFNTWtlQXhKS3hkU2o3OU45RkMwbzd1NEJ1eWpKby1SdXEyZ1FrQkFnX0hCbDVLRDN5dU8xVW0xYUpDemNfcHczamlCTThINE1DWmVTaXJEdHRPd0psZnFaVU5lakU4dFZ2ZU5IMEhiRVBjWW04dlRwdGVGel9ObDRLdFg1T2xvSF9qdDJ4WERDSVBtV2FSZUZlM1djc0lvTXNuM1NWTDJiTWZqczZEdW5CR3IySmFCcGJkeXhpdG5MazJKQzNVWWpsYS1BUHdpNkFUblpqbzR0LTJEWTV0ZTBKblE",
   "gas:CBMiiAJBVV95cUxPNnpQV2pjRjA2cHUzbXdrRjJMdXRvSEY0TTdPb0NnV3dCRFhicXlfNl9Jel9CT3ZLYzhNREF6R0kzVURpUGdNc1k5Yy1LNHZ1UU1zSFo2bHc2YnlwWW90Q2k0cF81MHZfZ2JCaThhWFI3VTU2V3QtSExfRG5HREpHZVZ1TDVlTTMyOE1CVlZrQWo3NkM4QklQTTJUbDFTNFJZNjFGTTRmNEh6bUEyOTFueEVUZklyQVdXY183UVh1cF85S2J5NmZXZ2JlclV4bHF1a3VLSUszQ2JueVZRT2VlZlk1UktuYXFSU2N1NERtYzhvUmJuZ2RPOU9JaEhRUVBSRVFZY21tYUw",
@@ -4968,7 +4967,8 @@
   "gas:CBMi4wFBVV95cUxObTZ5RXFnOUJTcXdIc2tIb3ZuUjRZZG5JX3ZsRy1seW5Pb1cydFlOcnpQZmVYNnFQUTdGcjRGSDNxUGJtYzhDcDM5dkZKUXpIMWFJN0lHMVBVcGNLVlpOQzJRejNucU0yMmFNWm5YZWZXLTZWUlU0TkFFMXl6cWNZN3ZQWWtGNk82cFZtNEJGT2p5dmxnX2VEc2tSa1pQU3VhTDViNEFjdDZoRlQ2NGhjN3JXbGtiT2VzX1p6bnhHY2NHWUhHa3l3UWFiZ3gzN2FBT01oTVZLTjlBbDEwbUFPYkRwcw",
   "gas:CBMirAFBVV95cUxOOG9Gamp1ekc3UUkzMHlNMF93Tl82blhkOTlVZl9EdHJDMkw2MlhybU10dzAzajZoc0RKOE5CR0F4OWxwZUVydE12cHpEdkFra1dTNFdXbkZLUHRhcUVUVjRXUXN4TFFVNURhVzRMSUk3YUJkMkZtc3psekszcTNJQTRvN3JfbjNTRXhDc1BUaWtCRl83bjJqYkJ0alN5Z0tWOS1Ddmx0bzUxM3BJ",
   "gas:CBMiogFBVV95cUxNd2RPRzRybWxVMV9zVDltc3ZDMHJHTEFhM1h0WWpvb20zenltRGhmcE1ORXNtenJFaENwdW9ZVHRLMDNKTUxuSzJ4ZHpzbXh2dnBFeEJiM1NLQ2wtZUJGcVF6aEw0SzV0ZnZiSFBjWHI3bzI2UXRZcHhoWk1aVFo2Yy13QTd6dmNMNEwxbmo0MHlUX0RESnktVzZLWm5teFhZR2fSAacBQVVfeXFMTmhNSi01azc1SlhVazRGS3lqQUxtVERGMVRwellneWdOdGxzNk4teXRZRDJ1Nzd5Rk8yclNOS0h6VTNDU3hkblQ0cHJsV1JfWVdYT3otLVo5djRmaFpMS3phcHp1ZDNNbkx6bGJXQ2Rpa0lHaWZBUnFYS1FHZ0tCVER0WWJVNDhKT1ByN083YlVwZ3lfWVh0YUtBcmJjdDRDWndyTlJDTkU",
-  "gas:CBMikgFBVV95cUxNTUhFYzBsbUNYS3kwUDFrc2ZOMGc4NHNYRm5MaGdBTmMzS0dfX0FWYnFtcWR1YjZESjViSGtqSUxqSlRCRGVKTWgyRjQ4T19kUXkyTVVCSVhGclg2TmVRSjUwQkdzQzlrWE5RSmlvVGVRYnNWVHZvSnZSeVhrZWVjNlE3VmZ0R1BlN2dTMHNDY2xGUQ"
+  "gas:CBMikgFBVV95cUxNTUhFYzBsbUNYS3kwUDFrc2ZOMGc4NHNYRm5MaGdBTmMzS0dfX0FWYnFtcWR1YjZESjViSGtqSUxqSlRCRGVKTWgyRjQ4T19kUXkyTVVCSVhGclg2TmVRSjUwQkdzQzlrWE5RSmlvVGVRYnNWVHZvSnZSeVhrZWVjNlE3VmZ0R1BlN2dTMHNDY2xGUQ",
+  "gas:CBMipgFBVV95cUxNcDlUVEpLWjlrUUFNU3NCWTVCMDFKWXhyd2lCamZfeFJXN09waklCRXFfX2hzZ25HQ3VVbEZCa2s0LUQ1bHZPdktBWWw1YlZHWmVJM1RoMXV5QVZscjZFMFdBQzJxNFp5VVQ5T1ZBTTQ1UkNqWV9rdTdLcDBxWWZlLTU0MTNGRzVlX0Z5X0F6NU9VbDZpTDRXSnpLQjVEMno5Ry1YT1JB"
  ],
  "shows_last_day": "2026-12-18",
  "shows_init": "2026-10-22",
@@ -8073,14 +8073,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797429774.5208433,
-   "2的|下跌|事鲍|价格|储理|可能|回落|如果|很快|快回|曼如|果能|标水|格继|水平|源价|理事|的目|目标|继续|续下|美联|联储|胀可|能很|能源|至2|落至|跌通|通胀|鲍曼"
-  ],
-  [
-   1797429827.6970086,
-   "中心|事鲍|储理|前景|和金|定带|带来|建设|心建|据中|数据|景和|曼数|来风|济前|理事|稳定|经济|给经|美联|联储|融稳|设给|金融|风险|鲍曼"
-  ],
   [
    1797429829.0699368,
    "一些|业其|业存|中一|中在|中心|乎集|事鲍|些企|企业|似乎|储理|其中|回报|在少|在治|型企|外风|大型|存在|将带|少数|带来|心投|投资|报似|据中|数大|数据|曼数|来额|治理|理事|理问|美联|联储|资回|这将|问题|集中|题这|额外|风险|鲍曼"
@@ -11272,12 +11264,17 @@
   [
    1797681452.1316767,
    "00|01|02|03|09|0座|10|12|13|19|20|21|24|26|27|2座|2月|35|38|40|44|50|52|6上|7年|7座|8其|92|95|97|9他|9日|CE|Da|EO|IO|NI|OD|O李|ay|y2|上蔚|中换|事长|人董|今日|他还|充换|其中|创始|前蔚|发表|在今|增1|始人|宣布|已达|布2|年目|座2|座充|座换|座蔚|息在|技讯|换电|数1|数2|斌发|斌蔚|斌透|新增|新浪|日晚|日的|晚间|月1|李斌|来N|来充|来创|来换|标新|次数|浪科|消息|演讲|电次|电站|的蔚|目前|目标|科技|站4|站已|站新|董事|蔚来|表演|讯1|讲李|达1|还宣|透露|长C|间消|露目"
+  ],
+  [
+   1797681661.865549,
+   "业伙|中获|了捷|争夺|伙伴|伴被|内瑞|华尔|商业|在争|夺委|委内|家族|尔街|得了|报特|拉金|指在|捷径|族的|日报|普家|朗普|特朗|瑞拉|的过|的阿|矿的|程中|联酋|获得|街日|被指|过程|酋商|金矿|阿联"
+  ],
+  [
+   1797681955.2727416,
+   "3月|CE|Di|EO|OO|On|O时|eD|ey|is|ne|sn|y战|不断|业的|业适|乔什|什达|仇者|今年|价停|任C|企业|体企|体行|停滞|公司|关注|到关|化的|受到|变化|司股|士尼|复仇|媒体|官乔|家百|尼C|尼首|席执|年3|年媒|应不|忧这|成焦|战略|执行|投资|担忧|接任|断变|日让|时公|月接|末日|注达|滞投|点复|焦点|略受|略成|百年|的O|的媒|的能|盟末|罗今|罗的|者担|者联|联盟|股价|能力|行业|行官|让迪|资者|达马|这家|迪士|适应|首席|马罗"
   ]
  ],
  "futu": [
-  "futu:1007736508",
-  "futu:1007736509",
-  "futu:1007736475",
   "futu:1007736450",
   "futu:1007736441",
   "futu:1007736426",
@@ -12074,7 +12071,10 @@
   "futu:1007864072",
   "futu:1007864135",
   "futu:1007865378",
-  "futu:1007865091"
+  "futu:1007865091",
+  "futu:1007865714",
+  "futu:1007865700",
+  "futu:1007865493"
  ],
  "news_recent": [
   [
