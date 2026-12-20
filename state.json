@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15763",
   "tg:WatcherGuru/15767",
   "tg:WatcherGuru/15768",
   "tg:WatcherGuru/15770",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16882",
   "tg:WatcherGuru/16883",
   "tg:WatcherGuru/16884",
-  "tg:WatcherGuru/16886"
+  "tg:WatcherGuru/16886",
+  "tg:WatcherGuru/16888"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797792702.9897175,
+ "earnings_last_check": 1797793386.4250755,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4060,7 +4060,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797791661.1358347,
+ "gas_last_check": 1797792910.6600556,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11277,7 +11277,6 @@
   ]
  ],
  "futu": [
-  "futu:1007778521",
   "futu:1007778254",
   "futu:1007778166",
   "futu:1007778134",
@@ -12076,13 +12075,10 @@
   "futu:1007883616",
   "futu:1007883615",
   "futu:1007883583",
-  "futu:1007883537"
+  "futu:1007883537",
+  "futu:1007883729"
  ],
  "news_recent": [
-  [
-   1796944075.2538474,
-   "accusing advancing also autonomous can creation develop development enable engineer engineered faster google handle humans pace pandemics reckless resigns senior using warned warning weapons years"
-  ],
   [
    1796949202.6095223,
    "fed killing market president trump"
@@ -15278,6 +15274,10 @@
   [
    1797783162.8457987,
    "$msft agent attacker can capabilities ceo creating cybersecurity faster fixed message microsoft nadella nation now once persistent required satya send simple someone state they threats unleash warns"
+  ],
+  [
+   1797792904.784169,
+   "$nvda center establish health help israel mental nvidia predict research risks"
   ]
  ],
  "opt_daily_embed": {
