@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215213",
   "wscn:3215247",
   "wscn:3215239",
   "wscn:3215263",
@@ -1709,7 +1708,8 @@
   "wscn:3218038",
   "wscn:3218040",
   "wscn:3218039",
-  "wscn:3218045"
+  "wscn:3218045",
+  "wscn:3218046"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797737171.839865,
+ "congress_last_check": 1797739018.0734243,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3616,7 +3616,7 @@
   "market_close:2026-12-18",
   "movers_post:2026-12-18"
  ],
- "earnings_last_check": 1797738696.1728501,
+ "earnings_last_check": 1797739317.9544828,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -11276,8 +11276,6 @@
   ]
  ],
  "futu": [
-  "futu:1007755497",
-  "futu:1007755463",
   "futu:1007755234",
   "futu:1007755235",
   "futu:1007755168",
@@ -12075,7 +12073,9 @@
   "futu:1007875550",
   "futu:1007874778",
   "futu:1007875712",
-  "futu:1007875669"
+  "futu:1007875669",
+  "futu:1007875797",
+  "futu:1007875778"
  ],
  "news_recent": [
   [
