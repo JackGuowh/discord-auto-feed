@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15761",
   "tg:WatcherGuru/15762",
   "tg:WatcherGuru/15763",
   "tg:WatcherGuru/15767",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16880",
   "tg:WatcherGuru/16881",
   "tg:WatcherGuru/16882",
-  "tg:WatcherGuru/16883"
+  "tg:WatcherGuru/16883",
+  "tg:WatcherGuru/16884"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797777474.738232,
+ "congress_last_check": 1797779281.0958285,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797778943.1837404,
+ "earnings_last_check": 1797779880.8339987,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4060,7 +4060,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797778085.293011,
+ "gas_last_check": 1797779343.9363008,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6338,7 +6338,6 @@
   "tg:disclosetv/22457"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45748",
   "tg:insiderpaper/45747",
   "tg:insiderpaper/45746",
   "tg:insiderpaper/45745",
@@ -7137,7 +7136,8 @@
   "tg:insiderpaper/46602",
   "tg:insiderpaper/46603",
   "tg:insiderpaper/46604",
-  "tg:insiderpaper/46605"
+  "tg:insiderpaper/46605",
+  "tg:insiderpaper/46606"
  ],
  "opt_daily": "2026-12-18",
  "opt_flow_last": 1793045302.4056692,
@@ -11277,9 +11277,6 @@
   ]
  ],
  "futu": [
-  "futu:1007772198",
-  "futu:1007771626",
-  "futu:1007775703",
   "futu:1007775413",
   "futu:1007775037",
   "futu:1007774761",
@@ -12076,7 +12073,10 @@
   "futu:1007881642",
   "futu:1007881606",
   "futu:1007881704",
-  "futu:1007881759"
+  "futu:1007881759",
+  "futu:1007881927",
+  "futu:1007881928",
+  "futu:1007881926"
  ],
  "news_recent": [
   [
