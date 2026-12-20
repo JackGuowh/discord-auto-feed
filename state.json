@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15762",
   "tg:WatcherGuru/15763",
   "tg:WatcherGuru/15767",
   "tg:WatcherGuru/15768",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16881",
   "tg:WatcherGuru/16882",
   "tg:WatcherGuru/16883",
-  "tg:WatcherGuru/16884"
+  "tg:WatcherGuru/16884",
+  "tg:WatcherGuru/16886"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797781471.8908906,
+ "congress_last_check": 1797783284.4998236,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797782997.002634,
+ "earnings_last_check": 1797783708.3804712,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -11277,10 +11277,6 @@
   ]
  ],
  "futu": [
-  "futu:1007774267",
-  "futu:1007774244",
-  "futu:1007773973",
-  "futu:1007777069",
   "futu:1007777015",
   "futu:1007777007",
   "futu:1007776953",
@@ -12076,13 +12072,13 @@
   "futu:1007882084",
   "futu:1007882075",
   "futu:1007882076",
-  "futu:1007882074"
+  "futu:1007882074",
+  "futu:1007882380",
+  "futu:1007882348",
+  "futu:1007882337",
+  "futu:1007882313"
  ],
  "news_recent": [
-  [
-   1796941462.1891277,
-   "answer ceo chairman committee crawford disappointed failure house huang intelligence jensen nvidia questions some"
-  ],
   [
    1796944075.2538474,
    "accusing advancing also autonomous can creation develop development enable engineer engineered faster google handle humans pace pandemics reckless resigns senior using warned warning weapons years"
@@ -15278,6 +15274,10 @@
   [
    1797699429.9943194,
    "$spcx 000 2027 aboard already begin begun businesses elon generation homes internet launching mbps musk nearly next offering powered satellites spacex speeds starlink starship upgrade"
+  ],
+  [
+   1797783162.8457987,
+   "$msft agent attacker can capabilities ceo creating cybersecurity faster fixed message microsoft nadella nation now once persistent required satya send simple someone state they threats unleash warns"
   ]
  ],
  "opt_daily_embed": {
