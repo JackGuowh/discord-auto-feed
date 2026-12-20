@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215214",
   "wscn:3215213",
   "wscn:3215247",
   "wscn:3215239",
@@ -1709,7 +1708,8 @@
   "wscn:3218032",
   "wscn:3218038",
   "wscn:3218040",
-  "wscn:3218039"
+  "wscn:3218039",
+  "wscn:3218045"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797735358.4263165,
+ "congress_last_check": 1797737171.839865,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3616,7 +3616,7 @@
   "market_close:2026-12-18",
   "movers_post:2026-12-18"
  ],
- "earnings_last_check": 1797737086.4118323,
+ "earnings_last_check": 1797737727.6272976,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4059,7 +4059,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797736166.3122137,
+ "gas_last_check": 1797737421.17239,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4169,7 +4169,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMijAFBVV95cUxQejBnS2FVc3F4TFVFQkliTy11dW9nZWQwUEFIR0NFLVE0OWZ6VTQzQjZNM2JhUzkxM2JNLXVIS0dmcDZudVFlRW0xOWFQRDJXd2pvRlk1czF1WGozbzdQelY5Zi1sY1NveWptdmFmemktUmM5UnJLOFg3c3Rib2kzR1U2N2ppUHJYSVl5Qg",
   "gas:CBMijAFBVV95cUxObTBGSFNZdnRkWnVOMmVSM3R4bTFCWFlFWUpPazk2SjJUMUNkRTB4LTZKdU9EYmtpanJpQkRadlA1UDBGWW1BdmMyRzdWZHhuNzZJMEh6YWVUYzEzYjJBZlAwblp4MDdhX0M0UlZ4TXJKMjc5MlBkaGxYVkhXSWVRdkd5RWVxY3NMeGxfMQ",
   "gas:CBMihAJBVV95cUxQTDdjVDZncUU3anNCRVBPSS11bWsyUUF0V3RjdnZJN1JOT2k2dU9OaVZFbkdBSjVWNlRpQjhfT2ZwcTJRdDk2SXFMa1pRUjFLVERMMnhvS1dXa2ZLLXhaeUNtRnItbjVDaGwzOGlSYnRibHlWV0dwNk91MlBLUWNLX2oxRkF6TDlZQThTN0g5bnJpVjRHOWxjUGo4cHJuVFJKMFhWU2pIUkRJUDlrV0hsMjBZNGlsdmp2YWpwNFpkdzFQWVlvTF9EbmxUc29uNml3VFNfVGowMEllN0ZlYzJyM1JfODlwYWFlRi0yNkhLcHNiZlpwNjdxWS0wVi1HajFjVUh1ZQ",
   "gas:CBMiekFVX3lxTFB6QUxRMjJIdXA5TlFCRDVsdlYyQm1YUjRQQVdiWEltakxJWHYyOVJvUVpqb29hVFltakFxRFZ6cFZyMmxsbHF0LUZTXzZCN1g0MEVjbEtaRmpUMjdmOEV6RlZFcGt1VVpmNjNDZnRIOGF0UW1uMG93V3lB",
@@ -4968,7 +4967,8 @@
   "gas:CBMihAFBVV95cUxOOVJUWWRzQ2lIRXllVU94NzhsY3Z3SlJGU0pDN2d3QmlVczFaVTdjb1RhdWVUTVU4VHRSaHpiWXN0Um9fQ1JRNnF5NnZvRHBHNjdYRWZUZ25VUmFubXpXNW9pSmFlbWNsc1p3X2F4aVdPYWptZ0RHYlVVVjRoZWRMb180MnrSAYoBQVVfeXFMUGNYNDRtSk8yNVhnNEFLY2k4Z3dISTkxdFowT3FaQlRmZ3lFUmV0RFNQcHNJYmRpQXVSX1poWGpvQTBGTEVURk9aNkJyMjZBTmtEcUJEUm1WS0lmM0hRdnc0MkVkUm5aUXlEMmNNTEFLLVRyanJHRzZsVHBxMnZPSnhiOXhDZThqUjZ3",
   "gas:CBMicEFVX3lxTE0xWXROZXdjYUx6ZzM0VVlqY2tXNGhENktoVzFTUkJXUWVLOWM4YVhWVk1XdHFRX2hCNm9mTFdQem9ad2g3S0NvbDZBd0JfczRlTHVmX2FVQ21LZ1VnZHd2elk2a0JKc3FTRi1yclp1cmE",
   "gas:CBMimwFBVV95cUxPbkIyT1pOQlA2SnJEVWowS0xORWNCVDJOQ21DeTB1dF9YMUxCUUo3eGFqNTdNV0V2TF95NnFiX25uUnVfTlZyZXF3M3FoYVc4d1lpUkREVGQ5NXJDREFySnRUWGlzZDZRbG0yN0Nma0FEXzdVTFNuODdnTkFmN0xnSDM3Z0FjVldHcFI5V3JkLWpuaXM4Sm9kNkt6Yw",
-  "gas:CBMiX0FVX3lxTE9vaGFEeFRUSWR6S0s1TE9iNTBwNmRWZmRWdFJXX0tJa21aOGxLdjQ3VlRoM2puUGJRcHRnNWFvUkU4ckFydlhKZFJCd29EYnFCcEt6bFQtQUdlRm4ybG00"
+  "gas:CBMiX0FVX3lxTE9vaGFEeFRUSWR6S0s1TE9iNTBwNmRWZmRWdFJXX0tJa21aOGxLdjQ3VlRoM2puUGJRcHRnNWFvUkU4ckFydlhKZFJCd29EYnFCcEt6bFQtQUdlRm4ybG00",
+  "gas:CBMiRkFVX3lxTE5sWUZubVBFWnF0aGJIRGl2dnFLcnZYS0xNZDUwT2VJZ3RqUmpFRzJhQ3ZjVWhta25lUmowbTJ0Y1dKdTVfN1E"
  ],
  "shows_last_day": "2026-12-19",
  "shows_init": "2026-10-22",
@@ -8074,14 +8074,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797430811.1278834,
-   "00|0亿|60|AA|AP|LO|O致|PL|一部|为其|于在|亿美|作为|供应|元美|其6|到端|力于|国打|国投|在美|应链|打造|承诺|投资|果A|片供|的一|端到|端芯|美元|美国|致力|芯片|苹果|诺的|资承|造端|部分|链作"
-  ],
-  [
-   1797431026.901806,
-   "事鲍|件让|储理|关条|关注|关重|再次|切关|前需|加息|场进|密切|市场|息前|整至|曼再|条件|次加|注相|源市|理事|相关|美联|联储|能源|至关|行调|让能|调整|进行|重要|需密|鲍曼"
-  ],
   [
    1797431142.9300375,
    "00|02|07|0指|12|16|20|25|26|2月|48|50|5年|5特|5至|6年|6日|72|88|89|8美|98|AI|I热|I领|Sp|X的|ac|ce|eX|pa|一年|上涨|下历|下的|下跌|不断|与S|乐观|二收|于4|交易|今年|以及|以来|价不|价势|价收|价自|值较|元的|公司|创下|判破|前创|前涨|动特|势将|历史|及与|发逾|受投|史新|史高|司在|吐此|周二|四年|回吐|在A|域的|对该|将录|局持|已蒸|市值|布局|年1|年以|年前|年度|年来|度下|度推|录得|得四|态度|投资|拉市|拉股|持乐|指数|挫2|推动|收于|收盘|数今|断回|斯拉|新高|日受|易谈|普5|月1|来上|来重|来随|来首|标普|次年|此前|涨0|涨幅|温以|潮降|点2|点已|热潮|特斯|的交|的历|的布|盘特|着A|破裂|美元|者对|而标|股价|自一|至周|蒸发|裂特|观态|该公|谈判|资者|跌而|较一|逾2|重挫|降温|随着|领域|首次|高以|高点"
@@ -11273,11 +11265,17 @@
   [
    1797734431.2225397,
    "02|0日|12|20|26|2月|6媒|AY|DA|IO|NI|OD|Y2|一些|一方|上蔚|下滑|不仅|不大|与这|举办|么新|也尽|也有|于强|些传|些供|些年|仅仅|仅是|件供|价来|企供|会上|传统|但油|体沟|作比|供应|依赖|依靠|做电|入困|共济|关系|准化|出现|分化|划等|前更|力帮|办的|助陷|努力|势供|化工|化电|化芯|发就|召改|号召|同时|同舟|响应|善供|回应|困境|在1|场但|境的|增长|多成|大分|大努|大家|大幅|大李|如果|如电|媒体|家同|就不|就能|尽最|属于|工作|市场|帮助|幅下|年出|并推|应号|应性|应车|应链|强势|很多|很大|性研|意那|成本|推进|改善|斌回|斌表|斌说|新能|方面|日举|时也|时蔚|明供|是依|更依|最大|月2|有一|有做|本在|本而|李斌|来一|来推|来李|来竞|果没|标准|此前|比如|池芯|汽车|沟通|没有|油车|济同|浪费|消除|源汽|滑如|片属|片规|现很|生意|电池|电芯|电车|的N|的供|的增|研发|示汽|竞争|等适|系同|系就|约很|约成|统零|而不|能源|能节|舟共|节约|芯标|芯片|蔚来|表示|规划|说蔚|费就|费并|赖油|车企|车供|车市|车生|车的|车销|近些|这些|进标|进透|适应|透明|通会|那么|部件|量大|链也|链关|链大|链此|链消|链近|链难|销量|长与|降价|除浪|陷入|难题|零部|靠降|面响|题消"
+  ],
+  [
+   1797737588.4409509,
+   "AI|I智|Ph|Si|e等|ho|iP|ir|i团|i智|ne|on|ri|一代|一则|上运|为S|习研|代A|代智|以支|任务|优化|位为|体并|体建|体苹|作内|使其|信息|全球|公司|关岗|其能|内容|划面|则招|务同|包括|化模|发可|发布|发新|可在|司正|同时|向全|周发|器学|团队|在i|在打|在研|在设|型使|型运|备上|备端|够理|大规|大语|学习|完成|容包|岗位|工作|工程|布的|师工|并完|并计|建模|息称|成任|户群|户请|打造|招聘|括训|持在|支持|效率|新一|时优|智能|最大|本周|机器|果S|果本|模型|模机|模的|正在|正研|求并|率以|球最|理解|用户|的一|的新|的用|相关|研发|研究|称公|程师|究工|端运|等设|练大|署相|群部|聘信|能体|能够|苹果|行效|行的|规模|解用|言模|计划|训练|设备|语言|请求|运行|造新|部署|队正|面向"
+  ],
+  [
+   1797737887.1970592,
+   "02|20|26|6媒|AY|DA|IO|NI|OD|Y2|一种|上蔚|不同|业决|业取|个问|为这|他认|以让|价内|企的|会上|体沟|使用|保障|信运|像去|内是|决策|包含|卡按|去电|发团|取舍|可以|可能|同的|后续|否包|含在|和后|商业|商开|回应|团队|在N|在车|好的|媒体|就像|应智|开户|式可|式这|户手|手机|护更|按需|收费|斌回|方式|是一|是不|是否|是更|智驾|更好|更有|有保|本身|机卡|李斌|来李|模式|沟通|用可|电信|的商|的方|的研|研发|种商|种模|策智|续维|维护|能是|舍就|营商|蔚来|认为|让车|话题|费是|费话|身是|车价|车企|运营|这个|这种|通会|问题|队和|需使|题他|题本|驾收"
   ]
  ],
  "futu": [
-  "futu:1007755613",
-  "futu:1007755523",
   "futu:1007755497",
   "futu:1007755463",
   "futu:1007755234",
@@ -12075,7 +12073,9 @@
   "futu:1007875476",
   "futu:1007875560",
   "futu:1007875550",
-  "futu:1007874778"
+  "futu:1007874778",
+  "futu:1007875712",
+  "futu:1007875669"
  ],
  "news_recent": [
   [
