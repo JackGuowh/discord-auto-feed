@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15767",
   "tg:WatcherGuru/15768",
   "tg:WatcherGuru/15770",
   "tg:WatcherGuru/15771",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16883",
   "tg:WatcherGuru/16884",
   "tg:WatcherGuru/16886",
-  "tg:WatcherGuru/16888"
+  "tg:WatcherGuru/16888",
+  "tg:WatcherGuru/16889"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797792456.476385,
+ "congress_last_check": 1797794257.6763382,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797793386.4250755,
+ "earnings_last_check": 1797794258.039027,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4060,7 +4060,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797792910.6600556,
+ "gas_last_check": 1797794137.5290515,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -8076,10 +8076,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797431900.643802,
-   "04|09|11|14|19|1全|2医|4原|4标|5全|9保|9能|ET|F涨|F科|F跌|TF|业E|体E|保健|健板|全球|初行|医疗|半导|原材|各异|块涨|块跌|导体|异半|技板|技股|技行|指数|数E|料板|普科|材料|板块|标普|涨0|涨1|涨5|涨超|涨跌|源板|球科|球航|疗业|盘初|科技|空业|美股|股指|股盘|能源|航空|行业|超1|超2|跌0|跌1|跌各|跌超"
-  ],
-  [
    1797431967.4635258,
    "11|1C|5N|7甲|BI|Ce|Co|EB|EN|IR|IU|NE|N升|RE|SI|Sy|US|We|as|av|br|eW|ea|eb|em|er|e升|ms|or|ra|re|sS|st|s升|te|ve|ys|云计|务商|势C|升势|升逾|商延|延续|文升|日升|昨日|服务|甲骨|算服|续昨|美股|股云|计算|逾1|逾3|逾5|逾7|骨文"
   ],
@@ -11274,12 +11270,13 @@
   [
    1797788756.1548603,
    "16|3时|45|5分|6次|75|CX|O星|PC|SP|Sp|XO|XS|ac|ce|eX|pa|下午|中部|为4|于今|于美|些时|今天|件对|候进|况天|分钟|划于|利程|前团|午3|发射|口将|启目|团队|国中|在持|天晚|天气|对发|射的|射窗|将于|度为|开启|持续|时候|时开|时间|星舰|晚些|有利|条件|次试|正在|气条|气状|测天|状况|的发|的有|监测|目前|程度|窗口|第1|续监|美国|舰第|行7|计划|试飞|进行|部时|钟的|间下|队正|飞计"
+  ],
+  [
+   1797793828.5304723,
+   "AO|DA|NV|O据|VD|与以|中心|以色|伟达|作开|列舍|医疗|发研|合作|场消|将与|巴医|市场|开发|心合|息英|据称|消息|疗中|研究|称将|究中|舍巴|色列|英伟|达N"
   ]
  ],
  "futu": [
-  "futu:1007778254",
-  "futu:1007778166",
-  "futu:1007778134",
   "futu:1007778122",
   "futu:1007777884",
   "futu:1007777885",
@@ -12076,7 +12073,10 @@
   "futu:1007883615",
   "futu:1007883583",
   "futu:1007883537",
-  "futu:1007883729"
+  "futu:1007883729",
+  "futu:1007883798",
+  "futu:1007883791",
+  "futu:1007883781"
  ],
  "news_recent": [
   [
