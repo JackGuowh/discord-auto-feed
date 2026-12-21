@@ -3619,7 +3619,7 @@
   "market_fg:2026-12-21",
   "movers_pre:2026-12-21"
  ],
- "earnings_last_check": 1797882643.8328547,
+ "earnings_last_check": 1797883495.0278597,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4062,7 +4062,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797882341.3511236,
+ "gas_last_check": 1797883556.5361881,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6345,7 +6345,6 @@
   "tg:disclosetv/22461"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45755",
   "tg:insiderpaper/45754",
   "tg:insiderpaper/45753",
   "tg:insiderpaper/45752",
@@ -7144,7 +7143,8 @@
   "tg:insiderpaper/46617",
   "tg:insiderpaper/46618",
   "tg:insiderpaper/46619",
-  "tg:insiderpaper/46620"
+  "tg:insiderpaper/46620",
+  "tg:insiderpaper/46621"
  ],
  "opt_daily": "2026-12-18",
  "opt_flow_last": 1793045302.4056692,
@@ -11284,8 +11284,6 @@
   ]
  ],
  "futu": [
-  "futu:1007846490",
-  "futu:1007846472",
   "futu:1007846463",
   "futu:1007846446",
   "futu:1007846848",
@@ -12083,13 +12081,11 @@
   "futu:1007954585",
   "futu:1007955275",
   "futu:1007955249",
-  "futu:1007955234"
+  "futu:1007955234",
+  "futu:1007955937",
+  "futu:1007955626"
  ],
  "news_recent": [
-  [
-   1797000477.802059,
-   "fed goolsbee job market stable"
-  ],
   [
    1797000479.7412026,
    "area fed goolsbee inflation problem"
@@ -15285,6 +15281,10 @@
   [
    1797882635.752219,
    "$ant 240 276 already anthropic any automate biological both campaigns capabilities cheating chemical claude completed cyber cyberattacks delayed develop during early even evidence experimental experts found freelance hasn hide human humans influence launched matched measures minutes model models needed newest news opus outperformed page political powerful professionals projects publicly release released releases replace researchers safeguards safety setup simulated sonnet source strengthen strongest take terminal tested tests today tried version weapons weeks without"
+  ],
+  [
+   1797883256.3793297,
+   "accounts children history investment largest like nation one our president rocket ship trump"
   ]
  ],
  "opt_daily_embed": {
