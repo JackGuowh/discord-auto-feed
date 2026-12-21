@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215634",
-  "wscn:3215650",
-  "wscn:3215649",
   "wscn:3215648",
   "wscn:3215647",
   "wscn:3215646",
@@ -1709,7 +1706,10 @@
   "wscn:3218545",
   "wscn:3218544",
   "wscn:3218552",
-  "wscn:3218546"
+  "wscn:3218546",
+  "wscn:3218556",
+  "wscn:3218554",
+  "wscn:3218553"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15776",
   "tg:WatcherGuru/15777",
   "tg:WatcherGuru/15778",
   "tg:WatcherGuru/15779",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16894",
   "tg:WatcherGuru/16896",
   "tg:WatcherGuru/16897",
-  "tg:WatcherGuru/16898"
+  "tg:WatcherGuru/16898",
+  "tg:WatcherGuru/16900"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797860446.464794,
+ "congress_last_check": 1797862254.6478813,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3616,9 +3616,10 @@
   "market_close:2026-12-18",
   "movers_post:2026-12-18",
   "weekly:2026-12-20",
-  "market_fg:2026-12-21"
+  "market_fg:2026-12-21",
+  "movers_pre:2026-12-21"
  ],
- "earnings_last_check": 1797861548.1274676,
+ "earnings_last_check": 1797862370.7593164,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4972,7 +4973,7 @@
   "gas:CBMinAFBVV95cUxNNUhsZm41aVdvUlA5d0ZnUWxzY3ptSjVDcF9zTU41YlQ0VWNEYXdOcnV2M3lVN2llRjRyUU9PdUQyLV9KTWNORFdad2I5WmJsNlRvaVBXQ01wdGR2MjNJWlQ4VDRndXdsb2ZiandQQU55RjJhTGFMODNNZ3JNT3dHU3pXVmtsRlpJbm9lSEhUay1NUnNUb0NScnhxM2o",
   "gas:CBMiX0FVX3lxTE45eUxSMlBZMnFJU29CTVN5ejRrODRsLVRMTzUtWUJnNXA5MEEwaEx4bjZEaXRFVU9uRUlTdE5OZkxZYnhIdjhDVU5fdUNWYnB5TFBJakRpZF9LNXUwOS1N"
  ],
- "shows_last_day": "2026-12-20",
+ "shows_last_day": "2026-12-21",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -5007,7 +5008,8 @@
   "IWDC Sales & Purchasing Convention 2027|180",
   "SpaceCom Expo 2027|30",
   "GAWDA Southeast Regional Meeting 2027|90",
-  "CEC/ICMC 2027（低温工程大会）|180"
+  "CEC/ICMC 2027（低温工程大会）|180",
+  "ACS Spring 2027（美国化学会春季大会）|90"
  ],
  "shows_v2": 1,
  "reset_id": "2026-10-22-1",
@@ -6341,7 +6343,6 @@
   "tg:disclosetv/22459"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45762",
   "tg:insiderpaper/45761",
   "tg:insiderpaper/45760",
   "tg:insiderpaper/45759",
@@ -7140,7 +7141,8 @@
   "tg:insiderpaper/46610",
   "tg:insiderpaper/46611",
   "tg:insiderpaper/46612",
-  "tg:insiderpaper/46613"
+  "tg:insiderpaper/46613",
+  "tg:insiderpaper/46614"
  ],
  "opt_daily": "2026-12-18",
  "opt_flow_last": 1793045302.4056692,
@@ -8078,22 +8080,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797440598.755258,
-   "FT|MS|O系|SF|TO|一连|一部|串人|了美|人工|克斯|击了|击的|利用|动的|发动|司法|国司|在漏|存在|客攻|工智|微软|据福|攻击|斯新|新闻|是利|智能|法部|洞的|漏洞|用存|的一|的微|福克|系统|络攻|统发|网络|美国|能网|软M|连串|部分|部是|闻黑|黑客"
-  ],
-  [
-   1797440881.9835103,
-   "不愿|仍然|国银|客户|意抄|愿意|户仍|户客|抄底|散户|然不|美国|行散|银行"
-  ],
-  [
-   1797441239.82445,
-   "34|40|6美|86|伦特|元桶|内涨|原油|布伦|日内|桶日|油突|涨3|特原|破8|突破|美元"
-  ],
-  [
-   1797441758.9243205,
-   "24|39|4号|9A|A发|CX|Gi|O超|PC|SP|Sp|XO|XS|ab|ac|ay|ba|ce|eX|ga|ig|pa|y厂|一步|一系|上进|下一|佛罗|作下|内竖|准备|列测|剂加|前准|加注|助推|包括|厂房|发射|台上|台开|号已|器2|器将|在佛|在新|在进|垂直|型助|备工|射台|将被|展一|州G|工作|已在|建成|开展|成发|房内|括在|推器|推进|操作|新建|星舰|次推|正在|步该|注操|测试|直运|立正|竖立|系列|级重|罗里|至星|舰3|行测|行首|被垂|试前|试包|该助|超级|输至|达州|运输|进剂|进行|里达|重型|首次"
-  ],
   [
    1797442005.2951124,
    "0亿|10|GO|OG|OO|O将|与美|中向|人工|亿美|付1|件显|会的|供人|元罚|制功|功能|向学|员会|和家|和解|国联|在与|委员|学校|家长|将支|工智|并在|控制|提供|支付|文件|易委|显示|智能|校和|款并|歌G|法院|的和|示谷|罚款|美元|美国|联邦|能控|解中|谷歌|贸易|邦贸|长提|院文"
@@ -11277,18 +11263,25 @@
   [
    1797861305.4278893,
    "AD|AI|A模|Br|DA|GP|Gr|I与|I将|I性|I总|I模|I正|I表|I计|Op|PT|TA|Vo|ag|an|ck|eg|en|er|gB|ge|km|ma|nA|n介|oc|oy|pe|re|ro|r模|r计|ya|与客|人工|介绍|价可|优化|作针|使用|供未|允许|克曼|入分|其尚|分成|分精|划将|划就|划旨|划该|动V|助O|包括|化A|发布|可能|合作|向客|向部|启动|因技|在启|在帮|在芯|型向|型在|型据|型的|定价|客户|对客|将允|将向|尚未|就V|工智|布A|布的|布罗|帮助|并可|异并|式而|性能|总裁|成O|户合|户提|户收|户需|批组|技术|括收|据O|提供|收入|收费|方式|方面|旨在|智能|更佳|曼G|未发|术的|权限|格布|格雷|模型|正在|求优|片设|现更|用方|的G|的人|的使|的访|示尚|精选|组织|织访|绍该|罗克|而异|能O|能包|能因|能模|芯片|获批|表现|表示|裁格|计划|计方|许获|设计|访问|该计|费定|选客|部分|针对|问其|问权|限O|雷格|需求|面表"
+  ],
+  [
+   1797861645.6527445,
+   "In|ct|in|nc|ns|st|ti|t敲|一份|与I|亚马|份货|助理|协议|定第|敲定|理协|第一|货运|运助|逊与|马逊"
+  ],
+  [
+   1797861885.5626316,
+   "1月|In|Me|Pl|Th|aP|at|eI|et|fo|he|io|la|ma|ms|nf|on|or|rm|s将|ta|tf|ti|于1|人工|使用|制员|员工|始限|将于|工人|工智|开始|智能|月开|用T|的使|能的|限制"
+  ],
+  [
+   1797861945.6311193,
+   "12|14|17|18|2月|41|4之|7上|8之|8日|FR|OF|R报|SO|一天|上个|个交|之前|交易|保隔|储数|利率|前一|国纽|基金|夜融|天报|报4|担保|据上|据美|效的|数据|日1|日担|日有|易日|月1|有效|率S|率报|的联|约联|纽约|美国|联储|联邦|融资|资利|邦基|金利|隔夜"
+  ],
+  [
+   1797862126.483869,
+   "02|12|20|27|2公|7年|AS|Mo|ST|Sp|TS|ac|bi|ce|eM|e盘|il|le|ob|pa|业服|于2|供商|公司|前拉|升现|司预|商业|太空|始提|将于|年开|开始|念股|拉升|提供|服务|概念|涨超|现涨|盘前|空概|美股|股A|股太|计将|超1|预计"
   ]
  ],
  "futu": [
-  "futu:1007820427",
-  "futu:1007820417",
-  "futu:1007820413",
-  "futu:1007820395",
-  "futu:1007821599",
-  "futu:1007821454",
-  "futu:1007821237",
-  "futu:1007821178",
-  "futu:1007821169",
   "futu:1007822523",
   "futu:1007822514",
   "futu:1007822410",
@@ -12079,17 +12072,18 @@
   "futu:1007937413",
   "futu:1007937380",
   "futu:1007937147",
-  "futu:1007937163"
+  "futu:1007937163",
+  "futu:1007938907",
+  "futu:1007938880",
+  "futu:1007938867",
+  "futu:1007938829",
+  "futu:1007938729",
+  "futu:1007938467",
+  "futu:1007938285",
+  "futu:1007938286",
+  "futu:1007938049"
  ],
  "news_recent": [
-  [
-   1796981495.6669335,
-   "china establishes first openai subsidiary"
-  ],
-  [
-   1796983297.504156,
-   "across altman bill breaking compromised countries data details exposed flaws gates immigration millions passport people sam security sensitive six systems travel"
-  ],
   [
    1796992271.7661288,
    "2026 2027 2028 average mortgage poll rate respectively year"
@@ -15281,6 +15275,14 @@
   [
    1797855304.0505655,
    "ability anthropic com erode https insiderpaper read students themselves think warns"
+  ],
+  [
+   1797861649.3866997,
+   "$ant access also anthropic considering doing dollars millions models openai powerful same sell unreleased"
+  ],
+  [
+   1797861652.6459968,
+   "$100 access advanced anthropic axios breaking deals million models offering openai partners potential reportedly select some their unreleased worth"
   ]
  ],
  "opt_daily_embed": {
