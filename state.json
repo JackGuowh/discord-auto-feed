@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43046",
-  "truth:https://www.trumpstruth.org/statuses/43047",
   "truth:https://www.trumpstruth.org/statuses/43048",
   "truth:https://www.trumpstruth.org/statuses/43049",
   "truth:https://www.trumpstruth.org/statuses/43050",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/44017",
   "truth:https://www.trumpstruth.org/statuses/44015",
   "truth:https://www.trumpstruth.org/statuses/44016",
-  "truth:https://www.trumpstruth.org/statuses/44018"
+  "truth:https://www.trumpstruth.org/statuses/44018",
+  "truth:https://www.trumpstruth.org/statuses/44020",
+  "truth:https://www.trumpstruth.org/statuses/44019"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797819990.2278488,
+ "congress_last_check": 1797821836.0090594,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797821036.0776887,
+ "earnings_last_check": 1797821904.3758638,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4060,7 +4060,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797820228.828696,
+ "gas_last_check": 1797821477.5562484,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4170,8 +4170,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiuwFBVV95cUxOV3lGQW1YSFlOYzZrYUlodEpXeDdOYnh1MkFlMUdXWl9tRnBwUWhidTJVVUxsTlpfNjB3VmJXYTE0SU9JT05GMjU3WUNkUE96amY4bzVpVlcxeFE0OVlqQzZyR3VLS0pGVm1PRWxhVjVqWXlRNHdrYWpVYjRHbGJ0aFg2T081dk9EZXd4YTAxaU1FTGVndzVLWHJZSmE1Ukk5UTlZcks2NV83Q1dwVEFsV2NxM1JwQ2VJTEVr",
-  "gas:CBMiwAFBVV95cUxPN0t3WFYyOW9hdG9PWDFPc3ota3pWZnk0cWl5Nm5yZUxxR0g5RWNKY1BrX2pnbTlBNzAxeWVMNFRrQWpUb1p3RUgwUmVScmUtQ3pueGxRSDA1U1F6TUpJVzItQnVCTzdRVHNMa29pR09WaVgwYmtsQU9nTXUyNjI1QzVndENMOTZ6a2NJcTd4clR4VHlqdVNRQm9tTEIyRUo0TTNJdVN2LTBBckxtcFB5YjFFMVBRZzVJeWcwSUhZTFQ",
   "gas:CBMiwwJBVV95cUxPYXhyYzI3cHNJUGJaZzdiWnhGOElKU1diS3VodlAxQUNoaXBwTHY3NUt3R21pUzBhOGE0NWNjZm1ZbEFpWUp0UEg4Q1dXX2xMMnlyV3AwOWFISFFtdmZkS3RNb3lhOVptdUpoX2VIVFY1NF9rT3FEMjBlSlk1UUdVN0VVV21zX3JLSjEya0k1UjhjdHN6MmxXb01OVDg1MkxIdEtwd0tOcmRoaFB0MzBRTm1pX3ZOLThSclBGT1FsU3oxbHlibm13UDA4U25HZHRrSnpfV3NQU19wS0U0OUZsd0JUcGRMcmV2U0FEdFM5N0Q5NFRsT01MWjFsdTV6bFl6eUtoOHZ5dmFfVlVGX0lTRURNTWRiYzUta1F1Ulc1ZjVLa3h2YjJCYlJ1NTU0QXREYkE5VGpDSGQxSW56cUVVRVlfcw",
   "gas:CBMitgFBVV95cUxQWk5sNDBMLTRJd0wwWDhNdEJiQTR2dzl4MG9LZE5pRmphVS1iRGsxcHZyMkhuLVNyLV9rNjVJM0U1aGtnOFhtVjFfZHFrZmc3c2hDOUNUZ3J4U05wNGdGdnlJcTloTnhoVGtFUDFTc1VBUlVKRTlqNng1TkZzbGxEejBUaGtvX3oxcFJCWXpCbTBrNER3NXRmMUNDalF5OUFfMmtRWkg4T2Rkc1I4N0hUT01CQXRwQQ",
   "gas:CBMitAFBVV95cUxPMVdwT3ZTX0RfY1hiOUZJTEdoaGkxWG13VXhiR0xyVTFkNnc0ekVWUkQxOXlrWTJXN25FTGlZS0RwTVVGTDhCa0NTU3ljRWhzTXItZVpMLU5nTHpTRGktQXNJWHhXWUh1QlFKNW1aQk9zV3NMUnVWWTA0NVRkTVUyc0xqZnA2dUtRZThQZkJ6bUhYZTZsSnhIU2RLZWpwWDdBWk1vMGM1bnFyLXI0UkNBUGVudUU",
@@ -4969,7 +4967,9 @@
   "gas:CBMi1AFBVV95cUxPS1l5MzRKU19mMXZrRWtJU3B1NjJuenRJanVhV1Y5MEU5TDdVQWtYNHUzaEIyQU8wbVVvN0UzYXNISk1lZEJORzExcXFmNmhuZkRaeDNfemtrSGt5eDZsdTJOLXhhbWk2cVJORGNPazJlaUtZMWhhcnZ2X1dlZFNpaDd4bWdac3JCSWIzV1lCYnVWZWJ5cmxIWlhvWTczSjI0ZHRkRTl2Qm04aGRNZzFfRko5alB1S2dCUERhcHBqMmZjOHdpOHgza0l6VmpJNFR3RzdTTg",
   "gas:CBMihAFBVV95cUxOeVhRVjRuZk9hOFJSNUV0U2RnazNjQkNNWWdzd3pnLWI2OG1Nb1FDYkU5M3RNODVWelFMdFZwY3Z5OGpVVzdoRllxVVc1OFhYM05hdWI1eWVHRnRBN1l0Y0hqMnk5RTQxejR5RGlpem5CWXZuNXZCSTBsWVJRdkdDc1NBNmjSAYoBQVVfeXFMT3dpM0tuRWJNa0ZHVmtGMHVycjE4dmJ1OUJwMnFHNFozQlNtZDZPZFloSkU1OFBIOGFfTjFRNnZvZUhiZE9ubTU1M0lJWlFEU1Rvb3JOSjJrVmkyWkxoQVl4U0xTWHJvVEc4cmlwWWN3RWpQSjZVRjVWS2Z1dU5KYll4ajFlUnlVQ3N3",
   "gas:CBMiekFVX3lxTE5OTld5SXBPR3ZQRnBpY2U5ckp1SW11cktVMk1RX1lORFhYZWdMdHBwcW5GSElBeDl4TXBXUDR2a3hRYi1TZlNIeHViS2NSdnNva1NReVR4akpBWFNFYVk5ZWlIRFJ3M2pfN2JPcDVoeWpoaFN2RTFyX3J30gGOAUFVX3lxTE9XWE5lX0dYRm5LUTBTMnZSeF93cGJsWXhxR1BJV2hoXzNOaXF6a3dSOFRoWEs2SWJBVWZPLVBZUjNrb0NMUUZHMzBQNlJoX1IzTUxEYmxPV09aZ1BnVkhUU1kzU192QnhSUW5JTE1LdEprbTBiakZqR21FcVVZT1FaVk9LcUhTdXpyazU2ZFE",
-  "gas:CBMi2AFBVV95cUxNX0lBVjIwYjZ3amJrWDBNb00xVzNTSWEyemMzWnZnTE9ULVI5ai1yTTZYRkRZRkxRTng3b3haQkZzdk5adDlJV001TmFvR1ltaEZ4cWhwbFljUnZFNGItbWhYTWxJaVBjLU5QS0licUdaRURTTllEUjJuMDNMbHBXTFhQc2tUelprWVlGb2VOVUF1ZGJLSGdtcktQV0xiNlBFamt6ek5PbWZJNkpOaDJ6LU11blRMQjVJX0JSaDZfbzAyOGdNWkFmR1ZzWGZ1TXRZcTJKVlYycjk"
+  "gas:CBMi2AFBVV95cUxNX0lBVjIwYjZ3amJrWDBNb00xVzNTSWEyemMzWnZnTE9ULVI5ai1yTTZYRkRZRkxRTng3b3haQkZzdk5adDlJV001TmFvR1ltaEZ4cWhwbFljUnZFNGItbWhYTWxJaVBjLU5QS0licUdaRURTTllEUjJuMDNMbHBXTFhQc2tUelprWVlGb2VOVUF1ZGJLSGdtcktQV0xiNlBFamt6ek5PbWZJNkpOaDJ6LU11blRMQjVJX0JSaDZfbzAyOGdNWkFmR1ZzWGZ1TXRZcTJKVlYycjk",
+  "gas:CBMiU0FVX3lxTFBMWmhEdGhDVFpTWVBDeW5zeDJZaHNHVVhzaEhaSTF3TEJnWnB0dEdPT3h0eEgxdDJOOU13V2FyUGlUSlpEaTA5UExmcVZXdlRvUGVv",
+  "gas:CBMihwFBVV95cUxPQW10ME9ObGdqSWVsTENlOHNrRmhBUU1sN3ZlamYxanNLU2tjckM2Rm9qSmxNNWE5dUtzMWtqU3h4cjlOdmhLQlBuWjZfUndUX1dZd1UxdUZWNFhrQnlGRUtiODh5Y0RsTVR1TEFRb00wZWFrZEZlMFphMVliQVJIWDRWdC1sYzg"
  ],
  "shows_last_day": "2026-12-20",
  "shows_init": "2026-10-22",
@@ -11279,12 +11279,6 @@
   ]
  ],
  "futu": [
-  "futu:1007789356",
-  "futu:1007789336",
-  "futu:1007789318",
-  "futu:1007792185",
-  "futu:1007792121",
-  "futu:1007791474",
   "futu:1007791435",
   "futu:1007791394",
   "futu:1007791159",
@@ -12078,7 +12072,13 @@
   "futu:1007896555",
   "futu:1007896450",
   "futu:1007896402",
-  "futu:1007895994"
+  "futu:1007895994",
+  "futu:1007897006",
+  "futu:1007896969",
+  "futu:1007896884",
+  "futu:1007896854",
+  "futu:1007896768",
+  "futu:1007896735"
  ],
  "news_recent": [
   [
