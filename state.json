@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43050",
-  "truth:https://www.trumpstruth.org/statuses/43051",
   "truth:https://www.trumpstruth.org/statuses/43052",
   "truth:https://www.trumpstruth.org/statuses/43053",
   "truth:https://www.trumpstruth.org/statuses/43054",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/44020",
   "truth:https://www.trumpstruth.org/statuses/44019",
   "truth:https://www.trumpstruth.org/statuses/44021",
-  "truth:https://www.trumpstruth.org/statuses/44022"
+  "truth:https://www.trumpstruth.org/statuses/44022",
+  "truth:https://www.trumpstruth.org/statuses/44023",
+  "truth:https://www.trumpstruth.org/statuses/44024"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215389",
-  "wscn:3215410",
   "wscn:3215420",
   "wscn:3215418",
   "wscn:3215472",
@@ -1709,7 +1707,9 @@
   "wscn:3218133",
   "wscn:3218151",
   "wscn:3218153",
-  "wscn:3218168"
+  "wscn:3218168",
+  "wscn:3218217",
+  "wscn:3218216"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797825506.5320916,
+ "congress_last_check": 1797827355.0538867,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797825993.1335762,
+ "earnings_last_check": 1797827543.4883049,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4060,7 +4060,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797825183.0780606,
+ "gas_last_check": 1797826752.1890717,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -8078,10 +8078,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797434474.0159032,
-   "伟达|察长|对英|展开|开调|总检|报纽|据纽|时报|检察|约总|约时|纽约|英伟|调查|达展|长对"
-  ],
-  [
    1797434594.184551,
    "0年|29|30|52|6个|个基|债收|刷新|国3|国债|基点|年期|收益|新日|日高|期国|涨6|点刷|率涨|益率|美国|至5|高至"
   ],
@@ -11276,10 +11272,13 @@
   [
    1797825925.8775153,
    "02|20|26|27|6年|7年|Ma|Si|St|X分|at|eX|im|mp|ne|n表|on|ps|so|tS|to|tt|一步|下跌|不再|与此|么澳|了2|亚经|享有|仍有|价那|优势|作用|使得|信号|健这|储能|元兑|元在|元此|元汇|兑美|具有|再具|出2|分时|分析|利亚|利差|到了|前享|加稳|势到|势在|化进|变得|可能|同时|国经|在2|场继|够释|大利|大支|大部|太大|如果|定价|对澳|将变|差优|币政|市场|师M|年可|年大|年将|年澳|年进|得无|得美|恶化|撑作|支撑|收益|收紧|放出|政策|无足|时美|时间|明显|显更|更加|有太|有的|有进|析师|果市|此前|此同|步下|步收|汇率|济的|济迅|澳元|澳大|率优|率可|现明|用如|的信|的利|的收|的空|的表|益率|示2|稳健|空间|策的|紧货|经济|继续|续对|美元|美国|美联|联储|能不|能仍|能够|行定|表现|表示|货币|足轻|跌的|轻重|迅速|这使|进一|进行|速恶|那么|部分|释放|重与|间享|间澳"
+  ],
+  [
+   1797827463.2733946,
+   "00|09|0中|0欧|0美|0英|11|12|13|19|1月|21|23|2月|30|90|BI|CB|I零|下均|中国|为北|了解|京时|以下|价利|信小|信心|值2|值微|储全|元区|全国|关注|内请|初值|利率|加哥|动指|北京|区1|历了|哥联|售差|售销|国1|国活|场报|均为|小程|差值|市场|序搜|微信|心指|报价|指数|提醒|搜索|数2|数初|日内|时间|更多|月C|月消|月芝|月贷|欧元|款市|注以|活动|消费|点关|率1|程序|索见|美国|者信|联储|芝加|英国|见闻|解更|请重|贷款|费者|醒日|重点|销售|间0|闻历|零售"
   ]
  ],
  "futu": [
-  "futu:1007793588",
   "futu:1007795998",
   "futu:1007795997",
   "futu:1007795301",
@@ -12078,7 +12077,8 @@
   "futu:1007899448",
   "futu:1007900326",
   "futu:1007900191",
-  "futu:1007899983"
+  "futu:1007899983",
+  "futu:1007900401"
  ],
  "news_recent": [
   [
