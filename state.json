@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215709",
-  "wscn:3215707",
-  "wscn:3215716",
   "wscn:3215714",
   "wscn:3215712",
   "wscn:3215711",
@@ -1709,7 +1706,10 @@
   "wscn:3218618",
   "wscn:3218617",
   "wscn:3218616",
-  "wscn:3218615"
+  "wscn:3218615",
+  "wscn:3218626",
+  "wscn:3218625",
+  "wscn:3218622"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797871369.1233752,
+ "congress_last_check": 1797873221.3215606,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3619,7 +3619,7 @@
   "market_fg:2026-12-21",
   "movers_pre:2026-12-21"
  ],
- "earnings_last_check": 1797872842.1389298,
+ "earnings_last_check": 1797873766.4993877,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4062,7 +4062,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797872439.0279398,
+ "gas_last_check": 1797873647.714423,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4172,8 +4172,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMirgFBVV95cUxQSmVPUmp6dDIwb3Foa2Z0X0ticUpLWkpibjMycmhWcHFkRVFpM241UGpZMU5KWkUtWExHSGJmQUdHb19EeWdEaXNZVlFYWTdZT2dqeXk1cU9Vano4dWVmRWh3RERoOEwyMmN0SFY1azNuT1NqV2tOM0dfWFlpNnRMOVVhQ0FLOEQzSUNCQmhTbWR2VkhKU1ZvOS1aMnNRcG5Db2xyVHZHSURZV2p4Y1E",
-  "gas:CBMiuwFBVV95cUxNUnZRdEJ0NlIwOVVpSEZOSEsxZlRQemlPYlliY2E1TVUwY2FXSXFZbUVtU2ZYdlQtQm5odElnRFBzd3lKb1hDcXpZa01uY3lpRXJyc0Y4NVltRFlrYzRNaktJOVlucVBDWUVWUVM3WktmRmVBVUV6YWd6d1A2dUJaWExUWVZDNm9Sa0hIZWpPU3VyLUhleFFZN0JPWHZWT0ZGWkJ6cHRzN1FmYWVRTFdLSkJYeXVUTWtPOVJF",
   "gas:CBMirAFBVV95cUxPOEJjVFZJMU8yU1M2Q3g2N1VPZE1jTEZmVEVIeTJQQXpwM2tZTFNqaHRjanpZMW45NTZIT3UtRmhWejgtbTRmcVJiOFd0cXh6aF9sRzZzaEdWWmtwTVp6a1d6RUNaU1RMVXZFVzVhOTNkY3E1dnduS2pmMjlCM2VPWFRJMzJzV0VZZEVmWkNQcHNhdzk2NU9VdExzb3JQbUk3UnlSajU3Qk1zWDFm",
   "gas:CBMiU0FVX3lxTE1zcGpiRE1qUUl0QW5MbVh4YzlBM2tRUExmLVZWSUMzMmNzSE1XT2hBMU5fSHRrUkNHQzh1QWo3YzB2UUhKRjY5bGhoN0tqRVlidkYw",
   "gas:CBMiogFBVV95cUxOZ09keVh0elctdnpDREdmdkVVOU5DUkIyS3FwZjJURUN4b2ROeTZzMUctN3luVXg4RFhUWFB6WXU0Z0xnQ1ROa0pFaDhEeU5iY2FpMlRSZG9DaWV3QlRZOG1aaktWaWpzc25DcGdxSFA5VDRkeVhUUy1COHp6dE93RDV1b2RlV21SYURRVGplb28xUTRzVHFIOTEyTE4xcnhIbGc",
@@ -4971,7 +4969,9 @@
   "gas:CBMirgFBVV95cUxOd24zTDFhU2dfai1Ma3o2WXcwdFJ2a0lMOHVBQXBZVkNDWGdGMS1lemM5V1VEYUJDNzJJaWUyS1lacWlKaEFLRjRPeHpVTDA1M3UyUXlNZ1hwY2RJZDdCWkZkaTFYWTZ4Vlp3ZlYtLVlfTVZqVnMyYjAwTy1weFdNdTF3S1doei1jV0l0NWNjc2xxWkxOU2FPNE5uS1JjV0xZV0xwaTN5RmsxcEg3S3c",
   "gas:CBMioAFBVV95cUxNVmt6LWtRZWZac3cwVjVvSW9HUXRFbW1YTlFSWXJGZV9IMjRQNnpLN2RwajFjN0VKaUtrdDJhY1o4cVFmemtNdkhDcnNuRmJYZk5KcHktTVB5cHZQdEhQU1JBdDNKZzdrM1RrVXlHMm1pOWZYNmxHYzZPaDk3M0pUb0J5QzJHUVZtSnA4WW9PM0tlNGIwOGJ6QW92MkhSbk43",
   "gas:CBMi3gFBVV95cUxOYlQzNzV5c3lKa01CWER5bWNKc1NfQnpXT3JBLWV0bnh6eFhCUDVieVR3RjAySWY3Zi1SOXpFLVdlVkdwbEswY0o5dnJaVXBlbU9QSXFqbFVHZW11M1dZcGRxdWxReVNVaUhxdXhSaUFGaGdPZFVKdzU0WmV4VVp1dWJtVXNTSFRNZXZOVmxtcjdIcTFaR2czT3FXVDg4NE1jUUpNVHZQUVhyX1lrRENxREh1MHZNdS1QcGVBUXFqeVNkaF8yQlR5d0xnRFdpOXpmaTc4VDZNZFRjNGVob0E",
-  "gas:CBMilwFBVV95cUxNLV9RYVFVQ21IdVB2SndoaUhYeUFTdTRyZ1lfVVYxSDFlZWJCWFcyaGtiZC1qTC1pam5sSlJBVlNwV1k5dmFzcWtLSGM0VlZKUzBENjM2WjQ0a1pQZnB6YjBoYUtwYTI0UGJiQXU4cVZVcjBXcUs1VC1SZFJjaEpWdm5oamNZdHo4UlpYWVh2Zy1FZXNNSVVV"
+  "gas:CBMilwFBVV95cUxNLV9RYVFVQ21IdVB2SndoaUhYeUFTdTRyZ1lfVVYxSDFlZWJCWFcyaGtiZC1qTC1pam5sSlJBVlNwV1k5dmFzcWtLSGM0VlZKUzBENjM2WjQ0a1pQZnB6YjBoYUtwYTI0UGJiQXU4cVZVcjBXcUs1VC1SZFJjaEpWdm5oamNZdHo4UlpYWVh2Zy1FZXNNSVVV",
+  "gas:CBMiiwFBVV95cUxQbFZyclRleGJtdnk4aUNvT2NaSUJyNHJUZzJMdHljZGF0czFPb25mMW8yR01wYUZXRkM3bnRhdXNpdjd4U3lJTE9TVmdXcE9CX2otYWFMM0dJdll3VnVocng5ZDFiREpPQXRDX19HbERldE1oUUdSdDF2ZnZjS09MOGlDTjJXTlhJZl84",
+  "gas:CBMioAFBVV95cUxPTldyYUpGUU94dlhCY2duZlpLOU5neF9BczRGWGlhSW9RZjZFUjdrelpacjlNeks2OXIyMTQ1WC1Ec250b0JNS2ptcHBNaHRiMUktRWkwMlBKRERHMS1wY0Z0dld2RkMtMFJieDhYaE9pQTM5d3g2RlFqa29fX09IRmo1eVctSHRFWS01NVZQNE9HRFp1bWNiM3VuZl9ydHVP"
  ],
  "shows_last_day": "2026-12-21",
  "shows_init": "2026-10-22",
@@ -8081,18 +8081,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797450001.893458,
-   "上表|任期|储在|其糟|内美|前总|国前|国财|在美|在通|总统|拜登|期内|极其|森特|特在|现极|登任|糟糕|统拜|美国|美联|联储|胀问|表现|贝森|财长|通胀|长贝|问题|题上"
-  ],
-  [
-   1797450926.5650713,
-   "25|5年|仍将|信2|元仍|全球|后美|国财|对相|将是|年后|是全|森特|特绝|球货|相信|绝对|美元|美国|贝森|财长|货币|长贝"
-  ],
-  [
-   1797450927.984693,
-   "业迁|们必|制药|回国|国内|国财|必须|我们|把制|森特|特我|美国|药业|贝森|财长|迁回|长贝|须把"
-  ],
   [
    1797451238.4274464,
    "一大|国财|在拉|大把|将花|我将|把时|拉美|时间|森特|特我|美国|花一|贝森|财长|长贝|间在"
@@ -11280,14 +11268,21 @@
   [
    1797872948.2314036,
    "1股|Ac|A类|Sp|Tr|X宣|X股|ac|cc|ce|co|eX|mp|nt|ou|pA|pa|ru|s应|ts|um|un|一特|一部|上周|上月|东时|为公|予1|于激|些股|人开|作为|作承|克上|克随|入处|公司|关家|分这|到S|到账|前S|前作|前到|动存|动态|及马|可通|司上|后承|向活|周一|周暗|场预|处于|始陆|存入|宣布|家庭|将向|将进|已自|市场|布将|序追|应用|庭可|开始|态此|态的|户动|户持|户相|户美|户赠|所作|所提|承诺|持有|提前|收到|斯克|时间|普账|普通|暗示|月所|有人|有所|朗普|期及|此前|比市|活状|活跃|激活|特朗|状态|用程|的一|的时|的特|的账|相关|示的|票已|票提|票这|程序|等额|类普|续收|美东|股A|股票|股马|自动|行等|诺将|诺的|账户|账特|赠予|跃的|踪账|过T|这些|这比|进行|追踪|通股|通过|部分|配捐|间周|间有|陆续|随后|预期|额配|马斯"
+  ],
+  [
+   1797873214.3431964,
+   "02|0路|10|20|26|27|28|52|6年|7年|8年|AI|I代|I在|I技|I相|一系|上涨|不受|与保|业传|业的|为该|主A|了对|事件|人工|从不|代正|代理|件引|价模|任归|传统|伪造|体系|使2|保费|保险|保障|全球|公司|关键|关风|击到|列事|到可|力测|加密|动2|压力|发了|受A|受人|可能|司带|在2|在颠|型使|复杂|失控|子计|定价|密体|对责|将最|展2|属与|工智|工监|带来|幅或|年全|年成|年涨|年的|年给|度伪|度担|引发|归属|忧标|快速|成为|或达|技术|担忧|控日|攻击|日益|普全|智能|更难|最高|有加|期从|术的|杂的|来更|标普|模型|正在|测的|测试|涨5|涨幅|深度|现有|球网|球评|理失|界的|的一|的关|的快|的深|的自|的量|的风|益复|监督|相关|督的|破解|算进|系列|系的|级预|给保|络保|络攻|统的|网络|能A|能破|自主|行业|覆保|解现|计受|计算|评级|试期|该行|责任|费将|路透|边界|达1|进展|迭代|速迭|造网|量子|键压|险业|险人|险保|险公|险定|险驱|障边|难预|预测|预计|颠覆|风险|驱动|高上"
+  ],
+  [
+   1797873335.7806058,
+   "FT|GO|MS|OG|OO|O和|O展|SF|TO|争监|利竞|和微|大利|字订|对谷|就数|展开|开调|微软|意大|数字|机构|构就|歌G|监管|竞争|管机|订阅|调查|谷歌|软M|问题|阅问|题对"
+  ],
+  [
+   1797873754.3987768,
+   "1亿|71|So|Th|ap|cs|er|eu|ff|fl|he|ic|lT|l达|ou|pe|ra|s达|ti|uf|ut|一项|与S|与疾|与苏|中与|亿美|作安|元的|元药|公司|关蛋|减少|协议|发合|发旨|可达|司S|司表|合作|在减|外细|安进|少肝|已与|开发|弗莱|总额|成7|成一|成的|旨在|最高|治疗|物研|生成|疗公|疾病|病相|白质|的协|的药|相关|研发|示已|细胞|美元|肝脏|胞中|脏外|苏弗|药物|莱治|蛋白|表示|议开|质生|达7|达成|进与|进公|项总|额最|高可"
   ]
  ],
  "futu": [
-  "futu:1007830720",
-  "futu:1007830695",
-  "futu:1007830683",
-  "futu:1007830617",
-  "futu:1007830614",
   "futu:1007830613",
   "futu:1007830579",
   "futu:1007830369",
@@ -12082,7 +12077,12 @@
   "futu:1007948522",
   "futu:1007948519",
   "futu:1007948308",
-  "futu:1007948281"
+  "futu:1007948281",
+  "futu:1007949481",
+  "futu:1007949272",
+  "futu:1007949165",
+  "futu:1007949100",
+  "futu:1007949040"
  ],
  "news_recent": [
   [
