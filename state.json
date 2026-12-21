@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215538",
-  "wscn:3215548",
   "wscn:3215556",
   "wscn:3215578",
   "wscn:3215573",
@@ -1709,7 +1707,9 @@
   "wscn:3218262",
   "wscn:3218310",
   "wscn:3218324",
-  "wscn:3218332"
+  "wscn:3218332",
+  "wscn:3218381",
+  "wscn:3218378"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797846012.7265806,
+ "earnings_last_check": 1797846875.1142144,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4060,7 +4060,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797845356.3896601,
+ "gas_last_check": 1797846574.8415844,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4170,7 +4170,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMitAFBVV95cUxNS3JRV2VyQi0yQXcwcTZQbElpQlhzOFQtUlFOb3ZUVGQyV1ZRaDc0dWc0dGljSmg1MFNKNEVuMWxmakhkdWM0Z2s1dVBZVVBEN1NWdzRCaFBfTVhOOXZzWmhJejZWLW5PWl9MQS15XzE4UnN4djFBdk9XZkx5aWYyV2UwX1B5MnpLbExCMTNMdXJhYWR4ckFuMFQ5VHh3VlZVWk5jNmNndTJNX1NKWC16ZTBRMDg",
   "gas:CBMiekFVX3lxTE5DTG1CRW8xRmZfdnh4UDZrNHBUNjlISnRtbHUtUTFKaGJ6anZLTjI4LXRLSGVPdUp1dWxCY1dFaUZDVFJZT0RaR1B5THFOR0s3emRudTRaNlhzMFhCSVJBMUU0Q1FiZDJPcVhBZlllZU1HR054WVlzRkhB",
   "gas:CBMizgFBVV95cUxNUlJKb0dvZ1FhMjJXX3FIWU51bzVtWlNRSWV5dm5EcU41dWFLV1Nsc3Q1MDhFdlpVLU50QXVsVzlMbG1DX2F0ckZqdlJ6XzdTcEVjc0tqYXU5aGgtNGFrN3g5VURkT1RjTjhxdzA1WGVwUUVWU2RtdnI2cHZ4UUt3bUgxenRRVnkxMlVkNGxpWDJjU21sUUhfaVhHUU9yMnVNVmJLUjRaVmZNbEhVVW1WZUFDZFVpbkZ3UVhYWlU5cG45ZHhkNTN3WnVuRkQwZw",
   "gas:CBMisgFBVV95cUxOLUtUTUhJeEY1R3dqUEhKSlpYUDNWaTVRekViSzZzMmJFc1UzekFuWFVpWFA2d1ZldE1vNEtEN0hrcms2dnpjeDNGVmI5ZWRORjEwU2Z6NW1ZcGZBVkJ5Yll4ZHhWcFRWVmtwbnRKQnlNdDlZQXBnVE54TmFPbmd3TDB0Snc3MWlxZ1VxNVlvcGhFNEJLeEJPZFZ3NXFiUGU5UXZBcVNkZlFCMm1CdHptdUtR",
@@ -4969,7 +4968,8 @@
   "gas:CBMiZEFVX3lxTFA2TEZoN3dyZ043cXIxN2pTRE1LelY5TW40eEpwMEhqN1Rfb2E0UmVhWU9xZG9DQ1BIRm1WYmJCRG9WRjY5dlNUUnVQSno3TVhUYUNGWXpWVE9UVDc2aWJrc21IdTM",
   "gas:CBMijgFBVV95cUxNdUQwSXpVbmYzVGFSMkxIMmhFd2xSVkR6Sk95bDN0dWFLSDFmb1VkNGtlODhhTVBodVpJeFlMbEQtZ1dtWlJ2RWJTWF9MaHZkNnlPc0dtODNVZi1QQUY3LVJTbGRDTUVPYUZINXVUQTI0czRiaXV6WEZvclVXYl9qenNZcUQxMlZtZTVhTU5B",
   "gas:CBMie0FVX3lxTE5qWGxoU2Jrcm1pelpkN21zNFB3SUMxQnZNMDNYY29TTEllUVhJdVRCZlpNWnRKQkptdGpZNHlkY0RRTnRaLXpBa0lGYWtnQ1liWjNoc3VBMlktc2hZbENQb0w1R3hRMzlMNXQ5S29ZSFJOTWswTmd2V1g2Yw",
-  "gas:CBMiZ0FVX3lxTE1oYWU5M0VYajlPQ0xNSEF1OWE3b2VhTmhibHdVUkpfdHZBVEJUVG44STlCNW1xQUtFOFZRQ1RYN01JVWxoaE1wTnVpZzhnVndlNHRSUFFSRHR3Vm43aFNUUWM5SzB1c2M"
+  "gas:CBMiZ0FVX3lxTE1oYWU5M0VYajlPQ0xNSEF1OWE3b2VhTmhibHdVUkpfdHZBVEJUVG44STlCNW1xQUtFOFZRQ1RYN01JVWxoaE1wTnVpZzhnVndlNHRSUFFSRHR3Vm43aFNUUWM5SzB1c2M",
+  "gas:CBMihwFBVV95cUxNcDAwUVBfYlVKNC1NemRUSDJ4cV9DVWF0YUpSOUdWRkFSeHJPUTFlclhERmItQ0Q3ZGd2b2pLdkJVeW5tdHJ1YVkxeWRiZ0pacTVfcHJaWG5sTzQ4QVRHT3ZpZlVPdkVRSWRMY0lQRWFDM283eDE3dXVXMUt3ZlhKaVp1QkxPUEk"
  ],
  "shows_last_day": "2026-12-20",
  "shows_init": "2026-10-22",
@@ -6340,7 +6340,6 @@
   "tg:disclosetv/22459"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45747",
   "tg:insiderpaper/45746",
   "tg:insiderpaper/45745",
   "tg:insiderpaper/45744",
@@ -7139,7 +7138,8 @@
   "tg:insiderpaper/46603",
   "tg:insiderpaper/46604",
   "tg:insiderpaper/46605",
-  "tg:insiderpaper/46606"
+  "tg:insiderpaper/46606",
+  "tg:insiderpaper/46607"
  ],
  "opt_daily": "2026-12-18",
  "opt_flow_last": 1793045302.4056692,
@@ -8077,10 +8077,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797435709.5634325,
-   "0亿|10|中允|人士|人工|亿美|付1|会官|会有|儿童|允许|元就|关人|出人|员会|员称|和儿|和解|国联|在和|士美|委员|学校|官员|将在|将支|就联|工智|息人|成和|择退|指控|据的|控达|支付|数据|易委|智能|有关|校选|模式|歌将|消息|的指|称谷|童数|美元|美国|联邦|能和|能模|解中|解谷|许学|谷歌|贸易|达成|退出|选择|邦贸"
-  ],
   [
    1797435711.226861,
    "DM|MV|V在|Wa|Zo|ay|mo|oo|ox|o和|x等|ym|一份|一步|与W|业务|业的|中表|为全|为其|争取|争成|亚州|交无|人口|人驾|以启|份声|企业|供商|先的|入来|全美|关键|其开|准以|出租|出自|利福|制造|前正|剧与|力争|加利|加剧|加州|务提|务这|动无|动车|动驾|取措|取最|受审|口最|可证|启动|和Z|商力|商的|国人|国加|在一|在接|在美|声明|多的|审查|寻求|将为|尼亚|局D|州推|州机|州的|已提|并加|开辟|得美|成为|批准|拉已|拉正|接受|推出|措施|提交|提供|收入|斯拉|新的|施争|无人|明中|明特|是该|最多|最终|服务|机动|来源|查这|正在|正寻|正采|步加|求获|汽车|测试|源并|特斯|理局|申请|的关|的州|的批|的收|的竞|的自|目前|示特|福尼|租车|竞争|等企|管理|约车|终在|网约|美国|美领|自动|获得|表明|表示|许可|证申|试许|试这|该汽|请目|请表|车业|车制|车服|车测|车辆|辆管|辟新|这将|这是|这项|造商|采取|键一|项申|领先|驶出|驶汽|驶测|驶网|驾驶"
@@ -11276,12 +11272,13 @@
   [
    1797846009.2122228,
    "58|8此|CL|LN|N盘|OR|RC|上涨|个交|交易|六个|前已|前涨|已连|文O|日上|易日|此前|涨约|甲骨|盘前|约5|续六|连续|骨文"
+  ],
+  [
+   1797846392.4482973,
+   "35|一度|伟达|前持|大至|幅一|度扩|扩大|持续|涨幅|盘前|续走|至3|英伟|走高|达盘|高涨"
   ]
  ],
  "futu": [
-  "futu:1007808816",
-  "futu:1007808539",
-  "futu:1007808198",
   "futu:1007808001",
   "futu:1007807904",
   "futu:1007807879",
@@ -12078,7 +12075,10 @@
   "futu:1007920530",
   "futu:1007920488",
   "futu:1007920470",
-  "futu:1007920320"
+  "futu:1007920320",
+  "futu:1007922169",
+  "futu:1007922154",
+  "futu:1007921214"
  ],
  "news_recent": [
   [
