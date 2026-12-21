@@ -86,11 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43090",
-  "truth:https://www.trumpstruth.org/statuses/43091",
-  "truth:https://www.trumpstruth.org/statuses/43093",
-  "truth:https://www.trumpstruth.org/statuses/43092",
-  "truth:https://www.trumpstruth.org/statuses/43104",
   "truth:https://www.trumpstruth.org/statuses/43105",
   "truth:https://www.trumpstruth.org/statuses/43106",
   "truth:https://www.trumpstruth.org/statuses/43101",
@@ -885,7 +880,12 @@
   "truth:https://www.trumpstruth.org/statuses/44025",
   "truth:https://www.trumpstruth.org/statuses/44029",
   "truth:https://www.trumpstruth.org/statuses/44030",
-  "truth:https://www.trumpstruth.org/statuses/44031"
+  "truth:https://www.trumpstruth.org/statuses/44031",
+  "truth:https://www.trumpstruth.org/statuses/44036",
+  "truth:https://www.trumpstruth.org/statuses/44032",
+  "truth:https://www.trumpstruth.org/statuses/44033",
+  "truth:https://www.trumpstruth.org/statuses/44034",
+  "truth:https://www.trumpstruth.org/statuses/44035"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215790",
   "wscn:3215789",
   "wscn:3215788",
   "wscn:3215795",
@@ -1709,7 +1708,8 @@
   "wscn:3218715",
   "wscn:3218714",
   "wscn:3218713",
-  "wscn:3218711"
+  "wscn:3218711",
+  "wscn:3218716"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3621,7 +3621,7 @@
   "market_close:2026-12-21",
   "movers_post:2026-12-21"
  ],
- "earnings_last_check": 1797891613.608845,
+ "earnings_last_check": 1797892358.9900901,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4065,7 +4065,7 @@
   "er:2026-12-18:CCL",
   "er:2026-12-21:RFIL"
  ],
- "gas_last_check": 1797890867.7068443,
+ "gas_last_check": 1797892119.554174,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4175,7 +4175,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiZEFVX3lxTE9uZFBWbHVLeVlGRkRrVjM1bnFRTXBIcUgxRVV6Q3dxOTJrel90Vk5SVWswR0tUOWJXbEVtRU95bnhsa0ozTVVwaXRPVUxHTkF2MFZfZUx6MWJfTkg4TFJvNTYzZFU",
   "gas:CBMiYkFVX3lxTE9TQkM4aGt5cldEWEQxZ2RiU0J2NDJLZjJISzFnQlZvdWVXMDBoUFlFbDA3SVFLRXlHNHo5cTU4SmpTcEY4R2tXeGtORUlRMmlrN2pOWENxMjBBUzhDemVQR01R",
   "gas:CBMiywFBVV95cUxQUGR0M1VSeGJna2N5RHA5d053UlRmek9Wb1ZYVUtGUm1idUkyaEdYUmg5dU1BbHpfN0JLUG5tR2R6ZnJNbjJQcmhuc01aWDl6QkRMNWY3cmxPWkRGcFhaSDR6XzE0WGFXb3hDbXR1NmNEbVpXNVFMdVMtVGZQeGZ6TVZMX0dQX25hUlJteUNEbFdLaVpmV1VoTXpfeHc2R2puNWczQTVTNUZlcTBfZVdiakdibVR4UUx3aEYxeE93eHVKYnFTNlkzNy1aZw",
   "gas:CBMiREFVX3lxTE1NbUJyVDhIWjlmcXdqVTNwZVE4aS1SVUJGV3hYOG1SSVNNV21XTHJxVmRORXFpeW5QRU5zRGRFMWRyX1Ft",
@@ -4974,7 +4973,8 @@
   "gas:CBMi3gFBVV95cUxOMEVMS0RudHhLWDRCSWhQRERydDdEV1pCNzlOYkpXQUw0ZGtXSEpPVnA0WVBWRkFCZ2dSeGprWm9aMFo3c0k2aGRJQnlPUi1CYUlwbl9ZakRMVVp4Q293Wjd2NkxZYXBUR0lzQ0pEYTlhVkFyb1lwcU9TZmpPamROUWRha2RQcGJYaFREUmszNFQ2cHdhSjhTUTdyYXJkUjR6YmdWT0dVYWZZWHFYdGdOaC1nRVVuWGo0SV93YUowUWlkVzYzeHVrNzE0NlFPYzBXOUotSHhocXZWR3RhWXc",
   "gas:CBMitgFBVV95cUxNaUlPeHBucmtlSGl6UGtwZFhSVld3clJlUU5yeGVXLVRZRGYtUDhzc1YxOG9wcnNpNTFhajljYXplWVlnMGRCbjNaV19zWmpMdjZ0OWVaRmt0Y0dCZUdyTl9LRzNWVjNKRWN4d1poMmdXaU96dXhtV2ZZZ0wyMUtIaF9EOW4zdE1wX3lzRFZNY3duQWk1ZEhrcGpqeHVfMzZBei1fSkgyUTl2ODVwVWpvcUR3MXZHQQ",
   "gas:CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o",
-  "gas:CBMilgFBVV95cUxObGZpMm0teU5vajIyMlhuZGRmSVZWeEw5UGppbEpZXzlpTEtiU3BHSTAtbWw2dEFvSkktYkg2QjZLbjlGY2Jwc3A0eHBtWHRPRUxYYUsycGNUdFhMN3YxY2FDZWlrWGpjU0h3RExyQ1JfdndKUnR3b2ZfWWRyVEx2QXZzNmxpZ3ZLbWU0a21hbVRtRzFpSXc"
+  "gas:CBMilgFBVV95cUxObGZpMm0teU5vajIyMlhuZGRmSVZWeEw5UGppbEpZXzlpTEtiU3BHSTAtbWw2dEFvSkktYkg2QjZLbjlGY2Jwc3A0eHBtWHRPRUxYYUsycGNUdFhMN3YxY2FDZWlrWGpjU0h3RExyQ1JfdndKUnR3b2ZfWWRyVEx2QXZzNmxpZ3ZLbWU0a21hbVRtRzFpSXc",
+  "gas:CBMimAFBVV95cUxPQk04WlZvVUZGQ1k2bU9RS2FMdVRLVW9xLU1vYmRJb0NETXpZQ0lyVDQ2M3l2MHV3eG5xbXZ6b1VYSHMwVmRWRzJBRFdibzJ5Q3M4ODNNYXRwZjdMdFBnMnlWTWJDTnpXOG5LbGtYdmYwR1JpN1BvOW9HTUJlRkwxei1jdEVQRHd5OWNHWmIyQ3VDUkgwM3cxXw"
  ],
  "shows_last_day": "2026-12-21",
  "shows_init": "2026-10-22",
@@ -7150,7 +7150,7 @@
   "tg:insiderpaper/46626",
   "tg:insiderpaper/46627"
  ],
- "opt_daily": "2026-12-18",
+ "opt_daily": "2026-12-21",
  "opt_flow_last": 1793045302.4056692,
  "opt_flow": [
   "2026-10-23:META:2026-10-26:C:647.5",
@@ -8086,14 +8086,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797488043.9822176,
-   "02|20|27|7年|AI|Gi|I领|LP|La|L金|PL|aw|ce|eG|en|il|ll|lu|m在|nc|re|um|wr|一步|一种|上述|与此|中期|中表|为谨|久期|也会|争夺|人仍|人工|仍持|他说|以及|以重|会带|会让|但也|低尤|作用|使经|信用|借款|债券|债务|债发|债市|债收|值得|储得|公司|共同|关注|其是|减少|减轻|出增|出现|券以|券投|力使|加息|务负|动美|动降|压力|及债|反而|发行|受益|可能|司债|同作|同时|否进|告中|和信|回落|因素|固定|国债|国国|在报|域借|增速|外的|大但|大规|夺上|如果|定收|对久|对投|少可|尤其|工智|市涨|师L|带来|席固|幅可|年最|并让|得以|得关|态度|性或|息与|慎的|或许|投资|报告|担沉|持较|推动|支出|收益|放缓|新考|时大|明显|是中|是人|是否|显的|智能|更大|更明|最值|期国|期较|来额|果人|模公|款人|此同|步加|沉重|注的|活动|济和|济活|涨幅|温并|率如|率走|现更|用可|用风|略师|的A|的一|的争|的债|的回|的态|的经|益他|益率|益策|示2|种可|策略|素共|经济|缓反|缓可|缓解|美国|美联|考虑|者受|者资|而会|联储|胀压|能减|能性|能投|能推|能更|能缓|落债|虑是|融对|融首|行减|表示|规模|解对|让债|让美|许是|说支|谨慎|负担|资出|资放|资者|资金|走低|轻通|较为|较长|进一|述因|通胀|速放|重新|重的|金的|金融|长的|降温|险L|领域|额外|风险|首席"
-  ],
-  [
-   1797488400.219345,
-   "Ba|Vi|al|an|as|ik|ka|l已|ns|sB|sa|亚马|付印|公司|决定|卡斯|印度|发展|司外|外部|官维|定寻|寻求|尔V|展机|已决|席执|度的|执行|支付|斯班|机会|求公|班萨|的发|的首|维卡|萨尔|行官|逊支|部的|首席|马逊"
-  ],
   [
    1797490142.1842852,
    "24|36|42|43|4美|6美|下调|从4|价从|健康|元下|合健|富瑞|将联|康目|杰富|标价|瑞将|目标|美元|联合|至4|调至"
@@ -11285,14 +11277,17 @@
   [
    1797891670.7699919,
    "12|1日|21|2月|CC|CT|TV|V国|一步|与联|中国|中方|为代|主管|之间|也期|书长|事务|代理|代表|会当|会推|作C|作为|作也|作经|作能|使在|傅聪|全力|决议|凯瑟|副秘|力很|力支|加强|务的|受央|合作|合国|合规|向联|和合|国主|国之|国代|国大|国安|国工|国常|国秘|国际|在接|地时|士工|大会|大使|央视|女士|她作|安理|对此|将全|工作|常驻|强与|强有|当地|待着|很强|德为|德女|战略|拉德|持代|持她|接受|推荐|支持|政策|方将|日通|时对|时讯|时间|月2|有长|期待|此表|步加|波拉|理会|理战|理秘|理联|琳波|瑟琳|略政|的副|的合|的工|的联|着进|示波|秘书|策和|管理|管管|经验|者采|联合|聪大|能力|荐联|表傅|表示|规事|视记|议向|记者|访时|过决|进一|通过|采访|长中|长凯|长时|长的|长联|间1|间的|际时|驻联|验中"
+  ],
+  [
+   1797891993.98031,
+   "AO|CE|DA|EO|NV|OC|O黄|VD|一切|一名|一向|一年|一种|不会|中中|中写|为一|为新|为理|也让|了惨|了自|仁勋|以赴|们携|们来|们的|任公|任成|会将|伟达|你们|信中|信任|信就|假期|全力|公司|其艰|再次|写道|决心|几周|切视|到公|力以|力让|力重|加强|努力|劲黄|勋在|勋当|卷公|去几|发送|取了|变得|司变|司对|司的|司领|名更|向员|吸取|员工|周一|周对|周席|回到|图提|在信|在结|地时|士气|够重|大黄|好的|对你|对我|导者|将全|将竭|将这|就过|尽全|尾再|工发|工士|工道|己继|席卷|年鼓|并试|幸我|强大|当地|当然|得你|得更|心我|惨痛|惭愧|感惭|愧我|成为|我们|我吸|我将|我深|我绝|我而|所当|手努|担任|振员|提振|携手|教训|新回|新的|新赢|时间|明了|是一|更加|更好|期贺|来说|极其|次表|歉并|气为|波向|深感|然我|理所|痛的|的一|的信|的决|的教|的领|的风|种荣|竭尽|结尾|绝不|继续|续担|者的|者让|而言|能够|自己|艰难|英伟|荣幸|表明|视为|言是|让公|让我|训能|试图|说极|贺信|赢得|达N|过去|这一|送假|道歉|道过|重新|间周|难也|领导|风波|黄仁|鼓劲"
+  ],
+  [
+   1797892109.4930718,
+   "00|05|08|09|0G|0以|0欧|0澳|0美|0英|12|15|17|23|2月|30|50|70|83|90|AI|C全|DP|GA|GD|IC|P终|ak|az|ka|ks|s谈|za|三季|下均|业指|为北|举行|了解|亚经|京时|人工|以下|以色|件0|会举|会晤|会消|会深|会议|信小|信心|值1|储制|储发|全球|关注|内请|列新|制造|前景|北京|历了|发布|商会|国1|国三|国总|圳峰|均为|士满|大会|央行|委k|季度|小程|峰会|工智|币政|布1|序搜|度G|微信|心指|总理|总统|拉脱|指数|提醒|搜索|政策|数1|数次|文件|新总|日0|日内|时间|晤美|普微|景2|智能|更多|月谘|月货|月里|朗普|森科|次会|次日|欧洲|注以|洲央|洲联|济前|消费|深圳|满联|澳洲|点关|特朗|特首|球人|理艾|的纪|科特|程序|策会|管委|索见|纪要|终值|经济|统特|维亚|美国|者信|联储|能大|脱维|色列|艾森|英国|行1|行管|要文|见闻|解更|议的|论拉|请重|谈论|谘商|货币|费者|造业|醒日|里士|重点|间0|闻历|首次"
   ]
  ],
  "futu": [
-  "futu:1007863240",
-  "futu:1007863113",
-  "futu:1007864072",
-  "futu:1007864135",
-  "futu:1007865378",
   "futu:1007865091",
   "futu:1007865714",
   "futu:1007865700",
@@ -12087,7 +12082,12 @@
   "futu:1007963150",
   "futu:1007963029",
   "futu:1007962923",
-  "futu:1007962895"
+  "futu:1007962895",
+  "futu:1007963910",
+  "futu:1007963813",
+  "futu:1007963770",
+  "futu:1007963675",
+  "futu:1007963607"
  ],
  "news_recent": [
   [
@@ -15293,8 +15293,8 @@
  ],
  "opt_daily_embed": {
   "color": 8141549,
-  "title": "📊 昨日期权情绪（12月18日收盘）",
-  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.58** → 中性\n全市场 0.73 · 指数期权 0.81\n\n**VIX 恐慌指数** 17.39（-14.7%）\n期限结构：9 天 14.29 → 30 天 17.39 → 3 个月 20.29\n正常（远期高于近期，市场平稳）",
+  "title": "📊 昨日期权情绪（12月21日收盘）",
+  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.52** → 中性\n全市场 0.74 · 指数期权 0.86\n\n**VIX 恐慌指数** 17.00（-2.2%）\n期限结构：9 天 14.83 → 30 天 17.00 → 3 个月 19.89\n正常（远期高于近期，市场平稳）",
   "footer": {
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
