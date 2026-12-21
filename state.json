@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15779",
   "tg:WatcherGuru/15780",
   "tg:WatcherGuru/15782",
   "tg:WatcherGuru/15783",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16898",
   "tg:WatcherGuru/16900",
   "tg:WatcherGuru/16901",
-  "tg:WatcherGuru/16902"
+  "tg:WatcherGuru/16902",
+  "tg:WatcherGuru/16904"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797865911.596856,
+ "congress_last_check": 1797867759.8672965,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3619,7 +3619,7 @@
   "market_fg:2026-12-21",
   "movers_pre:2026-12-21"
  ],
- "earnings_last_check": 1797867134.2414827,
+ "earnings_last_check": 1797867997.5285308,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4062,7 +4062,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797866295.0343373,
+ "gas_last_check": 1797867538.4639132,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11282,8 +11282,6 @@
   ]
  ],
  "futu": [
-  "futu:1007825618",
-  "futu:1007825565",
   "futu:1007825559",
   "futu:1007825539",
   "futu:1007826393",
@@ -12081,13 +12079,11 @@
   "futu:1007943726",
   "futu:1007943697",
   "futu:1007944908",
-  "futu:1007944590"
+  "futu:1007944590",
+  "futu:1007945448",
+  "futu:1007945143"
  ],
  "news_recent": [
-  [
-   1796994020.9699059,
-   "5tvwgdjc2v classifying disclose discussing federal frontier here https including labs nationalization officials oversight partial privately read research security tightening top www"
-  ],
   [
    1796997639.74149,
    "december effective fed funds rate"
@@ -15283,6 +15279,10 @@
   [
    1797866952.2132359,
    "american depression earn first gdp great half less now since time workers"
+  ],
+  [
+   1797867455.1386673,
+   "$ant anthropic crashes first hours today trading two"
   ]
  ],
  "opt_daily_embed": {
