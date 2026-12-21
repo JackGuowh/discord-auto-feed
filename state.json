@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215683",
-  "wscn:3215682",
-  "wscn:3215680",
   "wscn:3215678",
   "wscn:3215688",
   "wscn:3215684",
@@ -1709,7 +1706,10 @@
   "wscn:3218591",
   "wscn:3218590",
   "wscn:3218588",
-  "wscn:3218573"
+  "wscn:3218573",
+  "wscn:3218594",
+  "wscn:3218593",
+  "wscn:3218592"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15778",
   "tg:WatcherGuru/15779",
   "tg:WatcherGuru/15780",
   "tg:WatcherGuru/15782",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16897",
   "tg:WatcherGuru/16898",
   "tg:WatcherGuru/16900",
-  "tg:WatcherGuru/16901"
+  "tg:WatcherGuru/16901",
+  "tg:WatcherGuru/16902"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3619,7 +3619,7 @@
   "market_fg:2026-12-21",
   "movers_pre:2026-12-21"
  ],
- "earnings_last_check": 1797866274.692491,
+ "earnings_last_check": 1797867134.2414827,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -8081,14 +8081,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797445618.6986105,
-   "0届|12|20|Sc|Wa|ar|ch|en|er|hu|me|n将|re|rr|r宣|r称|um|主党|主席|人S|人选|任参|会主|会委|党领|参议|员会|国会|国参|委员|宣布|导人|将担|届国|布第|席人|担任|民主|称W|第1|美国|行委|议院|选S|银行|院民|院银|领导"
-  ],
-  [
-   1797446482.790424,
-   "B之|B评|EP|IE|P评|下调|业I|为B|之前|企业|伊坎|前为|坎企|普下|标普|级至|至B|评级|调伊"
-  ],
-  [
    1797446510.5309305,
    "0高|45|50|AL|CR|J4|LO|O将|RJ|UA|于本|五推|出C|合航|周五|喷气|国联|将于|式飞|推出|支线|本周|气式|空U|端支|线喷|美国|联合|航空|飞机|高端"
   ],
@@ -11279,11 +11271,17 @@
   [
    1797866326.206793,
    "02|0日|12|1天|1年|20|21|2频|6月|一些|一做|一次|上一|下了|下据|下此|不仅|不见|也基|也曾|了留|了雪|亚胡|些领|交安|交接|人员|仅文|他一|以媒|以色|件和|件夹|件等|任总|体2|作人|作的|做法|入驻|全及|全部|公室|公电|其他|其团|内原|内塔|净净|净办|出同|列媒|列新|列第|前内|前总|办公|助交|化涉|协助|即2|卸任|原本|及其|及外|台说|同一|告都|员也|味办|和报|品难|团队|在2|域的|基本|塔尼|外交|天过|夹都|媒体|媒内|安全|室被|寻在|尼亚|工作|已被|干净|干干|年6|应协|府工|府时|式化|得干|总理|报告|报道|拾得|按以|据以|接工|搬走|收拾|文件|新总|日报|时也|时除|曝出|曾被|月卸|期内|本不|本应|格式|森科|次即|此前|没留|没给|法不|法按|涉及|渡期|物品|特及|特留|理府|理时|理艾|甚至|电脑|电视|留下|的前|的文|科特|第1|等物|给艾|胡上|胡连|脑全|至连|色列|艾森|茄味|被搬|被收|被曝|见踪|视台|说法|走甚|踪影|过渡|连文|道以|道电|部格|都已|都没|队入|除了|难寻|雪茄|领域|频道|驻总"
+  ],
+  [
+   1797866889.343901,
+   "11|1恐|An|IP|O以|PO|c跌|hr|ic|nt|op|pi|ro|th|以来|创美|单日|国I|大单|大至|将创|幅扩|恐将|扩大|日跌|最大|来最|美国|至1|跌幅"
+  ],
+  [
+   1797866949.7560844,
+   "11|1或|AN|An|NT|O跌|TO|cA|hr|ic|nt|op|pi|ro|th|上市|下自|以来|创下|单日|将创|差单|市以|或将|日表|最差|来最|自上|表现|超1|跌超"
   ]
  ],
  "futu": [
-  "futu:1007825869",
-  "futu:1007825640",
   "futu:1007825618",
   "futu:1007825565",
   "futu:1007825559",
@@ -12081,13 +12079,11 @@
   "futu:1007941969",
   "futu:1007943734",
   "futu:1007943726",
-  "futu:1007943697"
+  "futu:1007943697",
+  "futu:1007944908",
+  "futu:1007944590"
  ],
  "news_recent": [
-  [
-   1796992329.777048,
-   "2026 2027 average home poll prices rise"
-  ],
   [
    1796994020.9699059,
    "5tvwgdjc2v classifying disclose discussing federal frontier here https including labs nationalization officials oversight partial privately read research security tightening top www"
@@ -15283,6 +15279,10 @@
   [
    1797863192.7546644,
    "alert chernobyl com follow google https insiderpaper looming quits read researcher warns"
+  ],
+  [
+   1797866952.2132359,
+   "american depression earn first gdp great half less now since time workers"
   ]
  ],
  "opt_daily_embed": {
