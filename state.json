@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43056",
   "truth:https://www.trumpstruth.org/statuses/43057",
   "truth:https://www.trumpstruth.org/statuses/43089",
   "truth:https://www.trumpstruth.org/statuses/43090",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44026",
   "truth:https://www.trumpstruth.org/statuses/44027",
   "truth:https://www.trumpstruth.org/statuses/44028",
-  "truth:https://www.trumpstruth.org/statuses/44025"
+  "truth:https://www.trumpstruth.org/statuses/44025",
+  "truth:https://www.trumpstruth.org/statuses/44029"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797829786.3488512,
+ "earnings_last_check": 1797830638.2380943,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4060,7 +4060,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797829233.431063,
+ "gas_last_check": 1797830461.3137782,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4170,7 +4170,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMitgFBVV95cUxQWk5sNDBMLTRJd0wwWDhNdEJiQTR2dzl4MG9LZE5pRmphVS1iRGsxcHZyMkhuLVNyLV9rNjVJM0U1aGtnOFhtVjFfZHFrZmc3c2hDOUNUZ3J4U05wNGdGdnlJcTloTnhoVGtFUDFTc1VBUlVKRTlqNng1TkZzbGxEejBUaGtvX3oxcFJCWXpCbTBrNER3NXRmMUNDalF5OUFfMmtRWkg4T2Rkc1I4N0hUT01CQXRwQQ",
   "gas:CBMitAFBVV95cUxPMVdwT3ZTX0RfY1hiOUZJTEdoaGkxWG13VXhiR0xyVTFkNnc0ekVWUkQxOXlrWTJXN25FTGlZS0RwTVVGTDhCa0NTU3ljRWhzTXItZVpMLU5nTHpTRGktQXNJWHhXWUh1QlFKNW1aQk9zV3NMUnVWWTA0NVRkTVUyc0xqZnA2dUtRZThQZkJ6bUhYZTZsSnhIU2RLZWpwWDdBWk1vMGM1bnFyLXI0UkNBUGVudUU",
   "gas:CBMicEFVX3lxTE1PT3FublFDTlYtUGc3a1RyRkxEbm9KaGZyQUw0WllIZVRRc0hFYjRRT3RRdEF1YUt3Z0dRc2Ywd3lrYnRwMmtlMVNLd3JSWWRvMldIRm5UUVVWTy1VQUZ5R0dGRG5kVm9rRHJDWUMyRjM",
   "gas:CBMiYEFVX3lxTE05c2p3bnhLMThoWS12UXhlNGo3cVI2N09GQ2pQUGFBQU55WVpTTzFDVkdSWWt4SFRTN0xlUm90cV9xdnNSMU4yMHNiZ05sTXhzSWdkWnBpaEx0T002VTRUdw",
@@ -4969,7 +4968,8 @@
   "gas:CBMi2AFBVV95cUxNX0lBVjIwYjZ3amJrWDBNb00xVzNTSWEyemMzWnZnTE9ULVI5ai1yTTZYRkRZRkxRTng3b3haQkZzdk5adDlJV001TmFvR1ltaEZ4cWhwbFljUnZFNGItbWhYTWxJaVBjLU5QS0licUdaRURTTllEUjJuMDNMbHBXTFhQc2tUelprWVlGb2VOVUF1ZGJLSGdtcktQV0xiNlBFamt6ek5PbWZJNkpOaDJ6LU11blRMQjVJX0JSaDZfbzAyOGdNWkFmR1ZzWGZ1TXRZcTJKVlYycjk",
   "gas:CBMiU0FVX3lxTFBMWmhEdGhDVFpTWVBDeW5zeDJZaHNHVVhzaEhaSTF3TEJnWnB0dEdPT3h0eEgxdDJOOU13V2FyUGlUSlpEaTA5UExmcVZXdlRvUGVv",
   "gas:CBMihwFBVV95cUxPQW10ME9ObGdqSWVsTENlOHNrRmhBUU1sN3ZlamYxanNLU2tjckM2Rm9qSmxNNWE5dUtzMWtqU3h4cjlOdmhLQlBuWjZfUndUX1dZd1UxdUZWNFhrQnlGRUtiODh5Y0RsTVR1TEFRb00wZWFrZEZlMFphMVliQVJIWDRWdC1sYzg",
-  "gas:CBMickFVX3lxTE1tdTM3dklhQ0wyZHVVbkJIblJOQ19QSHlmOFY1cEp1VXRFS2lQVklNbUFTOGk5bS1XLTlxZmE2RG1TcG1iMG9VMDNhTE9mWUNrSGJyZlpCTVFUd3U4U3NwZ3NDMVRFcHJSTjRQeXBCR1hJZw"
+  "gas:CBMickFVX3lxTE1tdTM3dklhQ0wyZHVVbkJIblJOQ19QSHlmOFY1cEp1VXRFS2lQVklNbUFTOGk5bS1XLTlxZmE2RG1TcG1iMG9VMDNhTE9mWUNrSGJyZlpCTVFUd3U4U3NwZ3NDMVRFcHJSTjRQeXBCR1hJZw",
+  "gas:CBMijwFBVV95cUxPblMyYmlQOGluWmUyRHFoMFpuLXkwNG1aWlMxMURYeXVWWTF5NkxsNlo4VzFlTDZXN0psekZoa0ZBYkdVVkowOGJGR29WZFRybWdCOWkzUTg2UGFsREpWNWhOY2RtY2JQdDhra0RFOE9lMjlSQzM3SW1hZ0R0aTdBM0ZsVjVKTVRvN01qSzZuNA"
  ],
  "shows_last_day": "2026-12-20",
  "shows_init": "2026-10-22",
@@ -11279,10 +11279,6 @@
   ]
  ],
  "futu": [
-  "futu:1007798637",
-  "futu:1007798571",
-  "futu:1007798223",
-  "futu:1007797936",
   "futu:1007797891",
   "futu:1007797856",
   "futu:1007797849",
@@ -12078,7 +12074,11 @@
   "futu:1007901900",
   "futu:1007901863",
   "futu:1007901833",
-  "futu:1007901764"
+  "futu:1007901764",
+  "futu:1007902387",
+  "futu:1007902369",
+  "futu:1007902226",
+  "futu:1007902118"
  ],
  "news_recent": [
   [
