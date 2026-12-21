@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215714",
-  "wscn:3215712",
-  "wscn:3215711",
-  "wscn:3215725",
-  "wscn:3215724",
   "wscn:3215723",
   "wscn:3215721",
   "wscn:3215719",
@@ -1709,7 +1704,12 @@
   "wscn:3218615",
   "wscn:3218626",
   "wscn:3218625",
-  "wscn:3218622"
+  "wscn:3218622",
+  "wscn:3218638",
+  "wscn:3218637",
+  "wscn:3218635",
+  "wscn:3218633",
+  "wscn:3218632"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3619,7 +3619,7 @@
   "market_fg:2026-12-21",
   "movers_pre:2026-12-21"
  ],
- "earnings_last_check": 1797875395.003665,
+ "earnings_last_check": 1797876223.2273502,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4062,7 +4062,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797874860.0349662,
+ "gas_last_check": 1797876062.488078,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4172,7 +4172,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiogFBVV95cUxOZ09keVh0elctdnpDREdmdkVVOU5DUkIyS3FwZjJURUN4b2ROeTZzMUctN3luVXg4RFhUWFB6WXU0Z0xnQ1ROa0pFaDhEeU5iY2FpMlRSZG9DaWV3QlRZOG1aaktWaWpzc25DcGdxSFA5VDRkeVhUUy1COHp6dE93RDV1b2RlV21SYURRVGplb28xUTRzVHFIOTEyTE4xcnhIbGc",
   "gas:CBMipwFBVV95cUxNaXlibFVnOUxhUS1qMW5rQ0NKUVhzWXFRQWk3UGRFbW40Tkt0REhsYXltSHkzVlM4ZGFpY3hxU3VWXzZCNjRoZFdxS3FHLU90LWRUUXgzTzRfSkVNVUxCN25jczNBTGQ3OS03VEtvb01RY2RUR3FEWktPX1JFRDVhSXJDSjVYbEFkSmZVY05hTlFDOUxHNUJiRTQ0WUpEUS01RlI2TWFnSQ",
   "gas:CBMilgFBVV95cUxPbng3X2o2ZzJqU255OGFsa05BQ1dyWUJDSExGX2FFZWJrWVp5NXBoTlFhelNGQkJGa05GYUw2TFBjalRQU1drUWt6N3Iyb1RqNzJTd3N2RU9WeTlNek9tWDg4eEd5eG4zTWVfbkhLdVJTbnBEb2d6ajhESUR3RU1zek80MnFaVHQ5SFo3UVlZVHo2d056YWc",
   "gas:CBMiZEFVX3lxTE9uZFBWbHVLeVlGRkRrVjM1bnFRTXBIcUgxRVV6Q3dxOTJrel90Vk5SVWswR0tUOWJXbEVtRU95bnhsa0ozTVVwaXRPVUxHTkF2MFZfZUx6MWJfTkg4TFJvNTYzZFU",
@@ -4971,7 +4970,8 @@
   "gas:CBMiiwFBVV95cUxQbFZyclRleGJtdnk4aUNvT2NaSUJyNHJUZzJMdHljZGF0czFPb25mMW8yR01wYUZXRkM3bnRhdXNpdjd4U3lJTE9TVmdXcE9CX2otYWFMM0dJdll3VnVocng5ZDFiREpPQXRDX19HbERldE1oUUdSdDF2ZnZjS09MOGlDTjJXTlhJZl84",
   "gas:CBMioAFBVV95cUxPTldyYUpGUU94dlhCY2duZlpLOU5neF9BczRGWGlhSW9RZjZFUjdrelpacjlNeks2OXIyMTQ1WC1Ec250b0JNS2ptcHBNaHRiMUktRWkwMlBKRERHMS1wY0Z0dld2RkMtMFJieDhYaE9pQTM5d3g2RlFqa29fX09IRmo1eVctSHRFWS01NVZQNE9HRFp1bWNiM3VuZl9ydHVP",
   "gas:CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp",
-  "gas:CBMi3gFBVV95cUxOMEVMS0RudHhLWDRCSWhQRERydDdEV1pCNzlOYkpXQUw0ZGtXSEpPVnA0WVBWRkFCZ2dSeGprWm9aMFo3c0k2aGRJQnlPUi1CYUlwbl9ZakRMVVp4Q293Wjd2NkxZYXBUR0lzQ0pEYTlhVkFyb1lwcU9TZmpPamROUWRha2RQcGJYaFREUmszNFQ2cHdhSjhTUTdyYXJkUjR6YmdWT0dVYWZZWHFYdGdOaC1nRVVuWGo0SV93YUowUWlkVzYzeHVrNzE0NlFPYzBXOUotSHhocXZWR3RhWXc"
+  "gas:CBMi3gFBVV95cUxOMEVMS0RudHhLWDRCSWhQRERydDdEV1pCNzlOYkpXQUw0ZGtXSEpPVnA0WVBWRkFCZ2dSeGprWm9aMFo3c0k2aGRJQnlPUi1CYUlwbl9ZakRMVVp4Q293Wjd2NkxZYXBUR0lzQ0pEYTlhVkFyb1lwcU9TZmpPamROUWRha2RQcGJYaFREUmszNFQ2cHdhSjhTUTdyYXJkUjR6YmdWT0dVYWZZWHFYdGdOaC1nRVVuWGo0SV93YUowUWlkVzYzeHVrNzE0NlFPYzBXOUotSHhocXZWR3RhWXc",
+  "gas:CBMitgFBVV95cUxNaUlPeHBucmtlSGl6UGtwZFhSVld3clJlUU5yeGVXLVRZRGYtUDhzc1YxOG9wcnNpNTFhajljYXplWVlnMGRCbjNaV19zWmpMdjZ0OWVaRmt0Y0dCZUdyTl9LRzNWVjNKRWN4d1poMmdXaU96dXhtV2ZZZ0wyMUtIaF9EOW4zdE1wX3lzRFZNY3duQWk1ZEhrcGpqeHVfMzZBei1fSkgyUTl2ODVwVWpvcUR3MXZHQQ"
  ],
  "shows_last_day": "2026-12-21",
  "shows_init": "2026-10-22",
@@ -8081,26 +8081,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797451286.3139803,
-   "01|08|0美|12|13|14|16|1报|20|23|25|28|29|2月|34|37|3报|41|43|45|46|50|54|55|56|5点|5美|62|65|6日|75|85|89|8周|8豆|9大|9报|BO|CB|OT|T大|T小|T玉|三1|元蒲|分类|加哥|博谷|周三|哥小|大豆|小麦|尾盘|式耳|彭博|报1|报2|报4|报5|指数|数跌|日纽|月1|期货|油期|油涨|涨2|点C|物分|玉米|盘彭|米期|类指|粕期|约2|约尾|纽约|美元|耳C|耳豆|芝加|蒲式|谷物|豆期|豆油|豆粕|货涨|货跌|跌0|跌1|跌2|跌约|麦期"
-  ],
-  [
-   1797451347.2652252,
-   "1和|Du|GO|Ge|Li|OG|OO|O宣|e1|eD|em|ex|iL|in|iv|le|mi|ni|pl|up|ve|x1|出G|和G|宣布|布推|推出|歌G|谷歌"
-  ],
-  [
-   1797451609.97848,
-   "01|02|05|0两|0个|0年|0整|10|11|12|14|16|17|18|20|21|22|24|27|28|29|2月|30|32|33|34|36|41|43|47|48|49|4个|50|52|56|60|61|64|6个|6日|71|72|73|79|7个|7达|80|82|89|8两|91|94|95|98|9个|IP|PS|S收|TI|三1|上行|两年|个基|中长|京时|体震|保值|债T|债收|值国|利差|到4|北京|周三|国1|国债|基点|尾盘|差涨|年期|报1|报4|报5|收益|整体|日纽|时间|月1|期T|期国|期美|期通|涨2|涨3|涨4|涨6|涨超|点1|点周|点报|点至|率利|率涨|率跌|益率|盘美|约尾|纽约|美债|美国|胀保|至2|至3|荡上|行北|超6|跌1|达到|通胀|长期|间0|震荡"
-  ],
-  [
-   1797451612.6838377,
-   "AV|Be|GO|Li|OG|OO|O同|VB|ch|eA|en|iv|nc|ve|出L|同时|推出|时推|歌G|谷歌"
-  ],
-  [
-   1797451669.8379858,
-   "5英|6A|6台|9高|AM|D涨|MD|伟达|体指|半导|台积|城半|大涨|导体|指数|数大|涨超|电涨|积电|美股|股费|英伟|费城|超3|超5|超6|超9|达涨|通涨|高通"
-  ],
   [
    1797451671.7509,
    "6A|7高|9美|AM|AR|Ar|CO|DA|DO|MD|MO|MU|OM|O和|O涨|QC|RM|UO|mA|rm|体指|光科|内涨|半导|和A|城半|大至|导体|幅扩|扩大|技M|指数|数日|日内|涨幅|涨超|科技|美光|至6|费城|超6|超7|超9|通Q|高通"
@@ -11280,11 +11260,29 @@
   [
    1797873805.788513,
    "5并|75|77|79|9团|AN|BA|N7|团队|多认|完成|展更|已完|并获|开展|得开|成认|所需|更多|波音|测试|的7|的许|获得|行测|认证|许可|证所|证测|试的|队已|需飞|音B|飞行"
+  ],
+  [
+   1797875554.7031982,
+   "00|02|08|0美|12|14|15|18|1美|20|21|26|2美|34|35|41|46|49|4美|53|58|5美|69|6美|77|7美|80|82|85|87|8美|95|96|99|E期|LM|ME|元吨|元报|吨L|平报|报1|报2|报3|报4|收平|收涨|收跌|期钴|期铅|期铜|期铝|期锌|期锡|期镍|涨4|涨7|涨8|美元|跌1|跌2|跌3|钴收|铅收|铜收|铝收|锌收|锡收|镍收"
+  ],
+  [
+   1797875794.6776915,
+   "Ax|io|os|s报|xi|了伊|伊拉|伊朗|体A|克袭|关的|击了|力据|势力|国在|国媒|在伊|媒体|报道|拉克|据美|朗相|的势|相关|美国|袭击|道美"
+  ],
+  [
+   1797875796.658179,
+   "02|20|27|7年|Da|Ja|Ra|Su|Wi|ag|am|as|at|av|a和|be|el|gh|ha|ia|il|la|li|ll|lt|ms|nW|nb|on|so|s在|tl|t城|un|vD|一份|上涨|下降|与此|个月|中写|为未|主要|于预|亚特|他主|他们|们指|们正|价格|价花|份报|休斯|依然|光地|兰大|其他|写道|况进|几个|出亚|原因|变对|同时|告中|和J|和休|和洛|因是|团建|国通|在改|在放|在给|地带|场对|城市|大和|头寸|定价|客户|寸布|对2|对近|将推|局主|市场|市的|布局|师R|带S|年美|度正|建议|强劲|情况|我们|户为|户的|报告|持续|指出|推高|改变|放缓|斯顿|旗集|旗预|时纽|是租|月美|期的|期通|未来|杉矶|来几|格持|正在|此同|法策|洛杉|涨我|然强|特兰|略师|的一|的定|的情|的看|的租|看法|矶等|租金|等其|等阳|策略|约和|纽约|给客|续上|缓与|美国|胀下|胀依|胀的|胀预|胀高|花旗|行头|要原|要城|计租|议客|近期|进行|通胀|速度|道他|金价|金将|金通|阳光|降速|集团|顿等|预期|预计|高于|高市"
+  ],
+  [
+   1797875914.6336772,
+   "1伤|1名|1日|21|2名|4具|4死|一汽|一辆|与政|中有|中部|了解|人及|人声|人民|从伊|令办|伊拉|伊朗|会发|传播|伤并|伤死|体该|克一|克中|克武|公共|公室|公民|公路|共关|关系|兵组|具遗|内发|到巴|办公|加尔|动员|包括|区路|医院|南部|卡尔|及2|及伊|发现|发生|发言|受伤|另据|台记|司令|司机|名人|名伊|后起|员组|在济|地区|地医|地时|士拉|声明|处了|央视|安处|室公|导人|尔巴|尔省|局局|局长|已被|巴士|巴拉|巴格|巴萨|并已|府传|当地|往南|往当|德马|总台|总司|拉克|拉省|拉高|括民|据济|播局|政府|日总|时该|时间|明该|有1|朗公|朗籍|机受|格达|正从|武装|死1|死者|段一|民兵|民动|民央|民当|汽车|济加|火发|火死|火车|现4|生时|省另|省巴|省议|省驶|籍公|系与|系遭|级领|组织|织领|织高|者中|者从|者包|致4|萨地|萨阿|被送|袭后|袭致|装部|解到|言人|议会|记者|该车|起火|越野|路在|路段|车内|车司|车正|车系|车起|车遭|辆越|达巴|送往|速公|遗体|遭袭|部卡|部巴|部队|野车|长萨|间2|队总|阿德|院起|领导|马安|驶往|高级|高速"
+  ],
+  [
+   1797876094.9887514,
+   "An|Cl|au|cC|de|e的|hr|ic|la|nt|op|pi|ro|th|ud|些我|们无|动化|包括|化包|哪些|场景|我们|括哪|料的|无法|法预|的场|的自|自动|预料"
   ]
  ],
  "futu": [
-  "futu:1007831825",
-  "futu:1007836740",
   "futu:1007836734",
   "futu:1007836431",
   "futu:1007837505",
@@ -12082,7 +12080,9 @@
   "futu:1007950368",
   "futu:1007950351",
   "futu:1007949982",
-  "futu:1007949967"
+  "futu:1007949967",
+  "futu:1007950760",
+  "futu:1007950713"
  ],
  "news_recent": [
   [
