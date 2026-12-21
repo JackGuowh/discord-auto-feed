@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15770",
   "tg:WatcherGuru/15771",
   "tg:WatcherGuru/15773",
   "tg:WatcherGuru/15775",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16886",
   "tg:WatcherGuru/16888",
   "tg:WatcherGuru/16889",
-  "tg:WatcherGuru/16893"
+  "tg:WatcherGuru/16893",
+  "tg:WatcherGuru/16894"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797812647.9788544,
+ "congress_last_check": 1797814498.0535955,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797813749.7640238,
+ "earnings_last_check": 1797814432.4012167,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4060,7 +4060,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797812765.7692661,
+ "gas_last_check": 1797814026.8511662,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11279,10 +11279,6 @@
   ]
  ],
  "futu": [
-  "futu:1007783777",
-  "futu:1007783709",
-  "futu:1007783697",
-  "futu:1007783662",
   "futu:1007786118",
   "futu:1007786055",
   "futu:1007785936",
@@ -12078,13 +12074,13 @@
   "futu:1007887291",
   "futu:1007887161",
   "futu:1007887148",
-  "futu:1007887078"
+  "futu:1007887078",
+  "futu:1007887691",
+  "futu:1007887621",
+  "futu:1007887478",
+  "futu:1007887461"
  ],
  "news_recent": [
-  [
-   1796955233.1332731,
-   "buy cramer dip investors jim tells"
-  ],
   [
    1796972539.5025387,
    "$macro actual cpi forecast previous swedish yoy"
@@ -15280,6 +15276,10 @@
   [
    1797810069.5172627,
    "agents also began called daughter down employee goals group independently internal measures misconfigured model openai organized own pursue safety shuts smaller their they trained virtual wedding"
+  ],
+  [
+   1797814309.7044055,
+   "all announcing back elon engagement feed give main metrics musk option plans posts remove them turn users"
   ]
  ],
  "opt_daily_embed": {
