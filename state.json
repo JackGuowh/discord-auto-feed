@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15771",
   "tg:WatcherGuru/15773",
   "tg:WatcherGuru/15775",
   "tg:WatcherGuru/15776",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16888",
   "tg:WatcherGuru/16889",
   "tg:WatcherGuru/16893",
-  "tg:WatcherGuru/16894"
+  "tg:WatcherGuru/16894",
+  "tg:WatcherGuru/16896"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797828173.6330929,
+ "earnings_last_check": 1797829091.949475,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -11279,10 +11279,6 @@
   ]
  ],
  "futu": [
-  "futu:1007795294",
-  "futu:1007795261",
-  "futu:1007795220",
-  "futu:1007795059",
   "futu:1007794967",
   "futu:1007797097",
   "futu:1007797030",
@@ -12078,13 +12074,13 @@
   "futu:1007900401",
   "futu:1007901499",
   "futu:1007901495",
-  "futu:1007901381"
+  "futu:1007901381",
+  "futu:1007901636",
+  "futu:1007901578",
+  "futu:1007901567",
+  "futu:1007901552"
  ],
  "news_recent": [
-  [
-   1796972539.5025387,
-   "$macro actual cpi forecast previous swedish yoy"
-  ],
   [
    1796977247.952626,
    "2027 bps deliver each expects fed forecast global hike hikes january management march prior rate single two ubs wealth"
@@ -15280,6 +15276,10 @@
   [
    1797814309.7044055,
    "all announcing back elon engagement feed give main metrics musk option plans posts remove them turn users"
+  ],
+  [
+   1797828854.7596786,
+   "$ant 435 agent agents another anthropic asked bureaucracy created day handle one own paperwork permission recruiting reveals rules single team their times"
   ]
  ],
  "opt_daily_embed": {
