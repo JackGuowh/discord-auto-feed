@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215785",
-  "wscn:3215784",
   "wscn:3215783",
   "wscn:3215794",
   "wscn:3215792",
@@ -1709,7 +1707,9 @@
   "wscn:3218705",
   "wscn:3218708",
   "wscn:3218707",
-  "wscn:3218706"
+  "wscn:3218706",
+  "wscn:3218710",
+  "wscn:3218709"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3621,7 +3621,7 @@
   "market_close:2026-12-21",
   "movers_post:2026-12-21"
  ],
- "earnings_last_check": 1797889944.9750965,
+ "earnings_last_check": 1797890749.5280528,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4065,7 +4065,7 @@
   "er:2026-12-18:CCL",
   "er:2026-12-21:RFIL"
  ],
- "gas_last_check": 1797889633.7416668,
+ "gas_last_check": 1797890867.7068443,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4175,7 +4175,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMilgFBVV95cUxPbng3X2o2ZzJqU255OGFsa05BQ1dyWUJDSExGX2FFZWJrWVp5NXBoTlFhelNGQkJGa05GYUw2TFBjalRQU1drUWt6N3Iyb1RqNzJTd3N2RU9WeTlNek9tWDg4eEd5eG4zTWVfbkhLdVJTbnBEb2d6ajhESUR3RU1zek80MnFaVHQ5SFo3UVlZVHo2d056YWc",
   "gas:CBMiZEFVX3lxTE9uZFBWbHVLeVlGRkRrVjM1bnFRTXBIcUgxRVV6Q3dxOTJrel90Vk5SVWswR0tUOWJXbEVtRU95bnhsa0ozTVVwaXRPVUxHTkF2MFZfZUx6MWJfTkg4TFJvNTYzZFU",
   "gas:CBMiYkFVX3lxTE9TQkM4aGt5cldEWEQxZ2RiU0J2NDJLZjJISzFnQlZvdWVXMDBoUFlFbDA3SVFLRXlHNHo5cTU4SmpTcEY4R2tXeGtORUlRMmlrN2pOWENxMjBBUzhDemVQR01R",
   "gas:CBMiywFBVV95cUxQUGR0M1VSeGJna2N5RHA5d053UlRmek9Wb1ZYVUtGUm1idUkyaEdYUmg5dU1BbHpfN0JLUG5tR2R6ZnJNbjJQcmhuc01aWDl6QkRMNWY3cmxPWkRGcFhaSDR6XzE0WGFXb3hDbXR1NmNEbVpXNVFMdVMtVGZQeGZ6TVZMX0dQX25hUlJteUNEbFdLaVpmV1VoTXpfeHc2R2puNWczQTVTNUZlcTBfZVdiakdibVR4UUx3aEYxeE93eHVKYnFTNlkzNy1aZw",
@@ -4974,7 +4973,8 @@
   "gas:CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp",
   "gas:CBMi3gFBVV95cUxOMEVMS0RudHhLWDRCSWhQRERydDdEV1pCNzlOYkpXQUw0ZGtXSEpPVnA0WVBWRkFCZ2dSeGprWm9aMFo3c0k2aGRJQnlPUi1CYUlwbl9ZakRMVVp4Q293Wjd2NkxZYXBUR0lzQ0pEYTlhVkFyb1lwcU9TZmpPamROUWRha2RQcGJYaFREUmszNFQ2cHdhSjhTUTdyYXJkUjR6YmdWT0dVYWZZWHFYdGdOaC1nRVVuWGo0SV93YUowUWlkVzYzeHVrNzE0NlFPYzBXOUotSHhocXZWR3RhWXc",
   "gas:CBMitgFBVV95cUxNaUlPeHBucmtlSGl6UGtwZFhSVld3clJlUU5yeGVXLVRZRGYtUDhzc1YxOG9wcnNpNTFhajljYXplWVlnMGRCbjNaV19zWmpMdjZ0OWVaRmt0Y0dCZUdyTl9LRzNWVjNKRWN4d1poMmdXaU96dXhtV2ZZZ0wyMUtIaF9EOW4zdE1wX3lzRFZNY3duQWk1ZEhrcGpqeHVfMzZBei1fSkgyUTl2ODVwVWpvcUR3MXZHQQ",
-  "gas:CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o"
+  "gas:CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o",
+  "gas:CBMilgFBVV95cUxObGZpMm0teU5vajIyMlhuZGRmSVZWeEw5UGppbEpZXzlpTEtiU3BHSTAtbWw2dEFvSkktYkg2QjZLbjlGY2Jwc3A0eHBtWHRPRUxYYUsycGNUdFhMN3YxY2FDZWlrWGpjU0h3RExyQ1JfdndKUnR3b2ZfWWRyVEx2QXZzNmxpZ3ZLbWU0a21hbVRtRzFpSXc"
  ],
  "shows_last_day": "2026-12-21",
  "shows_init": "2026-10-22",
@@ -6349,7 +6349,6 @@
   "tg:disclosetv/22462"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45750",
   "tg:insiderpaper/45773",
   "tg:insiderpaper/45772",
   "tg:insiderpaper/45771",
@@ -7148,7 +7147,8 @@
   "tg:insiderpaper/46622",
   "tg:insiderpaper/46624",
   "tg:insiderpaper/46625",
-  "tg:insiderpaper/46626"
+  "tg:insiderpaper/46626",
+  "tg:insiderpaper/46627"
  ],
  "opt_daily": "2026-12-18",
  "opt_flow_last": 1793045302.4056692,
@@ -8086,18 +8086,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797482389.9775045,
-   "Sp|X股|ac|ce|eX|pa|二发|会在|克美|发放|可能|周二|国财|在周|很可|放S|政部|斯克|来很|看起|美国|股票|能会|财政|起来|部看|马斯"
-  ],
-  [
-   1797482450.8736272,
-   "02|18|20|26|6年|8岁|Sp|X周|X放|ac|ce|eX|pa|一种|一股|三表|下美|且持|于美|他能|以下|以便|件的|优惠|便他|便其|儿童|克的|克限|其资|出生|制以|前出|助特|可获|合条|名符|向1|周三|售便|售限|国且|国儿|在2|在放|够捐|宽对|宽马|对马|岁以|年底|底前|惠投|户S|户一|户的|投资|持有|捐赠|收优|放宽|斯克|普账|有特|朗普|条件|正在|每名|特朗|生于|的儿|的在|的税|的限|盛正|示高|票每|种面|税收|童可|童的|符合|美国|股票|能够|获赠|表示|账户|资助|资账|赠一|赠股|限制|限售|面向|马斯|高盛"
-  ],
-  [
-   1797482750.8401725,
-   "11|1章|Co|Op|at|ca|ic|im|io|mC|mm|mu|ni|ns|om|on|pt|s在|ti|um|un|产保|保护|克萨|在德|州申|德克|斯州|申请|破产|章破|第1|萨斯|请第"
-  ],
   [
    1797483159.0861073,
    "02|12|17|20|26|2月|6年|7日|ET|F国|TF|下午|二级|于2|于基|交易|价基|价格|份额|值出|停牌|净值|出现|午开|参考|国泰|场交|基金|大幅|将于|市场|市起|幅度|年1|度溢|开市|当日|指E|收市|日下|日收|明显|易价|显高|月1|格明|泰二|泰基|溢价|牌至|现较|级市|纳指|考净|至当|起停|较大|金份|金将|金纳|额参|高于"
@@ -11285,11 +11273,21 @@
   [
    1797890005.401833,
    "AT|CH|H法|MA|TC|一机|主席|亲密|仍有|伙伴|会主|会寻|会维|会通|伴关|伴法|住这|作伙|入具|共识|关系|具有|冯德|出口|制措|前欧|力的|口管|吁美|合作|员会|呼吁|响美|国会|国国|国抓|国最|域外|外效|大西|委员|密的|对美|寻求|将引|席冯|式生|引入|影响|德莱|恩欧|憾该|抓住|护跨|措施|效前|效力|施甚|最亲|有域|有机|机会|案将|案正|案表|欧盟|欧美|正式|求共|法案|洋伙|甚至|生效|的出|的合|盟委|盟对|示遗|管制|维护|美仍|美国|至影|莱恩|表示|西洋|识呼|该法|跨大|过M|这一|通过|遗憾"
+  ],
+  [
+   1797890204.8879578,
+   "00|01|04|05|06|08|09|0曾|0美|10|12|15|19|1报|1日|20|21|2月|36|42|49|4报|4美|54|58|5美|60|61|69|6报|80|84|90|91|96|CO|EX|ME|OM|X铜|一1|京时|低北|体持|元刷|元盎|元磅|刷新|北京|司C|司整|周一|尾盘|报3|报4|报5|持续|整体|新日|日纽|日高|时间|曾涨|月2|期货|涨0|涨至|现货|白银|盎司|盘现|约尾|纽约|续走|美元|至3|货涨|货白|货黄|走低|跌1|金跌|铜期|银跌|间0|高现|黄金"
+  ],
+  [
+   1797890744.8743284,
+   "Be|CE|EO|Or|O及|aO|et|in|lo|na|op|pp|p及|rl|ti|tt|三名|业银|之前|事会|他们|们将|任之|任现|任者|会成|信银|利裕|到任|制权|前他|及三|及另|取得|另外|同意|名董|员同|员已|商业|国商|在继|外三|大利|奥尔|娜奥|官贝|宣布|将留|尔罗|已同|布随|席执|得控|得该|德国|意大|意辞|成员|执行|控制|普B|权德|权该|现职|留任|的首|着意|示在|继任|罗普|者到|职裕|职该|董事|蒂娜|行C|行取|行官|行宣|行控|行的|行表|表示|裕信|该行|贝蒂|辞职|银行|随着|首席"
+  ],
+  [
+   1797890809.2972646,
+   "0个|15|17|1月|1累|25|2累|34|3月|41|42|50|5个|5加|5美|61|85|CM|E美|ME|不变|个基|为1|为3|为4|为6|为8|储到|储明|储观|利率|到明|加息|变的|基点|察美|年1|年3|息2|息5|持利|据C|明年|月维|概率|点的|率不|率为|的概|累计|维持|美联|联储|观察|计加"
   ]
  ],
  "futu": [
-  "futu:1007861846",
-  "futu:1007861587",
   "futu:1007861576",
   "futu:1007861936",
   "futu:1007862552",
@@ -12087,7 +12085,9 @@
   "futu:1007961685",
   "futu:1007961684",
   "futu:1007961260",
-  "futu:1007961249"
+  "futu:1007961249",
+  "futu:1007962444",
+  "futu:1007962020"
  ],
  "news_recent": [
   [
