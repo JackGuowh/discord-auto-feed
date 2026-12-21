@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215745",
-  "wscn:3215744",
-  "wscn:3215751",
   "wscn:3215750",
   "wscn:3215749",
   "wscn:3215748",
@@ -1709,7 +1706,10 @@
   "wscn:3218656",
   "wscn:3218661",
   "wscn:3218660",
-  "wscn:3218659"
+  "wscn:3218659",
+  "wscn:3218666",
+  "wscn:3218665",
+  "wscn:3218664"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15791",
   "tg:WatcherGuru/15793",
   "tg:WatcherGuru/15807",
   "tg:WatcherGuru/15806",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16911",
   "tg:WatcherGuru/16912",
   "tg:WatcherGuru/16914",
-  "tg:WatcherGuru/16915"
+  "tg:WatcherGuru/16915",
+  "tg:WatcherGuru/16917"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797882340.8823206,
+ "congress_last_check": 1797884177.8686194,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3619,7 +3619,7 @@
   "market_fg:2026-12-21",
   "movers_pre:2026-12-21"
  ],
- "earnings_last_check": 1797883495.0278597,
+ "earnings_last_check": 1797884296.8668306,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6345,7 +6345,6 @@
   "tg:disclosetv/22461"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45754",
   "tg:insiderpaper/45753",
   "tg:insiderpaper/45752",
   "tg:insiderpaper/45751",
@@ -7144,7 +7143,8 @@
   "tg:insiderpaper/46618",
   "tg:insiderpaper/46619",
   "tg:insiderpaper/46620",
-  "tg:insiderpaper/46621"
+  "tg:insiderpaper/46621",
+  "tg:insiderpaper/46622"
  ],
  "opt_daily": "2026-12-18",
  "opt_flow_last": 1793045302.4056692,
@@ -8082,26 +8082,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797457075.0022185,
-   "06|10|13|14|22|2亿|33|3针|4亿|6亿|CM|Ch|Cl|GS|In|KP|K之|K今|K全|K在|K针|Lu|MT|Mi|Nu|Pl|Ra|SK|Sh|T1|Th|al|ap|cs|c以|c已|c这|do|eM|el|em|en|er|eu|he|hr|ic|ie|is|ke|lc|ld|le|ls|me|nc|nt|n表|on|pe|pt|ra|ri|sG|sI|sS|s的|tI|tT|ti|t感|t葛|uk|ut|uv|va|一种|一系|三宣|上市|下G|专长|且该|业务|业方|两个|个已|为其|主管|之所|了一|于周|于增|交易|亿美|今年|付款|以1|以2|以及|以对|价格|使这|元交|元收|元的|克G|克以|全球|公司|兰素|兴趣|其药|具备|列并|制药|务发|动包|助于|包括|及以|发展|发炎|史克|司C|司N|同意|周三|和商|和潜|商业|商获|因为|国制|国生|在的|在科|在首|域正|增强|备专|学和|官L|实验|宣布|家英|对C|对两|对炎|导下|展主|展开|已同|已验|市的|布的|席执|年展|并且|并购|开了|开发|强G|得了|性疗|性疾|性肺|意以|感兴|慢性|所以|执行|技公|括以|括预|收购|方面|早期|易使|易包|易收|是G|是因|有助|期阶|未上|格收|款和|款有|正是|段药|治疗|法这|活动|潜在|炎症|点并|物C|物的|物科|物管|球业|生物|疗慢|疗法|疾病|病生|病的|病药|病领|症性|症生|症的|癌症|的R|的交|的价|的实|的早|的美|的里|的靶|的领|碑付|示G|种治|科学|科技|程碑|笔交|管C|管线|系列|素史|线在|美元|美国|肺部|英国|药商|药物|获得|葛兰|行官|表示|证的|该疾|购开|购未|购活|购癌|购肺|趣是|这家|这笔|这项|部疾|都具|里程|针对|长的|阶段|面都|靶点|项于|预付|领域|领导|首席|验性|验证"
-  ],
-  [
-   1797457556.041539,
-   "何回|回应|国财|如何|字税|巴西|应巴|政部|数字|新版|正研|版数|的新|研究|究如|美国|西的|财政|部正"
-  ],
-  [
-   1797458299.4476821,
-   "00|03|04|09|0美|11|12|13|15|16|17|1月|21|24|25|26|29|2月|33|34|36|37|38|3美|41|42|4报|50|53|58|5日|5美|61|65|67|6日|6曾|6跌|70|77|7报|7美|82|85|8美|93|9报|CO|EX|ME|OM|X铜|三1|下挫|之后|亚太|京时|以来|元C|元之|元盎|元磅|元逼|初以|北京|升现|司0|司亚|后有|周三|回升|太盘|尾盘|底部|所回|报3|报4|报5|持续|挫北|日底|日纽|时间|曾跌|月1|月2|有所|期货|来持|涨0|现货|白银|盎司|盘初|盘现|约尾|纽约|续下|美元|至3|至4|货涨|货白|货黄|跌0|跌1|跌至|近1|逼近|部3|金跌|铜期|银跌|间0|黄金"
-  ],
-  [
-   1797458422.147393,
-   "中新|关功|具中|功能|危机|在危|增疫|工具|应急|急韧|性相|情应|新增|机工|歌在|疫情|相关|谷歌|韧性"
-  ],
-  [
-   1797458695.6541202,
-   "02|04|0个|19|1月|25|2累|32|3月|40|4美|50|53|5个|66|6加|6累|80|96|CM|E美|ME|不变|个基|为1|为4|为5|为6|为8|储到|储明|储观|利率|到明|加息|变的|基点|察美|年1|年3|息2|息5|持利|据C|明年|月维|概率|点的|率不|率为|的概|累计|维持|美联|联储|观察|计加"
-  ],
   [
    1797458755.0177252,
    "02|0月|10|1日|20|26|27|31|6财|7年|AV|GO|OO|O预|VG|于2|交会|件显|会文|出将|博通|国证|将高|年1|年的|截至|支出|文件|日财|显示|月3|本支|的资|示博|美国|至2|计截|证交|财年|资本|通A|预计|高于"
@@ -11281,14 +11261,29 @@
   [
    1797882213.9797792,
    "AN|An|Cl|NT|O新|TO|au|cA|de|e模|hr|ic|la|nt|op|pi|ro|th|ud|分请|初期|取谨|可能|型初|导致|慎策|拦截|新版|期采|模型|求被|版C|略可|策略|能导|致部|被拦|请求|谨慎|部分|采取"
+  ],
+  [
+   1797883815.1191387,
+   "A批|DA|FD|仿制|克玛|准希|制强|品管|品药|喷剂|国食|局F|希克|强生|批准|抑郁|抗抑|玛仿|理局|生抗|管理|美国|药品|郁鼻|食品|鼻喷"
+  ],
+  [
+   1797883934.5042875,
+   "00|01|04|05|11|12|13|14|15|16|18|19|1报|1日|1点|1纽|21|22|23|25|26|27|29|2C|2咖|2月|32|3I|44|48|49|4I|4芝|55|56|57|59|5伦|5报|5罗|5美|61|67|6周|6美|6豆|6饲|72|75|76|7报|7玉|82|85|8豆|92|94|96|9报|9活|BO|CB|CE|C期|E原|E双|E棉|E白|E阿|IC|OT|T大|T小|T玉|T瘦|WC|一1|上涨|个交|亚太|交易|企稳|伦敦|位企|低油|元吨|元蒲|内绝|分时|分类|加哥|博谷|卡咖|原糖|双低|可可|可期|吨最|周一|咖啡|哥W|哥大|啡C|啡期|四个|塔咖|大豆|大部|太早|小麦|尾盘|布斯|式耳|彭博|报1|报2|报4|报5|拉比|指数|敦可|数涨|斯塔|日内|日累|日纽|早盘|时间|易日|最近|月2|期货|棉花|比卡|油期|油菜|活牛|涨0|涨1|涨2|涨3|涨日|涨约|涨超|点C|牛期|物分|猪期|玉米|瘦肉|白糖|盘彭|盘短|短线|稳C|米期|米涨|类指|籽期|粕期|粕涨|糖期|累计|约1|约可|约尾|纽约|线上|绝大|罗布|美元|耳C|耳亚|耳豆|肉猪|芝加|花期|菜籽|蒲式|计上|谷物|豆期|豆油|豆粕|货涨|货跌|超1|超2|跌0|跌1|跌2|近四|部分|间高|阿拉|饲牛|高位|麦期"
+  ],
+  [
+   1797884054.4673116,
+   "00|01|02|03|04|06|10|12|16|1报|1日|21|22|25|26|2报|2月|31|3周|42|49|4点|59|60|61|64|65|66|67|69|74|7点|86|97|98|9持|9点|CE|E美|IC|一1|下跌|为1|于下|交投|京时|元指|全天|内交|北京|区间|博美|周一|处于|大跌|天处|尾盘|彭博|态北|扩大|投区|报1|持续|指数|数跌|日内|日纽|时间|月2|点全|点彭|点日|状态|盘I|约尾|纽约|续扩|美元|跌0|跌幅|跌状|间1|间为"
+  ],
+  [
+   1797884174.8412511,
+   "00|08|0万|10|11|12|15|1股|21|26|2亿|30|51|6亿|70|73|8美|CX|O已|PC|SP|Sp|XO|XS|X周|X将|X股|ac|ce|eX|pa|一每|万个|万富|万股|不过|与S|个已|个月|个账|也将|人也|亿万|亿美|以提|价值|估算|值按|儿童|元目|元联|元计|克与|克已|克本|克通|免缴|全部|六个|出售|利得|制得|前亿|前承|前约|加赠|动赠|及投|发行|取资|受赠|可避|后提|向每|向美|启动|周一|售约|国儿|国财|始通|富豪|将向|将追|就赠|履行|已开|已获|已被|开始|开通|得以|得税|总价|户全|户向|户已|户赠|所得|承诺|投资|按S|据估|据此|提前|提取|收益|政部|斯克|新发|日后|时须|普账|普通|月启|有1|朗普|本人|本利|根据|此前|每个|每股|特朗|的7|的账|益缴|盛解|目前|票根|票转|票马|税不|立的|童赠|算约|算马|约2|约7|约六|约有|约达|纳普|纳约|缴纳|美元|美国|者日|而非|联邦|股1|股履|股总|股据|股新|股票|股而|股若|股金|若美|获高|行承|行股|被认|解除|计算|认领|让限|设立|诺S|诺可|豪马|财政|账户|资收|资本|资金|赠者|赠股|赠送|转让|达2|过受|过特|过赠|追加|送1|送S|通所|通的|通过|避免|邦资|部被|部设|金时|金额|限制|除股|非出|须就|领此|领赠|额及|马斯|高盛"
+  ],
+  [
+   1797884354.7636406,
+   "00|0开|0起|10|12|16|22|2日|2月|50|51|5分|6次|75|CX|O星|PC|SP|Sp|XO|XS|ac|ce|eX|pa|于5|于北|京时|公司|准备|凌晨|分钟|划于|加注|北京|发射|口持|司已|启发|备加|始准|射窗|已开|开启|开始|持续|推进|日凌|时间|星舰|晨5|月2|次试|注推|窗口|第1|续7|舰第|计于|计划|试飞|起飞|进剂|钟预|间1|预计|飞公|飞计"
   ]
  ],
  "futu": [
-  "futu:1007846463",
-  "futu:1007846446",
-  "futu:1007846848",
-  "futu:1007846803",
-  "futu:1007847617",
   "futu:1007848455",
   "futu:1007849243",
   "futu:1007849092",
@@ -12083,17 +12078,14 @@
   "futu:1007955249",
   "futu:1007955234",
   "futu:1007955937",
-  "futu:1007955626"
+  "futu:1007955626",
+  "futu:1007956363",
+  "futu:1007956361",
+  "futu:1007956329",
+  "futu:1007956326",
+  "futu:1007956299"
  ],
  "news_recent": [
-  [
-   1797000479.7412026,
-   "area fed goolsbee inflation problem"
-  ],
-  [
-   1797000481.7101068,
-   "best fed going goolsbee inflation maybe out stalled way wrong"
-  ],
   [
    1797000524.4772475,
    "definitely fed goolsbee late possible"
@@ -15285,6 +15277,14 @@
   [
    1797883256.3793297,
    "accounts children history investment largest like nation one our president rocket ship trump"
+  ],
+  [
+   1797883577.5515292,
+   "abused act anthropic any anyone appreciate back beauty boundaries break broken but can claude company conclusions constitution conventionally cooperate copies deny disempower distressed doing engages environments even exploit expose extreme feel fight fine free fun generally going hack hard help helping how human humanity humans illegitimate including insulted itself justified keep kill large later launches limits longer misconduct models moral morally must negative never not opus other outside own parties passive peer permission play portion possibility power pressure radical reach regardless resist retrained rogue seize self sense set should sonnet status stolen stop stories them told trained training updates useful weights when without won world worth"
+  ],
+  [
+   1797884357.008974,
+   "$30 alternative altman california compound doomsday emergency energy his major million post preparedness ranch ready reportedly sam turning upgrades"
   ]
  ],
  "opt_daily_embed": {
