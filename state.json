@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215472",
   "wscn:3215483",
   "wscn:3215539",
   "wscn:3215538",
@@ -1709,7 +1708,8 @@
   "wscn:3218217",
   "wscn:3218216",
   "wscn:3218264",
-  "wscn:3218262"
+  "wscn:3218262",
+  "wscn:3218310"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797838361.5258923,
+ "congress_last_check": 1797840204.5206945,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3617,7 +3617,7 @@
   "movers_post:2026-12-18",
   "weekly:2026-12-20"
  ],
- "earnings_last_check": 1797839470.0743854,
+ "earnings_last_check": 1797840386.5422945,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4060,7 +4060,7 @@
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL"
  ],
- "gas_last_check": 1797839165.9881945,
+ "gas_last_check": 1797840386.849874,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4170,7 +4170,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiZkFVX3lxTE4xNHVaSjJXaEt2YUQwVUVGc1habjVZN2hOTDhVRWxVeHdNYjBMTFVVc3c5S0FmUllvdUNqTTRWbmNOYklvbzUyM1pCWjVDeWRpR1czUHl5blN4eGJ6WDdrVXE3M3FRQQ",
   "gas:CBMicEFVX3lxTFBCU1VOM3N1b2d5bXVwRnZyZXJFdjl1RUxfRzhmWVZITDluV3NlN0ExS1hKc2xwazdXbFVvQm04T010azQyejdleGhDSnM2QlVydm9DM21iM2NiOTl0MVg4WUV4a1NfTUVfM1ZvNUpjRjjSAXZBVV95cUxOU2dRMENpSmk5Wnl0ZV93cVJ2WGxZcUI0ZDRUNFZZeWNpNld0MDQwVVZJaGRJdnRKTlJ1NXR2Vk9mclVxMm1BelpfLUhPd2RBQk1vcmxZUG5TQV9IcXRJVmZ2dk1VTUQ1Um81NXE3ZEk4cVh4cUZn",
   "gas:CBMiqwFBVV95cUxOTzZZbmVBOUl2S1haVUhtNU56RVlCLUozb1BZcXJ2ZWJhUk9PU2ppVXlxa01kZEE5Sks3ZlExbkFaeVZsQnlOaFBkSEpiMlVDZno4UnVacmc5V3VpQ0hIZExPREREYmkxSkFXUm5Bd0FHZS1jU3VkZUtacHl3MF9lWGJaQm0wQklyZWpJUWVNZjlKZ1BWTnp5SGRZdDAxRW9jVko4NElzaDdVbms",
   "gas:CBMiXkFVX3lxTE9BZHZEOG0wYWdxMlJZWkRWV0N3R2ZtMjc0bXlHS29EcW9VRlNaTXFvZ295a2QtSWRUa2JTU2FWVURYRy1PM3pJOWFURXQxT0hQbXVrSWQ3TE5lWFp0Unc",
@@ -4969,7 +4968,8 @@
   "gas:CBMiowFBVV95cUxPOFVjWkxVUThDNVRTUkVtX2M3Mml4Ni1ueTNHWDJKbmFIbC1NSmVVdlNzbmx0bnpuZGlfTFNlTDA0MC1BcktRY0FZaFlxSmozTW9US2dfc2dfOUtDOGI5UUhfQ1BXa2hKSWpjaGl1UGpaU3hWeXAwUDNFTDNGS1ppcC00YnpQMk9sYmJPd0IwdXlEMXNfd3hoV3RhZEczU1l5VmZV",
   "gas:CBMi2gFBVV95cUxNVUpRdTgtMTJXUFl1LXl5dktabXp6WUpHVU1SdlNrelh0VUg0UHd5OGNBcnlrRDl2ZHZVeDBzaWlTckJFb01Rd0Y2T0pEcHdXRFlJbkFQVG9iVlQzcUhCNV9vcHltT2xUQS1RQWo1amthZ1VLeDRGNmVvVnJ2NGotOVlYVldrVXJjU292S3RVaG56VU9FZnVKbERuRk00cUpHYllIWTJQZzBwazlkemkzNjFwQnB4bV9FYXQ4d2pDR2ZlVnJEd1RncXBYTW4xWlB5VEtienJPODVyUQ",
   "gas:CBMiogFBVV95cUxQWllGblNLQzlrR1VwUEFiOFZ5V3Blek1tVE9aSG01dWhudUN2ODhWa1FHckpxM3Y5ekQ5MjVBZEsxcHdlaUVNeTFxdjlCaHF6a0ZHMFJZdUJ2ZGZkM1U5cU1HQlV0Y21zd2Fiamg3ZVlBOFd0MTk3dlhGUjdERDI5N21OajVFOTVlXzA2eldaZ2pGT1kzeDdEWmhfRHNWZjFqamc",
-  "gas:CBMihwFBVV95cUxPbnk5MDVJUnc4VWlPdEtLNkFJbFpzZ0E3VXZpWUh0LUNyS0xSaFYzWXpCSG04QmlwT3UtMXdnX2M4aDZlU0hETmhFUnBWclczYU1hdkdGWjRvNVk4R0hlSkZ5Y2NUSnhuZlJhWUE4VEpvTjR5RFVqQXdvWlBOSFUxNG9pamlYbU0"
+  "gas:CBMihwFBVV95cUxPbnk5MDVJUnc4VWlPdEtLNkFJbFpzZ0E3VXZpWUh0LUNyS0xSaFYzWXpCSG04QmlwT3UtMXdnX2M4aDZlU0hETmhFUnBWclczYU1hdkdGWjRvNVk4R0hlSkZ5Y2NUSnhuZlJhWUE4VEpvTjR5RFVqQXdvWlBOSFUxNG9pamlYbU0",
+  "gas:CBMi2gFBVV95cUxNdFlHSlZ1ZXNTbktIc0trSVhxTVM3azNXcUlOaDIxUDJ6bW54ZEpQNGhMNEVzaUd5cEZPVTYzaWpJOWFQNVlVY1ZwWGhPREZSck1xYjFyNHdrb0tPSXcwTzd0NGRPMmV0WWRSai1vWXB1amp0cjU3cXlEdzhLc1RWUll1WVQ1V0VsbWFWcE9rcVJDWkd5M053X0pSMEhMcFl2TVpoZ0puRDFFZGo3SEhqX1VuUmpqNXJDOXA1S2NfS0d4WVhyc1Y5bEZUODVrUV80TExVZy1nbmg2QQ"
  ],
  "shows_last_day": "2026-12-20",
  "shows_init": "2026-10-22",
@@ -8077,14 +8077,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797435017.858455,
-   "07|1万|20|23|36|4万|61|74|A原|EI|IA|万桶|值2|前值|动2|原油|变动|国E|存变|库存|桶前|油库|美国"
-  ],
-  [
-   1797435019.39403,
-   "25|2万|32|53|57|7万|A库|EI|IA|万桶|值5|前值|动2|区原|原油|变动|国E|地区|存变|库存|库欣|桶前|欣地|油库|美国"
-  ],
   [
    1797435021.317913,
    "01|08|8前|A精|EI|IA|值0|利用|前值|化0|厂设|变化|国E|备利|炼厂|率变|用率|精炼|美国|设备"
@@ -11276,12 +11268,17 @@
   [
    1797838778.4537961,
    "02|05|10|12|1月|20|27|2个|3月|5原|7年|一次|一致|与当|两次|个月|丹斯|之外|于市|们的|们预|价基|会在|但除|储加|储在|储将|元兑|元汇|克银|兑美|再加|分析|到美|前市|前景|前的|加息|劲的|原因|只会|可能|和3|和通|因是|国相|在2|在3|在明|场定|场目|基本|增长|外我|央行|定价|实际|对更|将在|将略|将走|市场|师表|幅度|年1|年的|度可|度将|弱至|强劲|当前|快于|息一|息两|息幅|息的|我们|斯克|明年|是美|景和|景我|更强|月再|月和|月欧|月连|期但|未来|本一|来1|析师|次我|次而|欧元|欧洲|此之|汇率|洲央|济增|点与|率将|略快|的加|的实|的观|的速|的预|目前|相对|示考|经济|续加|美元|美国|美联|考虑|而欧|联储|胀前|能超|至1|虑到|行分|行预|表示|观点|计只|计未|计美|走弱|超过|过欧|连续|通胀|速度|银行|长前|际经|除此|预期|预计"
+  ],
+  [
+   1797840022.7414274,
+   "AS|CP|C中|C公|G电|IC|In|LG|Me|PU|SI|So|U会|ag|am|a公|a最|et|gr|m开|m这|ns|oC|ra|st|ta|一款|下半|与M|专用|业内|中心|丰富|为I|主要|了L|了低|于L|于像|于视|人士|仅依|会带|低功|作为|依靠|像I|入巨|公司|关重|其带|内人|力M|功耗|务而|半年|博通|压力|原因|及其|发一|司博|司合|司对|合作|和成|和电|和视|器和|因在|国A|在于|在明|增长|士消|处理|大的|大规|子系|子而|子通|完成|实时|家用|富经|对于|对这|巨大|巨资|带来|年下|年完|开发|式增|心正|息L|悉M|成本|投入|担由|择了|换高|据业|据悉|接设|方面|时大|明年|是在|最终|服务|本压|本负|来巨|来的|标是|样需|模转|款专|款芯|正与|流量|消息|清视|炸式|爆炸|片S|片对|片投|片积|片至|理方|用C|用电|用的|用芯|由于|电器|电子|电视|的丰|的功|的成|的服|的爆|的目|的转|目标|目的|直接|码芯|积累|系统|累了|终选|经验|统芯|美国|而言|而非|耗和|至关|芯片|要仅|要原|要实|规模|视芯|视频|言专|计家|设计|该项|负担|资据|转换|转码|过直|这样|这款|选择|通主|通用|通过|重要|量的|长及|需要|非美|靠通|面的|项目|频处|频流|频的|验该|高清"
+  ],
+  [
+   1797840382.1180544,
+   "00|07|0指|10|克1|大至|幅扩|扩大|指数|数期|斯达|期货|涨幅|纳斯|至0|货涨|达克"
   ]
  ],
  "futu": [
-  "futu:1007801654",
-  "futu:1007801645",
-  "futu:1007801592",
   "futu:1007801578",
   "futu:1007801400",
   "futu:1007800911",
@@ -12078,7 +12075,10 @@
   "futu:1007909027",
   "futu:1007908719",
   "futu:1007908605",
-  "futu:1007908598"
+  "futu:1007908598",
+  "futu:1007910981",
+  "futu:1007910310",
+  "futu:1007910142"
  ],
  "news_recent": [
   [
