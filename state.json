@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216280",
-  "wscn:3216279",
-  "wscn:3216278",
   "wscn:3216275",
   "wscn:3216274",
   "wscn:3216273",
@@ -1709,7 +1706,10 @@
   "wscn:3219272",
   "wscn:3219271",
   "wscn:3219270",
-  "wscn:3219279"
+  "wscn:3219279",
+  "wscn:3219284",
+  "wscn:3219282",
+  "wscn:3219281"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797957626.1332161,
+ "congress_last_check": 1797959432.3001451,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3623,7 +3623,7 @@
   "market_fg:2026-12-22",
   "movers_pre:2026-12-22"
  ],
- "earnings_last_check": 1797959106.720593,
+ "earnings_last_check": 1797959984.1727374,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7286,10 +7286,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153932",
-  "tg:FinancialJuice/153931",
-  "tg:FinancialJuice/153930",
-  "tg:FinancialJuice/153944",
   "tg:FinancialJuice/153943",
   "tg:FinancialJuice/153942",
   "tg:FinancialJuice/153941",
@@ -8085,46 +8081,14 @@
   "tg:FinancialJuice/154736",
   "tg:FinancialJuice/154735",
   "tg:FinancialJuice/154738",
-  "tg:FinancialJuice/154737"
+  "tg:FinancialJuice/154737",
+  "tg:FinancialJuice/154742",
+  "tg:FinancialJuice/154741",
+  "tg:FinancialJuice/154740",
+  "tg:FinancialJuice/154739"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797526500.825325,
-   "Th|hi|im|in|ko|m故|nk|or|rs|sw|wi|中发|于网|信理|全审|发现|可疑|嘉信|安全|审查|故障|查中|活动|源于|现的|理财|疑活|的可|称T|络安|网络|财称|障源"
-  ],
-  [
-   1797526936.060059,
-   "02|1月|20|22|24|2日|4年|AM|AN|Ad|A也|FI|IA|I的|LA|MI|NF|NV|ST|St|TL|Ur|VS|an|do|el|fo|is|la|lf|ll|nt|oU|ol|o已|rs|sN|so|te|ti|与车|业岗|业游|业部|举行|乌尔|也将|了2|于1|产量|人士|代表|以及|件行|企斯|会斯|会议|会谈|估该|住就|作出|保住|入困|公司|兰蒂|其在|出席|出的|出说|划作|利将|利工|利的|制造|区的|即恢|厂所|及汽|召集|司是|否履|员意|商就|困境|在地|在意|地区|境的|士以|复意|大利|定于|家陷|将与|将出|将要|尔索|就业|就其|届时|履行|岗位|工业|工会|工厂|已召|希望|席此|年作|并保|府希|忧虑|恢复|意大|所在|承诺|政府|政界|斯S|斯会|斯工|斯泰|日举|时将|明工|是否|月2|望评|次会|此次|求这|汽车|泰兰|游说|界人|的产|的代|的承|的政|的汽|的计|索A|组织|织A|蒂斯|虑裁|行业|行了|行会|表定|裁员|要求|计划|议届|议政|评估|该公|说明|说组|诺即|谈忧|车企|车制|车零|这家|造商|部件|部长|量并|长乌|陷入|集斯|零部"
-  ],
-  [
-   1797526937.4585352,
-   "An|Bo|c扩|hr|ic|nt|op|ox|pi|ro|th|x与|与A|业智|企业|体内|作协|内容|协议|合作|在企|大在|容方|扩大|方面|智能|的合|能体|面的"
-  ],
-  [
-   1797527163.456834,
-   "1亿|AI|AN|An|I生|NT|O将|TO|cA|hr|ic|nt|op|pi|ro|th|亿美|供最|元资|出A|助支|学研|将提|并推|开放|成的|持生|推出|提供|支持|放目|最高|物学|生成|生物|的生|目录|研究|究并|究线|索开|线索|美元|资助|高1"
-  ],
-  [
-   1797527164.8420842,
-   "AM|AO|DA|DO|MD|NV|O和|O必|VD|伟达|何处|克A|务部|卢特|向何|和英|商务|国商|尼克|己的|必须|楚自|流向|清楚|片流|特尼|的芯|美国|自己|芯片|英伟|达N|部长|长卢|须清"
-  ],
-  [
-   1797527166.2251003,
-   "AI|AO|ET|GO|I谷|ME|Me|OG|OO|Op|O和|O因|Pl|Po|TA|aP|at|co|en|et|fo|ic|it|la|li|ms|nA|oO|ol|or|pe|rm|sM|ta|tf|ti|人工|到质|受到|和M|因人|国政|威胁|对隐|工智|成威|据美|政治|新闻|智能|构成|歌G|治新|私构|站P|网站|美国|而受|胁而|能对|谷歌|质询|闻网|隐私"
-  ],
-  [
-   1797527408.583889,
-   "0年|15|23|30|5前|71|72|上周|值7|利率|前值|周3|国上|地美|年期|房地|抵押|押贷|按揭|揭贷|期按|款利|款抵|率7|美国|美美|贷款"
-  ],
-  [
-   1797527410.8782015,
-   "大涨|幅至|扩大|指扩|涨幅|至2|道指"
-  ],
-  [
-   1797527842.5589304,
-   "Wa|ar|en|n告|re|rr|不知|为啥|任商|你还|克我|务部|卢特|参议|告诉|商务|啥你|国参|在担|尼克|我不|担任|特尼|知道|美国|议院|诉商|还在|道为|部长|长卢|院W"
-  ],
   [
    1797527844.2987528,
    "伟达|克英|制度|务部|卢特|商务|国商|尼克|必须|执行|特尼|的制|美国|自身|英伟|行自|身的|达必|部长|长卢|须执"
@@ -11288,20 +11252,45 @@
   [
    1797959163.2007115,
    "AA|AO|A原|DA|NV|O评|VD|上升|下调|与整|为负|伟达|升展|原因|合风|因是|展望|并购|整合|是并|普英|望为|标普|级下|至A|英伟|评级|调至|负面|购与|达N|险上|风险"
+  ],
+  [
+   1797959189.2888682,
+   "下行|业务|伟达|但潜|信用|出口|制违|务和|务基|劲但|及正|口管|和财|在的|在进|基本|强劲|成信|普英|本面|构成|查构|标普|正在|潜在|用下|的业|的出|的调|管制|英伟|行的|行风|规及|调查|财务|达的|进行|违规|面强|风险"
+  ],
+  [
+   1797959190.8198717,
+   "事态|伟达|出近|前景|反映|发展|变性|展的|态发|性质|映出|普英|景反|期事|标普|演变|的前|的演|英伟|达的|近期"
+  ],
+  [
+   1797959192.4527726,
+   "一步|下调|业务|伟达|估显|前景|务前|受损|可能|在进|声誉|展望|已受|或业|损评|显示|普若|景已|望可|查进|标普|正在|步评|的声|的调|示英|级展|能被|若正|英伟|行的|被下|誉或|评估|评级|调查|达的|进一|进行"
+  ],
+  [
+   1797959308.1879137,
+   "AO|DA|NV|O股|VD|下跌|价迅|伟达|现跌|股价|英伟|跌现|跌近|达N|迅速|近5|速下"
+  ],
+  [
+   1797959309.638765,
+   "与其|于英|伟达|位相|全风|关于|其识|其重|别和|力是|及国|否与|和管|国家|地位|外界|安全|家安|是否|普关|标普|理监|界质|疑其|的能|监管|相称|管及|管理|能力|英伟|要地|识别|质疑|达外|重要|险的|风险"
+  ],
+  [
+   1797959311.127577,
+   "不会|业绩|于英|会对|伟达|信用|关于|其经|前预|实质|对其|性损|成实|或信|指标|损害|普关|标普|标造|治理|理问|用指|目前|经营|绩或|英伟|营业|计治|质性|达目|造成|问题|预计|题不"
+  ],
+  [
+   1797959487.808712,
+   "1月|于1|份发|发布|将于|币申|布新|应用|文将|新的|月份|用货|甲骨|申请|的应|货币|骨文"
+  ],
+  [
+   1797959847.8105931,
+   "0条|23|30|Me|Pl|aP|at|et|fo|la|ms|or|rm|s无|ta|tf|动用|博法|告欺|对广|广告|彭博|指控|控动|无法|条款|欺诈|款彭|法律|法针|用2|诈指|针对"
+  ],
+  [
+   1797959968.6222024,
+   "0条|23|30|AO|ET|ME|Me|O不|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|不能|为理|为的|以通|信规|其广|告欺|回针|场消|对其|市场|广告|息M|条为|欺骗|求法|法第|法院|消息|理由|由要|的诉|第2|能以|范法|行为|要求|规范|诉讼|通信|针对|院驳|驳回|骗行"
   ]
  ],
  "futu": [
-  "futu:1007910310",
-  "futu:1007910142",
-  "futu:1007912779",
-  "futu:1007912690",
-  "futu:1007912174",
-  "futu:1007911845",
-  "futu:1007911776",
-  "futu:1007914734",
-  "futu:1007914663",
-  "futu:1007914601",
-  "futu:1007914584",
   "futu:1007913764",
   "futu:1007916332",
   "futu:1007915862",
@@ -12090,25 +12079,20 @@
   "futu:1008057601",
   "futu:1008057575",
   "futu:1008057535",
-  "futu:1008057451"
+  "futu:1008057451",
+  "futu:1008058271",
+  "futu:1008058259",
+  "futu:1008058154",
+  "futu:1008058137",
+  "futu:1008058133",
+  "futu:1008057732",
+  "futu:1008057733",
+  "futu:1008057724",
+  "futu:1008057695",
+  "futu:1008057675",
+  "futu:1008057676"
  ],
  "news_recent": [
-  [
-   1797002598.1915257,
-   "barkin fast fed happens how issue job key mismatch much skills there transition workforce"
-  ],
-  [
-   1797002664.1474347,
-   "$amzn amazon backed banning bill city deliveries leave mamdani outsourcing passes threatens york"
-  ],
-  [
-   1797002777.2120147,
-   "$ant accounts anthropic brown donating house stock trump white"
-  ],
-  [
-   1797002899.6698754,
-   "back barkin fed hard healthy job long make market people pull see stays what"
-  ],
   [
    1797003143.7898238,
    "2027 launch nasdaq stock tokenized trading"
@@ -15292,6 +15276,22 @@
   [
    1797958684.2150815,
    "announces breaking building complex cross deal expand follow his house insiderpaper library neighboring news plans president presidential purchase red signed trump white"
+  ],
+  [
+   1797959202.82729,
+   "$nvda corp elevated lowered nvidia rating risk"
+  ],
+  [
+   1797959205.8419392,
+   "$nvda control export faces nvidia potential violations"
+  ],
+  [
+   1797959208.298739,
+   "$nvda business but control credit downside export financial fundamentals investigations ongoing pose potential risks strong violations"
+  ],
+  [
+   1797959981.3656197,
+   "$meta 230 against can deception meta section suit use"
   ]
  ],
  "opt_daily_embed": {
