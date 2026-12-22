@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215840",
-  "wscn:3215845",
-  "wscn:3215851",
   "wscn:3215850",
   "wscn:3215848",
   "wscn:3215853",
@@ -1709,7 +1706,10 @@
   "wscn:3219186",
   "wscn:3219198",
   "wscn:3219196",
-  "wscn:3219192"
+  "wscn:3219192",
+  "wscn:3219205",
+  "wscn:3219204",
+  "wscn:3219203"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15805",
   "tg:WatcherGuru/15804",
   "tg:WatcherGuru/15802",
   "tg:WatcherGuru/15801",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16917",
   "tg:WatcherGuru/16918",
   "tg:WatcherGuru/16919",
-  "tg:WatcherGuru/16920"
+  "tg:WatcherGuru/16920",
+  "tg:WatcherGuru/16921"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797946589.3124037,
+ "congress_last_check": 1797948427.0244424,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3620,9 +3620,10 @@
   "movers_pre:2026-12-21",
   "market_close:2026-12-21",
   "movers_post:2026-12-21",
-  "market_fg:2026-12-22"
+  "market_fg:2026-12-22",
+  "movers_pre:2026-12-22"
  ],
- "earnings_last_check": 1797947723.8558037,
+ "earnings_last_check": 1797948547.1808817,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4067,7 +4068,7 @@
   "er:2026-12-21:RFIL",
   "er:2026-12-22:PAYX"
  ],
- "gas_last_check": 1797946650.2441432,
+ "gas_last_check": 1797947888.7933621,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4978,7 +4979,7 @@
   "gas:CBMiggJBVV95cUxNbHJtdTdfd01jZVJhZmVlUUliSE5DSkFadTd5NnpMbnM3V0F6VDVVWE04ZzZjSGM3Q1hkZFh4SzFtZzJsMWd3QVFXNkIwNDVLb2lPMEg2dDBsSEpRV1dIRWhfY2ZjMm5mTHJSMlZiRTJCZFpGSWtMYWloeWVlTXN5ajUyaGMzTzNEWHdYZmVOU0tFZlc4OEs5Y0hzUTNTRHpxX1g2VVlIYy1qUGZhWWlvTFdQZnpZX1hsSGVoYWlNM3NLY2NXNzVxMEtCWG81c01qZk9KZUtuQnBhTG1mUTNYV3VZZDdXN2xvVGVEckQwby1rWXdIYUl1RlBCMG1hZnVzR0E",
   "gas:CBMisgFBVV95cUxPbUdoNTdRNllpamlFVnlBNTEwTWdlMm1EYl95eTdhbGJNUW9MNEcxY0tiYkdFcmYzSFJrMERYQVNNRE5rV0xTX3pzVGpzZXZxckNRUWVCVFBWRVJxWWtmQ2hDNUE0X3ZYX1Q4WmpTd2NrY3pTQVlIdzBmakRVZGRhSnNKa0JfSDF6RWtsSUtra1YyWDRxZVRkRmxRNHo5OExMZHVRc1ZZSk9yblV1SDBQN2xn"
  ],
- "shows_last_day": "2026-12-21",
+ "shows_last_day": "2026-12-22",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -6351,7 +6352,6 @@
   "tg:disclosetv/22462"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45776",
   "tg:insiderpaper/45782",
   "tg:insiderpaper/45781",
   "tg:insiderpaper/45780",
@@ -7150,7 +7150,8 @@
   "tg:insiderpaper/46637",
   "tg:insiderpaper/46636",
   "tg:insiderpaper/46638",
-  "tg:insiderpaper/46639"
+  "tg:insiderpaper/46639",
+  "tg:insiderpaper/46640"
  ],
  "opt_daily": "2026-12-21",
  "opt_flow_last": 1793045302.4056692,
@@ -7285,12 +7286,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153914",
-  "tg:FinancialJuice/153913",
-  "tg:FinancialJuice/153912",
-  "tg:FinancialJuice/153911",
-  "tg:FinancialJuice/153910",
-  "tg:FinancialJuice/153909",
   "tg:FinancialJuice/153908",
   "tg:FinancialJuice/153929",
   "tg:FinancialJuice/153928",
@@ -8084,18 +8079,16 @@
   "tg:FinancialJuice/154716",
   "tg:FinancialJuice/154718",
   "tg:FinancialJuice/154717",
-  "tg:FinancialJuice/154719"
+  "tg:FinancialJuice/154719",
+  "tg:FinancialJuice/154725",
+  "tg:FinancialJuice/154724",
+  "tg:FinancialJuice/154723",
+  "tg:FinancialJuice/154722",
+  "tg:FinancialJuice/154721",
+  "tg:FinancialJuice/154720"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797517326.3610268,
-   "0亿|25|50|BM|HB|MU|M先|O将|UO|个美|亿美|元在|先进|光科|其首|内存|国高|在纽|基地|存H|宽内|封装|将投|州马|带宽|建设|技M|投资|科技|约州|纽约|美元|美光|美国|装基|西建|设其|资2|进封|首个|马西|高带"
-  ],
-  [
-   1797517327.8080218,
-   "03|1年|20|31|MU|O预|UO|于2|产将|光科|内存|厂高|启动|存生|宽内|将于|工厂|带宽|年启|技M|生产|科技|美光|西工|计马|预计|马西|高带"
-  ],
   [
    1797517329.197836,
    "00|0个|18|30|80|MU|O预|UO|业岗|个就|个美|中包|位其|光岗|光科|其中|创造|包括|厂将|将创|就业|岗位|工厂|技M|括3|科技|约1|美光|西工|计马|造约|预计|马西"
@@ -11287,19 +11280,17 @@
   [
    1797947716.8096259,
    "12|17|18|1日|21|2月|41|7之|FR|OF|R报|SO|一天|上个|个交|之前|交易|保隔|储数|利率|前一|国纽|夜融|天报|报4|担保|据上|据美|数据|日1|日担|易日|月2|率S|约联|纽约|美国|联储|融资|资利|隔夜"
+  ],
+  [
+   1797948122.2772202,
+   "0亿|12|2月|50|55|59|66|6亿|96|BI|EB|I主|Je|Ka|Pa|SE|Sp|Tu|aP|an|ce|de|eJ|et|ey|hi|ic|in|nK|nd|nt|pi|ta|t审|t航|uh|y表|一事|主席|了更|事印|事此|于1|于古|亿卢|亿美|以改|位于|元的|充分|入资|公司|其财|冈的|况该|分的|初辞|前正|务状|卢比|印度|古尔|司审|司带|司的|司目|善其|困境|在调|场监|境的|多麻|审查|审计|家总|寻求|将调|尔冈|市场|师于|师辞|带来|席T|度市|得充|总部|持续|改善|无法|是持|更多|月初|机构|来了|构S|构将|构正|查S|查给|查陷|次审|正在|正寻|此次|比5|求筹|法获|烦该|状况|理由|由是|的S|的审|的航|的资|监管|目前|示该|空公|筹集|管机|给这|续无|美元|职一|职理|航空|获得|表示|计师|计证|证据|该公|该机|该航|调查|财务|资金|辞职|达5|这家|部位|金以|金困|陷入|集高|高达|麻烦"
+  ],
+  [
+   1797948182.2874162,
+   "12|1月|2日|争出|以色|伊朗|会纽|出席|列发|动的|参议|发动|听证|国以|国国|国防|塞思|就美|席参|思被|战争|日就|时报|月1|朗战|格塞|求1|的伊|约时|纽约|美国|色列|被要|要求|议院|证会|赫格|部长|长赫|防部|院听"
   ]
  ],
  "futu": [
-  "futu:1007896854",
-  "futu:1007896768",
-  "futu:1007896735",
-  "futu:1007897532",
-  "futu:1007897340",
-  "futu:1007897970",
-  "futu:1007897903",
-  "futu:1007899269",
-  "futu:1007899203",
-  "futu:1007899165",
   "futu:1007899084",
   "futu:1007898967",
   "futu:1007898787",
@@ -12089,17 +12080,19 @@
   "futu:1008044158",
   "futu:1008044121",
   "futu:1008044006",
-  "futu:1008043997"
+  "futu:1008043997",
+  "futu:1008045563",
+  "futu:1008045319",
+  "futu:1008045313",
+  "futu:1008045269",
+  "futu:1008044985",
+  "futu:1008044812",
+  "futu:1008044788",
+  "futu:1008044775",
+  "futu:1008044733",
+  "futu:1008044722"
  ],
  "news_recent": [
-  [
-   1797001463.80209,
-   "$nvda asks huang probe reinstatement rep sec waters wsj"
-  ],
-  [
-   1797001667.83114,
-   "act credibility fed goolsbee reestablish"
-  ],
   [
    1797001728.3079183,
    "acted ago come differently down fed goolsbee inflation known months persistent starting wasn"
@@ -15291,6 +15284,14 @@
   [
    1797946768.9288754,
    "association china chip products review semiconductor tariff urges"
+  ],
+  [
+   1797948246.3336203,
+   "$mrvl algorithms certification cryptography hardware liquidsecurity marvell module nist post quantum receives security"
+  ],
+  [
+   1797948486.5247314,
+   "amazon capable control ergo frontier greater loss metr model models poses public risks website"
   ]
  ],
  "opt_daily_embed": {
