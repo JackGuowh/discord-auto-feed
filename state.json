@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797913509.7710955,
+ "congress_last_check": 1797915334.7923875,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3621,7 +3621,7 @@
   "market_close:2026-12-21",
   "movers_post:2026-12-21"
  ],
- "earnings_last_check": 1797914535.613495,
+ "earnings_last_check": 1797915454.5714319,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6349,7 +6349,6 @@
   "tg:disclosetv/22462"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45773",
   "tg:insiderpaper/45772",
   "tg:insiderpaper/45771",
   "tg:insiderpaper/45770",
@@ -7148,7 +7147,8 @@
   "tg:insiderpaper/46624",
   "tg:insiderpaper/46625",
   "tg:insiderpaper/46626",
-  "tg:insiderpaper/46627"
+  "tg:insiderpaper/46627",
+  "tg:insiderpaper/46628"
  ],
  "opt_daily": "2026-12-21",
  "opt_flow_last": 1793045302.4056692,
@@ -11288,11 +11288,6 @@
   ]
  ],
  "futu": [
-  "futu:1007875393",
-  "futu:1007875352",
-  "futu:1007875476",
-  "futu:1007875560",
-  "futu:1007875550",
   "futu:1007874778",
   "futu:1007875712",
   "futu:1007875669",
@@ -12087,13 +12082,14 @@
   "futu:1007992636",
   "futu:1007992160",
   "futu:1007992137",
-  "futu:1007992104"
+  "futu:1007992104",
+  "futu:1007993255",
+  "futu:1007993239",
+  "futu:1007993144",
+  "futu:1007993129",
+  "futu:1007992796"
  ],
  "news_recent": [
-  [
-   1797001039.9369009,
-   "fed good goolsbee history lot organizations shake traditions"
-  ],
   [
    1797001095.9744186,
    "aide did email fed get goolsbee not trump"
@@ -15289,6 +15285,10 @@
   [
    1797888766.2779648,
    "booster breaking catches chopsticks elon giant massive mechanical midair musk spacex starship"
+  ],
+  [
+   1797915036.0481818,
+   "across affecting alert app bank banking breach breaches calorie claim confirms countries customers cyber cyberattack cyberattacks data databases disrupts follow following forcing government hackers hit ikea incident land largest libya luxembourg million multiple online popular portugal postal registry reported service services stolen suffers suspends suspension today tracking users websites yazio"
   ]
  ],
  "opt_daily_embed": {
