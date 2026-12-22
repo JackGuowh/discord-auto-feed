@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216281",
   "wscn:3216280",
   "wscn:3216279",
   "wscn:3216278",
@@ -1709,7 +1708,8 @@
   "wscn:3219265",
   "wscn:3219272",
   "wscn:3219271",
-  "wscn:3219270"
+  "wscn:3219270",
+  "wscn:3219279"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3623,7 +3623,7 @@
   "market_fg:2026-12-22",
   "movers_pre:2026-12-22"
  ],
- "earnings_last_check": 1797958302.2899663,
+ "earnings_last_check": 1797959106.720593,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4068,7 +4068,7 @@
   "er:2026-12-21:RFIL",
   "er:2026-12-22:PAYX"
  ],
- "gas_last_check": 1797957868.15645,
+ "gas_last_check": 1797959127.0965443,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4178,7 +4178,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiogFBVV95cUxPa0RLa3ZYaDliSzlvckphdTVCNTViaWxpbEwtNzZkQWFOcEo2U1NacllESDdGUVJNSzVVamFJQXBvWlRIeEQ3OHRzWGRqdEdjc2dxNEVKemZiejVheGo4VzgwdE5zZXUySDBDUHdBOVVXLTVwejhrWVpQeGJMaGhSVHFEZng3TFBlWkxSYjVmdUMwMWhnd3ByWFMxNk9wV2hvVHfSAacBQVVfeXFMUG5aZ2hTMTdrWmpJUXF3SUtSamdaakw2MWhqRHM4SzdUel8zZUhyREJoQkprTFVfM1RhWmRicEZ2Q09Tci1GTFFzN3hhVWFNLTgyVjlTbnJqQ0gzOTA4Z1pGdng5bnctUVVMQmVYWlNxQ1lna0FRaUQ3LTNGQlBSMHZMS2tScU5qeVNQdHhTdl9FMVZJeGc0M2Z3eFQ5eVJubTY3ZFRBbWs",
   "gas:CBMiowFBVV95cUxQdVJFWmhqMTJuR0pzdVNuWENkUDRXVFRQWjZ3WmpISWtsMlpVS3I5V242V2t1QkI5bmV3NnBmQzloNGU0blJqMlBqYTV3UThtTjMtak81dmc1VmQ4dXN5QXhRRjRJcmE2Rk1BWFE4OU1YenNRbnVfQ3dtMXk4ejJyRnVNeUktYTNOT3A4NlBQSGFISnc0OEFKUkM0cUlqX2FIQWRz0gGoAUFVX3lxTE1jQUNZTFoySUh2NFNlYTVDYlF1UDFKbzQ0OTZ1MWRXYmV6d0libmJ5bmNDTWx3cUlJQ0xOLTFtak9PLUZodDYyZS1udGVXenk2YUlfTUJibHVDbEJ3eEpPcW9JRk5vX29NNWdZa3dOZ3lOYlgyUGl5Y0oyLXFJRm1fZTV0dkdCN1BqNzNBYnYwMHlGY2tmVGswSlR2cm43UGNLY3hpSlJBQg",
   "gas:CBMioAFBVV95cUxOaWx2azQxOEdSVFZUNk14dFVTQ1RxNWV3UmRCZUZWeHQwbGp0TnRJUXhqcW5JVFlzdFMtdFhLWjJsZnJ6YW1Kand5YV9vMHFVYXFWTjJLUHhobC1QeXdMaTk5ZGt0MFJLelVOSU45bHRxblJHQk4wNG81TTZnQ1htYndncW5CWl9zZnA5OC1BRy14Vmx0eE1LemszMFhOT1ZI",
   "gas:CBMipgFBVV95cUxOSXdZSHpOVUcyRXliMGI1MlFPUjBFdVZGWkwxSnNsc1RRLUoyLU5MenRYRkVuVzRmZEVYLW5FcnFpQ1R0UmNWVW5fYUo3Ul8wc3Q5TTB2QkFjWElUYklsOVhzS1F6elZGbFJlS25pTzU4X1Z0QVBqaWtON0lmNmlxWTlyeTlRbTFLdlYwQ25ERHNQb3dJYVlLTFZPOGs1aEROZGozbmFR",
@@ -4977,7 +4976,8 @@
   "gas:CBMipwFBVV95cUxQZWxSa2VUWnVoZGF2SlFSdGJwcHZCS3F6SGJhZjVNN1A2dUF2VUZ0NlE4eEV0WVJKbkZST1d1ZWtRRE9kb1Ffc1hrWmZrTXU2WUdfN1ltZWxpVzRmRmV0VWpHOWVBeVlRdW5XZGxkSHZoNldSbEVVOWpITjdOZ3N5eGM1Mm9qejJUbGZta2ZidHJsc0FsSFM2cWRBVVRtOG44QThtbXRiUQ",
   "gas:CBMidEFVX3lxTE53eU1Vc3loc1pQLUVjempod19zY3dFeUFrYTBPWUN1TUF3MWRXNmFyTFpYUmhfMTFVdG0xSmZISVBVNnFhRWJkOWVhMFdPSF83WWR5dFZUY2xORDNDaEgtSEdXTnJYblJVZkN3OUdCWDN1QXpz",
   "gas:CBMiyAFBVV95cUxNRVBFZDNwTTFqdEMxSGxJMHFSdVZRQ1pHU3pWQlA2WTF3ck0tSzdlSmRiWUdwMG96MG41ZkI4RDRVM3dZTGduOWozSnM4WU44OVp6WEg0Z1FZcHBWOEl2QVZranE4ck1oZWxWRkh5N1QxSC1UOXVfQTQ5SEhiOXZNQXNPMWU5QnpvbnVWRnVLOXhoLVQ1VHMwT0xhaTdFdDd1QnhOanhPd0pKOWZPWWoyVVUxRVJ5NFNocTdIWnRDV1UxLWZ2Z3pnMA",
-  "gas:CBMilwFBVV95cUxOWFNyc3h3Ym12Sm9EWW96bks4QUd5aHhLMTZ2YTd6MVc2LUV0OWRiaHRJLXlTNGpPZlQxRHRsc2UteHNiSXd4TEZ0WEYtc2RRUU8tWE9qc2Y0UThhTXFCb3RPSGRjeEJFby1XOTFJclhPS1pFaGd5VXVNQTJIUUJFUlB0R2pvcWtWamVDOC1XQmx5NlpWdGlR"
+  "gas:CBMilwFBVV95cUxOWFNyc3h3Ym12Sm9EWW96bks4QUd5aHhLMTZ2YTd6MVc2LUV0OWRiaHRJLXlTNGpPZlQxRHRsc2UteHNiSXd4TEZ0WEYtc2RRUU8tWE9qc2Y0UThhTXFCb3RPSGRjeEJFby1XOTFJclhPS1pFaGd5VXVNQTJIUUJFUlB0R2pvcWtWamVDOC1XQmx5NlpWdGlR",
+  "gas:CBMidEFVX3lxTE5QVkxqN2gwYnlQSXoxSkpHQjg4MGEtM201dGs5cHRxLV9JX1JLRnFjVVJSWDBmdFVobG53Qzd1QnR5WUlXWXJsM3VkcHVnQ2tKeGJoWnNtd1pQWGQ5dzNYUjJWd1lkYkNQNF9nc18tX2ZlYzdr"
  ],
  "shows_last_day": "2026-12-22",
  "shows_init": "2026-10-22",
@@ -6352,8 +6352,6 @@
   "tg:disclosetv/22462"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45790",
-  "tg:insiderpaper/45791",
   "tg:insiderpaper/45792",
   "tg:insiderpaper/45793",
   "tg:insiderpaper/45794",
@@ -7151,7 +7149,9 @@
   "tg:insiderpaper/46647",
   "tg:insiderpaper/46646",
   "tg:insiderpaper/46648",
-  "tg:insiderpaper/46649"
+  "tg:insiderpaper/46649",
+  "tg:insiderpaper/46651",
+  "tg:insiderpaper/46650"
  ],
  "opt_daily": "2026-12-21",
  "opt_flow_last": 1793045302.4056692,
@@ -8089,30 +8089,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797525164.313704,
-   "0总|10|26|32|35|5成|6万|万亿|中英|亿美|伟达|值3|元英|内涨|分股|大至|尔涨|市值|幅扩|总市|成分|扩大|指涨|日内|涨8|涨幅|特尔|纳指|美元|股中|至1|至3|英伟|英特|达日"
-  ],
-  [
-   1797525380.6199453,
-   "00|0万|10|AS|Ar|IT|SA|S成|T系|Wh|an|ar|co|dc|di|ea|en|fu|hi|ia|it|me|mi|mm|mo|nS|nd|nt|n在|n确|n称|n窃|om|or|rd|rm|r的|s在|te|tm|ts|un|一个|一份|一家|一起|万美|上发|不将|与相|个名|中表|为W|为一|为最|为重|了其|了包|了该|事件|从A|以换|们已|们投|们的|件发|件和|件并|件彭|件影|件的|任务|份通|伙伴|伴的|作伙|保护|信息|元比|元的|全事|公司|关当|其成|其网|其部|内的|内部|出资|击的|分内|到网|务我|募股|包括|博新|即采|发布|发帖|发送|取不|取了|取必|取的|受I|受害|司A|合作|名为|和合|和基|响了|国私|在一|在与|在其|在内|基金|增投|声明|声称|大网|大量|头A|子该|子邮|安全|客组|害者|家遭|对此|将窃|局联|巨头|已从|已立|币以|币随|布到|帖声|帖子|并正|应对|当局|彭博|影响|必要|息发|成为|我们|承诺|投资|护我|括电|换取|据是|措施|攻击|数据|文件|新一|新闻|施应|明中|是我|最新|权巨|查看|正在|正索|此事|比特|泄露|法国|激增|特币|犯罪|电子|的信|的公|的受|的声|的大|的数|的比|的激|的犯|的首|相关|看了|着网|确认|示A|示正|社查|私募|称其|称已|窃取|立即|站上|系一|系统|索要|组织|织在|织表|络安|络攻|统保|统泄|网上|网站|网络|罪黑|美元|者和|者被|者该|联系|股权|表示|被索|要1|要任|要措|认其|该事|该帖|该组|诺f|资公|资承|资者|起重|过电|送的|通过|遭受|邮件|部分|部文|部系|采取|重大|量内|金出|闻社|随着|露的|首要|黑客"
-  ],
-  [
-   1797525385.4377298,
-   "AO|DA|NV|O未|VD|临民|义务|了解|事责|伟达|你的|克如|务将|务部|卢特|商务|国商|如果|客户|将面|尼克|履行|户义|未能|果英|民事|特尼|的客|美国|能履|英伟|行了|解你|责任|达N|部长|长卢|面临"
-  ],
-  [
-   1797525628.3539708,
-   "AO|CE|DA|EO|NV|OC|O黄|VD|与英|事宜|仁勋|从未|伟达|克从|务部|勋讨|卢特|商务|国商|尼克|未与|查事|特尼|美国|英伟|讨论|论过|调查|达N|过商|部调|部长|长卢|黄仁"
-  ],
-  [
-   1797526262.840852,
-   "11|1月|21|下降|乘用|全球|其林|卡车|原配|及轻|场下|场增|型卡|增长|市场|换轮|替换|月全|林1|球乘|球原|用车|米其|胎市|车及|车替|车轮|轮胎|轻型|配卡|长7|降2"
-  ],
-  [
-   1797526265.1964562,
-   "10|7英|AO|AR|Ar|DA|MO|NV|O和|O均|RM|VD|mA|rm|伟达|体指|半导|和A|均涨|城半|大至|导体|幅扩|扩大|指数|数涨|涨幅|涨超|至7|英伟|费城|超1|达N"
-  ],
   [
    1797526500.825325,
    "Th|hi|im|in|ko|m故|nk|or|rs|sw|wi|中发|于网|信理|全审|发现|可疑|嘉信|安全|审查|故障|查中|活动|源于|现的|理财|疑活|的可|称T|络安|网络|财称|障源"
@@ -11288,16 +11264,33 @@
   [
    1797958179.8495636,
    "AO|CE|DA|EO|NV|OC|O黄|VD|仁勋|伟达|切斯|勋的|参议|员罗|国参|局扣|扣押|押英|斯特|查局|求联|特要|的设|罗切|美国|联邦|英伟|要求|议员|设备|调查|达N|邦调|黄仁"
+  ],
+  [
+   1797958919.811507,
+   "0年|0至|10|20|AO|CE|DA|EO|NV|OC|O人|O时|O黄|VD|不打|与董|业务|临时|为自|为董|争而|事会|于未|人选|仁勋|仍有|从公|他不|他认|他近|以便|以免|件从|任仍|任者|会创|会制|伟达|供应|便在|保公|免引|公司|内部|出最|划黄|创造|制定|前还|务确|务等|勋表|卸任|去C|及财|发公|司内|司的|司突|司继|合适|合领|售供|团队|在公|外部|失去|定紧|定继|定计|对于|导公|将负|己距|已与|希望|席运|常运|年最|应链|引发|很长|急接|成立|或外|打算|执行|持正|指定|接班|方案|无法|既定|时维|时间|时首|是希|最合|最适|有很|望为|期已|未来|条件|来1|案成|正常|法确|然失|班方|理及|的C|的人|目前|确保|确定|示他|离卸|突然|立临|竞争|等业|算指|管理|紧急|继任|继续|续执|维持|者以|而是|自己|至2|英伟|营团|营该|董事|行既|表示|计划|认为|该团|负责|财务|责销|距离|达N|运营|近期|还无|适合|适的|选他|选出|选目|造条|部或|部竞|部选|链管|销售|长时|间对|队以|队将|领导|首席|黄仁"
+  ],
+  [
+   1797959098.9001923,
+   "AA|A前|下调|伟达|前景|展望|普下|景展|望负|标普|级至|至A|英伟|评级|调英|负面|达评"
+  ],
+  [
+   1797959101.9007206,
+   "33|3张|3现|78|83|8成|93|AS|Mo|ST|SU|Sp|S期|S盘|TS|US|ac|bi|ce|eA|eM|il|le|ob|pa|一交|下跌|中下|为7|交易|交量|交额|价格|击查|利回|到9|前一|动较|参考|受前|可参|后的|吐影|响A|回吐|大涨|大请|幅为|张详|影响|情可|意风|成交|排行|日大|易日|最高|期权|权价|权排|权涨|权链|权页|查看|格波|波动|注意|涨后|涨跌|点击|现最|的期|的看|的获|盘中|看A|看跌|考期|获利|行期|详情|请注|跌8|跌幅|跌期|较大|达到|量达|险点|面的|页面|额的|风险|高成"
+  ],
+  [
+   1797959160.0714767,
+   "00|0美|10|11|16|1现|26|5张|65|69|81|9成|BU|B期|KL|LB|La|RK|Ro|S盘|US|ab|bR|ck|et|ke|oc|tL|下调|下跌|中下|为1|交量|交额|从1|价从|价格|元下|元影|击查|到2|动较|参考|受美|可参|响R|国银|大请|将目|幅为|张详|影响|情可|意风|成交|排行|最高|期权|权价|权排|权涨|权链|权页|查看|标价|格波|波动|注意|涨跌|点击|现最|的期|的看|盘中|目标|看R|看跌|美元|美国|考期|至1|行将|行期|详情|请注|调至|跌8|跌幅|跌期|较大|达到|量达|银行|险点|面的|页面|额的|风险|高成"
+  ],
+  [
+   1797959161.4718666,
+   "12|17|2月|7日|Ap|GO|OG|OO|O已|Se|er|i提|i谷|pA|pi|rp|不影|中的|主动|书中|二次|于1|修订|全部|公司|其日|动撤|司S|后重|响其|回针|对S|已于|影响|指控|控谷|提起|撤回|撤诉|新提|日主|日后|月1|权利|次修|次撤|歌G|歌此|歌第|此次|涵盖|爬虫|的全|的权|的诉|盖谷|知涵|第二|络爬|网络|虫公|订起|讼撤|讼的|诉不|诉书|诉讼|诉通|谷歌|起的|起诉|通知|部指|重新|针对"
+  ],
+  [
+   1797959163.2007115,
+   "AA|AO|A原|DA|NV|O评|VD|上升|下调|与整|为负|伟达|升展|原因|合风|因是|展望|并购|整合|是并|普英|望为|标普|级下|至A|英伟|评级|调至|负面|购与|达N|险上|风险"
   ]
  ],
  "futu": [
-  "futu:1007907612",
-  "futu:1007907516",
-  "futu:1007909027",
-  "futu:1007908719",
-  "futu:1007908605",
-  "futu:1007908598",
-  "futu:1007910981",
   "futu:1007910310",
   "futu:1007910142",
   "futu:1007912779",
@@ -12090,13 +12083,16 @@
   "futu:1008056675",
   "futu:1008056676",
   "futu:1008056658",
-  "futu:1008056593"
+  "futu:1008056593",
+  "futu:1008057666",
+  "futu:1008057655",
+  "futu:1008057616",
+  "futu:1008057601",
+  "futu:1008057575",
+  "futu:1008057535",
+  "futu:1008057451"
  ],
  "news_recent": [
-  [
-   1797002545.2976093,
-   "barkin but far fed impact labor market narrow occupations particular transformative"
-  ],
   [
    1797002598.1915257,
    "barkin fast fed happens how issue job key mismatch much skills there transition workforce"
@@ -15292,6 +15288,10 @@
   [
    1797958115.78771,
    "$nvda asks devices fbi huang nvidia rochester seize senator"
+  ],
+  [
+   1797958684.2150815,
+   "announces breaking building complex cross deal expand follow his house insiderpaper library neighboring news plans president presidential purchase red signed trump white"
   ]
  ],
  "opt_daily_embed": {
