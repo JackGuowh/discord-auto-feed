@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216311",
-  "wscn:3216309",
   "wscn:3216308",
   "wscn:3216307",
   "wscn:3216306",
@@ -1709,7 +1707,9 @@
   "wscn:3219295",
   "wscn:3219273",
   "wscn:3219299",
-  "wscn:3219303"
+  "wscn:3219303",
+  "wscn:3219305",
+  "wscn:3219304"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797963066.673716,
+ "congress_last_check": 1797964910.035,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3623,7 +3623,7 @@
   "market_fg:2026-12-22",
   "movers_pre:2026-12-22"
  ],
- "earnings_last_check": 1797964860.3954983,
+ "earnings_last_check": 1797965565.7174695,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4068,7 +4068,7 @@
   "er:2026-12-21:RFIL",
   "er:2026-12-22:PAYX"
  ],
- "gas_last_check": 1797963988.3489823,
+ "gas_last_check": 1797965204.1757019,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4178,7 +4178,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiowFBVV95cUxQdVJFWmhqMTJuR0pzdVNuWENkUDRXVFRQWjZ3WmpISWtsMlpVS3I5V242V2t1QkI5bmV3NnBmQzloNGU0blJqMlBqYTV3UThtTjMtak81dmc1VmQ4dXN5QXhRRjRJcmE2Rk1BWFE4OU1YenNRbnVfQ3dtMXk4ejJyRnVNeUktYTNOT3A4NlBQSGFISnc0OEFKUkM0cUlqX2FIQWRz0gGoAUFVX3lxTE1jQUNZTFoySUh2NFNlYTVDYlF1UDFKbzQ0OTZ1MWRXYmV6d0libmJ5bmNDTWx3cUlJQ0xOLTFtak9PLUZodDYyZS1udGVXenk2YUlfTUJibHVDbEJ3eEpPcW9JRk5vX29NNWdZa3dOZ3lOYlgyUGl5Y0oyLXFJRm1fZTV0dkdCN1BqNzNBYnYwMHlGY2tmVGswSlR2cm43UGNLY3hpSlJBQg",
   "gas:CBMioAFBVV95cUxOaWx2azQxOEdSVFZUNk14dFVTQ1RxNWV3UmRCZUZWeHQwbGp0TnRJUXhqcW5JVFlzdFMtdFhLWjJsZnJ6YW1Kand5YV9vMHFVYXFWTjJLUHhobC1QeXdMaTk5ZGt0MFJLelVOSU45bHRxblJHQk4wNG81TTZnQ1htYndncW5CWl9zZnA5OC1BRy14Vmx0eE1LemszMFhOT1ZI",
   "gas:CBMipgFBVV95cUxOSXdZSHpOVUcyRXliMGI1MlFPUjBFdVZGWkwxSnNsc1RRLUoyLU5MenRYRkVuVzRmZEVYLW5FcnFpQ1R0UmNWVW5fYUo3Ul8wc3Q5TTB2QkFjWElUYklsOVhzS1F6elZGbFJlS25pTzU4X1Z0QVBqaWtON0lmNmlxWTlyeTlRbTFLdlYwQ25ERHNQb3dJYVlLTFZPOGs1aEROZGozbmFR",
   "gas:CBMi4AFBVV95cUxQbkFrd1lESFZOczcxczhnNU5wZUxENVNiUE5GalJvZmMxMHdBNzViZ1laMEJtWDg2cnJDUVNRQ29tenJJWkpBM1paN2dtbVRzMC1uM0Z5OXR2Nml0Q20waFptaFZiTTkzR3dBMHVTTW80b3JkUGdjTkY5ZUtvUkVmUTc4MGVDclhtSUNHaHdVNlBLRmVxUFRSdkV0ODJkd1VxQ3FrMGVHbjBaNXV6eGZHS2lGbURDRngxSU1xcFFZRDhGVGxIVFJVczJSRERtemRxeVpINE9FdTVURTF4eVNCeg",
@@ -4977,7 +4976,8 @@
   "gas:CBMidEFVX3lxTE53eU1Vc3loc1pQLUVjempod19zY3dFeUFrYTBPWUN1TUF3MWRXNmFyTFpYUmhfMTFVdG0xSmZISVBVNnFhRWJkOWVhMFdPSF83WWR5dFZUY2xORDNDaEgtSEdXTnJYblJVZkN3OUdCWDN1QXpz",
   "gas:CBMiyAFBVV95cUxNRVBFZDNwTTFqdEMxSGxJMHFSdVZRQ1pHU3pWQlA2WTF3ck0tSzdlSmRiWUdwMG96MG41ZkI4RDRVM3dZTGduOWozSnM4WU44OVp6WEg0Z1FZcHBWOEl2QVZranE4ck1oZWxWRkh5N1QxSC1UOXVfQTQ5SEhiOXZNQXNPMWU5QnpvbnVWRnVLOXhoLVQ1VHMwT0xhaTdFdDd1QnhOanhPd0pKOWZPWWoyVVUxRVJ5NFNocTdIWnRDV1UxLWZ2Z3pnMA",
   "gas:CBMilwFBVV95cUxOWFNyc3h3Ym12Sm9EWW96bks4QUd5aHhLMTZ2YTd6MVc2LUV0OWRiaHRJLXlTNGpPZlQxRHRsc2UteHNiSXd4TEZ0WEYtc2RRUU8tWE9qc2Y0UThhTXFCb3RPSGRjeEJFby1XOTFJclhPS1pFaGd5VXVNQTJIUUJFUlB0R2pvcWtWamVDOC1XQmx5NlpWdGlR",
-  "gas:CBMidEFVX3lxTE5QVkxqN2gwYnlQSXoxSkpHQjg4MGEtM201dGs5cHRxLV9JX1JLRnFjVVJSWDBmdFVobG53Qzd1QnR5WUlXWXJsM3VkcHVnQ2tKeGJoWnNtd1pQWGQ5dzNYUjJWd1lkYkNQNF9nc18tX2ZlYzdr"
+  "gas:CBMidEFVX3lxTE5QVkxqN2gwYnlQSXoxSkpHQjg4MGEtM201dGs5cHRxLV9JX1JLRnFjVVJSWDBmdFVobG53Qzd1QnR5WUlXWXJsM3VkcHVnQ2tKeGJoWnNtd1pQWGQ5dzNYUjJWd1lkYkNQNF9nc18tX2ZlYzdr",
+  "gas:CBMiUkFVX3lxTFBJM0o5THFqSFFCODZHS3l6RTJscU1SMFpiS2hoeVVJWDBUcWRUajhUZWs1bFVRRkx5VU5RSmgzVzIzeWdqck40WHhiN1FDZ3lCZGc"
  ],
  "shows_last_day": "2026-12-22",
  "shows_init": "2026-10-22",
@@ -8089,18 +8089,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797531423.0127776,
-   "0个|12|2月|80|9日|AS|A能|BC|C报|II|IS|NA|NB|SA|S软|一个|一份|一起|上个|下线|与微|与该|专利|两周|个政|个月|个漏|个联|中一|中包|之际|也遭|事件|二起|于1|于国|于应|互联|些时|付工|件下|件中|件发|件后|件响|件该|份内|使用|使馆|侵事|侵影|侵的|侵路|信息|候美|入侵|全事|全国|公司|关于|关的|其中|其也|具在|内第|内部|击此|击这|分系|利局|到与|到黑|务I|务院|包括|十个|及地|发生|受到|司N|司法|后已|周内|周稍|和美|响其|响应|因潜|国专|国全|国务|国国|国家|国广|国驻|在上|在发|在安|在对|地方|备忘|外使|天局|如果|安全|实其|实是|客攻|家航|对与|对此|将是|将部|小组|局N|局司|展开|州及|工具|已将|广播|广泛|应对|应小|府机|开调|录显|影响|微软|忘录|忙于|息服|报道|披露|括美|播公|支付|攻击|政府|数十|方政|日被|早些|早约|时候|是短|是黑|显示|曾遭|月9|月早|月曾|有8|服务|本周|机构|构受|构正|果证|查如|次事|正在|正忙|此展|此次|法部|泛使|洞于|洞相|源部|漏洞|潜在|生一|生之|用的|的互|的入|的国|的报|相关|短两|短短|示美|称美|稍早|空航|第二|系统|约有|线国|线部|组正|络事|统一|统下|网信|网络|美国|联网|联邦|能源|航天|航空|被披|证实|该漏|调查|起关|起潜|路透|软件|软广|这将|道1|道称|道美|遭入|遭到|邦州|部分|部和|部备|部证|际数|院因|院在|院支|院网|院遭|露本|馆使|驻外|黑客"
-  ],
-  [
-   1797531424.556083,
-   "02|12|17|19|1亿|23|2亿|2月|3家|4家|50|71|7日|87|95|98|P使|RP|RR|上个|个交|为1|交易|亿美|使用|储隔|元交|协议|周四|四1|回购|夜逆|家上|对手|手2|手4|报9|日报|日美|易对|易日|月1|模为|用规|美元|美联|联储|规模|议R|购协|逆回|隔夜"
-  ],
-  [
-   1797531649.4975708,
-   "02|19|2亿|4个|50|95|个对|中总|了4|亿美|作中|储在|利率|回购|固定|在固|定利|对手|总计|手方|接纳|操作|方的|率逆|的1|纳了|美元|美联|联储|计接|购操|逆回"
-  ],
   [
    1797531650.9859848,
    "AN|An|Cl|Ma|NT|O在|Ph|Pr|Qu|TO|Ul|Wr|au|ax|a用|a订|cA|ck|de|dr|d上|e和|e桌|e测|ho|hr|iP|ic|id|it|kW|la|lt|nd|ne|nt|oM|oi|on|op|pi|ra|ri|ro|te|th|tr|ud|ui|x和|上面|免费|出Q|出测|功能|同时|向P|向免|和A|和U|在C|在i|实时|户推|推出|时实|时翻|桌面|测试|版同|用户|端面|翻译|能在|订阅|译功|试版|费P|阅用|面向|面端"
@@ -11288,12 +11276,21 @@
   [
    1797964608.0921793,
    "Ag|Ax|Ja|ar|dA|en|ge|io|n为|od|os|ro|rr|xi|为联|主管|任命|命J|国总|图任|总统|普试|朗普|特朗|管A|络主|统特|美国|联络|试图"
+  ],
+  [
+   1797965077.5027146,
+   "BO|CB|E提|OE|些破|交易|入法|加哥|动纳|哥期|国芝|坏性|将禁|性的|所C|提议|易所|易活|期权|权交|某些|止某|法律|活动|的交|破坏|禁止|纳入|美国|芝加|议将"
+  ],
+  [
+   1797965317.4180055,
+   "1日|21|一份|一致|一项|下做|与俄|且影|中说|为乌|乌克|乌安|书面|什纳|代表|份书|会考|但无|体背|供安|俄欧|俄罗|保障|做出|克兰|全保|全框|兰提|兰问|具体|决定|况下|出决|判的|华盛|只有|后为|后美|响深|国总|国才|国政|国的|在战|在欧|在给|在脱|声明|大且|女婿|婿俄|婿库|安全|对乌|对此|就新|尽管|库什|度但|开放|影响|态度|总统|情况|成一|成新|战后|才会|才考|承诺|报网|报道|持开|据美|提供|放态|政治|斯就|新安|新的|方代|无法|日晚|明中|是一|晚报|普女|景的|有在|朗普|架后|架达|框架|欧洲|欧达|此持|治报|法在|洲与|洲安|深远|特朗|的一|的安|的情|的承|的欧|的美|盛顿|示只|离具|站2|站的|管华|纳在|纳表|给政|统特|网站|罗斯|美国|美才|美方|考虑|背景|脱离|致后|虑在|虑对|表示|表美|说美|诺尽|谈判|负责|责乌|达成|远的|道负|重大|问题|障库|障据|障是|面声|项重|顿对|题谈"
+  ],
+  [
+   1797965678.4599488,
+   "1小|CX|O离|PC|SP|Sp|XO|XS|ac|ce|eX|pa|准备|划准|后在|回收|在星|地球|地进|基地|备重|大气|完成|小时|层预|已完|成星|按计|捕获|时后|星舰|正按|气层|火已|点火|球大|离轨|约1|舰基|舰正|获回|行捕|计划|计约|轨点|返地|进行|重返|预计"
   ]
  ],
  "futu": [
-  "futu:1007919731",
-  "futu:1007919297",
-  "futu:1007921038",
   "futu:1007920963",
   "futu:1007920841",
   "futu:1007920530",
@@ -12090,7 +12087,10 @@
   "futu:1008060406",
   "futu:1008061272",
   "futu:1008061225",
-  "futu:1008060858"
+  "futu:1008060858",
+  "futu:1008061985",
+  "futu:1008061767",
+  "futu:1008061584"
  ],
  "news_recent": [
   [
