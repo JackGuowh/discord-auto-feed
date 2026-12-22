@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43106",
   "truth:https://www.trumpstruth.org/statuses/43101",
   "truth:https://www.trumpstruth.org/statuses/43102",
   "truth:https://www.trumpstruth.org/statuses/43103",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44033",
   "truth:https://www.trumpstruth.org/statuses/44034",
   "truth:https://www.trumpstruth.org/statuses/44035",
-  "truth:https://www.trumpstruth.org/statuses/44037"
+  "truth:https://www.trumpstruth.org/statuses/44037",
+  "truth:https://www.trumpstruth.org/statuses/44038"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216262",
-  "wscn:3216002",
-  "wscn:3216268",
   "wscn:3216281",
   "wscn:3216280",
   "wscn:3216279",
@@ -1709,7 +1706,10 @@
   "wscn:3219268",
   "wscn:3219267",
   "wscn:3219266",
-  "wscn:3219265"
+  "wscn:3219265",
+  "wscn:3219272",
+  "wscn:3219271",
+  "wscn:3219270"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15798",
   "tg:WatcherGuru/15796",
   "tg:WatcherGuru/15795",
   "tg:WatcherGuru/15794",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16922",
   "tg:WatcherGuru/16923",
   "tg:WatcherGuru/16925",
-  "tg:WatcherGuru/16927"
+  "tg:WatcherGuru/16927",
+  "tg:WatcherGuru/16928"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797955765.0778582,
+ "congress_last_check": 1797957626.1332161,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3623,7 +3623,7 @@
   "market_fg:2026-12-22",
   "movers_pre:2026-12-22"
  ],
- "earnings_last_check": 1797957349.4618633,
+ "earnings_last_check": 1797958302.2899663,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4068,7 +4068,7 @@
   "er:2026-12-21:RFIL",
   "er:2026-12-22:PAYX"
  ],
- "gas_last_check": 1797956628.5084844,
+ "gas_last_check": 1797957868.15645,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4178,7 +4178,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMikAFBVV95cUxNSmRTdXppQkNWNVRqWFJDV3pHTUpYeXJRa0JBM3F3NzNWaDBvcGdSaDNnbHpZbFNRNDRCOEhQT09ZZ1ZRVF83SFI0VGtDOEJfNkdBRkVjR0dabndVNmFCbElNY1pUUnliZmFfR0dpbnBJaWw1bDg2UmtqbGtqVWxpN3drVnNDdGUtZlBiTVVyazg",
   "gas:CBMiogFBVV95cUxPa0RLa3ZYaDliSzlvckphdTVCNTViaWxpbEwtNzZkQWFOcEo2U1NacllESDdGUVJNSzVVamFJQXBvWlRIeEQ3OHRzWGRqdEdjc2dxNEVKemZiejVheGo4VzgwdE5zZXUySDBDUHdBOVVXLTVwejhrWVpQeGJMaGhSVHFEZng3TFBlWkxSYjVmdUMwMWhnd3ByWFMxNk9wV2hvVHfSAacBQVVfeXFMUG5aZ2hTMTdrWmpJUXF3SUtSamdaakw2MWhqRHM4SzdUel8zZUhyREJoQkprTFVfM1RhWmRicEZ2Q09Tci1GTFFzN3hhVWFNLTgyVjlTbnJqQ0gzOTA4Z1pGdng5bnctUVVMQmVYWlNxQ1lna0FRaUQ3LTNGQlBSMHZMS2tScU5qeVNQdHhTdl9FMVZJeGc0M2Z3eFQ5eVJubTY3ZFRBbWs",
   "gas:CBMiowFBVV95cUxQdVJFWmhqMTJuR0pzdVNuWENkUDRXVFRQWjZ3WmpISWtsMlpVS3I5V242V2t1QkI5bmV3NnBmQzloNGU0blJqMlBqYTV3UThtTjMtak81dmc1VmQ4dXN5QXhRRjRJcmE2Rk1BWFE4OU1YenNRbnVfQ3dtMXk4ejJyRnVNeUktYTNOT3A4NlBQSGFISnc0OEFKUkM0cUlqX2FIQWRz0gGoAUFVX3lxTE1jQUNZTFoySUh2NFNlYTVDYlF1UDFKbzQ0OTZ1MWRXYmV6d0libmJ5bmNDTWx3cUlJQ0xOLTFtak9PLUZodDYyZS1udGVXenk2YUlfTUJibHVDbEJ3eEpPcW9JRk5vX29NNWdZa3dOZ3lOYlgyUGl5Y0oyLXFJRm1fZTV0dkdCN1BqNzNBYnYwMHlGY2tmVGswSlR2cm43UGNLY3hpSlJBQg",
   "gas:CBMioAFBVV95cUxOaWx2azQxOEdSVFZUNk14dFVTQ1RxNWV3UmRCZUZWeHQwbGp0TnRJUXhqcW5JVFlzdFMtdFhLWjJsZnJ6YW1Kand5YV9vMHFVYXFWTjJLUHhobC1QeXdMaTk5ZGt0MFJLelVOSU45bHRxblJHQk4wNG81TTZnQ1htYndncW5CWl9zZnA5OC1BRy14Vmx0eE1LemszMFhOT1ZI",
@@ -4977,7 +4976,8 @@
   "gas:CBMidEFVX3lxTE1vNk1hb3NFTktxRkFLZzhXa2dJbEpPUmkzOWY4Z2lpVDNValdDRUFwZGJ2ZWlCYjhGMGdmaXZFdUY1SzVLVDBxQVF1allEdlNoeTNFS0NERFFnNDFXRGpBM1IxLUE3RDVQWU8xaDNfQWdGRjNP",
   "gas:CBMipwFBVV95cUxQZWxSa2VUWnVoZGF2SlFSdGJwcHZCS3F6SGJhZjVNN1A2dUF2VUZ0NlE4eEV0WVJKbkZST1d1ZWtRRE9kb1Ffc1hrWmZrTXU2WUdfN1ltZWxpVzRmRmV0VWpHOWVBeVlRdW5XZGxkSHZoNldSbEVVOWpITjdOZ3N5eGM1Mm9qejJUbGZta2ZidHJsc0FsSFM2cWRBVVRtOG44QThtbXRiUQ",
   "gas:CBMidEFVX3lxTE53eU1Vc3loc1pQLUVjempod19zY3dFeUFrYTBPWUN1TUF3MWRXNmFyTFpYUmhfMTFVdG0xSmZISVBVNnFhRWJkOWVhMFdPSF83WWR5dFZUY2xORDNDaEgtSEdXTnJYblJVZkN3OUdCWDN1QXpz",
-  "gas:CBMiyAFBVV95cUxNRVBFZDNwTTFqdEMxSGxJMHFSdVZRQ1pHU3pWQlA2WTF3ck0tSzdlSmRiWUdwMG96MG41ZkI4RDRVM3dZTGduOWozSnM4WU44OVp6WEg0Z1FZcHBWOEl2QVZranE4ck1oZWxWRkh5N1QxSC1UOXVfQTQ5SEhiOXZNQXNPMWU5QnpvbnVWRnVLOXhoLVQ1VHMwT0xhaTdFdDd1QnhOanhPd0pKOWZPWWoyVVUxRVJ5NFNocTdIWnRDV1UxLWZ2Z3pnMA"
+  "gas:CBMiyAFBVV95cUxNRVBFZDNwTTFqdEMxSGxJMHFSdVZRQ1pHU3pWQlA2WTF3ck0tSzdlSmRiWUdwMG96MG41ZkI4RDRVM3dZTGduOWozSnM4WU44OVp6WEg0Z1FZcHBWOEl2QVZranE4ck1oZWxWRkh5N1QxSC1UOXVfQTQ5SEhiOXZNQXNPMWU5QnpvbnVWRnVLOXhoLVQ1VHMwT0xhaTdFdDd1QnhOanhPd0pKOWZPWWoyVVUxRVJ5NFNocTdIWnRDV1UxLWZ2Z3pnMA",
+  "gas:CBMilwFBVV95cUxOWFNyc3h3Ym12Sm9EWW96bks4QUd5aHhLMTZ2YTd6MVc2LUV0OWRiaHRJLXlTNGpPZlQxRHRsc2UteHNiSXd4TEZ0WEYtc2RRUU8tWE9qc2Y0UThhTXFCb3RPSGRjeEJFby1XOTFJclhPS1pFaGd5VXVNQTJIUUJFUlB0R2pvcWtWamVDOC1XQmx5NlpWdGlR"
  ],
  "shows_last_day": "2026-12-22",
  "shows_init": "2026-10-22",
@@ -7286,8 +7286,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153934",
-  "tg:FinancialJuice/153933",
   "tg:FinancialJuice/153932",
   "tg:FinancialJuice/153931",
   "tg:FinancialJuice/153930",
@@ -8085,38 +8083,12 @@
   "tg:FinancialJuice/154734",
   "tg:FinancialJuice/154733",
   "tg:FinancialJuice/154736",
-  "tg:FinancialJuice/154735"
+  "tg:FinancialJuice/154735",
+  "tg:FinancialJuice/154738",
+  "tg:FinancialJuice/154737"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797524479.7565029,
-   "00|0美|3月|40|一个|一项|万小|上涨|下自|与欧|业证|两个|严格|个合|个警|个通|临近|主要|久的|之前|之间|于依|于运|些时|交付|交易|付至|以来|们并|价格|价飙|任务|企业|伦敦|作物|供应|依赖|信号|候推|元吨|克力|入该|全球|关键|其交|其是|农户|出之|出近|分歧|分阶|创下|前的|前该|力消|动的|区即|区这|升与|即将|去年|发生|可交|可供|可可|可对|可期|号追|合约|同步|同种|同等|吨创|告信|品带|商品|团的|国的|在推|在最|地区|场之|场挂|大可|大巧|大的|始交|它们|实施|对于|对美|将主|将分|将要|小农|尤其|巧克|巨的|已久|市场|带入|常同|年这|并非|应量|应链|庞大|度远|开始|录这|往美|快于|户的|扩大|挂钩|推出|推迟|政策|敦3|数百|施严|日益|时候|明它|易以|易价|是一|是全|晚些|最大|最近|最高|月可|月晚|期货|本月|来的|来说|林政|林法|林的|格上|格毁|格比|森林|植在|欧洲|欧盟|步波|歧发|段实|毁林|比纽|求将|法规|波动|洲可|洲市|洲的|消费|涨速|溢价|物这|球最|生在|百万|的一|的任|的企|的伦|的供|的分|的可|的同|的地|的市|的庞|的最|的欧|的溢|益扩|盟零|着关|种作|种植|等合|策临|策前|策将|约开|约的|约高|纪录|纽约|美元|美国|自去|至欧|艰巨|被毁|要商|要求|规本|警告|证明|该政|该集|说尤|货价|货其|费地|赖数|踪可|运往|近4|近欧|近被|这两|这对|这是|远快|迟已|追踪|通常|速度|量的|钩的|链来|键森|间日|阶段|随着|集团|零毁|非种|项艰|飙升|高出|高纪"
-  ],
-  [
-   1797524937.751954,
-   "0美|10|买入|了其|仓了|会大|会山|伟达|伯里|值看|克正|入期|其持|内涨|出席|务部|卢特|发帖|听证|商务|国会|国商|在国|大空|大至|头伯|头寸|寸买|尼克|山出|已平|帖称|席听|幅扩|平仓|并转|建立|扩大|持有|日内|有的|期权|期限|权并|正在|涨头|涨幅|涨期|特尼|的英|的虚|看涨|看跌|称已|空头|立看|美国|而建|至1|英伟|虚值|证会|跌期|转而|较长|达日|达看|部长|里发|长卢|长的|限较"
-  ],
-  [
-   1797524939.3065174,
-   "00|0万|28|30|80|Hy|Wa|ac|cz|dr|o周|ro|yd|z一|一家|万欧|万美|交2|价3|价拟|元3|元的|元竞|公司|兰瓦|兰铝|出价|加工|厂挪|厂的|压工|司H|周四|四表|奇W|威海|家铝|尔奇|工厂|已提|德鲁|报价|拟收|挤压|挪威|提交|收购|欧元|波兰|海德|瓦尔|的报|的资|示已|竞购|美元|表示|购波|资产|铝加|铝挤|鲁公|鲁出"
-  ],
-  [
-   1797524941.4812942,
-   "0英|10|AO|CO|DA|IN|NT|NV|O扩|O涨|TC|VD|伟达|大涨|尔I|幅至|扩大|涨幅|涨超|特尔|至1|英伟|英特|超8|达N"
-  ],
-  [
-   1797524942.9117115,
-   "00|0万|59|90|AT|N就|TN|TT|万美|付5|和解|国新|多州|察长|就多|州总|州数|总检|成和|据泄|支付|数据|新泽|查达|检察|泄露|泽西|美元|美国|西州|解支|调查|达成|长A|露调"
-  ],
-  [
-   1797525159.923766,
-   "13|24|28|29|35|41|42|45|4拍|5投|81|94|三个|个月|倍数|债得|六个|利率|卖三|卖六|国债|国财|得标|投标|拍卖|政部|数2|月期|期国|标倍|标利|率4|美国|财政|部拍"
-  ],
-  [
-   1797525161.3192809,
-   "06|0报|10|40|6美|81|I原|TI|WT|元桶|内涨|原油|幅达|报8|日内|油日|涨幅|美元|达4"
-  ],
   [
    1797525164.313704,
    "0总|10|26|32|35|5成|6万|万亿|中英|亿美|伟达|值3|元英|内涨|分股|大至|尔涨|市值|幅扩|总市|成分|扩大|指涨|日内|涨8|涨幅|特尔|纳指|美元|股中|至1|至3|英伟|英特|达日"
@@ -11288,17 +11260,37 @@
   [
    1797957519.7092497,
    "00|0万|0的|20|90|AO|CX|LA|O已|O目|PC|SL|SP|Sp|TS|XO|XS|ac|ce|eX|pa|万台|万辆|也即|产约|产量|从零|任务|克特|入轨|全球|前承|务星|即将|发展|将突|展至|已从|年产|承担|担全|拉T|控阵|斯克|斯拉|星链|月产|步发|汽车|特斯|球约|的入|目前|相控|破2|突破|端月|约2|约9|终端|至年|荷运|起步|车S|轨载|载荷|辆汽|输任|运输|量也|链相|阵终|零起|马斯"
+  ],
+  [
+   1797957616.5662322,
+   "00|0万|0的|20|90|Sp|X承|ac|ce|eX|pa|万台|万辆|了地|产量|从零|克特|入轨|台相|地球|增至|实现|将很|年产|并将|很快|快实|承担|担了|拉年|控阵|斯克|斯拉|星链|月超|每月|特斯|现每|球约|的入|相控|约9|终端|至2|荷并|超过|轨载|载荷|辆S|过2|量从|链终|阵星|零增|马斯"
+  ],
+  [
+   1797957618.557731,
+   "AC|BA|CE|CN|EO|NC|O莫|仍保|伊尼|保持|信贷|可负|国银|在可|存在|尼汉|尽管|性问|担性|持稳|汉尽|稳健|管存|美国|莫伊|行B|负担|质量|贷质|量仍|银行|问题|题信"
+  ],
+  [
+   1797957676.8128107,
+   "Po|Si|er|il|in|lv|nt|oi|rP|t的|ve|信贷|出私|加托|务彭|募信|彭博|托淡|淡出|的加|私募|职务|贷职"
+  ],
+  [
+   1797957678.744327,
+   "AO|LA|Mo|OM|SL|TS|Y虽|de|el|lY|od|三的|二和|仍然|们是|但销|克特|全球|卖得|名第|和第|它们|得更|拉T|排名|斯克|斯拉|是全|更贵|最畅|比全|汽车|然比|然超|特斯|球最|球销|畅销|的汽|第三|第二|虽然|贵但|超过|车卖|车型|过它|量仍|量排|销车|销量|马斯"
+  ],
+  [
+   1797957680.1355686,
+   "AC|BA|CE|CN|EO|NC|O莫|专注|业务|中心|于并|伊尼|国银|尼汉|展数|并积|心业|拓展|据中|数据|极拓|汉专|注于|积极|美国|莫伊|行B|银行"
+  ],
+  [
+   1797957736.5372126,
+   "0亿|10|11|12|18|2亿|8的|AS|Ch|EP|PS|SA|SS|Se|S且|bb|b以|b宣|eg|gu|hu|os|ro|s借|s安|ub|ur|且投|个中|中美|于巴|交易|亿美|以1|以约|份额|位于|保费|保险|借此|元占|元收|元现|入约|公司|六个|其在|其资|化其|区1|占据|即增|厚每|司A|司覆|回报|国家|在中|地区|场份|场的|增厚|安达|宣布|家年|将立|将远|局该|巴拿|市场|布以|布局|年总|强化|总保|总部|成本|投资|报率|拿马|据该|收入|收益|收购|易将|本回|本成|标公|此强|此笔|每股|洲保|洲国|洲市|率将|现金|的A|的市|的布|益E|盖六|目标|立即|笔交|约1|美元|美洲|股收|覆盖|计此|该地|该目|购中|购总|费收|资本|资资|超其|达保|远超|部位|金收|险C|险公|险预|预计|额安|马的"
+  ],
+  [
+   1797958179.8495636,
+   "AO|CE|DA|EO|NV|OC|O黄|VD|仁勋|伟达|切斯|勋的|参议|员罗|国参|局扣|扣押|押英|斯特|查局|求联|特要|的设|罗切|美国|联邦|英伟|要求|议员|设备|调查|达N|邦调|黄仁"
   ]
  ],
  "futu": [
-  "futu:1007907036",
-  "futu:1007907000",
-  "futu:1007906896",
-  "futu:1007906762",
-  "futu:1007908514",
-  "futu:1007908429",
-  "futu:1007908219",
-  "futu:1007908134",
   "futu:1007907612",
   "futu:1007907516",
   "futu:1007909027",
@@ -12090,17 +12082,17 @@
   "futu:1008056410",
   "futu:1008056404",
   "futu:1008056402",
-  "futu:1008056126"
+  "futu:1008056126",
+  "futu:1008056943",
+  "futu:1008056935",
+  "futu:1008056867",
+  "futu:1008056817",
+  "futu:1008056675",
+  "futu:1008056676",
+  "futu:1008056658",
+  "futu:1008056593"
  ],
  "news_recent": [
-  [
-   1797002541.1108007,
-   "fed goolsbee job market pretty still strong think"
-  ],
-  [
-   1797002543.2322903,
-   "balanced barkin employers fed labor market regard today"
-  ],
   [
    1797002545.2976093,
    "barkin but far fed impact labor market narrow occupations particular transformative"
@@ -15292,6 +15284,14 @@
   [
    1797957404.8770738,
    "bofa despite effects good labor market moynihan shape"
+  ],
+  [
+   1797957739.987062,
+   "$bac aggressive bofa books center data focused growing moynihan"
+  ],
+  [
+   1797958115.78771,
+   "$nvda asks devices fbi huang nvidia rochester seize senator"
   ]
  ],
  "opt_daily_embed": {
