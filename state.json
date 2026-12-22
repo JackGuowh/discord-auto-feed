@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216315",
   "wscn:3216313",
   "wscn:3216332",
   "wscn:3216331",
@@ -1709,7 +1708,8 @@
   "wscn:3219319",
   "wscn:3219318",
   "wscn:3219316",
-  "wscn:3219315"
+  "wscn:3219315",
+  "wscn:3219321"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15794",
   "tg:WatcherGuru/15810",
   "tg:WatcherGuru/15809",
   "tg:WatcherGuru/15808",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16927",
   "tg:WatcherGuru/16928",
   "tg:WatcherGuru/16929",
-  "tg:WatcherGuru/16930"
+  "tg:WatcherGuru/16930",
+  "tg:WatcherGuru/16931"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797966754.8613927,
+ "congress_last_check": 1797968561.254098,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3623,7 +3623,7 @@
   "market_fg:2026-12-22",
   "movers_pre:2026-12-22"
  ],
- "earnings_last_check": 1797967942.417436,
+ "earnings_last_check": 1797968796.8862772,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4068,7 +4068,7 @@
   "er:2026-12-21:RFIL",
   "er:2026-12-22:PAYX"
  ],
- "gas_last_check": 1797967692.4731524,
+ "gas_last_check": 1797968919.256871,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -8090,14 +8090,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797534116.8271723,
-   "0架|90|一些|上就|不再|为其|了9|了一|了伊|些声|些领|人仅|人的|仅在|他们|代表|们还|伊朗|但他|低级|作组|供安|依赖|促经|保障|全保|其提|内所|再依|军和|军的|出席|别代|到了|区内|合作|员国|和空|团出|国为|国基|国家|国敦|国派|在地|地区|地已|地面|基地|声称|外长|失了|安全|家将|导人|将不|就损|已被|席并|并阻|成员|所有|拉格|挠了|损失|提供|摧毁|敦促|斯湾|是来|有海|有美|朗外|朗没|朗波|机美|来到|架飞|格齐|毁那|没有|波斯|派低|济合|海军|湾国|班但|的人|的航|称伊|空军|级别|组织|织成|经济|美国|航班|表团|被摧|赖美|还是|那些|长阿|阻挠|阿拉|面上|领导|飞机|齐地"
-  ],
-  [
-   1797534329.6427963,
-   "之后|也推|众议|做法|决爱|参议|后参|否决|国众|坦法|总统|推翻|斯坦|普否|朗普|案的|法案|泼斯|爱泼|特朗|的做|统特|继美|美国|翻总|议院|院之|院也"
-  ],
-  [
    1797535885.9234836,
    "AI|Gr|I在|I指|I提|Ri|V的|We|ar|bV|bb|ch|dW|eb|ha|ic|k向|k时|k的|k被|ok|rd|ro|xA|上瘾|下G|且易|世R|为和|乎是|习及|了赌|五世|亡诉|产品|人G|他提|任此|似乎|供了|供保|保护|克旗|全机|其涉|其聊|其遭|出的|制家|务崩|助长|包括|博建|博恶|危险|却没|及自|向他|和产|品质|器人|在设|在起|基本|声称|天机|失欺|子赌|安全|家属|对G|对x|导致|属对|属正|崩溃|布五|常死|并最|建议|德韦|性贸|恶习|户的|护用|括过|指控|控其|控助|控包|提供|提出|斯克|旗下|时让|易上|易行|是针|最终|有提|本安|机制|机器|杀理|查德|案似|欺骗|正在|正常|此案|死亡|没有|涉足|溃并|理查|用户|男子|瘾的|的基|的家|的指|的话|的首|称x|终死|聊天|自杀|致其|行为|被控|计G|让其|议导|讼声|设计|诉x|诉讼|话题|财务|责任|质量|贸易|赌博|起诉|起非|足危|过失|遇财|遭遇|量责|针对|长男|险且|非正|韦布|题却|首起|马斯|骗性"
   ],
@@ -11288,13 +11280,17 @@
   [
    1797968107.826286,
    "上态|与以|也询|了有|以色|任总|伊朗|会晤|关政|列总|同时|国总|在伊|定性|常积|府稳|度强|强硬|态度|性的|总理|总统|我也|政府|新任|时我|晤气|普与|有关|朗普|朗问|极新|森科|气氛|氛非|特朗|特的|理在|理艾|的会|的问|硬同|科特|积极|稳定|统特|美国|色列|艾森|询问|问了|问题|非常|题上"
+  ],
+  [
+   1797968192.7268596,
+   "2在|AI|IM|I测|L模|M2|Op|RL|en|nA|pe|任务|全任|公司|前沿|务时|发布|司的|否能|在训|型I|安全|布的|执行|控系|时是|是否|期间|未发|模型|沿R|测试|的前|的监|监控|系统|练期|能规|行安|规避|训练|试未|避公|间执"
+  ],
+  [
+   1797968793.315275,
+   "16|6次|CX|O的|PC|SP|Sp|XO|XS|ac|ce|eX|pa|分别|别实|助推|发射|和飞|器和|回发|回收|场由|均返|塔机|实施|实现|射场|射塔|捕获|推器|施捕|施第|星舰|机械|械臂|次实|次试|现助|由发|的星|第1|臂分|舰实|船均|获回|试飞|返回|飞船|飞首|首次"
   ]
  ],
  "futu": [
-  "futu:1007923639",
-  "futu:1007925090",
-  "futu:1007924727",
-  "futu:1007924622",
   "futu:1007925924",
   "futu:1007925733",
   "futu:1007925589",
@@ -12090,13 +12086,13 @@
   "futu:1008062582",
   "futu:1008063716",
   "futu:1008063514",
-  "futu:1008063317"
+  "futu:1008063317",
+  "futu:1008064280",
+  "futu:1008064265",
+  "futu:1008064203",
+  "futu:1008063929"
  ],
  "news_recent": [
-  [
-   1797004983.596077,
-   "action against argue attentive barkin based broad but conditions fed financial hike market nothing other rate stock wednesday yet"
-  ],
   [
    1797004985.592887,
    "any barkin consumer decline effects equity fed how investment key like question real spending variables"
@@ -15292,6 +15288,10 @@
   [
    1797967515.6419318,
    "all approach cases inference issues jobs openai requires research safety update"
+  ],
+  [
+   1797968914.2487516,
+   "$spcx catches elon launch musk rocket spacex starship successfully tower"
   ]
  ],
  "opt_daily_embed": {
