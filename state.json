@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3215836",
   "wscn:3215844",
   "wscn:3215843",
   "wscn:3215841",
@@ -1709,7 +1708,8 @@
   "wscn:3218952",
   "wscn:3219160",
   "wscn:3219177",
-  "wscn:3219181"
+  "wscn:3219181",
+  "wscn:3219186"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797944749.802132,
+ "congress_last_check": 1797946589.3124037,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3619,9 +3619,10 @@
   "market_fg:2026-12-21",
   "movers_pre:2026-12-21",
   "market_close:2026-12-21",
-  "movers_post:2026-12-21"
+  "movers_post:2026-12-21",
+  "market_fg:2026-12-22"
  ],
- "earnings_last_check": 1797945915.9985244,
+ "earnings_last_check": 1797946897.986135,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4063,9 +4064,10 @@
   "er:2026-12-18:DRI",
   "er:2026-12-18:WGO",
   "er:2026-12-18:CCL",
-  "er:2026-12-21:RFIL"
+  "er:2026-12-21:RFIL",
+  "er:2026-12-22:PAYX"
  ],
- "gas_last_check": 1797945437.3541684,
+ "gas_last_check": 1797946650.2441432,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4175,7 +4177,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMitAFBVV95cUxOZER2RjdyZWJkX1dENkR4WXFmOVE0QnVoNGhQSF9YM0VWQ2ladzVIUGp6aGQyQm5XWElyaTVNT1o4RTF1cE0yaHpMUUZPNF9PLWJ4M0oycENDTnZySFF3RV85UjFjaFhWSXdyY2xnQllKMUFYRGhXVm5EU3ZHSkRRMi0xclExMzJLTGptNkNzd0Uzb3plM1ZmMFg0Tmd6LTZIUjF1V0dscU5sNG9WZ3ZRT0NXVE8",
   "gas:CBMi7AFBVV95cUxQNWtiSm9ld295eWdRNkhNZWZZeUM0NTZoU25JN2lOeUpwZk9CU3ZvMVJIUkVFY01DR0wxd2ozdjNfQml4anVNck9zcjYzcW9zV3ltak9yUkVKNFdzUWFUYVlOeENXRHItMG4zMnQwNm9IaWlqY0Vja05ranROQUJyQkViYjlPNnc5dF9Hby1tRnRDMFZwTERZdWljM3hkakJOYWVyYWFyd0lILTVVanZlbWxISzFKM3c5UTRaVWtmVGhZZ2QwNm1PY3NDSDBGa2NySXV6ODlCWGFRQXdaYTZWdGZTY3B4R2JHanpvRw",
   "gas:CBMiVEFVX3lxTE5WcDdvVnNhWnctWFFTemY3TE5XS0RDZ3ZsSEtjNmQwZU9iZ1JhSHNMU3E1TFZEcUp5ZjR0YTA4OWV1d2RtbjRsdThoUG5TYmFvalNtOQ",
   "gas:CBMi7gFBVV95cUxPWmhiZ2JKN0M3Z0swV0ZwRXhkZE11VzJSOW9FVGhDc2Q1c3MzSnVhUUZCaFB6czRUdmNiVjI5VjFld3pMX3ZueHhtQ3ZIWVRlVi1hMUZRU21Tb0VGVl9ydHI4Y0w4LU81NEluTEZQOUpHYVNxcGx4VS1rT3dvb3dsTTFqZFY4dDNialVsdkpxWG52ZGJzMUhJTVVKb25kYnMzWFBMV1NpaXRheTVLdk5FRkFYVktjWjg4RFRUVkdnQjZLTWVPSDk4bnlPNE4zMXp0VEpKYjF3c0FzV1VMa01jQ3VvOFJiSUtqNXRHcG1R",
@@ -4974,7 +4975,8 @@
   "gas:CBMirgFBVV95cUxPdTNremdxbGZUZkp4R3Fpc0tIUk9HT2o3UkQ2NHlTRHpGZTBrRkt0Zmc5LW5jWDB0RkstQmY3VmcxRngzMGVZWjZ5SU5oSGN4RzljSEV4WW52aEU4OWpRRHBueWRqTTBncjVidUpiNWF3cVNfNHhhS1d1aEQ1ZWp5S2F1anhwTFM3V2xMS0prSm1QcGtaWGptR0RieGNSR05yS0RrZmJVdkZWTkloRFE",
   "gas:CBMirwFBVV95cUxNUXFqdGxkTUVDem0yTEFmLWNKVkpQVnJUYTRFdzRYRkxiVnQ4VFRFSlVGT1g4VUhnNkR5T3QxRmdvZTVYWGpuc1A2Z2I2bEcwOGwwbWlVcTJldThsSXZOSXZLZWk2Tlo4OHlUQVZfWUJocHV0YVg2SVczVy1LalpIMktHODJNN0dGWHdMTHNMSGY3UktZUkZvTHJwdXdDVTVPUmM5MmNyUHRrNGpBczVZ",
   "gas:CBMiwAFBVV95cUxQR0dDS0N0c0ZCV29raWpNVDEyVFptTk51bENudzRMX0ROZlhTaDBsM3JwejhULXJQX3gtWFVOekUtc0NIWTE2TjhiZF9RYWVLMU9TZU5BN1A5aHhmSjVkQnhNRVUtMnptVEt4cXUtX2Z3c1p1T1BrZzhlUVpCY0FSODVBMnhwZWRCUFh4ODlDeXpELWFoQnRZY0t4WkF3VE9hV21hQjBDM25IMlkxZmY1WDhPc3ZqZEJiaDg4QlktRy0",
-  "gas:CBMiggJBVV95cUxNbHJtdTdfd01jZVJhZmVlUUliSE5DSkFadTd5NnpMbnM3V0F6VDVVWE04ZzZjSGM3Q1hkZFh4SzFtZzJsMWd3QVFXNkIwNDVLb2lPMEg2dDBsSEpRV1dIRWhfY2ZjMm5mTHJSMlZiRTJCZFpGSWtMYWloeWVlTXN5ajUyaGMzTzNEWHdYZmVOU0tFZlc4OEs5Y0hzUTNTRHpxX1g2VVlIYy1qUGZhWWlvTFdQZnpZX1hsSGVoYWlNM3NLY2NXNzVxMEtCWG81c01qZk9KZUtuQnBhTG1mUTNYV3VZZDdXN2xvVGVEckQwby1rWXdIYUl1RlBCMG1hZnVzR0E"
+  "gas:CBMiggJBVV95cUxNbHJtdTdfd01jZVJhZmVlUUliSE5DSkFadTd5NnpMbnM3V0F6VDVVWE04ZzZjSGM3Q1hkZFh4SzFtZzJsMWd3QVFXNkIwNDVLb2lPMEg2dDBsSEpRV1dIRWhfY2ZjMm5mTHJSMlZiRTJCZFpGSWtMYWloeWVlTXN5ajUyaGMzTzNEWHdYZmVOU0tFZlc4OEs5Y0hzUTNTRHpxX1g2VVlIYy1qUGZhWWlvTFdQZnpZX1hsSGVoYWlNM3NLY2NXNzVxMEtCWG81c01qZk9KZUtuQnBhTG1mUTNYV3VZZDdXN2xvVGVEckQwby1rWXdIYUl1RlBCMG1hZnVzR0E",
+  "gas:CBMisgFBVV95cUxPbUdoNTdRNllpamlFVnlBNTEwTWdlMm1EYl95eTdhbGJNUW9MNEcxY0tiYkdFcmYzSFJrMERYQVNNRE5rV0xTX3pzVGpzZXZxckNRUWVCVFBWRVJxWWtmQ2hDNUE0X3ZYX1Q4WmpTd2NrY3pTQVlIdzBmakRVZGRhSnNKa0JfSDF6RWtsSUtra1YyWDRxZVRkRmxRNHo5OExMZHVRc1ZZSk9yblV1SDBQN2xn"
  ],
  "shows_last_day": "2026-12-21",
  "shows_init": "2026-10-22",
@@ -6349,7 +6351,6 @@
   "tg:disclosetv/22462"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45777",
   "tg:insiderpaper/45776",
   "tg:insiderpaper/45782",
   "tg:insiderpaper/45781",
@@ -7148,7 +7149,8 @@
   "tg:insiderpaper/46635",
   "tg:insiderpaper/46637",
   "tg:insiderpaper/46636",
-  "tg:insiderpaper/46638"
+  "tg:insiderpaper/46638",
+  "tg:insiderpaper/46639"
  ],
  "opt_daily": "2026-12-21",
  "opt_flow_last": 1793045302.4056692,
@@ -7283,8 +7285,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153917",
-  "tg:FinancialJuice/153916",
   "tg:FinancialJuice/153915",
   "tg:FinancialJuice/153914",
   "tg:FinancialJuice/153913",
@@ -8082,22 +8082,12 @@
   "tg:FinancialJuice/154715",
   "tg:FinancialJuice/154714",
   "tg:FinancialJuice/154713",
-  "tg:FinancialJuice/154716"
+  "tg:FinancialJuice/154716",
+  "tg:FinancialJuice/154718",
+  "tg:FinancialJuice/154717"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797516390.4226837,
-   "6亿|MU|O与|UO|Wo|d宣|ed|ee|fs|lf|ol|pe|sp|与W|亿美|元协|光科|协议|宣布|布达|成6|技M|科技|美元|美光|达成"
-  ],
-  [
-   1797516446.818234,
-   "主席|仍有|会主|伟达|参议|员会|国参|多问|姆斯|委员|席蒂|强调|待解|斯科|有诸|波仍|特强|科特|美国|英伟|蒂姆|行委|议院|诸多|调英|达风|银行|问题|院银|题待|风波"
-  ],
-  [
-   1797516689.702101,
-   "02|0至|11|12|13|15|1万|1日|1月|20|27|28|2万|2个|2月|3万|3个|55|5万|6至|7年|8年|AI|I相|万美|上升|上涨|下2|下其|下美|下铜|下降|下预|个月|为1|为审|为鉴|主要|也是|于铜|仍是|以及|价对|价将|价目|价长|但电|余时|供需|保持|储可|元吨|全球|关税|关领|其对|内保|准情|到1|到通|前关|剩余|力花|动力|动性|化仍|升市|及周|及明|双向|受到|可能|向风|吨主|吨未|吨而|吨花|周四|周期|善的|四表|因素|在1|在基|在看|场供|场情|场流|域的|基准|增长|大致|宏观|审慎|对宏|对未|将上|将为|将大|将有|将达|尽管|币政|市场|带来|平衡|年1|年A|年全|年至|年铜|度上|性下|性增|性经|情景|情绪|感度|慎该|所放|持平|持观|据显|撑因|撑花|支撑|改善|放松|放缓|政策|敏感|数据|新全|旗周|旗表|旗认|日前|时间|明年|是铜|显示|景下|最新|月1|月剩|月的|有所|望较|期上|期下|期双|期性|期改|未来|来0|来6|来的|松货|构性|标为|气化|求结|流动|济增|涨情|涨的|涨至|温预|球市|球铜|电气|的增|的支|的敏|的目|的短|的重|的铜|的驱|目标|相关|看涨|看跌|短期|示2|示在|示尽|示最|税政|策以|策带|管2|素也|经济|结构|绪的|缓但|美元|美联|而在|联储|胀降|能放|至1|至2|至3|致保|花旗|行预|表示|要受|要支|观市|观望|计在|计明|认为|该行|货币|跌情|较为|达到|通胀|重要|鉴于|铜价|铜市|铜需|长将|长期|长的|长预|间内|降以|降温|险在|需将|需数|需求|预期|预计|领域|风险|驱动"
-  ],
   [
    1797517020.8449373,
    "MU|O将|UO|付非|光科|将预|工程|常性|性工|技M|科技|程费|经常|美光|费用|非经|预付"
@@ -11285,16 +11275,21 @@
   [
    1797945669.2254293,
    "AB|BC|CC|C就|C电|DI|FC|IS|N旗|SN|一项|上诉|下A|件显|会F|信委|决提|前审|台的|员会|国联|士尼|委员|审查|就一|尼D|提前|提起|文件|旗下|显示|机构|构提|查迪|止该|法院|电视|的裁|示美|美国|联邦|裁决|视台|该机|起上|迪士|通信|邦通|阻止|院文|项阻"
+  ],
+  [
+   1797946167.703898,
+   "00|0指|10|15|下跌|克1|大最|幅扩|扩大|指数|数期|斯达|新下|最新|期货|纳斯|货跌|跌1|跌幅|达克"
+  ],
+  [
+   1797946227.8300283,
+   "12|1日|2月|31|St|Ze|en|ev|g表|nZ|ng|te|ve|一定|一情|下跌|不会|不过|为未|也减|了杠|了银|于市|交易|今年|以及|以预|会对|但考|但预|低了|余额|债到|做好|偿还|具备|况不|准备|减少|几天|出现|利于|利率|到出|到期|到目|前具|前后|前相|力Z|力推|力是|力来|力的|华尔|协议|压力|及政|受美|可以|可能|同时|后出|响回|回购|因此|国债|国国|在1|在较|场交|场压|场的|场目|备但|备更|大干|大融|天年|好准|定的|实施|对市|对年|对融|将维|少了|尔街|市下|市场|师S|干扰|平不|年实|年末|并未|应对|府可|强的|当有|影响|德意|志银|情况|意志|成本|成重|我并|扰受|投资|持在|持有|推高|改革|政府|施的|日持|时股|明显|易造|是可|显风|景我|更强|更高|月3|有利|有更|期偿|期的|未来|未看|末前|末资|本做|本要|杆投|杠杆|来几|来应|正为|此市|水平|求同|求因|率预|现一|现重|现金|略师|的但|的回|的影|的明|的监|的背|的能|的需|监管|目前|相当|看到|示今|示年|策略|管改|维持|美国|考虑|者对|者正|股市|背景|能力|能在|虑到|融资|行策|行资|街投|表示|要求|计将|计这|议利|购协|购市|资压|资成|资本|资的|资者|资金|跌也|较高|过德|还以|这一|造成|重大|金余|金压|银行|降低|需求|革降|预期|预计|额的|风险|高水|高现|高融"
+  ],
+  [
+   1797946287.3240619,
+   "00|02|05|07|0A|0万|0手|10|14|15|20|22|25|26|27|30|4天|4美|50|58|5京|5指|5油|5英|6年|7年|7沪|8恒|AI|AT|An|CH|DU|GP|H法|I提|I递|MA|PU|RS|SI|TC|UV|U出|V光|c内|c暂|hr|ic|nt|op|pi|ro|th|一意|万颗|三星|下半|下调|与融|东出|中方|为空|了解|予以|二美|产能|京东|人士|仅2|仍计|代化|以反|价回|价日|会审|会通|伟达|你需|俞浩|停实|光刻|全球|公司|内涨|内部|决采|出口|出手|出货|击机|划在|制与|制出|制法|制现|制阿|刻反|刻设|前你|力夹|务仍|化法|升3|半年|华服|压力|反制|反思|发照|取措|口管|可能|司在|司试|周二|响公|回应|回收|国会|在2|在华|坚决|基本|士称|备的|夏天|大至|天实|天等|夹击|奖金|如美|存俞|孤行|实为|实现|审议|将坚|将浸|己日|常进|幅扩|年出|年夏|年奖|年将|年高|库存|应如|式D|归自|影响|待机|必将|思自|恒指|意孤|我改|手救|手机|扩大|折价|报道|指收|指数|指期|措施|提升|提速|援追|收库|收涨|收跌|改进|救援|数收|斯麦|方一|方回|方必|施予|日内|日经|明年|星芯|是基|暂停|服务|期货|本薪|机制|机构|机部|构下|案中|案可|案纳|沪指|油价|法案|注资|测5|浩深|浸润|润式|涨0|涨超|深刻|点1|照常|片管|片部|现A|现代|球要|的1|的产|的全|盘前|研发|称研|空谈|端G|等待|管制|纳指|经2|美国|美方|美股|股盘|能影|能提|自己|自我|至1|芯片|英伟|薪资|融资|行R|行中|要了|要闻|觅注|解的|计划|计明|议通|设备|试点|调英|谈报|货跌|货预|资压|资折|资的|超4|超5|跌0|跌幅|跌超|达2|达跌|过2|过芯|进公|进行|追觅|递归|通过|速A|道内|部人|部门|部预|采取|金是|门下|门仅|闻美|阿斯|需要|预测|预计|颗三|高端|麦M"
   ]
  ],
  "futu": [
-  "futu:1007895681",
-  "futu:1007895613",
-  "futu:1007895508",
-  "futu:1007895370",
-  "futu:1007895045",
-  "futu:1007896575",
-  "futu:1007896555",
   "futu:1007896450",
   "futu:1007896402",
   "futu:1007895994",
@@ -12087,13 +12082,16 @@
   "futu:1008041922",
   "futu:1008041726",
   "futu:1008041702",
-  "futu:1008041528"
+  "futu:1008041528",
+  "futu:1008043398",
+  "futu:1008043237",
+  "futu:1008043191",
+  "futu:1008042995",
+  "futu:1008042498",
+  "futu:1008042499",
+  "futu:1008042359"
  ],
  "news_recent": [
-  [
-   1797001461.7447846,
-   "concern nvidia owning raises rep shares trump waters wsj"
-  ],
   [
    1797001463.80209,
    "$nvda asks huang probe reinstatement rep sec waters wsj"
@@ -15289,6 +15287,10 @@
   [
    1797942386.8470118,
    "already americans breaking facing force issues memo oversee protect risks show task tools trump"
+  ],
+  [
+   1797946768.9288754,
+   "association china chip products review semiconductor tariff urges"
   ]
  ],
  "opt_daily_embed": {
