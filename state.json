@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216388",
   "wscn:3216386",
   "wscn:3216384",
   "wscn:3216382",
@@ -1709,7 +1708,8 @@
   "wscn:3219411",
   "wscn:3219414",
   "wscn:3219415",
-  "wscn:3219438"
+  "wscn:3219438",
+  "wscn:3219458"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15833",
   "tg:WatcherGuru/15832",
   "tg:WatcherGuru/15831",
   "tg:WatcherGuru/15830",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16933",
   "tg:WatcherGuru/16935",
   "tg:WatcherGuru/16937",
-  "tg:WatcherGuru/16941"
+  "tg:WatcherGuru/16941",
+  "tg:WatcherGuru/16942"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797992372.8445132,
+ "congress_last_check": 1797994201.9776425,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3625,7 +3625,7 @@
   "market_close:2026-12-22",
   "movers_post:2026-12-22"
  ],
- "earnings_last_check": 1797993379.3165934,
+ "earnings_last_check": 1797994138.552908,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4071,7 +4071,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1797992580.9699013,
+ "gas_last_check": 1797993825.14396,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4181,7 +4181,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiuwFBVV95cUxQV3IzRHJUbElUYnk0OFRmQ19TeHlaZzd1Sm5WSC1yTDEtR2JTdjRVcFN6eVFoWlZwNzNnRE42ZmUydkRhRVRFTHRCUXR0WDRpZE5PY194NDZkQ1JaZnFsUkVnWk9tNmJVeXZYMWpaWHgyM2Y5Tkd4NmVJWmFob1paX0N3VGM2QTk2U2hBRW1xaTl2dEZHU3Q5MnBIWkFxOThMbG1vRmJNUFhheW5OclpVek1lSG5ULTlNc2hr",
   "gas:CBMikgFBVV95cUxORTZ1QmRhSUM0TnFuR1FLZlN3Tmx2Yy1sSlFkUVJZQVByXzBzOTh2YXkyUDR2bkNET0tnZng0ajZyWWZoNzQ0d2xhRHI5OTFBMVN5czNZZE0yN1FTejdJakY5WTF6Ynlheng2NWpKcDZkZUtndC1uekhlbGNIY3VlVHZuaXppYUFyenhsTlRMYWVuZw",
   "gas:CBMiVEFVX3lxTE5yQlRpOW1IYjlaMS05bzYxRko2QWpRSnBzcHVoTjR1MDhyWEh3OEN5bGdiSXQwWVRFckx0b1ROaHMzY0RPZThYVzRxbmhBOTI1OU11OQ",
   "gas:CBMiXkFVX3lxTE15TFFCYTJBVFFsVFZqblR3WlJqN0R3WDk5ajlMNWQzVVA4LXcxTGJHZlNSSmZyVVViUFdPeHo1Sy1BSE9zRnpMU1BkeTVrN041Z3ozWmdpTVEzdFJXd3c",
@@ -4980,7 +4979,8 @@
   "gas:CBMieEFVX3lxTE9adnRMRGZaZE9uTTZrbE9ZcERETEJSRF9LMDVYTVlycHQwczczdFZjT1ItaVBQWVpYbXJPZ0kzNmhoQkhaY0xrRE5aZVE3T0R1ZXp3R2taTnlRRU5QdTlzV1ljMUdmV2o1SkpsN2ZPQXA1bmhaOVpwaQ",
   "gas:CBMiXEFVX3lxTE4tWEZnQ21MUlFfelRtbFZKQ21ZLTlaaDdvMGhPeHl4b3NtU2pqMVlwZk02ajBQZk0zejM4eEx5TGVJNTFxY2tnQ2wtMFV6a3Y1VW95RW81OUZlclRC",
   "gas:CBMilAFBVV95cUxQZnNGbk5YV09zSjV4OFo0QXpMZTdFeGx4WF9mczl4NW9oa2xWeW1EMlBKZ3dJczNUajAyS1VFVDVnSUVlY0hiclVNOXYxR1RXQVo1UTNfRkdGOFI2RFZaZmJHUDFtRUJaWldQZ0c0clZIczJhSmprMlBtdlUzN1JHMGVLM3ptVjdBWThoYTFhTk9GMWpC",
-  "gas:CBMipwFBVV95cUxQVWR3NTZiZjRVTHd5eTZuendocFEzUnlMeTNOdElSUEhpZkxzNl9PQmg4LW1HRVFFUjJpTlJZMzUyWnllZ1otaUt3a3Uta0xLRXR0Z09lS1ZaalVUaFhUZnUyRnpCSlFFSWhoRVVkblpOdllKamhJQmd3eF9OWXh6MmtpdXB6bmp0Q3dtdmY5TUUwTmNhNnJNdk13dWtJbUlqRS1DRW5SSQ"
+  "gas:CBMipwFBVV95cUxQVWR3NTZiZjRVTHd5eTZuendocFEzUnlMeTNOdElSUEhpZkxzNl9PQmg4LW1HRVFFUjJpTlJZMzUyWnllZ1otaUt3a3Uta0xLRXR0Z09lS1ZaalVUaFhUZnUyRnpCSlFFSWhoRVVkblpOdllKamhJQmd3eF9OWXh6MmtpdXB6bmp0Q3dtdmY5TUUwTmNhNnJNdk13dWtJbUlqRS1DRW5SSQ",
+  "gas:CBMilwFBVV95cUxNOWo3S0lKZk1jZVF1Rml2U1dhV0NIeTVpU1BLS1dhTm1lOEdUVmdqTEROcHRjOE1oTUtsWXhiWTRqemxmTWxaRWlzdmFJd25obUR1djFSd09fOVU1aUpqZ0l0b09wM2lHcHJlZjZhclIzNUttaHNxWDhMSE1GUzZ6ZkhyUUw2ZzVrS2o1ZlJLSzYwQ0tpVW44"
  ],
  "shows_last_day": "2026-12-22",
  "shows_init": "2026-10-22",
@@ -7292,7 +7292,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153952",
   "tg:FinancialJuice/153951",
   "tg:FinancialJuice/153950",
   "tg:FinancialJuice/153949",
@@ -8091,14 +8090,11 @@
   "tg:FinancialJuice/154749",
   "tg:FinancialJuice/154748",
   "tg:FinancialJuice/154750",
-  "tg:FinancialJuice/154751"
+  "tg:FinancialJuice/154751",
+  "tg:FinancialJuice/154752"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797542961.176917,
-   "00|01|05|0E|0年|0指|10|12|13|17|18|1罗|20|22|24|25|2月|2美|30|33|35|3恐|3美|44|45|47|4与|50|52|55|5做|5大|5新|5标|5欧|5黄|7日|7道|85|93|ET|F农|F周|F巴|F收|F涨|F跌|F领|TF|与标|产E|产品|产类|价基|伦特|债2|债E|做多|元做|元指|克1|克莱|兴市|农产|可转|周四|品基|四1|国债|国可|国国|国布|国房|地产|场E|基金|多日|多涨|多美|多至|多跌|大类|大豆|少涨|巴克|市场|布伦|年E|恐慌|慌指|房地|指E|指数|收涨|收跌|数E|数做|数收|斯达|新兴|日元|日纳|普5|普E|月1|标普|欧元|油价|涨0|涨1|涨2|涨3|涨4|涨超|特油|类E|类资|素2|纳指|纳斯|罗素|美元|美国|美股|股大|至多|至少|莱美|豆基|资产|超4|跌0|跌1|跌9|跑美|转债|达克|道指|金E|金涨|金至|领跑|黄金"
-  ],
   [
    1797542962.7574553,
    "AM|AN|DR|D闪|NA|ND|RA|业绩|中心|光科|内受|出口|到出|到影|制及|及数|受到|口管|响的|响短|存而|展望|影响|心需|技业|据中|数据|是N|望受|期内|求的|的影|的是|短期|科技|管制|绩展|美光|而非|闪存|需求|非D"
@@ -11294,14 +11290,13 @@
   [
    1797991111.1819289,
    "00|03|07|09|0H|18|2恒|36|4腾|5科|69|70|85|90|99|9H|EN|HK|K涨|K腾|ME|N网|TM|上涨|乐T|团0|恒生|技指|指数|控股|数涨|易0|涨1|涨美|涨超|涨近|生指|生科|科技|科网|网易|网股|美团|股0|股上|腾讯|讯控|讯音|超2|超3|近4|音乐"
+  ],
+  [
+   1797993460.0282595,
+   "22|2日|一消|上转|为新|主任|主导|书泰|于明|交媒|任命|任接|任美|任贾|会执|体上|体援|克西|初离|副新|勒罗|华社|史蒂|名史|向阿|员会|员的|员说|命新|命美|国国|国家|国白|国阿|在社|奥斯|委员|媒体|官员|宫副|宫官|宫通|家能|导委|将于|年初|并向|引白|引阿|张振|张美|德阿|总统|息白|执行|报道|振熙|接替|援引|文名|文张|斯在|斯新|斯的|新华|新的|新闻|日任|明年|普2|普任|替将|朗普|杰斯|根为|根表|泰勒|消息|源主|熙英|特朗|白宫|的张|的报|的白|的话|示祝|社交|祝贺|离职|秘书|站等|等媒|统特|网站|罗德|罗杰|美国|职的|能源|英文|蒂文|行主|表示|西奥|讯主|话报|说总|贺新|贾罗|转引|这一|通讯|道并|道这|闻秘|闻网|阿克|阿根"
   ]
  ],
  "futu": [
-  "futu:1007947714",
-  "futu:1007947627",
-  "futu:1007947595",
-  "futu:1007947586",
-  "futu:1007947574",
   "futu:1007947554",
   "futu:1007947558",
   "futu:1007947546",
@@ -12096,13 +12091,14 @@
   "futu:1008089301",
   "futu:1008089069",
   "futu:1008089024",
-  "futu:1008088361"
+  "futu:1008088361",
+  "futu:1008094226",
+  "futu:1008094048",
+  "futu:1008093869",
+  "futu:1008093368",
+  "futu:1008092956"
  ],
  "news_recent": [
-  [
-   1797008050.282615,
-   "$500 000 anyone buys comptroller currency dollar don else emergency fiat fund gold help huffines loses neither protect reserve should texans texas trust using value worth"
-  ],
   [
    1797009967.954512,
    "anthropic catastrophic causing harm increased risk"
@@ -15298,6 +15294,10 @@
   [
    1797989080.6913736,
    "$aapl apple attack exploited extremely flaw hackers iphone may security sophisticated"
+  ],
+  [
+   1797993463.330601,
+   "anthropic control doesn elon fully humans like musk sound"
   ]
  ],
  "opt_daily_embed": {
