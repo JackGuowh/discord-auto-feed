@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43102",
   "truth:https://www.trumpstruth.org/statuses/43103",
   "truth:https://www.trumpstruth.org/statuses/43107",
   "truth:https://www.trumpstruth.org/statuses/43108",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44035",
   "truth:https://www.trumpstruth.org/statuses/44037",
   "truth:https://www.trumpstruth.org/statuses/44038",
-  "truth:https://www.trumpstruth.org/statuses/44039"
+  "truth:https://www.trumpstruth.org/statuses/44039",
+  "truth:https://www.trumpstruth.org/statuses/44040"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216380",
-  "wscn:3216379",
   "wscn:3216378",
   "wscn:3216388",
   "wscn:3216386",
@@ -1709,7 +1707,9 @@
   "wscn:3219400",
   "wscn:3219398",
   "wscn:3219397",
-  "wscn:3219411"
+  "wscn:3219411",
+  "wscn:3219414",
+  "wscn:3219415"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3625,7 +3625,7 @@
   "market_close:2026-12-22",
   "movers_post:2026-12-22"
  ],
- "earnings_last_check": 1797985593.3366523,
+ "earnings_last_check": 1797986552.3707376,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4071,7 +4071,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1797985164.5187123,
+ "gas_last_check": 1797986422.1861954,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4181,7 +4181,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiswFBVV95cUxNUWRfUWdyYXpid3VTZTlTU3hnbFhHN2lROTRDZzJIQmgwNVpaUW4tbG0zOGp2WDYzSF9pYmcwV3FKUmp6Z3FrUEZITW0tYURreWFHYm9iWTl2UnltZFQ2RTBibWN5R1Y4N2NPeWc3eEZ6NXhvanRlWEhYdnRiZWpnQnF3Wkg1eVRPWC16T2l5ajRCVTRzSVR6bW5oVTlZVy1wNkVrcDN1dHgyUVQwZHVHTzJaVdIBswFBVV95cUxNUWRfUWdyYXpid3VTZTlTU3hnbFhHN2lROTRDZzJIQmgwNVpaUW4tbG0zOGp2WDYzSF9pYmcwV3FKUmp6Z3FrUEZITW0tYURreWFHYm9iWTl2UnltZFQ2RTBibWN5R1Y4N2NPeWc3eEZ6NXhvanRlWEhYdnRiZWpnQnF3Wkg1eVRPWC16T2l5ajRCVTRzSVR6bW5oVTlZVy1wNkVrcDN1dHgyUVQwZHVHTzJaVQ",
   "gas:CBMivgFBVV95cUxNQ1pUZG4xOXlmOHlFN0hvSEZaYVdPVlo1VmZyeEg0Z0hrYW5wNkpKVGhNY0l5TlYtbm1QVnBmbFBWYUtSa25wOWxROWJhaE04bUVYZGVBcE1DYTE3VV9SRGNybDZNTXR1QU9UUXplb2pqQnlnTUh4SkFjQ1RVVThyeG9wVDZTODJLWHRRLXZpUkJ1bUFFUTQ1WnNvT0dFTHZTM2c5Zm14MnNSTVZseVV1enA2VmpLT0Y1ckJMbkRR",
   "gas:CBMingFBVV95cUxNUWNDLUNQM0NrLUhpNGhUaWFwcEdkcTRtR0FiWklzVVR3dVpZalYyeFU0RHEwdVVLQVhCSHZEcVlfSnZ1YmNfdGowbF9lY04zeTBrOHV4b1hvTnJXRGVVdTE0QnpnNzNTYXhKd1laZEhCb2ZHbVhvaTJhc1JLaGZhcjlwdkdraEthZGRfeHNxWkdTODgzLWhWNENWUkVVZw",
   "gas:CBMiuwFBVV95cUxQV3IzRHJUbElUYnk0OFRmQ19TeHlaZzd1Sm5WSC1yTDEtR2JTdjRVcFN6eVFoWlZwNzNnRE42ZmUydkRhRVRFTHRCUXR0WDRpZE5PY194NDZkQ1JaZnFsUkVnWk9tNmJVeXZYMWpaWHgyM2Y5Tkd4NmVJWmFob1paX0N3VGM2QTk2U2hBRW1xaTl2dEZHU3Q5MnBIWkFxOThMbG1vRmJNUFhheW5OclpVek1lSG5ULTlNc2hr",
@@ -4980,7 +4979,8 @@
   "gas:CBMizgFBVV95cUxNdW5CTkVNSVlrMzFUSDlZak4xQWhzMnRGX0Nsb3ZfM2ZueTdVcXdYem9qTV8yQ3Nua2pPYzNaWG5EZ2h6WVZoOVFFOXZFZjJiTUdLdXdQRUt5dzdWNm5ud1BuWFBHLW16R2phYWh6YnpsckZ1c1pLeVVpQk8zZFJYalM0YklBSVhkb1NyWGJLd3lEbjYwS2hDeVlWWWNWMGdxdlRiX3RrOU5JeEhoTmJGR0wwUVFzZE5KZ1ZaUmJSZnN0M253RDRzMWs5X20zdw",
   "gas:CBMie0FVX3lxTE9jMHU5Y2N5VmQyaFJBRGJSUTVFUm5YbjFMaXVaOF9TMVFLX1pTa05hcU1iUTJUV29tdUVPZlByY3piZDEzT0E2OFdETmRxTWl1cHpHUjR5YU5VdW0yRkdBeUd0X1JqTzBweFR6c291emh5eVJZZUdFbUhVNA",
   "gas:CBMid0FVX3lxTE43SmFJVFBLanZZZjBhWTktTTFoZkxTTDR6WlJMLU44V05nWWVXcnUxQnpEVzgwU0N0TDk1UVFRVlpIY2tZTXY1MUNoeGU3cUlISzRhRVNXT2tWTU5aTFExbWloaGdzTWpHVXFUbDEwaE40a05CdzlR",
-  "gas:CBMieEFVX3lxTE9adnRMRGZaZE9uTTZrbE9ZcERETEJSRF9LMDVYTVlycHQwczczdFZjT1ItaVBQWVpYbXJPZ0kzNmhoQkhaY0xrRE5aZVE3T0R1ZXp3R2taTnlRRU5QdTlzV1ljMUdmV2o1SkpsN2ZPQXA1bmhaOVpwaQ"
+  "gas:CBMieEFVX3lxTE9adnRMRGZaZE9uTTZrbE9ZcERETEJSRF9LMDVYTVlycHQwczczdFZjT1ItaVBQWVpYbXJPZ0kzNmhoQkhaY0xrRE5aZVE3T0R1ZXp3R2taTnlRRU5QdTlzV1ljMUdmV2o1SkpsN2ZPQXA1bmhaOVpwaQ",
+  "gas:CBMiXEFVX3lxTE4tWEZnQ21MUlFfelRtbFZKQ21ZLTlaaDdvMGhPeHl4b3NtU2pqMVlwZk02ajBQZk0zejM4eEx5TGVJNTFxY2tnQ2wtMFV6a3Y1VW95RW81OUZlclRC"
  ],
  "shows_last_day": "2026-12-22",
  "shows_init": "2026-10-22",
@@ -8094,14 +8094,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797542611.6622427,
-   "00|02|0亿|20|27|7日|BM|HB|M领|业总|两倍|亿美|倍接|光科|历年|可寻|同比|在H|场将|址市|域预|增长|寻址|将同|市场|年行|总可|技在|接近|日历|比增|科技|美元|美光|行业|计2|近2|长两|预计|领域"
-  ],
-  [
-   1797542613.1761825,
-   "5项|BM|HB|M5|MU|O宣|UO|一家|与一|个定|了首|光科|制H|型客|大型|定制|客户|宣布|家大|布与|成了|户达|技M|科技|美光|达成|项目|首个"
-  ],
   [
    1797542614.6060312,
    "02|20|27|3E|4比|7年|7日|BM|HB|M3|M4|MU|M产|O2|UO|产能|价格|供应|光科|全部|出货|初H|历年|和供|售罄|均已|定预|将超|已全|已敲|年H|年初|应量|技M|敲定|日历|格和|比特|特出|科技|罄价|美光|能已|计2|货量|超过|过H|部售|量均|量将|预计"
@@ -11293,13 +11285,17 @@
   [
    1797985470.6292539,
    "02|16|20|29|3吉|63|6月|9年|C未|In|JM|LC|LL|MI|M电|PJ|co|ct|ec|er|io|nL|ne|nn|nt|on|rc|te|ti|一呼|一年|严峻|中心|了1|二公|以应|以满|供应|供需|值用|停新|入电|公布|内的|况提|出的|力供|卖结|吁是|吁暂|吉瓦|周二|呼吁|国最|场监|够的|大电|失衡|始的|对日|对这|少了|峰值|峻的|市场|布的|年6|年内|应对|应承|开始|得足|心接|情况|承诺|拍卖|据中|接入|提出|数据|新数|日益|是针|显示|暂停|最大|月开|期峰|未能|机构|构呼|果显|标少|比目|求这|满足|独立|用电|电力|电网|电需|的一|的周|的拍|的独|的电|的预|益严|监督|目标|督机|示P|种情|立市|立监|结果|网以|网独|网的|网美|美国|能获|获得|衡问|诺以|诺比|足2|足够|这一|这种|针对|问题|需失|需求|预期|题P"
+  ],
+  [
+   1797986485.6134238,
+   "12|22|2日|2月|一个|一直|不再|与以|个非|举行|也不|事特|亚胡|今后|他曾|以色|任总|会时|佛罗|供大|供资|内塔|再期|再需|列今|列前|列总|列提|列是|前总|功的|助当|助特|合记|后不|向以|和现|因此|园与|国多|国家|国总|国提|国援|在佛|地时|埃森|塔尼|多年|大量|央视|家因|尼亚|州海|常成|年来|庄园|当地|待获|得这|总理|总统|成功|提供|援助|日美|时表|时间|是一|普以|普在|普称|普说|曾与|月2|朗普|期待|来一|森科|此事|此今|海湖|湖庄|特举|特朗|特讨|现任|理内|理埃|的国|直向|示以|科特|称以|笔援|统特|罗里|美国|者会|联合|胡和|色列|获得|行联|表示|要美|讨论|记者|论此|说美|资金|达州|这笔|里达|量资|金也|金他|金央|间1|需要|非常"
+  ],
+  [
+   1797986545.604628,
+   "12|22|2日|2月|上没|上的|下来|与内|与到|两人|主党|举行|么特|了伊|事实|亚胡|人在|什么|他说|以色|们将|伊斯|伊朗|会发|会晤|会谈|佛罗|党等|兰抵|内塔|军事|划他|划当|列总|到访|削弱|前在|前尚|力和|力均|加迪|动哈|动的|勒斯|即采|及伊|双方|发生|取行|和经|和黎|哈马|园与|国总|国目|在伊|在佛|地时|场都|均已|坦伊|埃森|塔尼|央视|嫩真|实力|富有|对伊|对面|将看|尚无|尼亚|州海|已削|巴勒|巴嫩|常强|并称|庄园|弱美|强硬|当地|总理|总统|成果|我们|抗运|抵抗|接下|斯兰|斯和|斯坦|方讨|无对|日美|时间|晤特|普在|普目|普表|普还|月2|有成|有立|朗巴|朗普|朗的|朗立|朗问|来会|果谈|森科|次面|没有|济实|海湖|湖庄|特与|特举|特朗|理加|生什|的以|的军|的立|的计|目前|看接|看看|真主|硬央|示伊|示双|科特|称会|称埃|立即|立场|等问|经济|统特|罗里|美国|胡两|色列|行动|行首|表示|计划|讨论|论了|访的|说我|谈及|谈富|达州|运动|还称|迪埃|都非|采取|里达|问题|间1|非常|面会|面对|题上|题并|题特|首次|马斯|黎巴"
   ]
  ],
  "futu": [
-  "futu:1007939679",
-  "futu:1007939595",
-  "futu:1007939523",
-  "futu:1007939480",
   "futu:1007939293",
   "futu:1007939182",
   "futu:1007938959",
@@ -12095,7 +12091,11 @@
   "futu:1008078501",
   "futu:1008078446",
   "futu:1008078388",
-  "futu:1008078160"
+  "futu:1008078160",
+  "futu:1008080893",
+  "futu:1008080598",
+  "futu:1008080595",
+  "futu:1008080561"
  ],
  "news_recent": [
   [
