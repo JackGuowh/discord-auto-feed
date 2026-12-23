@@ -86,14 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43126",
-  "truth:https://www.trumpstruth.org/statuses/43127",
-  "truth:https://www.trumpstruth.org/statuses/43129",
-  "truth:https://www.trumpstruth.org/statuses/43130",
-  "truth:https://www.trumpstruth.org/statuses/43131",
-  "truth:https://www.trumpstruth.org/statuses/43135",
-  "truth:https://www.trumpstruth.org/statuses/43136",
-  "truth:https://www.trumpstruth.org/statuses/43137",
   "truth:https://www.trumpstruth.org/statuses/43138",
   "truth:https://www.trumpstruth.org/statuses/43139",
   "truth:https://www.trumpstruth.org/statuses/43140",
@@ -885,7 +877,15 @@
   "truth:https://www.trumpstruth.org/statuses/44046",
   "truth:https://www.trumpstruth.org/statuses/44047",
   "truth:https://www.trumpstruth.org/statuses/44044",
-  "truth:https://www.trumpstruth.org/statuses/44045"
+  "truth:https://www.trumpstruth.org/statuses/44045",
+  "truth:https://www.trumpstruth.org/statuses/44068",
+  "truth:https://www.trumpstruth.org/statuses/44066",
+  "truth:https://www.trumpstruth.org/statuses/44067",
+  "truth:https://www.trumpstruth.org/statuses/44064",
+  "truth:https://www.trumpstruth.org/statuses/44065",
+  "truth:https://www.trumpstruth.org/statuses/44062",
+  "truth:https://www.trumpstruth.org/statuses/44063",
+  "truth:https://www.trumpstruth.org/statuses/44061"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216384",
   "wscn:3216382",
   "wscn:3216389",
   "wscn:3216394",
@@ -1709,7 +1708,8 @@
   "wscn:3219415",
   "wscn:3219438",
   "wscn:3219458",
-  "wscn:3219481"
+  "wscn:3219481",
+  "wscn:3219482"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797996003.9023476,
+ "congress_last_check": 1797997841.454674,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3625,7 +3625,7 @@
   "market_close:2026-12-22",
   "movers_post:2026-12-22"
  ],
- "earnings_last_check": 1797997561.7108133,
+ "earnings_last_check": 1797998508.7952151,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -8096,10 +8096,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797543319.0460331,
-   "0亿|17|40|50|55|5亿|7日|95|一报|一条|一项|上规|与德|业合|两部|之一|了一|交易|产线|亿美|以媒|以方|以色|价值|价约|体报|作建|供精|值约|元的|元防|出口|分分|分别|列与|列史|列国|列媒|列将|别是|制导|务交|包括|华社|协议|双方|发表|口交|史上|合作|合同|同报|向德|和一|和训|商业|国提|国本|国签|国防|土合|在德|地对|地导|声明|大的|媒以|媒体|对地|导地|导导|导弹|将向|并在|府间|建立|弹以|弹和|弹并|弹生|德国|总价|报道|括两|据以|据双|提供|政府|新华|方将|方称|方签|日发|明说|易之|易以|易包|易据|是一|是以|最大|本土|条导|根据|模最|次防|此次|生产|的协|的商|的国|的政|的防|确制|称这|立一|签署|精确|约4|约5|约9|线新|练弹|署了|署价|署的|美元|色列|表声|规模|训练|议以|议和|说以|说根|说此|还说|这是|道以|道说|道还|部1|部分|间协|防出|防务|防部|项价|项总"
-  ],
-  [
    1797543320.439312,
    "AI|I繁|丹利|会在|利A|可能|在明|士丹|年见|摩根|明年|根士|繁荣|能会|荣可|见顶"
   ],
@@ -11294,14 +11290,13 @@
   [
    1797997440.5319438,
    "12|23|2月|3日|AI|A人|A的|DA|D该|FD|IN|I全|I制|I模|I研|ND|与阿|东团|临床|为帕|了新|于与|人体|从虚|体试|供了|入人|全流|共同|出帕|刘晓|到标|制出|制药|发帕|发提|发的|可I|可虚|同开|向真|和广|品监|品药|团队|国食|型研|基于|大学|学刘|学用|实药|局F|希望|帕金|干细|并筛|广泛|床试|开发|式进|得到|得美|志着|息西|患者|拟干|拟并|拟细|提供|摩院|新希|新药|方案|日消|晓东|月2|望硬|标志|案得|森患|森新|森病|模型|模拟|正式|段1|泛的|流程|消息|湖大|物为|物开|物由|理局|用阿|由A|病干|的新|的细|的虚|监督|真实|着A|督管|研制|研发|硬A|程模|筛选|管理|细胞|美国|者和|胞A|胞新|胞研|胞药|胞走|药临|药从|药品|药正|药物|药获|获F|获得|虚拟|西湖|许可|试验|该药|走向|达摩|进入|选方|里A|里达|金森|队基|阶段|阿里|院共|食品|验许|验阶"
+  ],
+  [
+   1797998204.6272838,
+   "02|0的|0超|1位|20|22|23|26|27|2小|31|37|40|46|6年|6的|7年|7跃|BM|Co|HB|K海|M出|M市|Re|SK|ar|ch|ea|er|es|h预|in|nt|oi|ou|po|rc|rp|se|tR|te|un|一2|三星|二预|从2|以3|以4|份额|位居|先三|光的|全球|内存|出货|到4|力士|升至|在2|在全|场的|士的|士预|子在|子预|存H|宽内|将从|将以|将在|小幅|居第|市场|带宽|幅升|年S|年以|年的|年达|据C|星电|机构|构三|测三|海力|球H|球高|电子|的2|的3|的份|的出|第一|第二|美光|至2|计以|计将|计美|货量|超越|越S|跃居|跑全|达到|量份|量据|预测|预计|领先|领跑|额将|额领|高带"
   ]
  ],
  "futu": [
-  "futu:1007949100",
-  "futu:1007949040",
-  "futu:1007949923",
-  "futu:1007949724",
-  "futu:1007949579",
   "futu:1007949497",
   "futu:1007950474",
   "futu:1007950368",
@@ -12096,7 +12091,12 @@
   "futu:1008098980",
   "futu:1008098223",
   "futu:1008098186",
-  "futu:1008098038"
+  "futu:1008098038",
+  "futu:1008100058",
+  "futu:1008099723",
+  "futu:1008099235",
+  "futu:1008099206",
+  "futu:1008099148"
  ],
  "news_recent": [
   [
