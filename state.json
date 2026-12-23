@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15831",
   "tg:WatcherGuru/15830",
   "tg:WatcherGuru/15828",
   "tg:WatcherGuru/15827",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16937",
   "tg:WatcherGuru/16941",
   "tg:WatcherGuru/16942",
-  "tg:WatcherGuru/16944"
+  "tg:WatcherGuru/16944",
+  "tg:WatcherGuru/16945"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798021660.5082948,
+ "congress_last_check": 1798023513.9187188,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3625,7 +3625,7 @@
   "market_close:2026-12-22",
   "movers_post:2026-12-22"
  ],
- "earnings_last_check": 1798022884.9681418,
+ "earnings_last_check": 1798023514.4146712,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4071,7 +4071,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1798022285.8264048,
+ "gas_last_check": 1798023514.7041495,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6358,7 +6358,6 @@
   "tg:disclosetv/22465"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45815",
   "tg:insiderpaper/45814",
   "tg:insiderpaper/45813",
   "tg:insiderpaper/45812",
@@ -7157,7 +7156,8 @@
   "tg:insiderpaper/46658",
   "tg:insiderpaper/46659",
   "tg:insiderpaper/46660",
-  "tg:insiderpaper/46661"
+  "tg:insiderpaper/46661",
+  "tg:insiderpaper/46662"
  ],
  "opt_daily": "2026-12-22",
  "opt_flow_last": 1793045302.4056692,
@@ -11297,13 +11297,6 @@
   ]
  ],
  "futu": [
-  "futu:1007973735",
-  "futu:1007973489",
-  "futu:1007973484",
-  "futu:1007975903",
-  "futu:1007975860",
-  "futu:1007975731",
-  "futu:1007975256",
   "futu:1007975257",
   "futu:1007974966",
   "futu:1007974640",
@@ -12096,13 +12089,16 @@
   "futu:1008140414",
   "futu:1008139701",
   "futu:1008139573",
-  "futu:1008139468"
+  "futu:1008139468",
+  "futu:1008141442",
+  "futu:1008141349",
+  "futu:1008141312",
+  "futu:1008141185",
+  "futu:1008141175",
+  "futu:1008141128",
+  "futu:1008140567"
  ],
  "news_recent": [
-  [
-   1797011701.385251,
-   "$msft $net added against ceo cloudflare customers flaw iis matthew microsoft prince protect rule waf"
-  ],
   [
    1797012205.350694,
    "advances avert bill breaking federal fund government house march passed senate shutdown spending stopgap through vote"
@@ -15298,6 +15294,10 @@
   [
    1798016159.5150068,
    "agents anthropic auditors becoming caught cheating com complex detect difficult engaging evidence external harder hiding https increasingly insiderpaper misbehavior misconduct multi read step their warning"
+  ],
+  [
+   1798023388.9859676,
+   "$700 $spcx 2027 account billion elon musk nvidia nyt projected sales spacex"
   ]
  ],
  "opt_daily_embed": {
