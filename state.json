@@ -910,12 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216495",
-  "wscn:3216494",
-  "wscn:3216501",
-  "wscn:3216500",
-  "wscn:3216497",
-  "wscn:3216503",
   "wscn:3216512",
   "wscn:3216562",
   "wscn:3216569",
@@ -1709,7 +1703,13 @@
   "wscn:3219905",
   "wscn:3219904",
   "wscn:3219909",
-  "wscn:3219908"
+  "wscn:3219908",
+  "wscn:3219916",
+  "wscn:3219915",
+  "wscn:3219913",
+  "wscn:3219912",
+  "wscn:3219911",
+  "wscn:3219910"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798041857.1151183,
+ "congress_last_check": 1798043676.2646863,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3627,7 +3627,7 @@
   "market_fg:2026-12-23",
   "movers_pre:2026-12-23"
  ],
- "earnings_last_check": 1798043026.1998708,
+ "earnings_last_check": 1798043985.3023152,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4073,7 +4073,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1798041975.343489,
+ "gas_last_check": 1798043177.4528592,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7295,9 +7295,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153955",
-  "tg:FinancialJuice/153954",
-  "tg:FinancialJuice/153961",
   "tg:FinancialJuice/153960",
   "tg:FinancialJuice/153959",
   "tg:FinancialJuice/153967",
@@ -8094,26 +8091,13 @@
   "tg:FinancialJuice/154759",
   "tg:FinancialJuice/154761",
   "tg:FinancialJuice/154760",
-  "tg:FinancialJuice/154762"
+  "tg:FinancialJuice/154762",
+  "tg:FinancialJuice/154765",
+  "tg:FinancialJuice/154764",
+  "tg:FinancialJuice/154763"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797601319.170779,
-   "不再|休日|储威|再就|姆斯|威廉|就退|廉姆|斯不|日期|期置|置评|美联|联储|退休"
-  ],
-  [
-   1797601435.7854254,
-   "不确|人工|储威|关不|发市|在引|场波|姆斯|威廉|定性|工智|市场|廉姆|引发|性正|斯人|智能|正在|波动|相关|确定|美联|联储|能相"
-  ],
-  [
-   1797601437.2928417,
-   "为市|信号|储威|场并|姆斯|威廉|市场|并未|廉姆|忧信|担忧|放衰|斯认|未释|美联|联储|衰退|认为|退担|释放"
-  ],
-  [
-   1797601537.8273115,
-   "作组|储威|取工|听取|姆斯|威廉|工作|廉姆|待听|意见|斯期|期待|组意|美联|联储"
-  ],
   [
    1797601539.2382655,
    "01|0年|10|18|20|8年|为1|任命|任期|储威|命时|在2|姆斯|威廉|将为|年获|廉姆|我在|我的|斯我|时我|是任|期将|理解|的理|美联|联储|获任|解是"
@@ -11297,25 +11281,25 @@
   [
    1798043081.1858203,
    "CC|C宣|FC|Ra|Ro|ai|bo|cs|ic|in|nb|ob|ot|ow|s设|ti|wR|件地|会F|信委|准R|员会|国联|地批|委员|宣布|布有|批准|有条|条件|美国|联邦|设备|通信|邦通"
+  ],
+  [
+   1798043546.9949527,
+   "00|07|28|5投|75|84|FR|NS|RN|S贴|两年|倍数|债F|利率|卖两|国债|国财|年期|息国|投标|拍卖|政部|数2|期浮|标倍|浮息|率0|现利|美国|财政|贴现|部拍"
+  ],
+  [
+   1798043548.7170675,
+   "29|35|43|44|5投|96|个月|倍数|债得|利率|卖四|四个|国债|国财|得标|投标|拍卖|政部|数2|月期|期国|标倍|标利|率4|美国|财政|部拍"
+  ],
+  [
+   1798043793.6872032,
+   "AO|AS|BC|CN|C阿|DA|LO|ML|NB|NV|O发|O的|SM|VD|人工|伟达|势反|反对|发起|国人|对英|对针|工智|据C|攻势|斯麦|智能|法案|游说|片法|的美|美国|能芯|芯片|英伟|说攻|起游|达N|针对|阿斯|麦A"
+  ],
+  [
+   1798043860.7964332,
+   "AS|BC|CN|C阿|LO|ML|NB|O寻|SM|与其|亿美|价值|体变|修价|值数|元设|其维|具体|力有|变更|备的|寻求|据C|数亿|斯麦|更与|有关|求的|的具|的能|维修|美元|能力|设备|阿斯|麦A"
   ]
  ],
  "futu": [
-  "futu:1008010752",
-  "futu:1008010677",
-  "futu:1008010548",
-  "futu:1008010418",
-  "futu:1008010155",
-  "futu:1008009920",
-  "futu:1008009848",
-  "futu:1008009681",
-  "futu:1008009520",
-  "futu:1008013309",
-  "futu:1008012790",
-  "futu:1008012284",
-  "futu:1008011962",
-  "futu:1008015584",
-  "futu:1008014706",
-  "futu:1008014522",
   "futu:1008014432",
   "futu:1008014235",
   "futu:1008014082",
@@ -12099,17 +12083,25 @@
   "futu:1008167658",
   "futu:1008168874",
   "futu:1008168686",
-  "futu:1008168656"
+  "futu:1008168656",
+  "futu:1008169614",
+  "futu:1008169606",
+  "futu:1008169593",
+  "futu:1008169563",
+  "futu:1008169534",
+  "futu:1008169473",
+  "futu:1008169452",
+  "futu:1008169442",
+  "futu:1008169429",
+  "futu:1008169430",
+  "futu:1008169431",
+  "futu:1008169143",
+  "futu:1008169137",
+  "futu:1008169121",
+  "futu:1008169108",
+  "futu:1008169109"
  ],
  "news_recent": [
-  [
-   1797013755.274048,
-   "asked energy meeting oil secretary ships traders wright"
-  ],
-  [
-   1797014623.916381,
-   "$nvda answer dec hold nvidia preservation seeks senator"
-  ],
   [
    1797015177.3363452,
    "fed live speaks waller watch"
@@ -15301,6 +15293,14 @@
   [
    1798038506.5163012,
    "$155 $spcx back catch double elon ever first following minutes musk rising rocket spacex starship surges today trading"
+  ],
+  [
+   1798043867.6438951,
+   "$asml $nvda against asml bill chip cnbc lobbying nvidia plans push targeted"
+  ],
+  [
+   1798043982.1957088,
+   "$asml $nvda ability asml change cnbc company concerns dollar hundred machines million seeking service specific"
   ]
  ],
  "opt_daily_embed": {
