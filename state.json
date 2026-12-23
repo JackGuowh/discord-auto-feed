@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217030",
   "wscn:3217029",
   "wscn:3217028",
   "wscn:3217027",
@@ -1709,7 +1708,8 @@
   "wscn:3220038",
   "wscn:3220037",
   "wscn:3220036",
-  "wscn:3220039"
+  "wscn:3220039",
+  "wscn:3220044"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798065741.4005623,
+ "congress_last_check": 1798067599.1230614,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3629,7 +3629,7 @@
   "market_close:2026-12-23",
   "movers_post:2026-12-23"
  ],
- "earnings_last_check": 1798067491.545057,
+ "earnings_last_check": 1798068340.159592,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4076,7 +4076,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798066719.7153623,
+ "gas_last_check": 1798068005.377573,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7300,7 +7300,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153981",
   "tg:FinancialJuice/153980",
   "tg:FinancialJuice/153979",
   "tg:FinancialJuice/153978",
@@ -8099,14 +8098,11 @@
   "tg:FinancialJuice/154780",
   "tg:FinancialJuice/154779",
   "tg:FinancialJuice/154778",
-  "tg:FinancialJuice/154782"
+  "tg:FinancialJuice/154782",
+  "tg:FinancialJuice/154783"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797622128.575766,
-   "7G|CC|C启|FC|GH|Hz|z频|为7|会F|信委|做准|准备|动程|卖做|启动|员会|国联|委员|序为|拍卖|段拍|程序|美国|联邦|通信|邦通|频段"
-  ],
   [
    1797622295.5918722,
    "12|16|1月|24|25|26|31|33|45|52|5美|6美|81|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
@@ -11302,11 +11298,13 @@
   [
    1798066109.916142,
    "12|18|2月|8日|C1|Ci|C废|C的|EC|SE|Se|ad|cu|de|ec|el|es|et|e的|gh|hr|ie|it|lS|le|ou|ra|ri|ro|ru|s就|s正|ta|th|ti|tr|ug|ul|ur|一项|三向|上诉|且碎|两名|书要|了过|交易|交请|以最|价执|会S|佳公|保证|做市|公开|决定|出挑|则t|则提|则的|券交|化的|华尔|名委|向美|员会|员表|周三|商周|国S|国联|在保|在挑|复杂|委员|定S|定这|审查|家做|导致|尔街|就美|市商|市场|废除|度复|开报|愿书|战C|战华|所谓|执行|报价|挑战|提交|提出|日废|旨在|易以|易委|易执|易穿|最佳|月1|机构|杂且|构废|查证|正在|求审|求导|法院|片化|的两|的交|的决|的规|监管|碎片|示该|票交|穿透|管机|美国|联邦|股票|致了|行市|行的|街监|表示|要求|规则|证券|证股|诉法|该要|请愿|谓交|过度|这家|透规|邦上|院提|除一|除交|除所|项旨"
+  ],
+  [
+   1798067653.8910995,
+   "AI|An|BC|C施|C要|EC|I即|I这|PB|SE|SI|cP|hr|ic|nt|op|pi|ro|th|个说|交易|人工|会S|公司|券交|华盛|即人|压A|司按|员会|国证|委员|工智|总统|按总|施压|易委|普要|智能|朗普|求该|求采|法华|特朗|用超|盛顿|级智|统特|美国|能A|能S|要求|证券|该公|说法|超级|这个|邮报|采用|顿邮"
   ]
  ],
  "futu": [
-  "futu:1008044788",
-  "futu:1008044775",
   "futu:1008044733",
   "futu:1008044722",
   "futu:1008046318",
@@ -12104,7 +12102,9 @@
   "futu:1008185266",
   "futu:1008185244",
   "futu:1008186396",
-  "futu:1008186281"
+  "futu:1008186281",
+  "futu:1008186693",
+  "futu:1008186663"
  ],
  "news_recent": [
   [
