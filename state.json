@@ -86,23 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43109",
-  "truth:https://www.trumpstruth.org/statuses/43100",
-  "truth:https://www.trumpstruth.org/statuses/43095",
-  "truth:https://www.trumpstruth.org/statuses/43096",
-  "truth:https://www.trumpstruth.org/statuses/43094",
-  "truth:https://www.trumpstruth.org/statuses/43097",
-  "truth:https://www.trumpstruth.org/statuses/43098",
-  "truth:https://www.trumpstruth.org/statuses/43099",
-  "truth:https://www.trumpstruth.org/statuses/43113",
-  "truth:https://www.trumpstruth.org/statuses/43111",
-  "truth:https://www.trumpstruth.org/statuses/43112",
-  "truth:https://www.trumpstruth.org/statuses/43110",
-  "truth:https://www.trumpstruth.org/statuses/43132",
-  "truth:https://www.trumpstruth.org/statuses/43133",
-  "truth:https://www.trumpstruth.org/statuses/43134",
-  "truth:https://www.trumpstruth.org/statuses/43128",
-  "truth:https://www.trumpstruth.org/statuses/43125",
   "truth:https://www.trumpstruth.org/statuses/43126",
   "truth:https://www.trumpstruth.org/statuses/43127",
   "truth:https://www.trumpstruth.org/statuses/43129",
@@ -885,7 +868,24 @@
   "truth:https://www.trumpstruth.org/statuses/44040",
   "truth:https://www.trumpstruth.org/statuses/44042",
   "truth:https://www.trumpstruth.org/statuses/44043",
-  "truth:https://www.trumpstruth.org/statuses/44041"
+  "truth:https://www.trumpstruth.org/statuses/44041",
+  "truth:https://www.trumpstruth.org/statuses/44058",
+  "truth:https://www.trumpstruth.org/statuses/44059",
+  "truth:https://www.trumpstruth.org/statuses/44060",
+  "truth:https://www.trumpstruth.org/statuses/44057",
+  "truth:https://www.trumpstruth.org/statuses/44056",
+  "truth:https://www.trumpstruth.org/statuses/44054",
+  "truth:https://www.trumpstruth.org/statuses/44055",
+  "truth:https://www.trumpstruth.org/statuses/44052",
+  "truth:https://www.trumpstruth.org/statuses/44053",
+  "truth:https://www.trumpstruth.org/statuses/44050",
+  "truth:https://www.trumpstruth.org/statuses/44051",
+  "truth:https://www.trumpstruth.org/statuses/44048",
+  "truth:https://www.trumpstruth.org/statuses/44049",
+  "truth:https://www.trumpstruth.org/statuses/44046",
+  "truth:https://www.trumpstruth.org/statuses/44047",
+  "truth:https://www.trumpstruth.org/statuses/44044",
+  "truth:https://www.trumpstruth.org/statuses/44045"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216386",
   "wscn:3216384",
   "wscn:3216382",
   "wscn:3216389",
@@ -1709,7 +1708,8 @@
   "wscn:3219414",
   "wscn:3219415",
   "wscn:3219438",
-  "wscn:3219458"
+  "wscn:3219458",
+  "wscn:3219481"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3625,7 +3625,7 @@
   "market_close:2026-12-22",
   "movers_post:2026-12-22"
  ],
- "earnings_last_check": 1797996804.4330292,
+ "earnings_last_check": 1797997561.7108133,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4071,7 +4071,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1797996371.4548483,
+ "gas_last_check": 1797997622.368339,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -8096,10 +8096,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797542962.7574553,
-   "AM|AN|DR|D闪|NA|ND|RA|业绩|中心|光科|内受|出口|到出|到影|制及|及数|受到|口管|响的|响短|存而|展望|影响|心需|技业|据中|数据|是N|望受|期内|求的|的影|的是|短期|科技|管制|绩展|美光|而非|闪存|需求|非D"
-  ],
-  [
    1797543319.0460331,
    "0亿|17|40|50|55|5亿|7日|95|一报|一条|一项|上规|与德|业合|两部|之一|了一|交易|产线|亿美|以媒|以方|以色|价值|价约|体报|作建|供精|值约|元的|元防|出口|分分|分别|列与|列史|列国|列媒|列将|别是|制导|务交|包括|华社|协议|双方|发表|口交|史上|合作|合同|同报|向德|和一|和训|商业|国提|国本|国签|国防|土合|在德|地对|地导|声明|大的|媒以|媒体|对地|导地|导导|导弹|将向|并在|府间|建立|弹以|弹和|弹并|弹生|德国|总价|报道|括两|据以|据双|提供|政府|新华|方将|方称|方签|日发|明说|易之|易以|易包|易据|是一|是以|最大|本土|条导|根据|模最|次防|此次|生产|的协|的商|的国|的政|的防|确制|称这|立一|签署|精确|约4|约5|约9|线新|练弹|署了|署价|署的|美元|色列|表声|规模|训练|议以|议和|说以|说根|说此|还说|这是|道以|道说|道还|部1|部分|间协|防出|防务|防部|项价|项总"
   ],
@@ -11294,15 +11290,13 @@
   [
    1797993460.0282595,
    "22|2日|一消|上转|为新|主任|主导|书泰|于明|交媒|任命|任接|任美|任贾|会执|体上|体援|克西|初离|副新|勒罗|华社|史蒂|名史|向阿|员会|员的|员说|命新|命美|国国|国家|国白|国阿|在社|奥斯|委员|媒体|官员|宫副|宫官|宫通|家能|导委|将于|年初|并向|引白|引阿|张振|张美|德阿|总统|息白|执行|报道|振熙|接替|援引|文名|文张|斯在|斯新|斯的|新华|新的|新闻|日任|明年|普2|普任|替将|朗普|杰斯|根为|根表|泰勒|消息|源主|熙英|特朗|白宫|的张|的报|的白|的话|示祝|社交|祝贺|离职|秘书|站等|等媒|统特|网站|罗德|罗杰|美国|职的|能源|英文|蒂文|行主|表示|西奥|讯主|话报|说总|贺新|贾罗|转引|这一|通讯|道并|道这|闻秘|闻网|阿克|阿根"
+  ],
+  [
+   1797997440.5319438,
+   "12|23|2月|3日|AI|A人|A的|DA|D该|FD|IN|I全|I制|I模|I研|ND|与阿|东团|临床|为帕|了新|于与|人体|从虚|体试|供了|入人|全流|共同|出帕|刘晓|到标|制出|制药|发帕|发提|发的|可I|可虚|同开|向真|和广|品监|品药|团队|国食|型研|基于|大学|学刘|学用|实药|局F|希望|帕金|干细|并筛|广泛|床试|开发|式进|得到|得美|志着|息西|患者|拟干|拟并|拟细|提供|摩院|新希|新药|方案|日消|晓东|月2|望硬|标志|案得|森患|森新|森病|模型|模拟|正式|段1|泛的|流程|消息|湖大|物为|物开|物由|理局|用阿|由A|病干|的新|的细|的虚|监督|真实|着A|督管|研制|研发|硬A|程模|筛选|管理|细胞|美国|者和|胞A|胞新|胞研|胞药|胞走|药临|药从|药品|药正|药物|药获|获F|获得|虚拟|西湖|许可|试验|该药|走向|达摩|进入|选方|里A|里达|金森|队基|阶段|阿里|院共|食品|验许|验阶"
   ]
  ],
  "futu": [
-  "futu:1007948519",
-  "futu:1007948308",
-  "futu:1007948281",
-  "futu:1007949481",
-  "futu:1007949272",
-  "futu:1007949165",
   "futu:1007949100",
   "futu:1007949040",
   "futu:1007949923",
@@ -12096,7 +12090,13 @@
   "futu:1008095929",
   "futu:1008095930",
   "futu:1008097481",
-  "futu:1008097340"
+  "futu:1008097340",
+  "futu:1008099125",
+  "futu:1008099085",
+  "futu:1008098980",
+  "futu:1008098223",
+  "futu:1008098186",
+  "futu:1008098038"
  ],
  "news_recent": [
   [
