@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216998",
-  "wscn:3216997",
-  "wscn:3216994",
   "wscn:3216992",
   "wscn:3216991",
   "wscn:3216990",
@@ -1709,7 +1706,10 @@
   "wscn:3219998",
   "wscn:3219997",
   "wscn:3219995",
-  "wscn:3219993"
+  "wscn:3219993",
+  "wscn:3220010",
+  "wscn:3220008",
+  "wscn:3220007"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798058378.0655162,
+ "congress_last_check": 1798060202.695677,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3627,7 +3627,7 @@
   "market_fg:2026-12-23",
   "movers_pre:2026-12-23"
  ],
- "earnings_last_check": 1798060118.1103184,
+ "earnings_last_check": 1798060801.1792712,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4073,7 +4073,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1798059249.191135,
+ "gas_last_check": 1798060500.64479,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4183,7 +4183,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMieEFVX3lxTFBKMUFhOVZUVlZpOWtQeVV1QUMwT0M4enpSQnBLdDlpTlZrbDRlODZmb19PT2drTDFER0hjZWZvRTRjalFadjJ3ekIxbGg2eF9pRWFMMmtEU2lIRlhhcnYySUs2QkpEMjRtQm0tbkJnRjZpemFQM0ZvMw",
   "gas:CBMi5wFBVV95cUxQX0l3a00zdXNUakt2bWdPSmNmeEtlYVh1NXJqN3Q4b0ZBVmxlSlVCdmUyM21pSVVGZEdyMzFya3ZPeGxzNEgxUnRrZ2NZNkE3a0FDakIteXR3akV3WUV5TFlwUnVhaW5QZGVYZkhVcVhTazd3bm1OZjVFYWl3bDdmUXNtdmpjTnNNVHY5a0VMYzlHU2pYaVJnTkNaV0dvT1dLa2VsdXQ0R2ZyQVhvQmUyNWZnekpZVzVkbmZXOVd0eEZzeWc5TjBQMWhNcnc4aHI4NlFpSlNhMnBaa3hPbEJWMlZYbFE3UEE",
   "gas:CBMiugFBVV95cUxNZzJhUWdEcURfZEFndUU2Q2gtWlhaV3pBZDZRYkZ2cTg3N2o3MUpEMXQtdkdQRU9lMkV3TFA2d1NXRVJ2VkFVeFRIOWZXUjdualRhQllXQTNvYTl1ZGZOZWhZZk9kVEdSeXd4YVpuR2pJMlJrV3Z1bU5BdHVTUjZycnpjWnhIcmQxWkFmRkZ0bk9BSk9qSGlzUVNIWFhRR2JxazNqeE1yend6eGE4NG53cWtZeFJkVE05WHc",
   "gas:CBMizwFBVV95cUxNVVRQWUxQUUVneEtOdE5hVFB0S2tvcWVCVkZHSV9paFBhNUNYSlRsZE5aaGRsNHlnUi0zMlNkS3ZzOE5kMXhyNDJldnFOT3dqX3JCbEVTcnBGNWVZQzQ3QWJUcl9YajFocnE4dWQtaGNQb0RpMC1DUDI3ZjRzMnAtOVpya1VURjBzczhwZG9WQVB2R0pVQmJOVi1EVVZUaWpHRkJCZVB0Ym1Hbl9GaThpcHBZZ09rbXZNUUh2TEtZYUVEaml3YjNpTF9vdzZFZWs",
@@ -4982,7 +4981,8 @@
   "gas:CBMid0FVX3lxTFBxd2dHeFV2a0lkX3Npbl9tNjRwR1B5MzFXREx0WDNLRTNvRzdQUmVFVENEUkMwQkFZenhfdUl4SXhyQ0VuY1NLc25vblRic0g3RWhRRWVmNVpiQnJlb1hCcTZDajQ1d1ZkTU5PS2tfYnVtdmx2VUlJ",
   "gas:CBMid0FVX3lxTE1wbGJYQ1ZiZFhzaUZocFNUMWlaVlhqRG9ISFZKbWtXaS1Wa3N2TG5nWkl4VlpRajhKYTNlWXIzUEJkMTkwc1FVVU5XUFpDWHU0bG1fRC1YcGw5VW4zdi1hYy1ZS1dGY3F1M2pfLUZEZ1pYZjJSWUpJ",
   "gas:CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93",
-  "gas:CBMidEFVX3lxTE5hMnVoay1wemRPVXQ2UlN6N1g3MFZVem9lVEtvWXRyZk9QNWxZanlSdk5nYno2cTFJMXFqZDBxem16RzVTZmlSaUI2aVVuVmhJMDhtclJsM3dVOC15aWNVTzM2V2pZM2FYTUlhOEhia1p4VWY5"
+  "gas:CBMidEFVX3lxTE5hMnVoay1wemRPVXQ2UlN6N1g3MFZVem9lVEtvWXRyZk9QNWxZanlSdk5nYno2cTFJMXFqZDBxem16RzVTZmlSaUI2aVVuVmhJMDhtclJsM3dVOC15aWNVTzM2V2pZM2FYTUlhOEhia1p4VWY5",
+  "gas:CBMid0FVX3lxTE5rM0dQRWsyQlF6UDZlcF9BVDBwd1NESHVzcUdHYVFKQnNyQlV1RVZ0aXA4VkxNTGlsWFJPNDE5MFNncDVkYWJXc0lzZDFTN01IZU4yZ3lYXzFvd3RndEQxVHdGOExGT2tHeE82TFRlUFVTNVZ1UzJv"
  ],
  "shows_last_day": "2026-12-23",
  "shows_init": "2026-10-22",
@@ -8098,10 +8098,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797614975.120854,
-   "14|36|43|45|5报|6美|AN|An|NT|O股|TO|cA|hr|ic|nt|op|pi|ro|th|上市|上涨|价创|创上|后新|市后|报1|新上|新高|最新|涨4|美元|股价|高最"
-  ],
   [
    1797615279.466715,
    "02|20|22|26|27|28|2月|2预|45|5美|6年|6高|7年|8年|BO|CB|O上|O发|上调|也意|了经|二季|于2|于更|于此|会预|党派|公室|几年|利率|前预|办公|升至|发布|口径|同时|同比|味着|和2|和通|四季|国会|国国|国经|增速|增长|处于|季度|室C|室上|将处|将放|将高|布的|平无|年二|年和|年料|年经|年通|度利|度同|径计|意味|按第|放缓|料增|料明|无党|时预|明年|显示|更高|月预|期同|期料|期这|未来|机构|来几|构C|此前|比口|水平|派机|测显|测的|济2|济增|济预|率升|率将|的2|的经|着利|示按|第四|算办|算美|经济|缓至|美国|胀率|胀预|至2|至4|计2|计未|计算|调了|调增|这也|通胀|速将|长2|长和|长预|预期|预测|预算|预计|高于|高水"
@@ -11297,11 +11293,13 @@
   [
    1798060172.9710207,
    "00|02|0服|20|27|2台|30|32|43|4亿|7年|AI|B3|Co|Fr|GP|Ho|I基|PU|U云|di|do|ed|ee|gC|in|ld|mH|ng|ol|om|or|p披|re|rp|下达|于2|云服|人工|亿美|伟达|元设|克斯|出G|划向|划部|务器|单并|台英|向英|哈萨|器并|在哈|坦建|基础|备订|工智|年推|并于|并在|建设|披露|推出|斯坦|施计|智能|服务|础设|署4|美元|能A|英伟|萨克|计划|订单|设人|设备|设施|达4|达B|达下|部署|露计"
+  ],
+  [
+   1798060318.4113133,
+   "01|02|04|11|12|14|15|16|17|1工|23|26|2月|3日|41|48|6网|6能|6领|76|8可|ET|F全|F收|F涨|F科|F至|TF|三1|业E|业指|体E|全球|半导|可选|周三|导体|少涨|工业|技股|技行|指数|收涨|数E|日半|月2|消费|涨0|涨1|源业|球科|球航|科技|空业|络股|网络|美股|股指|股行|能源|至少|航空|行业|费E|跑美|选消|领跑"
   ]
  ],
  "futu": [
-  "futu:1008040187",
-  "futu:1008041493",
   "futu:1008041451",
   "futu:1008041066",
   "futu:1008041009",
@@ -12099,7 +12097,9 @@
   "futu:1008179410",
   "futu:1008179411",
   "futu:1008179345",
-  "futu:1008179329"
+  "futu:1008179329",
+  "futu:1008180187",
+  "futu:1008179904"
  ],
  "news_recent": [
   [
