@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15812",
   "tg:WatcherGuru/15833",
   "tg:WatcherGuru/15832",
   "tg:WatcherGuru/15831",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16934",
   "tg:WatcherGuru/16933",
   "tg:WatcherGuru/16935",
-  "tg:WatcherGuru/16937"
+  "tg:WatcherGuru/16937",
+  "tg:WatcherGuru/16941"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1797986882.808783,
+ "congress_last_check": 1797988711.534093,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3625,7 +3625,7 @@
   "market_close:2026-12-22",
   "movers_post:2026-12-22"
  ],
- "earnings_last_check": 1797988259.4401257,
+ "earnings_last_check": 1797989018.6098063,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4071,7 +4071,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1797987642.2863116,
+ "gas_last_check": 1797988892.5859199,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11296,16 +11296,6 @@
   ]
  ],
  "futu": [
-  "futu:1007941969",
-  "futu:1007943734",
-  "futu:1007943726",
-  "futu:1007943697",
-  "futu:1007944908",
-  "futu:1007944590",
-  "futu:1007945448",
-  "futu:1007945143",
-  "futu:1007946191",
-  "futu:1007946115",
   "futu:1007946087",
   "futu:1007946079",
   "futu:1007945884",
@@ -12095,13 +12085,19 @@
   "futu:1008082305",
   "futu:1008082139",
   "futu:1008082091",
-  "futu:1008081991"
+  "futu:1008081991",
+  "futu:1008084201",
+  "futu:1008084186",
+  "futu:1008083988",
+  "futu:1008083989",
+  "futu:1008083930",
+  "futu:1008083929",
+  "futu:1008083840",
+  "futu:1008083475",
+  "futu:1008083333",
+  "futu:1008083314"
  ],
  "news_recent": [
-  [
-   1797006726.2767851,
-   "bill billionaire elon evil gates liar musk such"
-  ],
   [
    1797008050.282615,
    "$500 000 anyone buys comptroller currency dollar don else emergency fiat fund gold help huffines loses neither protect reserve should texans texas trust using value worth"
@@ -15297,6 +15293,10 @@
   [
    1797973544.0510473,
    "chips drones found iranian nvidia nyt year"
+  ],
+  [
+   1797989080.6913736,
+   "$aapl apple attack exploited extremely flaw hackers iphone may security sophisticated"
   ]
  ],
  "opt_daily_embed": {
