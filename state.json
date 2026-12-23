@@ -3625,7 +3625,7 @@
   "market_close:2026-12-22",
   "movers_post:2026-12-22"
  ],
- "earnings_last_check": 1798022020.4900792,
+ "earnings_last_check": 1798022884.9681418,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4071,7 +4071,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1798021038.8266296,
+ "gas_last_check": 1798022285.8264048,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6358,7 +6358,6 @@
   "tg:disclosetv/22465"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45816",
   "tg:insiderpaper/45815",
   "tg:insiderpaper/45814",
   "tg:insiderpaper/45813",
@@ -7157,7 +7156,8 @@
   "tg:insiderpaper/46657",
   "tg:insiderpaper/46658",
   "tg:insiderpaper/46659",
-  "tg:insiderpaper/46660"
+  "tg:insiderpaper/46660",
+  "tg:insiderpaper/46661"
  ],
  "opt_daily": "2026-12-22",
  "opt_flow_last": 1793045302.4056692,
@@ -8095,10 +8095,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797549308.841666,
-   "02|0游|0自|10|20|27|7年|DR|Fo|Ge|HD|No|R1|ce|eF|eN|or|ow|rc|w计|三星|上半|与英|于2|伟达|作将|入英|划于|半年|及H|合作|子与|将H|年上|年推|应技|引入|戏及|技术|推出|星电|术引|游戏|电子|自适|英伟|计划|达G|达合|适应"
-  ],
   [
    1797550035.3439817,
    "02|20|27|7财|MU|O在|UO|余时|光科|内预|利润|剩余|在2|在相|将维|年剩|技M|持在|时间|水平|润率|率将|相近|科技|维持|美光|计利|财年|近水|间内|预计"
@@ -11294,13 +11290,13 @@
   [
    1798021034.033501,
    "17|1S|AO|CX|DA|NV|O涨|O盘|PC|SP|Sp|VD|XO|XS|ac|ce|eX|pa|伟达|前直|升现|拉升|涨1|涨近|现涨|盘前|直线|线拉|英伟|达N|近1"
+  ],
+  [
+   1798022342.9412613,
+   "14|15|3美|43|55|5美|DI|IS|N目|SN|上调|从1|价从|元上|士尼|将迪|尼D|标价|盛将|目标|美元|至1|调至|迪士|高盛"
   ]
  ],
  "futu": [
-  "futu:1007973959",
-  "futu:1007973960",
-  "futu:1007973880",
-  "futu:1007973878",
   "futu:1007973735",
   "futu:1007973489",
   "futu:1007973484",
@@ -12096,7 +12092,11 @@
   "futu:1008138558",
   "futu:1008138328",
   "futu:1008138136",
-  "futu:1008138103"
+  "futu:1008138103",
+  "futu:1008140414",
+  "futu:1008139701",
+  "futu:1008139573",
+  "futu:1008139468"
  ],
  "news_recent": [
   [
