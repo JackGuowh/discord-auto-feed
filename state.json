@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216885",
-  "wscn:3216864",
   "wscn:3216941",
   "wscn:3216940",
   "wscn:3216932",
@@ -1709,7 +1707,9 @@
   "wscn:3219949",
   "wscn:3219948",
   "wscn:3219952",
-  "wscn:3219951"
+  "wscn:3219951",
+  "wscn:3219957",
+  "wscn:3219956"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798049161.162758,
+ "congress_last_check": 1798051014.8002234,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3627,7 +3627,7 @@
   "market_fg:2026-12-23",
   "movers_pre:2026-12-23"
  ],
- "earnings_last_check": 1798050381.5054755,
+ "earnings_last_check": 1798051248.126047,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4073,7 +4073,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1798049339.3015437,
+ "gas_last_check": 1798050587.409728,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7295,9 +7295,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153963",
-  "tg:FinancialJuice/153962",
-  "tg:FinancialJuice/153972",
   "tg:FinancialJuice/153971",
   "tg:FinancialJuice/153970",
   "tg:FinancialJuice/153969",
@@ -8094,18 +8091,13 @@
   "tg:FinancialJuice/154768",
   "tg:FinancialJuice/154769",
   "tg:FinancialJuice/154770",
-  "tg:FinancialJuice/154771"
+  "tg:FinancialJuice/154771",
+  "tg:FinancialJuice/154774",
+  "tg:FinancialJuice/154773",
+  "tg:FinancialJuice/154772"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797606459.2252774,
-   "01|08|0高|10|12|16|17|18|21|23|27|28|2A|32|33|3英|3阿|43|5博|6台|75|7美|80|89|8英|AD|AM|DR|D跌|MD|R跌|伟达|体指|光跌|半导|博通|台积|城半|导体|尔跌|指数|数跌|斯麦|特尔|电跌|积电|美光|美股|股费|英伟|英特|费城|超3|跌0|跌1|跌2|跌4|跌超|达跌|通跌|阿斯|高通|麦A"
-  ],
-  [
-   1797606761.3817623,
-   "00|02|0指|10|20|25|26|27|50|6年|7年|Be|EP|PS|Sh|S他|ar|el|ha|ll|l在|nB|on|ro|一份|中写|为净|为英|乏本|买家|了包|于2|于温|于美|仍然|从而|他们|们仍|们在|们预|价格|份研|优异|估值|低能|作为|保险|值差|公司|养老|内的|写道|净卖|利率|包括|卖方|压低|取得|变得|司将|后明|和保|和利|和富|和金|回报|团队|国富|国股|土买|在一|在内|在英|均取|块的|型股|基金|大型|家家|家庭|富时|对于|将提|将继|将见|将趋|小我|差距|已经|市回|市的|市相|市缺|师表|年均|年英|庭养|异表|得优|得更|我们|报中|报的|报门|括S|指数|提高|收益|数于|数和|时1|时2|明年|更高|本土|板块|格将|槛变|槛将|每股|温和|源价|源和|然认|率将|现后|略师|的估|的团|的大|的门|益E|盛策|盛预|相对|研报|示在|示英|策略|经缩|继续|续作|缩小|缺乏|美国|老基|而压|股市|股收|股每|能源|英国|融板|表现|表示|见顶|计2|计能|认为|趋于|距已|道他|金和|金融|门槛|队表|险公|顶从|预计|高了|高盛|高高"
-  ],
   [
    1797606817.6485722,
    "7亿|业提|业组|个潜|个行|人士|亿欧|供7|元支|划每|制药|向制|和多|国计|在政|士和|多个|将来|年向|府知|府预|德国|情人|持的|持这|据政|提供|支持|政府|政策|来自|欧元|每年|潜在|的资|知情|策支|算路|组织|织透|自政|药行|行业|计划|资金|路透|这个|透露|金将|露德|预算"
@@ -11297,21 +11289,17 @@
   [
    1798049896.8772542,
    "14|15|2个|41|5亿|个对|中总|了2|亿美|作中|储在|利率|回购|固定|在固|定利|对手|总计|手方|接纳|操作|方的|率逆|的1|纳了|美元|美联|联储|计接|购操|逆回"
+  ],
+  [
+   1798051184.0485,
+   "Br|Lo|ce|es|nc|on|os|ro|sB|s铜|业部|临无|停产|全隐|内落|利矿|因安|团未|固定|在期|塞L|安全|定期|实整|将面|布朗|患将|措施|改措|整改|斯布|施洛|无固|智利|朗塞|期限|未能|洛斯|源集|的停|矿业|矿因|美资|能在|英美|落实|资源|部长|铜矿|长英|限内|限的|隐患|集团|面临"
+  ],
+  [
+   1798051185.5004318,
+   "00|0万|10|万美|交易|付罚|元新|公司|别可|可疑|司被|同意|国清|子公|富途|意付|指未|新浪|易同|未能|款1|清算|疑交|算子|罚款|美元|美国|能识|被指|识别|途美"
   ]
  ],
  "futu": [
-  "futu:1008024971",
-  "futu:1008027341",
-  "futu:1008027318",
-  "futu:1008026765",
-  "futu:1008026193",
-  "futu:1008027428",
-  "futu:1008029559",
-  "futu:1008029274",
-  "futu:1008029255",
-  "futu:1008029233",
-  "futu:1008029223",
-  "futu:1008030508",
   "futu:1008030397",
   "futu:1008030309",
   "futu:1008029809",
@@ -12099,13 +12087,21 @@
   "futu:1008172948",
   "futu:1008173716",
   "futu:1008173497",
-  "futu:1008173427"
+  "futu:1008173427",
+  "futu:1008174251",
+  "futu:1008174150",
+  "futu:1008174050",
+  "futu:1008174040",
+  "futu:1008174037",
+  "futu:1008174034",
+  "futu:1008174025",
+  "futu:1008174020",
+  "futu:1008174021",
+  "futu:1008174013",
+  "futu:1008174006",
+  "futu:1008174000"
  ],
  "news_recent": [
-  [
-   1797015853.2704248,
-   "certain commodities critical essential federal implementing licensing national quantum register requirement security semiconductor software technologies"
-  ],
   [
    1797016412.7738695,
    "appropriately because bps dissent dot fed hawkish hike plot showed signal supported waller without"
@@ -15301,6 +15297,10 @@
   [
    1798049157.0254705,
    "$24 5yr 712 auction awards bid bids bln cover dealers direct high indirect note primary sells take yield"
+  ],
+  [
+   1798051011.467953,
+   "$54 assets dec ended fund imoneynet market money week"
   ]
  ],
  "opt_daily_embed": {
