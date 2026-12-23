@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798052865.570106,
+ "congress_last_check": 1798054673.8085742,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3627,7 +3627,7 @@
   "market_fg:2026-12-23",
   "movers_pre:2026-12-23"
  ],
- "earnings_last_check": 1798054479.5247827,
+ "earnings_last_check": 1798055274.7840674,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7295,10 +7295,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153968",
-  "tg:FinancialJuice/153974",
-  "tg:FinancialJuice/153973",
-  "tg:FinancialJuice/153983",
   "tg:FinancialJuice/153982",
   "tg:FinancialJuice/153981",
   "tg:FinancialJuice/153980",
@@ -8094,7 +8090,11 @@
   "tg:FinancialJuice/154772",
   "tg:FinancialJuice/154775",
   "tg:FinancialJuice/154777",
-  "tg:FinancialJuice/154776"
+  "tg:FinancialJuice/154776",
+  "tg:FinancialJuice/154781",
+  "tg:FinancialJuice/154780",
+  "tg:FinancialJuice/154779",
+  "tg:FinancialJuice/154778"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11300,10 +11300,6 @@
   ]
  ],
  "futu": [
-  "futu:1008032920",
-  "futu:1008032771",
-  "futu:1008032195",
-  "futu:1008034554",
   "futu:1008034016",
   "futu:1008033956",
   "futu:1008033744",
@@ -12099,17 +12095,13 @@
   "futu:1008175894",
   "futu:1008175879",
   "futu:1008175844",
-  "futu:1008175839"
+  "futu:1008175839",
+  "futu:1008176574",
+  "futu:1008176490",
+  "futu:1008176300",
+  "futu:1008176290"
  ],
  "news_recent": [
-  [
-   1797016473.9189377,
-   "december equivalent fed hike january larger point quarter waller"
-  ],
-  [
-   1797016475.8474293,
-   "2027 expect fed hikes say three two waller whether won"
-  ],
   [
    1797016477.7717507,
    "but fed happen make needs price several shocks stick still subside sure waiting waller years"
@@ -15301,6 +15293,14 @@
   [
    1798054232.2833946,
    "access advanced ban bill china chips complete congress considers earth exports passed rare restricting"
+  ],
+  [
+   1798054733.0281656,
+   "$81 barrel crude down futures nymex settle wti"
+  ],
+  [
+   1798055091.1103668,
+   "$90 bbl brent crude down futures settle"
   ]
  ],
  "opt_daily_embed": {
