@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3216568",
-  "wscn:3216575",
-  "wscn:3216574",
-  "wscn:3216573",
   "wscn:3216584",
   "wscn:3216606",
   "wscn:3216605",
@@ -1709,7 +1705,11 @@
   "wscn:3219910",
   "wscn:3219919",
   "wscn:3219918",
-  "wscn:3219917"
+  "wscn:3219917",
+  "wscn:3219923",
+  "wscn:3219922",
+  "wscn:3219921",
+  "wscn:3219920"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798043676.2646863,
+ "congress_last_check": 1798045537.1967943,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3627,7 +3627,7 @@
   "market_fg:2026-12-23",
   "movers_pre:2026-12-23"
  ],
- "earnings_last_check": 1798044850.9575596,
+ "earnings_last_check": 1798045656.2435718,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4073,7 +4073,7 @@
   "er:2026-12-22:PAYX",
   "er:2026-12-22:KBH"
  ],
- "gas_last_check": 1798044432.3913252,
+ "gas_last_check": 1798045656.408581,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4183,7 +4183,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiuwFBVV95cUxNcTVlXzcwajhWNHBVVkYybE1qaGlvWC1fc2NNcDN3d1VwV016TmVGVnNscHl6cThPYXlmLXVBZlMwWW5QR1Y5YlRCd21zLXcxTm4tWmtMSjlwNWFNQkw2bTVCMXV3TW1WNEhlcG9oa0luRS03amdaRHdxNUdZSE1NWUdVejkwNEFnR2I5enRXTTc5UlhaZ190QnFwMnhnVG1xV1hDV1FualJ4cTVPNm84UlJVVlNUa3BVbV9n",
   "gas:CBMiswFBVV95cUxOeGZmUm9rS0doWkV3cnk0MDg4ZjduOVdwOVZfMDVIRnVua25UY3FPYmFSSlNtWEE3ZFBvczhCS3NUWlI5TTIySnlSXzFrYU9GVFhyZUF6Umo4b1RPT1M5dmtFRGh5SnQ0dEM0cU1SYnF6a1hxSEgxaWpjZUhXTU5SSnV5Wnl1alVxNVBiR2FHVXY0bFM0ZGtoNV9MZGRmTkZOSGlXZS1XMVd3cmZHaE5sYm9wSQ",
   "gas:CBMi_AFBVV95cUxPbkZBMGRpaGN6REREcTk2XzlUZEdlWlRVdkZVZjQ0U3J4dUJpY0xHT2hXTHVlajlNVjAwMXpDc0dSc2xnd1VSV1ROUkRPM2pZdXFMSkJxdjd4a2hUSnRuUU00SEw0RWViRmxJOFlBMmY3UExQQXNoWFd1b3BGdGxCc3ZRYTkwUEs1M0xYaDllQTVQQm5GUlo1WHlEWkhXWXA2bS1wZE5IUWthT1dFSmdHZ0tZelljaC1tSHFhRTFzNDcwR19HVFp4V3ZSbkZDd0lSRHhKR1JlVzFOTTFvSktRbmRWTHlKUGpyU2dMOS04NXZuUE5jX1RYNXNXN0I",
   "gas:CBMiswFBVV95cUxNbXN4RkZzdmR3Vl94bGtTNWpZZTBuSHI4RHFzZXRZQTdZc2Y4WFkwTzNrVkJvRzQyendSWDQydncxXzdQYmZiNXZCRVpCOXBtOW1nTFo5clNZajYtdk9VSjAzSzVQalB5SnVIMG9laG1adXNuOFZlb2IxTWdnWlhDY2tkT3djb3dqTm9xU01PVmd1QlZmYVV0NFRSYjVMUmlCbUt4YnY5bWR3Z1pvWUFYU0pJVQ",
@@ -4982,7 +4981,8 @@
   "gas:CBMipwFBVV95cUxOeEhiRzVMaFkySERheXRtbE9CbUt6RHZQYk5fOFRkWFd2cU1wLTlsSWlibnZkQUJRdTZBc1YxTVVTUWxHbnhoR29DVXVYR0pqWVd0dDdUVjREYkJYUFJ6YU1CSTJUM3Y2S1gwNXJzS1dRM0c0QUN6NWlLY2U5UjNITmtxSjVya1lSUWlJbHZJWWF5a19DMWVfLXJkWkFLNUd2S2pVdHg5TQ",
   "gas:CBMiowJBVV95cUxQMlo0S201b0pYd05aZDdyTGFRbnFlMnJvclpKbEVDMTFMS2gwUjRwaUVGcldqN28yamdoWjZDcFhwRTVXZURjbDRyMWk1RHhfLWxTbm9GZWhuQ2VRQmZETTd1cGdxNzdqVzQ1WE1rR0pudjJXQkw3MHVPdXJ4aThFejYySy1icGg0LU16M3JDM2JGTW9UQlNOYm9rYjNXY2NZVUhVRE1DNFcxYkJsMHJhMGh2Q1BrSHpmSGRPNm9EdzV2RldObG00S1ktakRncjUzbFV1THNSYlhxMllSZHVlVmw2R1BNZkFwTVFLQWVPaThRdE14RUFsZ3Q0c0gtd3pQLVFMN3lObkR3WENjY0hVREdFRzQxVmFvdFY5ajJEYVNSaDg",
   "gas:CBMivAFBVV95cUxQdFZ2VGIwV2ZVR2dmWGJWVEJCVVNrZGJ1dGpUQWxEeGRMeHpTUDhXTWs4SjByYmp5emRpSGxXNjZNVVgtZnpPNE1BMTNuQnJkRnZodXpBMWxPX05WaVFVQl9qTk9ycy1wR2tKQ2QwMThYSUhUeGtjeFZwZnljWGdGZ0dTSFZMZzA4QldUSFU2N1lkRXhfeFRJOFlvRi1PNkY2RktkbFoxRFJoeEtObUpHUG1PNzcxdXlfT2laVg",
-  "gas:CBMidEFVX3lxTE9NSnlWYzBjVDR5NGMtQzZ3OHBDWWJtbGRRZXNqQk1oWFpTOFVKWTlZQm15eHpMQzBBcE1TSEpWeHZWZER5OUxCN0E2YVU5VkNQZ3NIaFk2SU4wOTZKVFFWY0tVLVA2LUl2WTJNUEF6Y1BNQ1hH"
+  "gas:CBMidEFVX3lxTE9NSnlWYzBjVDR5NGMtQzZ3OHBDWWJtbGRRZXNqQk1oWFpTOFVKWTlZQm15eHpMQzBBcE1TSEpWeHZWZER5OUxCN0E2YVU5VkNQZ3NIaFk2SU4wOTZKVFFWY0tVLVA2LUl2WTJNUEF6Y1BNQ1hH",
+  "gas:CBMif0FVX3lxTE5Dd0REWTBBRGpsR3dVY1lyZzNSODZodGhSSzFSLXZ6UVdpRG13bktTSy1SeFpxamJDaHUwX0tzUkI5ZjBrMFJ3YTRBQXZUR2I0RlRhR2tybTlZTzlhMWhVMDBWc2toa2JjOF9DUnpFSnZMTmJvNFRETFNTTjJaSzg"
  ],
  "shows_last_day": "2026-12-23",
  "shows_init": "2026-10-22",
@@ -6361,7 +6361,6 @@
   "tg:disclosetv/22465"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45804",
   "tg:insiderpaper/45803",
   "tg:insiderpaper/45802",
   "tg:insiderpaper/45801",
@@ -7160,7 +7159,8 @@
   "tg:insiderpaper/46669",
   "tg:insiderpaper/46671",
   "tg:insiderpaper/46670",
-  "tg:insiderpaper/46672"
+  "tg:insiderpaper/46672",
+  "tg:insiderpaper/46673"
  ],
  "opt_daily": "2026-12-22",
  "opt_flow_last": 1793045302.4056692,
@@ -7295,7 +7295,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153959",
   "tg:FinancialJuice/153967",
   "tg:FinancialJuice/153966",
   "tg:FinancialJuice/153965",
@@ -8094,22 +8093,11 @@
   "tg:FinancialJuice/154765",
   "tg:FinancialJuice/154764",
   "tg:FinancialJuice/154763",
-  "tg:FinancialJuice/154766"
+  "tg:FinancialJuice/154766",
+  "tg:FinancialJuice/154767"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797602547.437745,
-   "12|14|17|18|2月|41|4之|7之|7日|8上|FR|OF|R报|SO|一天|上个|个交|之前|交易|保隔|储数|利率|前一|国纽|基金|夜融|天报|报4|担保|据上|据美|效的|数据|日1|日担|日有|易日|月1|有效|率S|率报|的联|约联|纽约|美国|联储|联邦|融资|资利|邦基|金利|隔夜"
-  ],
-  [
-   1797602666.526189,
-   "1月|AI|It|I在|I成|Me|a内|a将|a平|en|et|ke|n管|n配|n额|ok|ta|to|一份|一类|三下|下发|不分|不拖|与卡|与工|与流|与研|与设|业务|为五|为全|于1|于周|五大|产品|享有|以此|们需|件M|件数|份内|份备|位给|体可|作进|佩德|使用|全职|公司|关成|具体|内部|写道|出A|出规|分为|分所|划定|别员|别的|制相|前尚|副总|务同|务线|华蒂|博斯|卡纳|发根|可用|台公|司自|各组|同一|同时|同月|向t|员工|周三|品与|在M|备忘|大家|大我|大类|安德|官安|定博|定额|家的|将为|将于|将按|尚未|属业|岗位|工享|工作|工划|工程|工设|席技|平台|年1|度A|度不|度分|度目|度管|度额|录显|录由|德罗|德鲁|忘录|思与|总裁|成本|我们|所属|扩大|技术|拖累|按岗|据与|据文|掌握|控内|控制|控成|控控|推出|握支|支出|数据|敲定|文件|斯沃|时不|明年|是长|显示|晰掌|更清|月度|月推|月起|有相|期管|未敲|本一|本同|本这|术官|标是|根据|模与|模扩|此管|沃思|流向|清晰|理的|用业|用规|用额|由首|的具|的工|的目|目前|目标|相关|相同|着A|研究|硬件|示M|程产|程副|究通|管控|管理|类别|类工|累大|纳华|线各|组别|给员|罗卡|置月|职员|自明|蒂于|蒂写|裁佩|要更|规模|计硬|设置|设计|起将|这份|进度|通用|道随|部A|部使|部备|配额|长期|随着|需要|额以|额度|首席|鲁博"
-  ],
-  [
-   1797603342.3017411,
-   "19|9亿|Se|bc|co|em|mb|or|p与|rp|与美|业S|亿美|供电|元的|光科|加坡|协议|坡胜|宣布|工业|布1|技签|新加|电协|的项|科工|科技|签署|署供|美元|美光|胜科|议宣|项目"
-  ],
   [
    1797603344.2572706,
    "AI|I相|一定|一步|不会|些压|些时|产生|人工|以确|们需|会进|作出|保通|候威|储威|关投|具持|出政|力不|力可|力而|动型|压力|可能|周早|回应|在产|型通|多是|姆斯|威廉|定的|宜进|对此|工智|币政|年可|应以|廉姆|性威|我们|扩散|投资|持续|收紧|政策|散本|斯曾|斯表|早些|时候|明年|是需|显然|智能|更具|更多|曾表|本周|正在|此作|步扩|步收|求驱|然我|生一|的通|相关|确保|示人|示明|示这|立场|策回|策立|紧货|续性|美联|而这|联储|胀压|胀显|能A|能更|能适|表示|要对|货币|资正|这些|这更|进一|适宜|通胀|需求|需要|驱动"
@@ -11297,15 +11285,21 @@
   [
    1798044606.4135156,
    "02|05|0年|0月|0美|10|15|20|27|5亚|5正|7年|90|AI|CI|I担|I新|I板|MS|SC|下挫|下方|下跌|与俄|世芯|临时|乌克|乐观|了美|二日|亚洲|交易|人工|以来|伊朗|伦特|但新|使布|促使|俄罗|保持|信号|债大|停火|储继|元下|元但|元债|克兰|兰与|兰美|兴市|减少|击伊|分交|分化|分币|创2|前景|加息|化了|化部|协议|单季|压部|原油|反弹|受A|受人|台积|号促|同时|后的|向自|员对|响新|回落|回调|国通|地缘|场前|场指|场股|场货|块持|外汇|大幅|如台|子领|季度|季表|对2|少后|尽管|工智|差单|差季|币种|币表|市场|布伦|幅反|幅近|年以|年地|并推|度表|弹地|弹尽|强化|影响|忧影|恐创|息的|成临|所反|打击|承压|技股|担忧|拖累|持乐|持续|指数|挫M|据强|推高|摩擦|擦减|放暂|政治|数下|数据|数自|斯达|新兴|方同|方面|日下|时停|时随|易员|普释|景保|智能|暂缓|最差|月以|有所|朗普|朗的|期并|期承|来最|来的|来累|板块|正迈|汇方|油回|治方|洲科|火协|特原|特朗|现分|现受|现外|电世|电子|的信|的拖|的新|的最|的预|着乌|短期|票恐|票连|种有|科技|积电|第二|管短|管美|累新|累计|继续|续加|续回|续第|缓打|缘摩|缘政|罗斯|美元|美国|美联|联储|股如|股票|胀数|能A|自1|自2|至9|芯电|落至|表现|计跌|议乌|该指|调的|货币|跌0|跌幅|跌该|达成|迈向|近1|连续|通胀|部分|释放|随着|面尽|面特|预期|领跌|高美"
+  ],
+  [
+   1798045049.3233778,
+   "25|4第|AS|AT|BC|CH|CN|C报|H法|LO|MA|ML|NB|O正|SM|TC|下跌|临全|临的|为现|争取|二下|人士|令M|以保|价周|会议|低端|供维|保护|修改|光刻|全面|兰光|其为|其已|出口|出售|出相|分析|分较|划游|利并|制以|制造|制阿|刻机|前拟|务分|取逐|受限|口许|可而|可能|向海|员要|周二|售受|售禁|售部|商阿|四季|国会|国国|在海|士称|备可|备并|备提|备的|备知|备销|外出|外现|外设|外部|大风|季度|实施|已在|师指|希望|并争|并禁|度累|得继|情人|护其|护服|护海|报道|拟限|指出|据C|提供|改M|斯麦|施机|无法|是阿|更大|有设|服务|望获|未来|机制|权利|来设|析师|案申|案的|案目|止其|正计|比未|求修|法案|法继|海外|游说|片制|现有|申请|的实|的更|的权|的设|目前|相比|知情|禁令|禁止|称阿|端芯|第四|累计|继续|续维|维护|署的|美国|而非|股价|能是|芯片|荷兰|获得|要求|计下|计划|议员|许可|设备|说美|请出|超2|超4|跌超|较低|逐案|造商|造设|道荷|部分|部署|销售|阿斯|限制|限无|险阿|非面|面临|面销|风险|麦A|麦向|麦希|麦股|麦面"
+  ],
+  [
+   1798045228.657755,
+   "01|0亿|10|A天|EI|IA|亿立|动1|变动|国E|天然|存变|库存|方英|气库|然气|立方|美国|英尺"
+  ],
+  [
+   1798045348.5083573,
+   "02|20|25|5年|Au|Cy|ab|be|b一|ca|er|il|lo|op|ot|pi|rc|to|t功|ut|yb|一名|一提|一款|一起|一辆|上横|下使|丧生|中丧|临的|之际|也在|也未|于周|件在|件该|伊利|伊州|使车|值联|公司|公路|其车|内进|出警|利诺|到一|制动|刹车|前也|功能|加速|动措|动辅|动驾|助软|助驾|医生|半挂|卡车|及自|双座|发出|取制|受调|可在|司的|合规|名在|后既|后视|向加|向盘|告也|员监|周一|命车|和刹|因涉|国伊|在2|在接|在检|在驾|在高|多项|失致|家属|对特|局对|展开|属已|州医|已起|年来|年车|座车|开多|当局|性目|或后|技术|拉因|拉指|拉自|拉近|挂卡|指控|接受|控该|措施|提起|斯拉|新一|方向|施这|既未|是特|最新|有方|未发|未采|术展|术致|来因|板或|查之|案件|检测|横穿|款没|正值|死诉|没有|测到|涉及|涉驾|特斯|生家|生的|的双|的合|的最|的美|的诉|的车|的驾|监督|盘踏|目前|督下|祸中|祸而|祸遭|穿其|线后|美国|而面|联邦|能可|能的|自动|致命|致死|行转|行驶|规性|视镜|警告|讼是|讼正|诉一|诉特|诉讼|该公|该功|诺伊|调查|起于|起案|起的|起诉|起过|路上|路线|路车|踏板|车在|车祸|车辆|车这|车道|转向|软件|辅助|辅技|辆半|辆在|辆的|辆行|过失|近年|这起|进行|速公|速和|道内|遭起|邦当|采取|镜的|际C|面临|项调|驶A|驶员|驶技|驶路|驶辅|驾辅|驾驶|高速"
   ]
  ],
  "futu": [
-  "futu:1008017419",
-  "futu:1008017326",
-  "futu:1008016581",
-  "futu:1008016440",
-  "futu:1008016121",
-  "futu:1008019736",
   "futu:1008019226",
   "futu:1008019135",
   "futu:1008019115",
@@ -12099,7 +12093,13 @@
   "futu:1008169883",
   "futu:1008169849",
   "futu:1008169817",
-  "futu:1008169671"
+  "futu:1008169671",
+  "futu:1008170722",
+  "futu:1008170703",
+  "futu:1008170303",
+  "futu:1008170290",
+  "futu:1008170269",
+  "futu:1008170239"
  ],
  "news_recent": [
   [
