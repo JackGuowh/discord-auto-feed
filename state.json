@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43142",
   "truth:https://www.trumpstruth.org/statuses/43143",
   "truth:https://www.trumpstruth.org/statuses/43123",
   "truth:https://www.trumpstruth.org/statuses/43124",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44069",
   "truth:https://www.trumpstruth.org/statuses/44070",
   "truth:https://www.trumpstruth.org/statuses/44072",
-  "truth:https://www.trumpstruth.org/statuses/44071"
+  "truth:https://www.trumpstruth.org/statuses/44071",
+  "truth:https://www.trumpstruth.org/statuses/44073"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217028",
-  "wscn:3217027",
   "wscn:3217026",
   "wscn:3217025",
   "wscn:3217036",
@@ -1709,7 +1707,9 @@
   "wscn:3220036",
   "wscn:3220039",
   "wscn:3220044",
-  "wscn:3220049"
+  "wscn:3220049",
+  "wscn:3220051",
+  "wscn:3220050"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15815",
   "tg:WatcherGuru/15814",
   "tg:WatcherGuru/15846",
   "tg:WatcherGuru/15845",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16952",
   "tg:WatcherGuru/16953",
   "tg:WatcherGuru/16954",
-  "tg:WatcherGuru/16955"
+  "tg:WatcherGuru/16955",
+  "tg:WatcherGuru/16956"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798067599.1230614,
+ "congress_last_check": 1798069478.6655736,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3629,7 +3629,7 @@
   "market_close:2026-12-23",
   "movers_post:2026-12-23"
  ],
- "earnings_last_check": 1798069174.6115487,
+ "earnings_last_check": 1798070004.350913,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7300,7 +7300,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153979",
   "tg:FinancialJuice/153978",
   "tg:FinancialJuice/153977",
   "tg:FinancialJuice/153976",
@@ -8099,22 +8098,11 @@
   "tg:FinancialJuice/154778",
   "tg:FinancialJuice/154782",
   "tg:FinancialJuice/154783",
-  "tg:FinancialJuice/154784"
+  "tg:FinancialJuice/154784",
+  "tg:FinancialJuice/154785"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797623013.863212,
-   "02|03|12|16|1月|24|25|26|2报|31|32|33|45|4N|52|5美|6美|81|EX|I1|ME|NY|TI|WT|X1|YM|万英|上涨|主力|仑N|位N|元加|元桶|元百|元跌|力合|加仑|单位|原油|取暖|合约|周累|天然|幅0|报2|报3|报8|收报|收跌|暖油|月原|月取|月天|月汽|期货|本周|桶主|气期|汽油|油期|涨超|热单|然气|百万|累计|约本|美元|英热|计上|货收|超5|跌0|跌幅"
-  ],
-  [
-   1797623015.4550643,
-   "AA|AI|AR|A匆|FA|I工|MA|Mi|RT|Re|SM|T的|ae|ch|ej|el|en|ha|ic|je|lR|nt|t称|一名|一款|专家|中交|为S|举报|交通|人工|人称|令空|信规|全据|具曾|具正|具遭|减少|出一|出现|到困|制员|加飞|包括|匆忙|危及|及航|反气|名为|名举|告或|员感|困惑|国联|国航|在令|在减|型人|增加|多次|安全|客的|家M|少航|局F|工具|工智|并危|延误|当通|循适|忙推|情况|惑并|感到|或者|报人|报被|括推|指增|据空|推出|推荐|撞风|新A|新型|旅客|旨在|智能|曾多|未遵|机相|次出|款名|款旨|正在|气象|现问|班延|理专|理局|理部|的安|的工|的情|的新|的航|相撞|称美|称这|程的|空中|空旅|空管|管制|管理|线违|美国|者未|联邦|能A|航班|航空|航线|荐的|被指|规程|警告|误的|象警|这款|违反|适当|通信|通管|遭举|遵循|邦航|部门|门新|问题|险一|题包|风险|飞机"
-  ],
-  [
-   1797624590.0204954,
-   "01|03|04|06|12|15|16|17|18|1周|23|26|29|2报|2月|2美|31|38|3报|3点|42|44|45|51|52|55|5C|5大|5报|5美|67|69|75|7报|8日|8豆|90|97|BO|CB|OT|T大|T小|T玉|下跌|五1|元蒲|分类|加哥|博谷|周五|周累|周跌|哥小|大豆|小麦|尾盘|式耳|彭博|报1|报2|报4|报5|指数|数涨|日纽|月1|期货|本周|油期|油涨|涨0|涨3|涨超|点本|物分|玉米|盘彭|米期|类指|粕期|累涨|累计|累跌|约尾|纽约|美元|耳C|耳豆|芝加|蒲式|计下|谷物|豆期|豆油|豆粕|货本|货累|超1|超3|跌0|跌1|跌超|麦期"
-  ],
   [
    1797624592.2564423,
    "02|20|27|77|79|7年|9机|AN|BA|N该|不明|中移|从2|划中|前景|动态|因波|型从|型首|将7|尚不|年规|态阿|据航|明朗|景尚|机型|波音|移除|空动|空将|联酋|航空|规划|该机|酋航|阿联|除因|音B|飞前|首飞"
@@ -11302,16 +11290,21 @@
   [
    1798069171.3580136,
    "他们|们就|们应|们最|们荒|低的|债务|储和|全球|减少|利率|加息|务和|和他|和成|国总|大的|少债|就能|应该|总统|息我|成本|我们|拥有|是美|普我|最低|最大|有全|朗普|样我|特朗|率这|球最|的利|的加|的问|统特|美国|美联|联储|能迅|荒谬|该拥|谬的|迅速|这样|速减|问题|题是"
+  ],
+  [
+   1798069273.9496405,
+   "So|Tr|al|ci|hS|ia|l上|oc|ru|th|ut|上发|交平|们最|储加|储才|加息|发帖|台T|国总|在社|大的|帖称|平台|很荒|总统|息很|我们|才是|是我|普在|最大|朗普|特朗|的问|社交|称美|统特|美国|美联|联储|荒谬|问题|题美"
+  ],
+  [
+   1798069331.5191453,
+   "12|26|2月|6日|之间|乌克|乌都|俄乌|俄罗|停火|克兰|兰之|到1|各自|和乌|国总|圣诞|将持|履行|待俄|总统|我期|承诺|持续|效停|斯和|日我|普俄|月2|朗普|期待|火将|火生|特朗|生效|的圣|的承|统特|续到|罗斯|美国|能履|自的|节停|行各|诞节|都能|间的"
+  ],
+  [
+   1798069942.623276,
+   "AN|BA|N飞|买波|公司|印度|发文|并盛|度方|感谢|文感|方面|普发|朗普|机并|波音|特朗|盛赞|谢印|购买|赞波|面购|音B|音公|飞机"
   ]
  ],
  "futu": [
-  "futu:1008047207",
-  "futu:1008047526",
-  "futu:1008047660",
-  "futu:1008047541",
-  "futu:1008047115",
-  "futu:1008046986",
-  "futu:1008046906",
   "futu:1008048802",
   "futu:1008048597",
   "futu:1008048554",
@@ -12104,13 +12097,16 @@
   "futu:1008187539",
   "futu:1008187528",
   "futu:1008187160",
-  "futu:1008187117"
+  "futu:1008187117",
+  "futu:1008188295",
+  "futu:1008188143",
+  "futu:1008188146",
+  "futu:1008188109",
+  "futu:1008188055",
+  "futu:1008188054",
+  "futu:1008187994"
  ],
  "news_recent": [
-  [
-   1797016596.7700155,
-   "buildout considerations cook cyber fed include risks stability"
-  ],
   [
    1797016598.8051336,
    "comment cook does fed monetary not outlook policy"
@@ -15306,6 +15302,10 @@
   [
    1798059875.9947624,
    "altman become calls can ceo government how humans limit models much now openai people sam smarter"
+  ],
+  [
+   1798069536.696615,
+   "bigger biggest china fed federal isn president problem reserve trump"
   ]
  ],
  "opt_daily_embed": {
