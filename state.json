@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217131",
   "wscn:3217140",
   "wscn:3217139",
   "wscn:3217138",
@@ -1709,7 +1708,8 @@
   "wscn:3220551",
   "wscn:3220550",
   "wscn:3220557",
-  "wscn:3220556"
+  "wscn:3220556",
+  "wscn:3220533"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3631,7 +3631,7 @@
   "market_fg:2026-12-24",
   "movers_pre:2026-12-24"
  ],
- "earnings_last_check": 1798138182.7225525,
+ "earnings_last_check": 1798139043.0322049,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4078,7 +4078,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798137496.16839,
+ "gas_last_check": 1798138743.514734,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4188,7 +4188,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiowFBVV95cUxOLU81WkwxZVBPMkdNYlhWNC02MFpmSVEyaVFZVnNWM3hTOXM3RUNVTnFpUHZSdjJjTWpyUlhDTWdkQk5kUXpoNTVSTVU2VllkYmNHbC1GZ2lWXzFxUlhKcnZNSHpLUHg3V1k5dmt4VkhGZ1E1VjQ3YTBmaG5GRFZUdFlnX3VHNk5MWFd0X01XOXNpUmZaMjJxTnFKMVFRRXc2bVRN",
   "gas:CBMiUkFVX3lxTE05SmxOVC1LOTF2aXZBTlppcHk3ZWhPSjFSZU03UWQwdXBBdXFWUEFXa1k3dWs0a1ViWExyNmpCN1hLa05LT21yYVh5Q19ONE50OFE",
   "gas:CBMiqAFBVV95cUxOUEJEdWY1LVB3Wmk3LWNCZ19DNXN2SDZYUnJBOWlVdUtheTh4NF9qRXVuS2xzQVY5ek1rOGRyRENqY3doU1dETDVzM3BPcDV2WHJYUGR4SUFrcG01YXdwUy1BdFZuQ2NiamlzaDJJRVpzQy1iSFB4Wm9EOEdSRU5FTHphalFrVzRuZWkxTXNVQ2JScTdmUU01R09WY0NHcWF6ODJUMUV1d2c",
   "gas:CBMidEFVX3lxTE0tb25zczVmUjRTNFNOWVBnTmY1bm5vYjNWVV9NTU90X3Yza0Y0T1BkRmxFV3BQeUNYUGJBS05ISlh3d0diTFQwTDJNaW9tQzRFT0dxdEdaUVpuUVZidWstM0pvSHlWdjBwVUtpeVo2SVNhSzVP",
@@ -4987,7 +4986,8 @@
   "gas:CBMinwFBVV95cUxQT3VSMldQajFvNE1GcnE5UE5MZEw2WUpVQl9xODY3SmNMZENNWEVlWXJGLXlNemZRVlRfVzRTMm01THhlSFdYdzYwbG03Y0hVTW9INnY5cmhQVklidFgtUS12c2RYcjFaajFvWnZ4YmJfb29CajBETy1WTGNkOVJTQ1JRMVVJNVc4ZjFIWEhhQVJNaUV1ai1uMTNpSlU0Yk0",
   "gas:CBMikwFBVV95cUxOUXBYeThxbkhNV1ZvTUh3ejFSdXNNTnVFbHQ1NG5TcUZjY2lHS1pKTGJqOUVtWnA0MnFUQkRfQm5USm9oNGhWMENrVHZrRjV3bVYycGlsanFhcEptTDFQODdnWHdJQ2FZSFU1eTJHUmxmTHhOdEh4OFlmQTlIRW1yLVhRR0xJTERDVzBwaXluT0tydnM",
   "gas:CBMieEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYtIBeEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYg",
-  "gas:CBMiggFBVV95cUxPc2JCZ0RZaFdfWmExdFE5X2FjNGNva1VsVVdHQnpVWG92MUF5Y3ZXRGVzekpOaGk0OU1QRUU1Ql9jbGRVbUhrd3o0emM2OVNVenVBOGoxN1VmTWw0cUgzN2hNUUoyVmxITVJTM0swbTlEZDJlT1lkNUJBNm5mX1pEa0pn"
+  "gas:CBMiggFBVV95cUxPc2JCZ0RZaFdfWmExdFE5X2FjNGNva1VsVVdHQnpVWG92MUF5Y3ZXRGVzekpOaGk0OU1QRUU1Ql9jbGRVbUhrd3o0emM2OVNVenVBOGoxN1VmTWw0cUgzN2hNUUoyVmxITVJTM0swbTlEZDJlT1lkNUJBNm5mX1pEa0pn",
+  "gas:CBMidEFVX3lxTFBRZjd1VTlBemE3RXBFelMxOER1b1d6cWYyVWVPaEEwQ1FWRzlGVHB0SVF2YzkwektPdEdFNnBlUmt5SFBOTmFkVWNZSU1nYUxtd2tUMHc1Y1pmZVh4aHZ4eXdtS1FKVVhRMjNNVVItVmNjdnVl"
  ],
  "shows_last_day": "2026-12-24",
  "shows_init": "2026-10-22",
@@ -8107,10 +8107,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797705751.7535186,
-   "3人|一艘|五晚|人幸|似运|军方|击有|动打|华尔|南美|发动|只发|周五|国军|对南|尔街|幸存|打击|报周|据华|方对|日报|晚间|有3|毒船|沿海|洲沿|海一|疑似|美国|美洲|船只|艘疑|街日|运毒|间美"
-  ],
   [
    1797729665.6588335,
    "00|01|08|0座|10|11|13|30|33|3亿|3座|41|44|57|70|8根|中换|亿次|今日|供超|充换|充电|全国|其中|博消|国建|座充|建成|微博|息截|成1|截至|换电|提供|日蔚|来全|来微|根累|桩3|次换|消息|电桩|电站|站4|站5|站其|累计|至今|蔚来|计提|超1"
@@ -11306,11 +11302,13 @@
   [
    1798137818.5326838,
    "BC|NB|他将|内制|几周|出古|划N|制定|古巴|周内|国总|在几|声称|定出|将在|巴计|总统|普声|朗普|特朗|称他|统特|美国|计划"
+  ],
+  [
+   1798138920.5522723,
+   "BC|C我|NB|三凌|不会|不担|业他|严格|为这|乎保|他会|他周|他对|他很|他担|以使|会引|会损|会更|会本|会签|会行|但他|但并|但我|佛罗|使其|使否|依靠|保持|保留|全票|其会|其生|决权|凌晨|几乎|出口|则很|则称|制法|前批|前数|友的|反对|反弹|发大|发很|发文|口管|口规|可能|后他|后果|否决|否签|告诉|周三|周全|围出|围广|国会|国经|国近|在佛|在崩|场正|增长|多问|大程|大范|大规|套更|存疑|宫此|害美|对N|对此|对法|将签|就会|尽管|崩盘|市场|带来|并不|并表|广泛|度依|引发|弹但|很可|很多|很大|很快|心存|心来|心法|快就|意见|我不|我认|我还|战后|批评|技行|报道|担心|持有|持沉|损害|效特|数日|文称|新出|新版|日对|易战|是会|晨发|普在|普将|普此|普称|普表|普说|更严|更糟|有保|朗普|期增|本周|权特|来的|来自|果会|格的|案以|案会|案尽|案带|案能|案送|模贸|欧洲|正在|此前|此持|沉默|法案|法规|泛的|洲盟|济美|然心|片市|版大|特朗|生效|电话|留意|疑虑|白宫|的出|的反|的新|的规|盘并|盟友|示他|示新|票通|科技|称其|称法|称芯|程度|签署|管他|管制|糟特|经济|罗里|署几|署出|署国|署特|署白|署范|美国|能否|能引|自欧|芯片|范围|虑但|虽然|行业|行使|表示|见特|规则|规我|规模|认为|评这|诉N|话告|说虽|贸易|达后|达通|过电|过的|近期|还是|这套|这项|送达|通过|道特|里达|长很|问题|靠科|项法|题但|默特"
   ]
  ],
  "futu": [
-  "futu:1008117493",
-  "futu:1008119458",
   "futu:1008119190",
   "futu:1008119191",
   "futu:1008119084",
@@ -12108,7 +12106,9 @@
   "futu:1008262677",
   "futu:1008262963",
   "futu:1008262947",
-  "futu:1008262873"
+  "futu:1008262873",
+  "futu:1008263129",
+  "futu:1008263128"
  ],
  "news_recent": [
   [
