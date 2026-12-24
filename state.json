@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217048",
   "wscn:3217047",
   "wscn:3217046",
   "wscn:3217044",
@@ -1709,7 +1708,8 @@
   "wscn:3220310",
   "wscn:3220301",
   "wscn:3220398",
-  "wscn:3220418"
+  "wscn:3220418",
+  "wscn:3220423"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3629,7 +3629,7 @@
   "market_close:2026-12-23",
   "movers_post:2026-12-23"
  ],
- "earnings_last_check": 1798110959.8577409,
+ "earnings_last_check": 1798111761.0163002,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4076,7 +4076,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798110303.4704556,
+ "gas_last_check": 1798111522.5490155,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4186,7 +4186,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMisgFBVV95cUxNZU14YjV2cGhFZ3VqVEd6d3pfTVBQU29PbHBubi1odUhHOGxicVhhZlllRHk1azFfVlh2ZllBeFpzMXVJSm93VW5SelFIMzdNYlJwcjZHLXlYMUdIX1psMHI3Q0N0bVRTR2RabE91ZmpuV1hOdlN0ZHpzRlBHbXFvajVpQmQ2U09NSjN3YXN3R2poNG9rRERlWGlHLTZJekE4NjdZdG8tMEF0enQzVTBRN1Rn",
   "gas:CBMiVEFVX3lxTE1GeWVoWjBkcDFvSmZiMndrVlJLbWEweVBscHA2dzZFbDZ6NF9LZnZpYUxsTzhVUVBCUGhsX01PY05zcUpOSW02dFY4MjRtcEdTSVdGMA",
   "gas:CBMiwwFBVV95cUxPSnJhbU05NjJ3T2Y4OWVIc1k4ZUhiVnlvSmJlblNLalBqd3BiMEtjT2pPNEYzTkRmMVhkZmdDZURtQWZVdjJta3Z5NTVQY1Q1WGdDUWZmRHBTcjg0cnJIakFZd3RBNExORnEtNE02N3VXT3F4UG8zTGRrMWNDSVY2Wi1MVV8xdEE0OE5TdXVlZ0Q5c2JGU3UtT2pDX0tPQ2g0NFo1QnZFa0pkcVJNRUNOTjBaODUzSVRoVXNfOG5hRWRZOEk",
   "gas:CBMinAFBVV95cUxQVW1FZlIyNC1ZYUktOG1NM09BWG55NzlheVNhNGdPSk1tVVNkT0w1RFFkOHp6Mzh6UXJ3blN5UDBXYU1BbUFBTW1ndlRteENMTXZsTkUxLWstclZxaGJkZEtnaUZZWXI3Yko3dGlaVG1uNDk1aF8tN251MlJyNWs4UWZVYU1tTzFNTzcxOW90RV9VdzFJSjdaNmlCa2o",
@@ -4985,7 +4984,8 @@
   "gas:CBMidkFVX3lxTFB1LXdLWlBOb3JXZ0hVNWVkWEh1SUdldGhsVm84UzBPOXVWZXdtMjBhUzFNd3Fpbm5HWGFZejlONVRTeVRvNGNRaFhQd0VWS2VLa3VuZlY2SmZEQm81Q1czcndyLXNiOFhxSS1VTnNlY2ZleE82cFE",
   "gas:CBMimwFBVV95cUxQNHZURG80YUVTalliTXVrRGoyZ0Q2NktGVDNHa2V6VlpzQlFfOEpzVEZCTEZBQkV5TkV1WkZKMUNObDNrYUIwM09VTWh3b3ZHcVB5aG5QWUpMMFZZbmhZZlpFcGstTjUwU2xTZ191MEwyUmJCOXR0LTg2Y2hCcHFuSUd0WVgtMlZlbDlsaldTZGN5NzhSSDZMeTV6VQ",
   "gas:CBMiqgFBVV95cUxQRzFpNTFhUVBncVJrNFlMeXZNUGhYRlVzTm81SURqckFOQ3FJUHJQbnlCbm9qNXlGQlp2SnUtdjZScVhmQmQ0T3dXbVpmNjRuTVpmYjBkMEpTLVlUbVBLeWl2Rk14RmJpcUwyQUlidEJXNk40cGZZSGhCZFZSdkJ0VTdKS3B6cmhVZ0FSU1FkbHBRWGZpVXZSSW9HZzB0Q3VZWXhxRzdHQnhCUQ",
-  "gas:CBMimgFBVV95cUxQMlBBSFBXVmFCSTBLbW1pSHVTMnlrM2dOdlJEeEExMHUzS2dLNnlKLW1ZZFlYRHVHUVJadFRUeERZemdzMEdMaFFOQkQ3czAwUjdKWXRHUDhtRVVmdTVMVGNPQU8yM1k0TmxuUUsza0k2OUZzZHdTWXJwMUlEMU1wTXU4QkFsTVBrbEhtWFU0LUtGNm1NTlJmTzNB"
+  "gas:CBMimgFBVV95cUxQMlBBSFBXVmFCSTBLbW1pSHVTMnlrM2dOdlJEeEExMHUzS2dLNnlKLW1ZZFlYRHVHUVJadFRUeERZemdzMEdMaFFOQkQ3czAwUjdKWXRHUDhtRVVmdTVMVGNPQU8yM1k0TmxuUUsza0k2OUZzZHdTWXJwMUlEMU1wTXU4QkFsTVBrbEhtWFU0LUtGNm1NTlJmTzNB",
+  "gas:CBMisgFBVV95cUxPcXljNFJPdGJiQTlsZ0dTM25kYk1DenAxRDc4Snk4bTE4YzNhZnhuRlVENjVMTUgyQ2RnOHhXYVFCeV8wUzExN0cyd2liUXY1Nmw3dDZYck0xZmNNbnN1UXp5S2R4NktabjhOMjRpWFdtbmJld3kzOU5Wc0lkM3N4N1NUZ3hfTU9rZUZyVm0tRFZPaEJFbnZSelRSZTlnNnk1OWNvZWpVT29VMExfNTY1YzhR"
  ],
  "shows_last_day": "2026-12-23",
  "shows_init": "2026-10-22",
@@ -8103,10 +8103,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797628088.8274393,
-   "00|02|0指|12|20|25|2纳|33|3道|4月|50|55|59|5年|77|7同|9创|三个|三日|上涨|个交|交易|以来|克指|创2|同期|同样|周标|大三|幅本|幅纳|年4|指上|指数|数三|数上|数同|斯达|日涨|日累|易日|普5|最大|月以|期上|本周|来最|标普|样创|涨1|涨3|涨5|涨7|涨幅|累计|纳指|纳斯|计上|达克|道指"
-  ],
   [
    1797628226.8932598,
    "04|0点|12|14|17|18|1报|26|28|2月|2期|41|4日|58|69|7日|80|82|8日|95|上涨|五1|价格|内维|再次|初显|动汽|博电|周五|周累|回报|大涨|彭博|态1|扩大|报2|报指|持上|指数|数涨|日再|日彭|日美|显著|月1|期内|本周|格回|次扩|汽车|涨0|涨1|涨2|涨幅|涨状|点本|状态|电动|盘初|累计|维持|美股|股盘|著上|计上|车价"
@@ -11302,14 +11298,13 @@
   [
    1798110478.4841022,
    "00|0万|10|18|1月|8日|AO|ET|ME|Me|O自|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|万欧|不执|不超|元最|兰法|决每|定若|执行|日罚|日起|最高|月1|欧元|款1|每日|法院|罚款|自1|若M|荷兰|行裁|裁决|裁定|起不|超过|过1|院裁|高不"
+  ],
+  [
+   1798111336.3439486,
+   "6三|8和|9全|L6|L8|L9|L系|SU|UV|V带|一代|一步|三款|上周|上市|东市|中东|代理|入科|全新|出理|列车|动S|周理|和新|和黎|图进|在科|在黎|场上|场版|型将|增程|威特|嫩完|嫩据|完成|将全|已在|巴嫩|市中|市场|带入|式推|式电|式登|息本|想L|想汽|成上|扩大|据理|推出|新一|新理|本周|款增|正式|步扩|汽车|消息|版图|特和|特市|特正|理想|电动|登陆|科威|程式|系列|车在|车型|车已|车正|车消|进一|陆科|黎巴"
   ]
  ],
  "futu": [
-  "futu:1008072337",
-  "futu:1008082556",
-  "futu:1008082304",
-  "futu:1008082305",
-  "futu:1008082139",
   "futu:1008082091",
   "futu:1008081991",
   "futu:1008084201",
@@ -12104,7 +12099,12 @@
   "futu:1008242880",
   "futu:1008242533",
   "futu:1008242408",
-  "futu:1008242390"
+  "futu:1008242390",
+  "futu:1008243545",
+  "futu:1008243339",
+  "futu:1008243307",
+  "futu:1008243160",
+  "futu:1008243152"
  ],
  "news_recent": [
   [
