@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15846",
   "tg:WatcherGuru/15845",
   "tg:WatcherGuru/15843",
   "tg:WatcherGuru/15842",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16954",
   "tg:WatcherGuru/16955",
   "tg:WatcherGuru/16956",
-  "tg:WatcherGuru/16957"
+  "tg:WatcherGuru/16957",
+  "tg:WatcherGuru/16958"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798124725.4883838,
+ "congress_last_check": 1798126566.4638104,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3631,7 +3631,7 @@
   "market_fg:2026-12-24",
   "movers_pre:2026-12-24"
  ],
- "earnings_last_check": 1798126306.567759,
+ "earnings_last_check": 1798126986.979039,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4078,7 +4078,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798125149.8914306,
+ "gas_last_check": 1798126386.7816305,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6370,7 +6370,6 @@
   "tg:disclosetv/22466"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45818",
   "tg:insiderpaper/45828",
   "tg:insiderpaper/45836",
   "tg:insiderpaper/45835",
@@ -7169,7 +7168,8 @@
   "tg:insiderpaper/46683",
   "tg:insiderpaper/46685",
   "tg:insiderpaper/46684",
-  "tg:insiderpaper/46686"
+  "tg:insiderpaper/46686",
+  "tg:insiderpaper/46687"
  ],
  "opt_daily": "2026-12-23",
  "opt_flow_last": 1793045302.4056692,
@@ -11309,8 +11309,6 @@
   ]
  ],
  "futu": [
-  "futu:1008103952",
-  "futu:1008103824",
   "futu:1008103635",
   "futu:1008103604",
   "futu:1008104672",
@@ -12108,17 +12106,11 @@
   "futu:1008256368",
   "futu:1008256365",
   "futu:1008257398",
-  "futu:1008257319"
+  "futu:1008257319",
+  "futu:1008258019",
+  "futu:1008257903"
  ],
  "news_recent": [
-  [
-   1797016831.7369146,
-   "changed core fed getting inflation much needs not still waller where"
-  ],
-  [
-   1797016833.690557,
-   "can does falls fed few hikes inflation may not rate see waller"
-  ],
   [
    1797016888.8895292,
    "communications fed helps higher impact leaning long markets needs rates shows signalling towards waller"
@@ -15310,6 +15302,14 @@
   [
    1798124698.6496015,
    "$90 165 auction awards bid bids bill bln cover high sells week yield"
+  ],
+  [
+   1798126626.1292543,
+   "agents arranged artificial bizarre com containing details even experiment follow full halted https insiderpaper intelligence jealousy kisses news off openai read released reveals rings staged task there virtual wedding went"
+  ],
+  [
+   1798126864.8432128,
+   "$160 $ant all anthropic high hits time"
   ]
  ],
  "opt_daily_embed": {
