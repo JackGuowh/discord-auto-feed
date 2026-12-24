@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217116",
-  "wscn:3217126",
-  "wscn:3217125",
-  "wscn:3217124",
-  "wscn:3217123",
   "wscn:3217133",
   "wscn:3217132",
   "wscn:3217131",
@@ -1709,7 +1704,12 @@
   "wscn:3220549",
   "wscn:3220548",
   "wscn:3220547",
-  "wscn:3220546"
+  "wscn:3220546",
+  "wscn:3220555",
+  "wscn:3220554",
+  "wscn:3220552",
+  "wscn:3220551",
+  "wscn:3220550"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3631,7 +3631,7 @@
   "market_fg:2026-12-24",
   "movers_pre:2026-12-24"
  ],
- "earnings_last_check": 1798136633.9716637,
+ "earnings_last_check": 1798137559.4350636,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4078,7 +4078,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798136271.783584,
+ "gas_last_check": 1798137496.16839,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4188,7 +4188,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiygFBVV95cUxOekhjalNNb2dheTFuTENVUjJYZ3FldG1FdmYwZm8xWktKYnJOTmVqSmtjcFVMc09Na21RZWNaTFdtYnQ0clBWMjdQN0FaN1g0ZDY3NGlqZTM5UGJFLV9PWGpydlYzVkhRaEY2cEFsaDk1blVVaFBEVFpxNmhWajRkSWVLY2Jpajd6UXZ5dUdLUmhOTGptRzhnQjh5c21iTFR6bU90azVqTTREaWU4S2dOVC1Bd3dXaHdza1lNUWNpWkNEVnQyTmZ0bU9B",
   "gas:CBMiowFBVV95cUxOLU81WkwxZVBPMkdNYlhWNC02MFpmSVEyaVFZVnNWM3hTOXM3RUNVTnFpUHZSdjJjTWpyUlhDTWdkQk5kUXpoNTVSTVU2VllkYmNHbC1GZ2lWXzFxUlhKcnZNSHpLUHg3V1k5dmt4VkhGZ1E1VjQ3YTBmaG5GRFZUdFlnX3VHNk5MWFd0X01XOXNpUmZaMjJxTnFKMVFRRXc2bVRN",
   "gas:CBMiUkFVX3lxTE05SmxOVC1LOTF2aXZBTlppcHk3ZWhPSjFSZU03UWQwdXBBdXFWUEFXa1k3dWs0a1ViWExyNmpCN1hLa05LT21yYVh5Q19ONE50OFE",
   "gas:CBMiqAFBVV95cUxOUEJEdWY1LVB3Wmk3LWNCZ19DNXN2SDZYUnJBOWlVdUtheTh4NF9qRXVuS2xzQVY5ek1rOGRyRENqY3doU1dETDVzM3BPcDV2WHJYUGR4SUFrcG01YXdwUy1BdFZuQ2NiamlzaDJJRVpzQy1iSFB4Wm9EOEdSRU5FTHphalFrVzRuZWkxTXNVQ2JScTdmUU01R09WY0NHcWF6ODJUMUV1d2c",
@@ -4987,7 +4986,8 @@
   "gas:CBMicEFVX3lxTE42TzJxVHNhVWNveW83S3FjYWxBWlNBamdyeDcwVjlEQmtTdkFOeVFMYmQxXzZEZjhscGZzN0cxYXNzMU1Ba1pGaXhQcXlubVUxb1U4MVkxUWN3LVNpSXVVLWpqODhPVFZkU2ZaUHNfZUg",
   "gas:CBMinwFBVV95cUxQT3VSMldQajFvNE1GcnE5UE5MZEw2WUpVQl9xODY3SmNMZENNWEVlWXJGLXlNemZRVlRfVzRTMm01THhlSFdYdzYwbG03Y0hVTW9INnY5cmhQVklidFgtUS12c2RYcjFaajFvWnZ4YmJfb29CajBETy1WTGNkOVJTQ1JRMVVJNVc4ZjFIWEhhQVJNaUV1ai1uMTNpSlU0Yk0",
   "gas:CBMikwFBVV95cUxOUXBYeThxbkhNV1ZvTUh3ejFSdXNNTnVFbHQ1NG5TcUZjY2lHS1pKTGJqOUVtWnA0MnFUQkRfQm5USm9oNGhWMENrVHZrRjV3bVYycGlsanFhcEptTDFQODdnWHdJQ2FZSFU1eTJHUmxmTHhOdEh4OFlmQTlIRW1yLVhRR0xJTERDVzBwaXluT0tydnM",
-  "gas:CBMieEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYtIBeEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYg"
+  "gas:CBMieEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYtIBeEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYg",
+  "gas:CBMiggFBVV95cUxPc2JCZ0RZaFdfWmExdFE5X2FjNGNva1VsVVdHQnpVWG92MUF5Y3ZXRGVzekpOaGk0OU1QRUU1Ql9jbGRVbUhrd3o0emM2OVNVenVBOGoxN1VmTWw0cUgzN2hNUUoyVmxITVJTM0swbTlEZDJlT1lkNUJBNm5mX1pEa0pn"
  ],
  "shows_last_day": "2026-12-24",
  "shows_init": "2026-10-22",
@@ -7304,8 +7304,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/153985",
-  "tg:FinancialJuice/153984",
   "tg:FinancialJuice/153987",
   "tg:FinancialJuice/153986",
   "tg:FinancialJuice/153989",
@@ -8103,38 +8101,12 @@
   "tg:FinancialJuice/154786",
   "tg:FinancialJuice/154787",
   "tg:FinancialJuice/154788",
-  "tg:FinancialJuice/154789"
+  "tg:FinancialJuice/154789",
+  "tg:FinancialJuice/154791",
+  "tg:FinancialJuice/154790"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797683340.1353898,
-   "19|9日|上触|上通|东部|两艘|严重|临重|以北|伊斯|伊方|伊朗|传达|全警|公司|兰革|关警|兹海|军1|分别|利诱|别在|到多|制裁|北水|华社|卫队|压威|及利|发表|只传|只犯|可的|司报|向船|告如|告美|告选|命卫|和安|和霍|唆船|国通|在阿|在霍|域和|域触|声明|多家|多次|大风|天在|奈姆|如无|姆岛|威胁|安全|定和|实施|家航|将面|尔木|岛以|峡东|峡新|峡未|峡触|已多|并起|当天|手段|报告|择未|损毁|接到|教唆|斯兰|新华|方已|方接|施制|施压|无视|日发|明说|明还|曼盖|朗伊|朗革|木兹|未经|次向|段教|毁声|水域|油轮|海上|海军|海峡|火伊|火声|犯险|的航|盖奈|相关|示两|示伊|等手|线上|线将|经许|美国|胁实|航线|航运|船只|艘油|艘违|行规|行霍|表声|表示|裁及|规定|规油|视相|触雷|警告|许可|诱等|说两|说伊|起火|轮分|轮在|轮当|达海|过施|运公|还表|违规|选择|通行|通过|部水|重大|重损|队海|队表|阿曼|险声|险通|雷严|雷并|雷起|霍尔|面临|革命|风险"
-  ],
-  [
-   1797683395.699172,
-   "AI|I芯|与华|人士|仁勋|伟达|关国|出口|制并|制施|前总|勋就|勋曾|华府|压拜|反对|口管|员讨|国前|国安|在与|士透|安疑|官员|实施|对实|就A|就已|展现|已强|并在|府官|府据|度纽|强烈|强硬|当强|态度|总统|情人|执政|执行|报道|拜登|据知|政府|政时|施压|施芯|时展|时报|时期|曾就|期英|烈反|片出|现相|疑虑|登执|登政|的态|相关|相当|知情|硬的|管制|约时|纽约|统拜|美国|芯片|英伟|虑时|行长|讨论|论相|达执|透露|道黄|长黄|露美|黄仁"
-  ],
-  [
-   1797683936.937824,
-   "12|17|19|2月|47|7家|9日|一三|一届|三位|与各|与平|与自|与芯|与语|业中|业以|业发|业应|业特|业科|业链|个产|中国|中小|中新|中的|为产|为纽|主要|事会|事长|云作|云智|云鹤|产业|人工|人才|从实|他表|以产|任顾|企业|优势|会由|位密|位将|位有|位的|位组|位院|作为|作以|充分|全产|全国|具身|分发|切协|创新|别是|副总|力与|力工|力模|动更|动驾|势围|十一|协为|协人|协作|协同|协在|协基|协是|协牵|协理|协的|协首|单位|发展|发挥|台机|各成|各类|同创|向产|向各|员单|命力|命来|器视|团资|围绕|国科|国首|在杭|型与|型应|域第|基层|基础|士担|多创|大模|头单|实际|实验|室走|家单|家覆|密切|将认|小企|层组|届理|展中|展协|履行|州成|工智|工程|带充|带把|平台|应用|开展|当成|当选|形态|态的|总裁|悉产|悉人|成员|成果|成生|成立|成覆|才链|批成|技企|把中|抓中|担任|挥各|据悉|探索|推动|新成|新探|新推|新网|新链|日全|是民|是科|智能|更多|月1|有4|本全|机器|李津|条聘|来抓|杭州|果从|模型|正当|民营|津当|深副|潘云|片基|牵头|特别|特色|理事|生命|用具|用据|用研|由1|的实|的新|的特|的生|盖算|真履|真正|研究|础大|示阿|科协|科技|程真|究资|立据|第一|等领|算力|类科|索主|纯陈|纽带|组成|组织|织形|绕产|职责|聘请|能与|能产|能集|自动|色优|芯片|营企|行业|行职|表示|裁李|要面|覆盖|视觉|觉与|认真|语音|请潘|责与|资本|资深|走向|身智|选人|里云|链为|链人|链创|链条|长他|问阿|问题|阿里|际问|陈十|陈纯|院士|集团|面向|音行|顾问|领域|题开|首个|首批|驶等|驾驶|验室|鹤陈"
-  ],
-  [
-   1797684084.5112743,
-   "三座|也门|了沙|予以|以证|伯吉|其袭|击了|区的|厂沙|发电|吉赞|地区|塞武|实路|尚未|座发|拉伯|方面|未予|武装|沙特|特方|特阿|电厂|的三|称其|胡塞|袭击|装称|证实|赞地|路透|门胡|阿拉|面尚"
-  ],
-  [
-   1797684821.4180355,
-   "12|19|2月|9日|上海|世界|中共|中央|事会|交部|人工|以团|会全|会议|伴生|体会|作姿|作拥|作组|全体|共中|出席|华社|各国|各种|合作|员外|团结|国应|在上|外交|大机|央政|委员|姿态|对人|局委|工智|带来|席世|并致|应团|应对|应当|当以|态拥|抱人|拥抱|政治|新华|日中|智能|月1|机遇|来的|毅各|毅在|毅表|治局|海出|王毅|理事|生的|界人|的各|的重|示各|种风|组织|织理|结合|能伴|能合|能带|能机|致辞|表示|议并|辞王|遇1|遇应|部长|重大|长王|险新|风险"
-  ],
-  [
-   1797685626.925075,
-   "A立|BC|CE|CN|DS|E以|IC|NB|SA|一致|万富|上与|与其|与美|主义|主党|主社|义者|事项|人存|人政|亿万|他民|以及|优先|会主|低工|体调|保对|先事|党人|全民|关执|其他|分歧|医保|及提|及海|国D|国民|国移|在全|在显|场一|场选|媒体|存在|富翁|对亿|局I|工资|废除|征税|性上|执法|提高|政策|明显|显示|显著|显调|最低|查显|查美|歧C|歧明|民与|民主|民医|民及|民在|法局|海关|的紧|的选|示与|社会|移民|税废|立场|等议|策优|紧迫|美国|翁征|者D|联邦|致的|著分|议题|调查|资等|迫性|选民|邦最|除美|项分|题的|高联"
-  ],
-  [
-   1797686910.4343753,
-   "00|01|08|0家|0年|17|20|40|7年|84|8亿|下麦|不对|两千|中信|中国|为麦|之诞|九年|二大|亿美|从两|以2|传考|传闻|信系|信资|元拿|全球|出售|分股|初中|前不|劳中|劳全|千多|升为|发表|售麦|团以|国2|国跃|国部|场传|场腾|多家|大市|家中|家扩|对市|对投|市场|年初|年特|年间|店从|张至|当劳|扩张|投资|拱门|拿下|本对|本被|权中|权金|特许|球第|生九|界表|目前|示目|第二|系组|约8|组团|经营|美元|考虑|股权|腾讯|至约|营权|虑出|表示|表评|被传|讯财|许经|论2|评论|诞生|财经|资本|资界|跃升|部分|金拱|门店|门随|间门|闻发|随之|麦当"
-  ],
   [
    1797688397.929218,
    "08|17|27|5T|70|78|88|8万|CE|EO|ET|IO|NC|NI|ON|O李|T5|T发|万元|买2|元起|全新|发布|启预|已开|布整|开启|整车|斌蔚|新E|李斌|来全|来汽|池租|汽车|现已|用1|电池|租用|蔚来|购买|起现|起电|车N|车购|预订"
@@ -11306,13 +11278,37 @@
   [
    1798136630.1673284,
    "12|24|2艘|4日|一艘|上这|下航|与相|东触|两天|以东|伊朗|停航|关规|兹海|内在|军称|军队|况下|去两|又有|只总|后起|告与|在无|在触|在霍|地时|天1|天内|央视|定的|尔木|峡以|峡在|已达|并停|并起|当地|总数|情况|数已|无视|日伊|时间|有一|朗军|朗称|木兹|油轮|海军|海峡|火并|火当|火的|的情|的船|相关|称又|称算|称过|算上|经霍|航伊|航经|船只|船在|船过|艘央|艘油|艘船|规定|视警|触雷|警告|起火|轮在|达1|过去|这艘|间2|队海|队称|雷后|雷并|雷起|霍尔"
+  ],
+  [
+   1798136773.122077,
+   "0天|45|5天|90|Kr|er|ge|og|ro|r和|一份|不再|业务|业受|业和|业将|业岗|业的|个部|中心|中表|为此|于呼|些职|些行|交经|仅限|今企|他关|以动|以阻|份声|份备|企业|会计|估报|估算|估还|位和|位外|位转|作为|作岗|例子|信息|关键|其他|其政|内就|内提|再仅|出建|分包|到工|务如|务工|务已|务职|动提|动用|动者|劳动|包业|包商|包白|及其|及分|取适|受到|叫中|可以|告并|呼叫|和工|和常|和微|和职|响最|哪些|商及|商将|国劳|国总|国白|在4|在9|在一|声明|备忘|外包|外白|外迁|大并|天内|失白|如今|子特|定哪|定总|宫在|宫援|宫表|寻求|将白|将确|将负|就业|就采|岗位|工作|工程|工资|已不|已签|常规|并估|并在|府承|府确|建议|引K|当行|录寻|录指|录要|影响|径白|微软|心和|忘录|总统|息技|成的|或禁|承包|技术|报告|指示|损失|提交|提出|援引|政府|整个|明中|普已|普的|普签|最大|服务|朗普|术服|权以|止或|止美|止联|此类|此给|求在|求阻|济评|海外|特朗|用哪|由此|白宫|白领|的例|的备|的就|的影|的整|的途|确定|示其|示外|示美|示这|禁止|移至|程及|签署|算由|类企|经济|给美|统可|统特|署一|署备|美国|者造|职业|职权|职能|联邦|能的|至海|行业|行动|表示|要求|规信|计财|评估|负责|财务|责会|资损|转移|软作|迁的|还将|这项|适当|途径|造成|邦政|部门|采取|键业|门外|阻止|限于|项评|领工"
+  ],
+  [
+   1798136832.894181,
+   "08|80|8万|CI|IC|I美|万亿|产8|亿美|会I|公司|协会|司协|国投|国货|场资|币市|市场|投资|美元|美国|货币|资产|资公"
+  ],
+  [
+   1798136893.7128377,
+   "7U|AR|Cr|Ea|MP|Ma|Me|PM|Ra|SA|US|al|ar|at|ca|eE|er|et|h涨|ia|ic|it|lM|ls|re|ri|rt|sC|s盘|ta|te|th|ti|后涨|后续|土概|念盘|概念|涨M|涨超|盘后|稀土|续涨|超3|超7"
+  ],
+  [
+   1798137012.8563478,
+   "00|02|03|04|05|07|08|09|0E|0年|0指|0标|10|11|12|14|15|16|1恐|1领|20|22|23|24|26|27|28|2恐|2月|30|34|35|37|42|48|49|4房|4日|4欧|4美|50|55|5美|5道|5黄|61|64|66|6周|6大|6年|6新|70|74|75|76|7黄|80|87|89|8大|8美|91|97|9做|9欧|ET|F也|F今|F巴|F收|F标|F涨|F纳|F罗|F至|F跌|TF|上涨|也涨|产E|产品|产类|今布|今年|价基|伦特|债2|债E|做多|元做|元指|克1|克莱|兴市|农产|可转|周四|品基|四1|国债|国可|国国|国布|国房|地产|场E|基金|多农|多收|多涨|多美|多跌|大类|大豆|已涨|巴克|市场|布伦|布油|年E|年布|年迄|恐慌|慌指|房地|指E|指数|收涨|收跌|数E|数做|数纳|数至|斯达|新兴|日元|日美|普5|月2|标普|欧元|油价|油基|涨0|涨1|涨2|涨6|涨9|涨超|特油|类E|类资|素2|累计|纳指|纳斯|罗素|美元|美国|美股|股大|至多|莱美|计上|豆基|资产|超1|跌0|跌1|跌2|跌3|跌4|跌8|跌超|跑美|转债|达克|迄今|道指|金E|金做|金已|金涨|金累|金跌|领跑|黄金"
+  ],
+  [
+   1798137075.0143836,
+   "09|0美|16|18|1月|24|2月|31|34|3美|40|41|44|6美|80|93|EX|I2|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
+  ],
+  [
+   1798137077.5399077,
+   "00|01|06|07|08|0涨|14|15|1S|1成|1英|27|2美|3标|41|50|63|6纳|71|72|86|An|Sp|X涨|ac|ce|c涨|eX|hr|ic|nt|op|pa|pi|ro|th|个股|中A|交额|伟达|光科|前个|居前|成交|技跌|指收|指涨|收涨|普5|标普|涨0|涨2|科技|纳指|美光|股中|英伟|跌1|达涨|道指|额居"
+  ],
+  [
+   1798137553.0713315,
+   "CN|Me|NN|NT|Si|Tu|eh|ek|et|hm|im|k市|me|ms|rk|se|tS|ur|下周|其财|取自|周将|土耳|场监|将采|市场|措施|施C|机构|构下|流通|由流|监管|管机|耳其|自由|财长|通措|采取|长M"
   ]
  ],
  "futu": [
-  "futu:1008114817",
-  "futu:1008114458",
-  "futu:1008116900",
-  "futu:1008115760",
   "futu:1008118127",
   "futu:1008117794",
   "futu:1008117597",
@@ -12108,17 +12104,13 @@
   "futu:1008262193",
   "futu:1008262073",
   "futu:1008262610",
-  "futu:1008262479"
+  "futu:1008262479",
+  "futu:1008262793",
+  "futu:1008262699",
+  "futu:1008262689",
+  "futu:1008262677"
  ],
  "news_recent": [
-  [
-   1797017038.4183612,
-   "cbdcs countries exploring fed idea interest longer many seriously waller waned"
-  ],
-  [
-   1797017220.6887715,
-   "bonds capitalism corporate correction equities fed fine involves losses part there through waller"
-  ],
   [
    1797017277.9631724,
    "banks biggest boom concern exposed fed financing how regulated waller"
@@ -15310,6 +15302,14 @@
   [
    1798134849.4127626,
    "100 175 255 285 500 949 dow imbalance mag mln moc nasdaq"
+  ],
+  [
+   1798137315.6264665,
+   "$13 23rd 45b dec ended funds ici market money rose total week"
+  ],
+  [
+   1798137317.7208605,
+   "$80 1600 4180 4440 barrel cents crude diesel down february futures gallon gas gasoline january mmbtu nat nymex settle wti"
   ]
  ],
  "opt_daily_embed": {
