@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43123",
   "truth:https://www.trumpstruth.org/statuses/43124",
   "truth:https://www.trumpstruth.org/statuses/43122",
   "truth:https://www.trumpstruth.org/statuses/43120",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44072",
   "truth:https://www.trumpstruth.org/statuses/44071",
   "truth:https://www.trumpstruth.org/statuses/44073",
-  "truth:https://www.trumpstruth.org/statuses/44074"
+  "truth:https://www.trumpstruth.org/statuses/44074",
+  "truth:https://www.trumpstruth.org/statuses/44075"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798111843.5846553,
+ "congress_last_check": 1798113696.0912023,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3629,7 +3629,7 @@
   "market_close:2026-12-23",
   "movers_post:2026-12-23"
  ],
- "earnings_last_check": 1798113252.9188278,
+ "earnings_last_check": 1798114120.9843116,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4076,7 +4076,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798112771.0917945,
+ "gas_last_check": 1798113997.1413212,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4186,8 +4186,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiwwFBVV95cUxPSnJhbU05NjJ3T2Y4OWVIc1k4ZUhiVnlvSmJlblNLalBqd3BiMEtjT2pPNEYzTkRmMVhkZmdDZURtQWZVdjJta3Z5NTVQY1Q1WGdDUWZmRHBTcjg0cnJIakFZd3RBNExORnEtNE02N3VXT3F4UG8zTGRrMWNDSVY2Wi1MVV8xdEE0OE5TdXVlZ0Q5c2JGU3UtT2pDX0tPQ2g0NFo1QnZFa0pkcVJNRUNOTjBaODUzSVRoVXNfOG5hRWRZOEk",
-  "gas:CBMinAFBVV95cUxQVW1FZlIyNC1ZYUktOG1NM09BWG55NzlheVNhNGdPSk1tVVNkT0w1RFFkOHp6Mzh6UXJ3blN5UDBXYU1BbUFBTW1ndlRteENMTXZsTkUxLWstclZxaGJkZEtnaUZZWXI3Yko3dGlaVG1uNDk1aF8tN251MlJyNWs4UWZVYU1tTzFNTzcxOW90RV9VdzFJSjdaNmlCa2o",
   "gas:CBMimgFBVV95cUxQOWxqaGRxbExfbWpNcG16Qi10R25kY1lBZGp0UXlPZmd1MEtfcFpZd051UWlXUWNGVk9KN0NpYnFNVzNyZk1BX2Z4YXc3TmtmLUdTaThiUnRsZkFVSzFrellPYUFVNHAxU1NBS3QtNVRFeFdtclQ2MmliWkxVdC02QnRQcUFncHY3X0FZLVZsTEVMUjVCMkxGTnNB",
   "gas:CBMi9gFBVV95cUxNb1BUQl93U1ltbktQVFpWd2ljVFM4Qm40N01taWkwSFVCUW1Gc2RzQjZQa0ZpdEItbnNpVFR3VWV5SHRUM3hwTXpPdDN3eUZjdlZMWXZoeDN1THRrc1hKR3ljOW9KODlWaWl4aDlnSzFEeV80b0U1V1RBSEJxQWNxTWNSUzhfSlZpelJfVFByM1RnRU5VTGU4a3RNRURZMThQWjhJOTN1WkpyTUNwNWFONUdQbmllS2YzMlVZTF9aUDhHSGgtQlpsblVjOU1UQlNONUotQ1dLZkxMd3lyOGtGamlEanp6Y3BOQWVtMzZHLWFna2FCdnc",
   "gas:CBMiwAFBVV95cUxORWNUQ0lnWXJmZ1R4ellaWmczNjE1VUM1dk9SU0gxbkt1LUozb3kxZXpXRnJUQ0oydkNBMDREcmVFRVZpUHpxRUhCR0l1T25TR3h4UTcyR2pxLXB2c1MxQmhIN2lkZTIxUmlVcTNXQTFFMmEzaW1JWHMwMWhlYktIeEpvRXM1b29ETlpzNGs4Qi1iZkh1Y2dvYXpYTXVob1BQcFhhVDdSZVRxV25tZTJDUjJGSDNybG5teDFYNlIwYzg",
@@ -4985,7 +4983,9 @@
   "gas:CBMiqgFBVV95cUxQRzFpNTFhUVBncVJrNFlMeXZNUGhYRlVzTm81SURqckFOQ3FJUHJQbnlCbm9qNXlGQlp2SnUtdjZScVhmQmQ0T3dXbVpmNjRuTVpmYjBkMEpTLVlUbVBLeWl2Rk14RmJpcUwyQUlidEJXNk40cGZZSGhCZFZSdkJ0VTdKS3B6cmhVZ0FSU1FkbHBRWGZpVXZSSW9HZzB0Q3VZWXhxRzdHQnhCUQ",
   "gas:CBMimgFBVV95cUxQMlBBSFBXVmFCSTBLbW1pSHVTMnlrM2dOdlJEeEExMHUzS2dLNnlKLW1ZZFlYRHVHUVJadFRUeERZemdzMEdMaFFOQkQ3czAwUjdKWXRHUDhtRVVmdTVMVGNPQU8yM1k0TmxuUUsza0k2OUZzZHdTWXJwMUlEMU1wTXU4QkFsTVBrbEhtWFU0LUtGNm1NTlJmTzNB",
   "gas:CBMisgFBVV95cUxPcXljNFJPdGJiQTlsZ0dTM25kYk1DenAxRDc4Snk4bTE4YzNhZnhuRlVENjVMTUgyQ2RnOHhXYVFCeV8wUzExN0cyd2liUXY1Nmw3dDZYck0xZmNNbnN1UXp5S2R4NktabjhOMjRpWFdtbmJld3kzOU5Wc0lkM3N4N1NUZ3hfTU9rZUZyVm0tRFZPaEJFbnZSelRSZTlnNnk1OWNvZWpVT29VMExfNTY1YzhR",
-  "gas:CBMirgFBVV95cUxQQXFPNkM5RDBaYTdnRnYyUGd4MVZYck1XT3ZJdkdwNVBRTjc1RkJmVjF2eUwwS0R3Q2MzQjBsbnBRQVJKT1FUSk9JZFVSRXBPTDM2U1BlblBacm53bXR2Tk9MUWg5eHRuemUyOEZXeDBBdkU1U2pmclZwa2pMazhuVW94VXdobkprTko3OGpjQnJGRUx4WFJDTXEtbTM3Q2pkX0w5UlNzdERTbU80TUE"
+  "gas:CBMirgFBVV95cUxQQXFPNkM5RDBaYTdnRnYyUGd4MVZYck1XT3ZJdkdwNVBRTjc1RkJmVjF2eUwwS0R3Q2MzQjBsbnBRQVJKT1FUSk9JZFVSRXBPTDM2U1BlblBacm53bXR2Tk9MUWg5eHRuemUyOEZXeDBBdkU1U2pmclZwa2pMazhuVW94VXdobkprTko3OGpjQnJGRUx4WFJDTXEtbTM3Q2pkX0w5UlNzdERTbU80TUE",
+  "gas:CBMimAFBVV95cUxQRjM4Tkg5X0V4dXQ4dHpvbG9NTFpzUTVtcXBsZV9zU0dMaHRGaWFHSVgxT3ppcGxGRUZpdDJFLVdwU2pGaTdKMW9qVEdpNV9NcF9MQjV0akgwSDlKRE9WRGdSN2toZkYzYlFfQmNBeHNpWk9kaTFtNXlxTzJZejU4dm9jczRzelpyWHZOblc3VjVhUGlIS1oxeQ",
+  "gas:CBMicEFVX3lxTE42TzJxVHNhVWNveW83S3FjYWxBWlNBamdyeDcwVjlEQmtTdkFOeVFMYmQxXzZEZjhscGZzN0cxYXNzMU1Ba1pGaXhQcXlubVUxb1U4MVkxUWN3LVNpSXVVLWpqODhPVFZkU2ZaUHNfZUg"
  ],
  "shows_last_day": "2026-12-23",
  "shows_init": "2026-10-22",
@@ -6366,7 +6366,6 @@
   "tg:disclosetv/22466"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45825",
   "tg:insiderpaper/45824",
   "tg:insiderpaper/45822",
   "tg:insiderpaper/45821",
@@ -7165,7 +7164,8 @@
   "tg:insiderpaper/46677",
   "tg:insiderpaper/46679",
   "tg:insiderpaper/46678",
-  "tg:insiderpaper/46680"
+  "tg:insiderpaper/46680",
+  "tg:insiderpaper/46681"
  ],
  "opt_daily": "2026-12-23",
  "opt_flow_last": 1793045302.4056692,
@@ -8103,10 +8103,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797628459.1374905,
-   "05|12|16|18|23|2月|2科|2网|32|5表|69|8日|9半|ET|F可|F普|F涨|TF|业E|五1|体E|半导|可选|周五|导体|技行|指数|收涨|数E|日美|普遍|月1|消费|涨0|涨1|涨2|涨能|源业|现靠|科技|络股|网络|美股|股指|股行|能源|行业|表现|费E|选消|遍收|靠后"
-  ],
   [
    1797628520.6368608,
    "AO|DA|NV|O的|VD|伟达|保存|参议|各机|员斯|国参|存英|斯科|机构|构保|求各|特要|的记|科特|美国|英伟|要求|议员|记录|达N"
@@ -11302,13 +11298,13 @@
   [
    1798113369.2076173,
    "00|03|05|0指|3和|50|中分|分别|别涨|和0|和纳|大涨|幅盘|扩大|指数|指期|数期|普5|期货|标普|涨0|涨幅|盘中|纳指|货和|货扩"
+  ],
+  [
+   1798114117.5439515,
+   "Ma|Pe|Sc|Si|XS|ab|as|bn|co|er|et|im|i在|mo|m分|nP|ni|om|on|rM|sa|ss|te|一份|一步|上取|上消|上的|下跌|不过|与欧|两家|个月|中指|临持|临的|为美|了两|了更|于美|仍具|他同|他表|以超|件不|份报|会以|但美|储与|储是|储继|元兑|元未|元汇|兑美|具备|决于|几个|出市|出欧|出美|分化|分析|创造|利的|力但|力度|力这|加息|化了|化的|压力|反弹|取决|同时|否会|告中|味着|响这|国经|在一|在很|在进|场预|增长|备维|大程|大障|央行|家央|尽管|差异|已经|币政|市场|师S|幅度|度上|度加|度很|异是|弹面|影响|很大|息创|息空|意味|报告|持增|持续|指出|政策|时指|是否|是未|更有|最大|月欧|有利|期的|未来|条件|来几|来进|析师|欧元|欧洲|步下|步加|汇率|洲央|济仍|消化|率反|率已|的力|的差|的幅|的影|的最|的条|的能|的通|着欧|碍他|示尽|程度|空间|策分|管两|经在|经济|继续|续加|续的|维持|美元|美国|美联|联储|胀压|能力|行在|行货|行都|表示|货币|超出|跌的|过他|这为|这意|进一|通胀|造了|都面|长的|间上|障碍|面临|预期"
   ]
  ],
  "futu": [
-  "futu:1008083314",
-  "futu:1008084871",
-  "futu:1008084618",
-  "futu:1008084619",
   "futu:1008084374",
   "futu:1008084298",
   "futu:1008084252",
@@ -12104,7 +12100,11 @@
   "futu:1008245932",
   "futu:1008245828",
   "futu:1008245598",
-  "futu:1008245392"
+  "futu:1008245392",
+  "futu:1008246622",
+  "futu:1008246544",
+  "futu:1008246157",
+  "futu:1008246130"
  ],
  "news_recent": [
   [
