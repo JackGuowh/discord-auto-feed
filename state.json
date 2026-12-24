@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217061",
-  "wscn:3217060",
   "wscn:3217066",
   "wscn:3217065",
   "wscn:3217063",
@@ -1709,7 +1707,9 @@
   "wscn:3220471",
   "wscn:3220144",
   "wscn:3220480",
-  "wscn:3220479"
+  "wscn:3220479",
+  "wscn:3220484",
+  "wscn:3220483"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798119220.2817621,
+ "congress_last_check": 1798121064.4811568,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3628,9 +3628,10 @@
   "movers_pre:2026-12-23",
   "market_close:2026-12-23",
   "movers_post:2026-12-23",
-  "market_fg:2026-12-24"
+  "market_fg:2026-12-24",
+  "movers_pre:2026-12-24"
  ],
- "earnings_last_check": 1798120683.948584,
+ "earnings_last_check": 1798121485.050057,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4077,7 +4078,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798120206.0893762,
+ "gas_last_check": 1798121425.202673,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4988,7 +4989,7 @@
   "gas:CBMinwFBVV95cUxQT3VSMldQajFvNE1GcnE5UE5MZEw2WUpVQl9xODY3SmNMZENNWEVlWXJGLXlNemZRVlRfVzRTMm01THhlSFdYdzYwbG03Y0hVTW9INnY5cmhQVklidFgtUS12c2RYcjFaajFvWnZ4YmJfb29CajBETy1WTGNkOVJTQ1JRMVVJNVc4ZjFIWEhhQVJNaUV1ai1uMTNpSlU0Yk0",
   "gas:CBMikwFBVV95cUxOUXBYeThxbkhNV1ZvTUh3ejFSdXNNTnVFbHQ1NG5TcUZjY2lHS1pKTGJqOUVtWnA0MnFUQkRfQm5USm9oNGhWMENrVHZrRjV3bVYycGlsanFhcEptTDFQODdnWHdJQ2FZSFU1eTJHUmxmTHhOdEh4OFlmQTlIRW1yLVhRR0xJTERDVzBwaXluT0tydnM"
  ],
- "shows_last_day": "2026-12-23",
+ "shows_last_day": "2026-12-24",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -5025,7 +5026,9 @@
   "GAWDA Southeast Regional Meeting 2027|90",
   "CEC/ICMC 2027（低温工程大会）|180",
   "ACS Spring 2027（美国化学会春季大会）|90",
-  "NGA Glass Fabricator (GFAB) Conference 2027|180"
+  "NGA Glass Fabricator (GFAB) Conference 2027|180",
+  "GAWDA East/Midwest Regional Meeting 2027|180",
+  "LASER World of PHOTONICS 2027（国际）|180"
  ],
  "shows_v2": 1,
  "reset_id": "2026-10-22-1",
@@ -8104,14 +8107,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797629846.4442139,
-   "CE|EO|O黄|与英|仁勋|代表|们与|伟达|勋对|国总|对话|总统|我通|普我|朗普|特朗|统特|美国|英伟|表们|达C|过代|通过|黄仁"
-  ],
-  [
-   1797630142.2286882,
-   "不得|不撤|协议|国了|国总|如果|就不|得不|总统|成某|撤离|无法|普如|朗普|果无|某种|法达|特朗|离韩|种协|统特|美国|议那|达成|那就|韩国"
-  ],
   [
    1797630144.1830401,
    "3亿|Bu|bl|e获|le|mb|um|亿美|信贷|元私|募信|化彭|彭博|推进|有化|私募|私有|美元|获3|贷推|进私"
@@ -11303,13 +11298,17 @@
   [
    1798120081.152232,
    "12|17|19|23|2月|3日|41|9之|FR|OF|R报|SO|一天|上个|个交|之前|交易|保隔|储数|利率|前一|国纽|夜融|天报|报4|担保|据上|据美|数据|日1|日担|易日|月2|率S|约联|纽约|美国|联储|融资|资利|隔夜"
+  ],
+  [
+   1798120761.7193837,
+   "00|03|04|0亿|0指|10|30|38|3亿|3双|40|49|4巴|83|9此|AC|Al|Br|C4|CA|Gr|Im|In|Pl|aG|al|an|c和|c股|ds|er|ia|lB|lc|lt|mp|nc|nd|ou|pI|pe|ra|ri|ro|sP|s股|tr|up|上涨|业十|个交|个股|为烟|争对|于平|于接|交易|交量|亿美|亿英|价上|价值|价涨|休市|伦敦|低于|值3|倾向|假期|元的|公司|六个|六日|出的|券交|前已|前收|前该|十年|双双|双走|双连|受竞|司表|向于|周四|和日|和法|和英|四提|国和|国股|圣诞|在圣|均水|多数|大的|富时|对手|将成|已休|巴黎|市伦|市周|市连|平个|平均|年来|并购|成为|成交|成将|所在|手A|指数|接受|提出|提前|收盘|收购|敦富|数上|数证|方案|方面|日上|日本|日走|时1|易所|易日|易达|最大|期前|本烟|来规|案若|模最|欧洲|此前|水平|法国|洲多|涨0|涨4|涨成|涨英|烟草|的价|的并|的收|盘双|示倾|竞争|第六|续第|美元|股价|股市|股方|若交|英国|英镑|草提|草行|行业|表示|规模|证券|诞假|该公|购交|购方|走高|达成|连续|量低|镑3|面I|高I|高欧|黎C"
+  ],
+  [
+   1798121181.0068147,
+   "In|Sp|Th|X作|ac|at|ce|eI|eX|fo|he|io|ma|nf|on|or|pa|rm|ti|业组|为新|了行|事件|于明|人工|件报|伟达|作为|入了|初启|前沿|加入|动T|发人|可能|启动|告框|员加|和S|在开|坛前|坛正|坛的|型论|工智|年初|开发|成员|报告|新成|明年|智能|架可|架英|框架|模型|正在|沿模|的人|组织|织前|能事|能于|英伟|行业|论坛|达和"
   ]
  ],
  "futu": [
-  "futu:1008098038",
-  "futu:1008100058",
-  "futu:1008099723",
-  "futu:1008099235",
   "futu:1008099206",
   "futu:1008099148",
   "futu:1008100609",
@@ -12105,7 +12104,11 @@
   "futu:1008251448",
   "futu:1008252372",
   "futu:1008252293",
-  "futu:1008252256"
+  "futu:1008252256",
+  "futu:1008253224",
+  "futu:1008253210",
+  "futu:1008252993",
+  "futu:1008252746"
  ],
  "news_recent": [
   [
