@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217046",
   "wscn:3217044",
   "wscn:3217059",
   "wscn:3217058",
@@ -1709,7 +1708,8 @@
   "wscn:3220398",
   "wscn:3220418",
   "wscn:3220423",
-  "wscn:3220433"
+  "wscn:3220433",
+  "wscn:3220437"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3629,7 +3629,7 @@
   "market_close:2026-12-23",
   "movers_post:2026-12-23"
  ],
- "earnings_last_check": 1798112623.1091654,
+ "earnings_last_check": 1798113252.9188278,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4076,7 +4076,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798111522.5490155,
+ "gas_last_check": 1798112771.0917945,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4186,7 +4186,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiVEFVX3lxTE1GeWVoWjBkcDFvSmZiMndrVlJLbWEweVBscHA2dzZFbDZ6NF9LZnZpYUxsTzhVUVBCUGhsX01PY05zcUpOSW02dFY4MjRtcEdTSVdGMA",
   "gas:CBMiwwFBVV95cUxPSnJhbU05NjJ3T2Y4OWVIc1k4ZUhiVnlvSmJlblNLalBqd3BiMEtjT2pPNEYzTkRmMVhkZmdDZURtQWZVdjJta3Z5NTVQY1Q1WGdDUWZmRHBTcjg0cnJIakFZd3RBNExORnEtNE02N3VXT3F4UG8zTGRrMWNDSVY2Wi1MVV8xdEE0OE5TdXVlZ0Q5c2JGU3UtT2pDX0tPQ2g0NFo1QnZFa0pkcVJNRUNOTjBaODUzSVRoVXNfOG5hRWRZOEk",
   "gas:CBMinAFBVV95cUxQVW1FZlIyNC1ZYUktOG1NM09BWG55NzlheVNhNGdPSk1tVVNkT0w1RFFkOHp6Mzh6UXJ3blN5UDBXYU1BbUFBTW1ndlRteENMTXZsTkUxLWstclZxaGJkZEtnaUZZWXI3Yko3dGlaVG1uNDk1aF8tN251MlJyNWs4UWZVYU1tTzFNTzcxOW90RV9VdzFJSjdaNmlCa2o",
   "gas:CBMimgFBVV95cUxQOWxqaGRxbExfbWpNcG16Qi10R25kY1lBZGp0UXlPZmd1MEtfcFpZd051UWlXUWNGVk9KN0NpYnFNVzNyZk1BX2Z4YXc3TmtmLUdTaThiUnRsZkFVSzFrellPYUFVNHAxU1NBS3QtNVRFeFdtclQ2MmliWkxVdC02QnRQcUFncHY3X0FZLVZsTEVMUjVCMkxGTnNB",
@@ -4985,7 +4984,8 @@
   "gas:CBMimwFBVV95cUxQNHZURG80YUVTalliTXVrRGoyZ0Q2NktGVDNHa2V6VlpzQlFfOEpzVEZCTEZBQkV5TkV1WkZKMUNObDNrYUIwM09VTWh3b3ZHcVB5aG5QWUpMMFZZbmhZZlpFcGstTjUwU2xTZ191MEwyUmJCOXR0LTg2Y2hCcHFuSUd0WVgtMlZlbDlsaldTZGN5NzhSSDZMeTV6VQ",
   "gas:CBMiqgFBVV95cUxQRzFpNTFhUVBncVJrNFlMeXZNUGhYRlVzTm81SURqckFOQ3FJUHJQbnlCbm9qNXlGQlp2SnUtdjZScVhmQmQ0T3dXbVpmNjRuTVpmYjBkMEpTLVlUbVBLeWl2Rk14RmJpcUwyQUlidEJXNk40cGZZSGhCZFZSdkJ0VTdKS3B6cmhVZ0FSU1FkbHBRWGZpVXZSSW9HZzB0Q3VZWXhxRzdHQnhCUQ",
   "gas:CBMimgFBVV95cUxQMlBBSFBXVmFCSTBLbW1pSHVTMnlrM2dOdlJEeEExMHUzS2dLNnlKLW1ZZFlYRHVHUVJadFRUeERZemdzMEdMaFFOQkQ3czAwUjdKWXRHUDhtRVVmdTVMVGNPQU8yM1k0TmxuUUsza0k2OUZzZHdTWXJwMUlEMU1wTXU4QkFsTVBrbEhtWFU0LUtGNm1NTlJmTzNB",
-  "gas:CBMisgFBVV95cUxPcXljNFJPdGJiQTlsZ0dTM25kYk1DenAxRDc4Snk4bTE4YzNhZnhuRlVENjVMTUgyQ2RnOHhXYVFCeV8wUzExN0cyd2liUXY1Nmw3dDZYck0xZmNNbnN1UXp5S2R4NktabjhOMjRpWFdtbmJld3kzOU5Wc0lkM3N4N1NUZ3hfTU9rZUZyVm0tRFZPaEJFbnZSelRSZTlnNnk1OWNvZWpVT29VMExfNTY1YzhR"
+  "gas:CBMisgFBVV95cUxPcXljNFJPdGJiQTlsZ0dTM25kYk1DenAxRDc4Snk4bTE4YzNhZnhuRlVENjVMTUgyQ2RnOHhXYVFCeV8wUzExN0cyd2liUXY1Nmw3dDZYck0xZmNNbnN1UXp5S2R4NktabjhOMjRpWFdtbmJld3kzOU5Wc0lkM3N4N1NUZ3hfTU9rZUZyVm0tRFZPaEJFbnZSelRSZTlnNnk1OWNvZWpVT29VMExfNTY1YzhR",
+  "gas:CBMirgFBVV95cUxQQXFPNkM5RDBaYTdnRnYyUGd4MVZYck1XT3ZJdkdwNVBRTjc1RkJmVjF2eUwwS0R3Q2MzQjBsbnBRQVJKT1FUSk9JZFVSRXBPTDM2U1BlblBacm53bXR2Tk9MUWg5eHRuemUyOEZXeDBBdkU1U2pmclZwa2pMazhuVW94VXdobkprTko3OGpjQnJGRUx4WFJDTXEtbTM3Q2pkX0w5UlNzdERTbU80TUE"
  ],
  "shows_last_day": "2026-12-23",
  "shows_init": "2026-10-22",
@@ -8103,18 +8103,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797628285.8944032,
-   "与李|保持|关系|国总|在明|好关|总统|持良|明保|普与|朗普|李在|特朗|统特|美国|良好"
-  ],
-  [
-   1797628398.233939,
-   "0个|0合|0天|15|18|1的|1美|30|50|7月|80|AI|FA|FF|FR|I旗|Ro|R因|R在|bo|cs|ic|ob|ot|sF|ti|下机|不再|不合|不同|与常|业务|个交|临直|买盘|于1|于F|交易|享有|人子|今年|以恢|价不|价连|低买|低于|元收|克新|克最|公司|其不|再享|况不|刚完|到纳|务执|反向|司F|司表|合1|合规|同由|向拆|器人|因股|在今|复合|天合|子公|完成|宽限|将继|市风|常规|年7|恢复|情况|成1|执行|拆股|拉第|据纳|接退|推进|收到|斯达|新规|旗下|日低|易日|最低|月刚|有常|期面|未来|机器|来F|根据|法拉|由于|的1|的反|盘价|直接|知与|示将|第未|纳斯|继续|续3|续推|美元|股价|股根|行以|表示|规其|规宽|规情|规的|规通|达克|进业|连续|退市|通知|限期|险公|面临|风险"
-  ],
-  [
-   1797628399.6789246,
-   "一份|一段|与加|东西|了我|仍有|以与|们想|们被|们需|任何|份合|但必|何我|判仍|加拿|协议|可以|合适|国可|国总|坑了|大没|大的|大达|必须|总统|想扯|成协|我们|扯平|拿大|是一|普加|有一|有任|朗普|段路|没有|特朗|的东|的协|的谈|统特|美国|被坑|西与|要的|要走|议但|议我|谈判|走美|路要|达成|适的|需要|须是"
-  ],
   [
    1797628459.1374905,
    "05|12|16|18|23|2月|2科|2网|32|5表|69|8日|9半|ET|F可|F普|F涨|TF|业E|五1|体E|半导|可选|周五|导体|技行|指数|收涨|数E|日美|普遍|月1|消费|涨0|涨1|涨2|涨能|源业|现靠|科技|络股|网络|美股|股指|股行|能源|行业|表现|费E|选消|遍收|靠后"
@@ -11302,14 +11290,21 @@
   [
    1798112440.8470278,
    "AO|ET|ME|Me|O发|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|下智|于任|人旗|任何|优于|何智|保护|发言|手机|护措|措施|施优|旗下|智能|的隐|眼镜|私保|能手|能眼|言人|镜的|隐私"
+  ],
+  [
+   1798113069.2030818,
+   "上保|人士|促美|保持|务卿|华尔|博弈|卿鲁|取长|古巴|国务|国国|国总|在对|士报|奥敦|对古|尔街|巴问|弈的|引消|心采|总统|息人|报援|报道|持耐|据华|援引|敦促|日报|普在|朗普|期博|比奥|消息|特朗|的策|策略|统特|美国|耐心|街日|道美|采取|长期|问题|题上|鲁比"
+  ],
+  [
+   1798113248.3818343,
+   "05|5至|内高|大至|幅扩|扩大|指期|日内|期货|涨幅|纳指|至0|至日|货涨|高点"
+  ],
+  [
+   1798113369.2076173,
+   "00|03|05|0指|3和|50|中分|分别|别涨|和0|和纳|大涨|幅盘|扩大|指数|指期|数期|普5|期货|标普|涨0|涨幅|盘中|纳指|货和|货扩"
   ]
  ],
  "futu": [
-  "futu:1008083930",
-  "futu:1008083929",
-  "futu:1008083840",
-  "futu:1008083475",
-  "futu:1008083333",
   "futu:1008083314",
   "futu:1008084871",
   "futu:1008084618",
@@ -12104,7 +12099,12 @@
   "futu:1008244740",
   "futu:1008244686",
   "futu:1008244617",
-  "futu:1008244472"
+  "futu:1008244472",
+  "futu:1008245949",
+  "futu:1008245932",
+  "futu:1008245828",
+  "futu:1008245598",
+  "futu:1008245392"
  ],
  "news_recent": [
   [
