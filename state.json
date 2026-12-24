@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217059",
-  "wscn:3217058",
   "wscn:3217057",
   "wscn:3217056",
   "wscn:3217055",
@@ -1709,7 +1707,9 @@
   "wscn:3220423",
   "wscn:3220433",
   "wscn:3220437",
-  "wscn:3220444"
+  "wscn:3220444",
+  "wscn:3220467",
+  "wscn:3220126"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3629,7 +3629,7 @@
   "market_close:2026-12-23",
   "movers_post:2026-12-23"
  ],
- "earnings_last_check": 1798117348.3217466,
+ "earnings_last_check": 1798118216.8572044,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4076,7 +4076,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798116479.3220103,
+ "gas_last_check": 1798117734.3981345,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4186,7 +4186,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi9gFBVV95cUxNb1BUQl93U1ltbktQVFpWd2ljVFM4Qm40N01taWkwSFVCUW1Gc2RzQjZQa0ZpdEItbnNpVFR3VWV5SHRUM3hwTXpPdDN3eUZjdlZMWXZoeDN1THRrc1hKR3ljOW9KODlWaWl4aDlnSzFEeV80b0U1V1RBSEJxQWNxTWNSUzhfSlZpelJfVFByM1RnRU5VTGU4a3RNRURZMThQWjhJOTN1WkpyTUNwNWFONUdQbmllS2YzMlVZTF9aUDhHSGgtQlpsblVjOU1UQlNONUotQ1dLZkxMd3lyOGtGamlEanp6Y3BOQWVtMzZHLWFna2FCdnc",
   "gas:CBMiwAFBVV95cUxORWNUQ0lnWXJmZ1R4ellaWmczNjE1VUM1dk9SU0gxbkt1LUozb3kxZXpXRnJUQ0oydkNBMDREcmVFRVZpUHpxRUhCR0l1T25TR3h4UTcyR2pxLXB2c1MxQmhIN2lkZTIxUmlVcTNXQTFFMmEzaW1JWHMwMWhlYktIeEpvRXM1b29ETlpzNGs4Qi1iZkh1Y2dvYXpYTXVob1BQcFhhVDdSZVRxV25tZTJDUjJGSDNybG5teDFYNlIwYzg",
   "gas:CBMiygFBVV95cUxOekhjalNNb2dheTFuTENVUjJYZ3FldG1FdmYwZm8xWktKYnJOTmVqSmtjcFVMc09Na21RZWNaTFdtYnQ0clBWMjdQN0FaN1g0ZDY3NGlqZTM5UGJFLV9PWGpydlYzVkhRaEY2cEFsaDk1blVVaFBEVFpxNmhWajRkSWVLY2Jpajd6UXZ5dUdLUmhOTGptRzhnQjh5c21iTFR6bU90azVqTTREaWU4S2dOVC1Bd3dXaHdza1lNUWNpWkNEVnQyTmZ0bU9B",
   "gas:CBMiowFBVV95cUxOLU81WkwxZVBPMkdNYlhWNC02MFpmSVEyaVFZVnNWM3hTOXM3RUNVTnFpUHZSdjJjTWpyUlhDTWdkQk5kUXpoNTVSTVU2VllkYmNHbC1GZ2lWXzFxUlhKcnZNSHpLUHg3V1k5dmt4VkhGZ1E1VjQ3YTBmaG5GRFZUdFlnX3VHNk5MWFd0X01XOXNpUmZaMjJxTnFKMVFRRXc2bVRN",
@@ -4985,7 +4984,8 @@
   "gas:CBMirgFBVV95cUxQQXFPNkM5RDBaYTdnRnYyUGd4MVZYck1XT3ZJdkdwNVBRTjc1RkJmVjF2eUwwS0R3Q2MzQjBsbnBRQVJKT1FUSk9JZFVSRXBPTDM2U1BlblBacm53bXR2Tk9MUWg5eHRuemUyOEZXeDBBdkU1U2pmclZwa2pMazhuVW94VXdobkprTko3OGpjQnJGRUx4WFJDTXEtbTM3Q2pkX0w5UlNzdERTbU80TUE",
   "gas:CBMimAFBVV95cUxQRjM4Tkg5X0V4dXQ4dHpvbG9NTFpzUTVtcXBsZV9zU0dMaHRGaWFHSVgxT3ppcGxGRUZpdDJFLVdwU2pGaTdKMW9qVEdpNV9NcF9MQjV0akgwSDlKRE9WRGdSN2toZkYzYlFfQmNBeHNpWk9kaTFtNXlxTzJZejU4dm9jczRzelpyWHZOblc3VjVhUGlIS1oxeQ",
   "gas:CBMicEFVX3lxTE42TzJxVHNhVWNveW83S3FjYWxBWlNBamdyeDcwVjlEQmtTdkFOeVFMYmQxXzZEZjhscGZzN0cxYXNzMU1Ba1pGaXhQcXlubVUxb1U4MVkxUWN3LVNpSXVVLWpqODhPVFZkU2ZaUHNfZUg",
-  "gas:CBMinwFBVV95cUxQT3VSMldQajFvNE1GcnE5UE5MZEw2WUpVQl9xODY3SmNMZENNWEVlWXJGLXlNemZRVlRfVzRTMm01THhlSFdYdzYwbG03Y0hVTW9INnY5cmhQVklidFgtUS12c2RYcjFaajFvWnZ4YmJfb29CajBETy1WTGNkOVJTQ1JRMVVJNVc4ZjFIWEhhQVJNaUV1ai1uMTNpSlU0Yk0"
+  "gas:CBMinwFBVV95cUxQT3VSMldQajFvNE1GcnE5UE5MZEw2WUpVQl9xODY3SmNMZENNWEVlWXJGLXlNemZRVlRfVzRTMm01THhlSFdYdzYwbG03Y0hVTW9INnY5cmhQVklidFgtUS12c2RYcjFaajFvWnZ4YmJfb29CajBETy1WTGNkOVJTQ1JRMVVJNVc4ZjFIWEhhQVJNaUV1ai1uMTNpSlU0Yk0",
+  "gas:CBMikwFBVV95cUxOUXBYeThxbkhNV1ZvTUh3ejFSdXNNTnVFbHQ1NG5TcUZjY2lHS1pKTGJqOUVtWnA0MnFUQkRfQm5USm9oNGhWMENrVHZrRjV3bVYycGlsanFhcEptTDFQODdnWHdJQ2FZSFU1eTJHUmxmTHhOdEh4OFlmQTlIRW1yLVhRR0xJTERDVzBwaXluT0tydnM"
  ],
  "shows_last_day": "2026-12-23",
  "shows_init": "2026-10-22",
@@ -6366,7 +6366,6 @@
   "tg:disclosetv/22466"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45824",
   "tg:insiderpaper/45822",
   "tg:insiderpaper/45821",
   "tg:insiderpaper/45820",
@@ -7165,7 +7164,8 @@
   "tg:insiderpaper/46679",
   "tg:insiderpaper/46678",
   "tg:insiderpaper/46680",
-  "tg:insiderpaper/46681"
+  "tg:insiderpaper/46681",
+  "tg:insiderpaper/46682"
  ],
  "opt_daily": "2026-12-23",
  "opt_flow_last": 1793045302.4056692,
@@ -8103,14 +8103,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797628973.345587,
-   "AI|I护|两党|人工|以两|们将|作的|党合|合作|国总|将以|工智|式推|总统|我们|护栏|推进|方式|普谈|智能|朗普|栏我|特朗|的方|统特|美国|能A|谈人"
-  ],
-  [
-   1797629279.65863,
-   "35|5年|CE|EO|H的|Lu|Ma|NH|UN|an|e获|gi|iM|ig|io|ne|ng|on|ui|了联|他枪|健康|刑超|前他|合健|官C|席执|年此|康U|执行|杀了|枪杀|此前|的首|联合|获刑|行官|超过|过3|首席"
-  ],
   [
    1797629335.0175633,
    "于贸|任归|克将|到商|务部|卢特|咎于|商务|团队|国总|将责|尼克|归咎|总统|易团|普没|有看|朗普|没有|特尼|特朗|看到|统特|美国|责任|贸易|部长|长卢"
@@ -11302,12 +11294,17 @@
   [
    1798117224.2218058,
    "02|20|27|7年|一时|一步|上升|下半|与长|主权|之间|价将|价是|价预|体主|供应|债与|债券|债务|债收|储加|出德|利率|券时|券而|加息|加的|务供|动美|化发|升推|半年|发达|变陡|可能|同时|周期|响期|回报|国债|国利|国国|国短|在2|在这|增加|外回|大收|将在|将趋|将进|差距|师指|师表|年下|年结|年美|应增|影响|得的|德意|志银|息周|意志|或将|扩大|投资|报策|持有|指出|指投|推动|收益|时期|时要|是指|曲线|有长|期上|期债|期国|期将|期限|权债|束同|步上|步消|求获|济体|消化|溢价|率之|率曲|率策|略师|的差|的影|的额|益率|着投|短期|示2|示随|策略|线变|线或|经济|结束|美国|美联|者持|者逐|而非|联储|能扩|获得|行美|行预|表示|要求|计将|计美|资者|趋陡|距可|达经|这一|进一|逐步|银行|长期|间的|限溢|陡期|陡策|随着|非短|预计|额外"
+  ],
+  [
+   1798118211.122059,
+   "02|0日|0月|10|1月|20|25|27|5年|7年|7月|下双|两国|中美|会晤|保持|元首|公告|公布|共同|共识|关公|关安|关系|内程|制保|务部|动双|双方|双边|发展|各自|合安|吉隆|同意|同推|告双|商务|商机|商联|商达|团队|国元|国内|在两|坡经|安排|定发|实延|密会|将根|将继|就吉|展商|山会|布落|年1|年7|序适|延期|延长|建设|引领|性沟|意延|成共|战略|所确|持建|据各|排延|排由|排相|推动|方元|方将|方经|日双|日延|时公|晤所|晤重|月1|月釜|期的|期达|机制|根据|沟通|由2|略引|的中|的战|的相|相关|确认|磋商|程序|稳定|系稳|经磋|经贸|继续|续通|美吉|美就|美经|联合|自国|至2|落实|要共|认的|设性|识同|识在|识的|贸关|贸团|贸磋|边经|达成|过中|迈阿|适时|通共|通过|重要|釜山|长双|长至|队经|阿密|隆坡|领下|首2|首迈"
+  ],
+  [
+   1798118271.1295958,
+   "0天|60|69|9千|上输|与电|业团|业控|严格|了严|于6|产地|以上|件涉|件该|伏及|体则|储能|全与|关键|准提|出台|分外|分电|则呼|则限|判定|制系|制造|力投|千伏|压器|原产|及以|及变|及工|变压|变器|口部|台新|吁平|呼吁|器电|器等|器逆|团体|国制|国拟|国能|地判|外国|天意|安全|定了|定于|定标|将开|工业|平衡|并设|开放|彭博|意见|投资|拟出|控制|提案|提议|放6|新规|施并|期行|标准|格的|案将|止进|求彭|池储|池逆|涉及|源部|电力|电池|电网|电设|的原|的变|禁止|等关|等美|系统|组件|统等|网组|美国|能及|能源|行业|衡安|见期|规则|规禁|议禁|设定|设施|该规|资需|输电|进口|逆变|造的|部分|部提|键电|限定|需求"
   ]
  ],
  "futu": [
-  "futu:1008096611",
-  "futu:1008096530",
-  "futu:1008095929",
   "futu:1008095930",
   "futu:1008097481",
   "futu:1008097340",
@@ -12104,13 +12101,12 @@
   "futu:1008249360",
   "futu:1008249250",
   "futu:1008249240",
-  "futu:1008249211"
+  "futu:1008249211",
+  "futu:1008250285",
+  "futu:1008250001",
+  "futu:1008249862"
  ],
  "news_recent": [
-  [
-   1797016598.8051336,
-   "comment cook does fed monetary not outlook policy"
-  ],
   [
    1797016653.108055,
    "balance business but cook fed financial household markets remains resilience resilient sheets strong system tied volatile"
@@ -15306,6 +15302,10 @@
   [
    1798069536.696615,
    "bigger biggest china fed federal isn president problem reserve trump"
+  ],
+  [
+   1798117494.947492,
+   "china chip com follow global how https impact insiderpaper laws read trade"
   ]
  ],
  "opt_daily_embed": {
