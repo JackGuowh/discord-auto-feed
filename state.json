@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798233600.6353364,
+ "congress_last_check": 1798235445.1885743,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3634,9 +3634,10 @@
   "movers_post:2026-12-24",
   "market_fg:2026-12-25",
   "movers_pre:2026-12-25",
-  "market_close:2026-12-25"
+  "market_close:2026-12-25",
+  "movers_post:2026-12-25"
  ],
- "earnings_last_check": 1798234586.6869998,
+ "earnings_last_check": 1798235445.5150585,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4083,7 +4084,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798233721.2875473,
+ "gas_last_check": 1798234964.560152,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11315,7 +11316,6 @@
   ]
  ],
  "futu": [
-  "futu:1008174000",
   "futu:1008174489",
   "futu:1008175186",
   "futu:1008175115",
@@ -12114,7 +12114,8 @@
   "futu:1008326536",
   "futu:1008326533",
   "futu:1008326562",
-  "futu:1008326682"
+  "futu:1008326682",
+  "futu:1008326718"
  ],
  "news_recent": [
   [
