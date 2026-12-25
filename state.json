@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217725",
   "wscn:3217724",
   "wscn:3217723",
   "wscn:3217722",
@@ -1709,7 +1708,8 @@
   "wscn:3221045",
   "wscn:3221048",
   "wscn:3221054",
-  "wscn:3221062"
+  "wscn:3221062",
+  "wscn:3221064"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15857",
   "tg:WatcherGuru/15856",
   "tg:WatcherGuru/15855",
   "tg:WatcherGuru/15854",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16966",
   "tg:WatcherGuru/16968",
   "tg:WatcherGuru/16969",
-  "tg:WatcherGuru/16970"
+  "tg:WatcherGuru/16970",
+  "tg:WatcherGuru/16971"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798215310.8962271,
+ "congress_last_check": 1798217118.7299747,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3635,7 +3635,7 @@
   "market_fg:2026-12-25",
   "movers_pre:2026-12-25"
  ],
- "earnings_last_check": 1798216295.232605,
+ "earnings_last_check": 1798216995.605116,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4082,7 +4082,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798215249.9148104,
+ "gas_last_check": 1798216455.2820663,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6371,7 +6371,8 @@
   "tg:disclosetv/22464",
   "tg:disclosetv/22465",
   "tg:disclosetv/22467",
-  "tg:disclosetv/22466"
+  "tg:disclosetv/22466",
+  "tg:disclosetv/22468"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45834",
