@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15836",
   "tg:WatcherGuru/15834",
   "tg:WatcherGuru/15847",
   "tg:WatcherGuru/15857",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16962",
   "tg:WatcherGuru/16963",
   "tg:WatcherGuru/16965",
-  "tg:WatcherGuru/16966"
+  "tg:WatcherGuru/16966",
+  "tg:WatcherGuru/16968"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3633,7 +3633,7 @@
   "market_close:2026-12-24",
   "movers_post:2026-12-24"
  ],
- "earnings_last_check": 1798175951.401621,
+ "earnings_last_check": 1798176878.7862186,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4080,7 +4080,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798175712.164337,
+ "gas_last_check": 1798176938.7959397,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11311,7 +11311,6 @@
   ]
  ],
  "futu": [
-  "futu:1008151715",
   "futu:1008151146",
   "futu:1008153390",
   "futu:1008154407",
@@ -12110,13 +12109,10 @@
   "futu:1008283614",
   "futu:1008283559",
   "futu:1008283983",
-  "futu:1008283914"
+  "futu:1008283914",
+  "futu:1008284331"
  ],
  "news_recent": [
-  [
-   1797017637.762546,
-   "9710 futures gas jan mmbtu nat nymex settle"
-  ],
   [
    1797018027.1533604,
    "around fed growth may range waller"
@@ -15312,6 +15308,10 @@
   [
    1798158146.4474065,
    "100 anthracite boom coal documents imports imposing make mines our signed tariff trump"
+  ],
+  [
+   1798176217.550451,
+   "2027 all elon everything humans musk outperform"
   ]
  ],
  "opt_daily_embed": {
