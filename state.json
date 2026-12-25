@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798196953.2102494,
+ "congress_last_check": 1798198754.1358345,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3633,7 +3633,7 @@
   "market_close:2026-12-24",
   "movers_post:2026-12-24"
  ],
- "earnings_last_check": 1798198497.1055882,
+ "earnings_last_check": 1798199238.8136733,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4080,7 +4080,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798197957.3111737,
+ "gas_last_check": 1798199174.5015826,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6372,7 +6372,6 @@
   "tg:disclosetv/22466"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45835",
   "tg:insiderpaper/45834",
   "tg:insiderpaper/45833",
   "tg:insiderpaper/45832",
@@ -7171,7 +7170,8 @@
   "tg:insiderpaper/46686",
   "tg:insiderpaper/46687",
   "tg:insiderpaper/46688",
-  "tg:insiderpaper/46689"
+  "tg:insiderpaper/46689",
+  "tg:insiderpaper/46690"
  ],
  "opt_daily": "2026-12-24",
  "opt_flow_last": 1793045302.4056692,
@@ -11311,10 +11311,6 @@
   ]
  ],
  "futu": [
-  "futu:1008169452",
-  "futu:1008169442",
-  "futu:1008169429",
-  "futu:1008169430",
   "futu:1008169431",
   "futu:1008169143",
   "futu:1008169137",
@@ -12110,7 +12106,11 @@
   "futu:1008311655",
   "futu:1008311646",
   "futu:1008311536",
-  "futu:1008311480"
+  "futu:1008311480",
+  "futu:1008313022",
+  "futu:1008312904",
+  "futu:1008312365",
+  "futu:1008312215"
  ],
  "news_recent": [
   [
