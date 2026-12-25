@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15855",
   "tg:WatcherGuru/15854",
   "tg:WatcherGuru/15853",
   "tg:WatcherGuru/15852",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16969",
   "tg:WatcherGuru/16970",
   "tg:WatcherGuru/16971",
-  "tg:WatcherGuru/16972"
+  "tg:WatcherGuru/16972",
+  "tg:WatcherGuru/16973"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798235445.1885743,
+ "congress_last_check": 1798237250.5601616,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3637,7 +3637,7 @@
   "market_close:2026-12-25",
   "movers_post:2026-12-25"
  ],
- "earnings_last_check": 1798237171.1186864,
+ "earnings_last_check": 1798237851.0353148,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4084,7 +4084,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798236184.5730543,
+ "gas_last_check": 1798237430.4677367,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7178,7 +7178,7 @@
   "tg:insiderpaper/46689",
   "tg:insiderpaper/46690"
  ],
- "opt_daily": "2026-12-24",
+ "opt_daily": "2026-12-25",
  "opt_flow_last": 1793045302.4056692,
  "opt_flow": [
   "2026-10-23:META:2026-10-26:C:647.5",
@@ -12119,10 +12119,6 @@
  ],
  "news_recent": [
   [
-   1797018031.1062477,
-   "50k fed growth job may monthly normal waller zero"
-  ],
-  [
    1797018085.440087,
    "control cook fed get inflation under"
   ],
@@ -15317,12 +15313,16 @@
   [
    1798204057.2664728,
    "$80 bug cash coinbase confirms corporate hacked million now patched through worth"
+  ],
+  [
+   1798237609.168312,
+   "access advanced bill chaos china chips president restricting signs trump warns"
   ]
  ],
  "opt_daily_embed": {
   "color": 8141549,
-  "title": "📊 昨日期权情绪（12月24日收盘）",
-  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.53** → 中性\n全市场 0.72 · 指数期权 0.74\n\n**VIX 恐慌指数** 14.82（-5.5%）\n期限结构：9 天 11.71 → 30 天 14.82 → 3 个月 18.71\n正常（远期高于近期，市场平稳）",
+  "title": "📊 昨日期权情绪（12月25日收盘）",
+  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.44** → 偏贪婪（买看涨的多）\n全市场 0.61 · 指数期权 0.74\n\n**VIX 恐慌指数** 14.82（-5.5%）\n期限结构：9 天 11.71 → 30 天 14.82 → 3 个月 18.71\n正常（远期高于近期，市场平稳）",
   "footer": {
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
