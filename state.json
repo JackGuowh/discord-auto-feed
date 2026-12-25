@@ -3633,7 +3633,7 @@
   "market_close:2026-12-24",
   "movers_post:2026-12-24"
  ],
- "earnings_last_check": 1798200960.4515693,
+ "earnings_last_check": 1798201826.5919507,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4080,7 +4080,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798200420.690357,
+ "gas_last_check": 1798201647.6068773,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11311,9 +11311,6 @@
   ]
  ],
  "futu": [
-  "futu:1008170195",
-  "futu:1008170181",
-  "futu:1008169937",
   "futu:1008169922",
   "futu:1008169883",
   "futu:1008169849",
@@ -12110,7 +12107,10 @@
   "futu:1008313622",
   "futu:1008313512",
   "futu:1008313440",
-  "futu:1008314732"
+  "futu:1008314732",
+  "futu:1008315201",
+  "futu:1008315167",
+  "futu:1008314835"
  ],
  "news_recent": [
   [
@@ -15322,5 +15322,5 @@
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
  },
- "opt_daily_posted": "2026-12-24"
+ "opt_daily_posted": "2026-12-25"
 }
