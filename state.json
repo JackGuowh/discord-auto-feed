@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43120",
   "truth:https://www.trumpstruth.org/statuses/43121",
   "truth:https://www.trumpstruth.org/statuses/43115",
   "truth:https://www.trumpstruth.org/statuses/43116",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44074",
   "truth:https://www.trumpstruth.org/statuses/44075",
   "truth:https://www.trumpstruth.org/statuses/44076",
-  "truth:https://www.trumpstruth.org/statuses/44077"
+  "truth:https://www.trumpstruth.org/statuses/44077",
+  "truth:https://www.trumpstruth.org/statuses/44078"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3632,9 +3632,10 @@
   "movers_pre:2026-12-24",
   "market_close:2026-12-24",
   "movers_post:2026-12-24",
-  "market_fg:2026-12-25"
+  "market_fg:2026-12-25",
+  "movers_pre:2026-12-25"
  ],
- "earnings_last_check": 1798206584.3644905,
+ "earnings_last_check": 1798207453.3380408,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4992,7 +4993,7 @@
   "gas:CBMidEFVX3lxTE5VeEdkNDhwRDNpcU9sZDh0ZWhKenRHZVNZMWlkUnRuM1ZNVHAzN1VJZGQwc3g3THVEX1FqVnZYNmpGNkxzMk81QUpKUTlIb0dmVVJzRjV5aVJwZEZBT3Z3TGdqM0g0RDF6ZjZPbzc2dTJkZmVK",
   "gas:CBMibkFVX3lxTE5vVHhoUzBBd3UxeHQwTXI1RXJkbVJ6S2tiOTV0SnVTaXRoakRqTVlkQm1GT200VXhnMGZwaWZkMzBFcjNsWEhGS09OaE1RZFdDeHZQSlExenJKeWZoUko1c0JXZjhUV1M2QXZQdmVB"
  ],
- "shows_last_day": "2026-12-24",
+ "shows_last_day": "2026-12-25",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -11312,8 +11313,6 @@
   ]
  ],
  "futu": [
-  "futu:1008171253",
-  "futu:1008171237",
   "futu:1008170823",
   "futu:1008170765",
   "futu:1008170748",
@@ -12111,7 +12110,9 @@
   "futu:1008318986",
   "futu:1008318501",
   "futu:1008319584",
-  "futu:1008319579"
+  "futu:1008319579",
+  "futu:1008319992",
+  "futu:1008319900"
  ],
  "news_recent": [
   [
