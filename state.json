@@ -86,9 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43117",
-  "truth:https://www.trumpstruth.org/statuses/43118",
-  "truth:https://www.trumpstruth.org/statuses/43119",
   "truth:https://www.trumpstruth.org/statuses/43114",
   "truth:https://www.trumpstruth.org/statuses/43144",
   "truth:https://www.trumpstruth.org/statuses/43145",
@@ -885,7 +882,10 @@
   "truth:https://www.trumpstruth.org/statuses/44078",
   "truth:https://www.trumpstruth.org/statuses/44079",
   "truth:https://www.trumpstruth.org/statuses/44081",
-  "truth:https://www.trumpstruth.org/statuses/44080"
+  "truth:https://www.trumpstruth.org/statuses/44080",
+  "truth:https://www.trumpstruth.org/statuses/44083",
+  "truth:https://www.trumpstruth.org/statuses/44082",
+  "truth:https://www.trumpstruth.org/statuses/44084"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217734",
   "wscn:3217732",
   "wscn:3217731",
   "wscn:3217740",
@@ -1709,7 +1708,8 @@
   "wscn:3221072",
   "wscn:3221077",
   "wscn:3221079",
-  "wscn:3221081"
+  "wscn:3221081",
+  "wscn:3221083"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3635,7 +3635,7 @@
   "market_fg:2026-12-25",
   "movers_pre:2026-12-25"
  ],
- "earnings_last_check": 1798222606.0615783,
+ "earnings_last_check": 1798223411.2047913,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -8113,10 +8113,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797847321.8436441,
-   "1吉|AM|En|MZ|NO|OV|Vi|XE|ZN|a宣|er|gy|is|ne|ra|rg|st|tr|y亚|亚州|亚马|先进|化反|反应|吉瓦|国宾|在美|块化|型模|堆项|夕法|宣布|宾夕|小型|尼亚|州推|布在|应堆|推进|模块|法尼|瓦先|美国|进1|进小|逊A|项目|马逊"
-  ],
-  [
    1797847381.7182996,
    "00|0兆|0小|10|12|2台|60|96|AM|E1|MZ|NO|O将|Vi|XE|ZN|a相|is|ra|st|tr|亚马|兆瓦|公司|关公|划通|包含|化反|协议|反应|台机|司计|含1|块化|型模|堆的|增无|实现|容量|将就|小型|就新|应堆|新增|新设|施实|施签|无碳|期购|机容|机组|模块|现9|瓦的|用X|电协|的新|的设|相关|碳装|签订|组采|装机|计划|订长|设施|购电|过包|逊A|通过|采用|量亚|长期|马逊"
   ],
@@ -11311,10 +11307,13 @@
   [
    1798221324.3904717,
    "00|0准|0美|30|3克|50|5克|下5|下跌|于5|以下|们正|价低|价格|低于|元以|元的|光投|克拉|准5|准新|向售|售价|培育|大跌|娘们|娘瞄|将目|投向|报报|报道|拉培|拉钻|据纽|新娘|格下|格大|正将|的5|目光|着3|瞄准|石价|石据|约邮|纽约|美元|育钻|跌3|跌准|道随|邮报|钻石|随着"
+  ],
+  [
+   1798223527.656313,
+   "04|10|12|15|1亿|23|2月|3日|4亿|55|59|9万|En|Me|a在|a新|a每|a的|di|ed|en|ep|et|eu|ia|ne|nt|pr|rM|re|r杂|ta|tr|ur|一份|一家|万美|与M|中披|了后|于1|交的|人民|亿元|仅一|付1|件显|份合|份新|体的|元E|元的|元约|光仅|具名|出版|分条|加州|北区|区法|区联|原告|合人|合同|同M|同曝|同的|名的|后者|向一|向美|告于|商E|国加|在与|地区|媒体|家媒|家未|就超|州北|币1|年费|年需|志出|披露|按照|授权|提交|支付|文件|新闻|日向|显示|曝光|月2|未具|机构|杂志|权合|权诉|权费|条款|构支|款原|每年|民币|法院|照这|版商|版权|的年|的授|的文|的新|的版|的部|示按|约合|美元|美国|者一|联邦|讼中|诉讼|费就|超1|这份|邦地|部分|闻授|闻机|院提|需向|露了"
   ]
  ],
  "futu": [
-  "futu:1008172976",
   "futu:1008172949",
   "futu:1008172948",
   "futu:1008173716",
@@ -12113,7 +12112,8 @@
   "futu:1008325032",
   "futu:1008324956",
   "futu:1008325200",
-  "futu:1008325268"
+  "futu:1008325268",
+  "futu:1008325589"
  ],
  "news_recent": [
   [
