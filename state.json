@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217732",
   "wscn:3217731",
   "wscn:3217740",
   "wscn:3217739",
@@ -1709,7 +1708,8 @@
   "wscn:3221077",
   "wscn:3221079",
   "wscn:3221081",
-  "wscn:3221083"
+  "wscn:3221083",
+  "wscn:3221084"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3635,7 +3635,7 @@
   "market_fg:2026-12-25",
   "movers_pre:2026-12-25"
  ],
- "earnings_last_check": 1798223411.2047913,
+ "earnings_last_check": 1798224279.0687594,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4082,7 +4082,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798222606.2428172,
+ "gas_last_check": 1798223859.7883878,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4192,7 +4192,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiVkFVX3lxTE1jTFk5VzlRTzEwaURnV3NiUDR6VHJOUXFzUUFxdEROa2FzVEtTVm4xQXluZlRlMEFlRlRtTlR2RU5qY3R4bWU1QVNLWEp6akRtdzhtNm93",
   "gas:CBMilAFBVV95cUxNUnVXSG45R09WLXBBTHVPOUlzbm1mMHNXZHlUZHM3MW5wOGIzbzhlU0F6cTdQQjg1QlV2ZVdDWEN2Wmctclo0SFA2U3RldGd5SnduUV9lVGxLblpBcnZjVzEtSUxlUGNCU3cxdlNMejk1Q09uNURQOEhnYTNfOW5UWXlGc0VZd2EwS3hfN1MyT2dwZGl0",
   "gas:CBMikAFBVV95cUxQREQzUXpSQjhzWURybU1xWmtnekQ5bk0wa2xQbFpWQXREcXlOTG93T3IyZmRSdlBZSWdVd2xkNV9idWJaR1ZHbUExQlJlWGV2ZjdtU2VXa1FPRlBKdXpmY0NORV9ZalhmYlN0UWpLWHE1OEdJdFp5MjBqQUNLb0tBX2dJQlVuZlV5dFBPWXlpcDk",
   "gas:CBMifEFVX3lxTE40Z3k0MlZxQzNmNFVsTWhJUDE0ZzJYdGE2NkNDZGJJcFh0RzNoektHWV9Wc1VNc3ZSek5paHRpVmNZbVZSNGl3dlFVTlJ1c1RmZWdqU0hGQ0t0OWZtamdIU3lZY1k0dVgtbVBxdVRZNlJEOW1IUmxObnZ3cGc",
@@ -4991,7 +4990,8 @@
   "gas:CBMid0FVX3lxTE56WkkwQmt5ZlZXaVBmbjl6TDRDd1hKa2toNkpsOGl4dDgxbUg3Y1ZUOGN5T2JYaGZaSzRpbkhVMjFXdTZzWGhMWmR4R3Z0MUhjNnlPZzFtb1FGNjNtUFVwcFdLWF81Y1RDSGw5MmVYSFVidlZFVElR",
   "gas:CBMidEFVX3lxTE5VeEdkNDhwRDNpcU9sZDh0ZWhKenRHZVNZMWlkUnRuM1ZNVHAzN1VJZGQwc3g3THVEX1FqVnZYNmpGNkxzMk81QUpKUTlIb0dmVVJzRjV5aVJwZEZBT3Z3TGdqM0g0RDF6ZjZPbzc2dTJkZmVK",
   "gas:CBMibkFVX3lxTE5vVHhoUzBBd3UxeHQwTXI1RXJkbVJ6S2tiOTV0SnVTaXRoakRqTVlkQm1GT200VXhnMGZwaWZkMzBFcjNsWEhGS09OaE1RZFdDeHZQSlExenJKeWZoUko1c0JXZjhUV1M2QXZQdmVB",
-  "gas:CBMib0FVX3lxTE9BSnhiZVdFMXFSTlMyVlQxcUlGWDJRSXlmWUlVODlUZENSOG9xOWNuN1F0ckoteU5SWEdRbnF4bUtvUmdIQS1udGtiLVg4YW9IT0hWVnMzS3QxV1Q1WEFlVHlfWkM3NjV1UnpHZ1lrNA"
+  "gas:CBMib0FVX3lxTE9BSnhiZVdFMXFSTlMyVlQxcUlGWDJRSXlmWUlVODlUZENSOG9xOWNuN1F0ckoteU5SWEdRbnF4bUtvUmdIQS1udGtiLVg4YW9IT0hWVnMzS3QxV1Q1WEFlVHlfWkM3NjV1UnpHZ1lrNA",
+  "gas:CBMid0FVX3lxTE9ILVBoTHF1eDFiTnJxdDZpRS1qOFlqajF1T25hd3ZfTlBvdWZBcUk0RTVVNW5tc3E0dDBQNTJ6R21rbE5TQmo4T0NEX0Q3WFRxWGxvWTk0MGVhTTBNOExxeTZTTHZKRGFRWk8yZkFQTlpacDNsXzUw"
  ],
  "shows_last_day": "2026-12-25",
  "shows_init": "2026-10-22",
@@ -8112,10 +8112,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797847381.7182996,
-   "00|0兆|0小|10|12|2台|60|96|AM|E1|MZ|NO|O将|Vi|XE|ZN|a相|is|ra|st|tr|亚马|兆瓦|公司|关公|划通|包含|化反|协议|反应|台机|司计|含1|块化|型模|堆的|增无|实现|容量|将就|小型|就新|应堆|新增|新设|施实|施签|无碳|期购|机容|机组|模块|现9|瓦的|用X|电协|的新|的设|相关|碳装|签订|组采|装机|计划|订长|设施|购电|过包|逊A|通过|采用|量亚|长期|马逊"
-  ],
   [
    1797847441.68157,
    "00|0兆|0年|19|20|90|AM|MZ|NO|O签|Vi|ZN|a亚|is|ra|st|tr|为期|亚马|兆瓦|协议|容量|年的|弗谷|期2|机容|比弗|瓦装|电力|电协|的电|的购|签署|署为|装机|议采|谷1|购比|购电|逊A|采购|量的|马逊"
@@ -11311,10 +11307,13 @@
   [
    1798223527.656313,
    "04|10|12|15|1亿|23|2月|3日|4亿|55|59|9万|En|Me|a在|a新|a每|a的|di|ed|en|ep|et|eu|ia|ne|nt|pr|rM|re|r杂|ta|tr|ur|一份|一家|万美|与M|中披|了后|于1|交的|人民|亿元|仅一|付1|件显|份合|份新|体的|元E|元的|元约|光仅|具名|出版|分条|加州|北区|区法|区联|原告|合人|合同|同M|同曝|同的|名的|后者|向一|向美|告于|商E|国加|在与|地区|媒体|家媒|家未|就超|州北|币1|年费|年需|志出|披露|按照|授权|提交|支付|文件|新闻|日向|显示|曝光|月2|未具|机构|杂志|权合|权诉|权费|条款|构支|款原|每年|民币|法院|照这|版商|版权|的年|的授|的文|的新|的版|的部|示按|约合|美元|美国|者一|联邦|讼中|诉讼|费就|超1|这份|邦地|部分|闻授|闻机|院提|需向|露了"
+  ],
+  [
+   1798224036.5737274,
+   "AI|An|I公|I分|I安|I是|I研|Op|SI|Sp|X和|ac|ce|c又|eX|en|hr|ic|nA|nt|op|pa|pe|pi|ro|th|为本|为物|为认|为谷|主义|主张|义者|乏足|人为|人工|人拉|从O|从零|以人|们是|佩奇|做到|克回|全缺|公司|其人|出来|分拆|创始|创建|创立|初创|到我|力做|力的|又从|发能|司从|合创|后来|否有|和特|回应|因为|因我|够重|奇对|奇曾|如果|始人|始创|它们|安全|对A|对其|工智|应对|建S|开始|张以|当初|我为|我主|我当|拆出|拉它|拉里|斯克|斯拉|是否|是因|智能|曾因|有能|有超|本而|来A|果让|歌联|物种|特斯|现有|疑如|的质|研发|种主|称我|立O|级智|缺乏|者后|而佩|而称|联合|能A|能S|能力|视而|认为|让现|谷歌|质疑|超级|足够|里佩|重视|零开|马斯"
   ]
  ],
  "futu": [
-  "futu:1008172949",
   "futu:1008172948",
   "futu:1008173716",
   "futu:1008173497",
@@ -12113,7 +12112,8 @@
   "futu:1008324956",
   "futu:1008325200",
   "futu:1008325268",
-  "futu:1008325589"
+  "futu:1008325589",
+  "futu:1008325764"
  ],
  "news_recent": [
   [
