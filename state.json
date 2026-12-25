@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15847",
   "tg:WatcherGuru/15857",
   "tg:WatcherGuru/15856",
   "tg:WatcherGuru/15855",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16965",
   "tg:WatcherGuru/16966",
   "tg:WatcherGuru/16968",
-  "tg:WatcherGuru/16969"
+  "tg:WatcherGuru/16969",
+  "tg:WatcherGuru/16970"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3633,7 +3633,7 @@
   "market_close:2026-12-24",
   "movers_post:2026-12-24"
  ],
- "earnings_last_check": 1798203375.1479955,
+ "earnings_last_check": 1798204180.37418,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4080,7 +4080,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798202899.053209,
+ "gas_last_check": 1798204118.6450698,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11311,9 +11311,6 @@
   ]
  ],
  "futu": [
-  "futu:1008169817",
-  "futu:1008169671",
-  "futu:1008170722",
   "futu:1008170703",
   "futu:1008170303",
   "futu:1008170290",
@@ -12110,13 +12107,12 @@
   "futu:1008314835",
   "futu:1008316142",
   "futu:1008315635",
-  "futu:1008316641"
+  "futu:1008316641",
+  "futu:1008317667",
+  "futu:1008317328",
+  "futu:1008317169"
  ],
  "news_recent": [
-  [
-   1797018029.173546,
-   "address but can churn concerned enough fed labor market monetary not policy problem there waller"
-  ],
   [
    1797018031.1062477,
    "50k fed growth job may monthly normal waller zero"
@@ -15312,6 +15308,10 @@
   [
    1798202509.8578174,
    "2026 act cause chains chaos china commerce control countermeasures export firmly global huge implemented legislation ministry modernization opposes resolute shocks supply take"
+  ],
+  [
+   1798204057.2664728,
+   "$80 bug cash coinbase confirms corporate hacked million now patched through worth"
   ]
  ],
  "opt_daily_embed": {
