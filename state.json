@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217707",
-  "wscn:3217706",
   "wscn:3217719",
   "wscn:3217718",
   "wscn:3217715",
@@ -1709,7 +1707,9 @@
   "wscn:3221007",
   "wscn:3221006",
   "wscn:3221015",
-  "wscn:3221013"
+  "wscn:3221013",
+  "wscn:3221025",
+  "wscn:3221021"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798206105.0323796,
+ "congress_last_check": 1798207952.5762486,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3635,7 +3635,7 @@
   "market_fg:2026-12-25",
   "movers_pre:2026-12-25"
  ],
- "earnings_last_check": 1798207453.3380408,
+ "earnings_last_check": 1798208132.191196,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4082,7 +4082,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798206584.7849047,
+ "gas_last_check": 1798207831.8256845,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4192,7 +4192,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMihwFBVV95cUxQeG9rMFJaSzRlODZ5ZE9GcEVSbWpVMnR2T2NmSnduU0g5T2MyOXpITm15Y0pJdk1sQ1JwUXFwMTZKYWZJWWJHUGVCVVlpQXMwMmJqTllmTGI1UUtWMWlGVHA2cTgtV2N3aEJWOUcwdGpWRHplV1VnS0xjc0lLbnpaSlU0NVFsU0k",
   "gas:CBMiVkFVX3lxTE1jTFk5VzlRTzEwaURnV3NiUDR6VHJOUXFzUUFxdEROa2FzVEtTVm4xQXluZlRlMEFlRlRtTlR2RU5qY3R4bWU1QVNLWEp6akRtdzhtNm93",
   "gas:CBMilAFBVV95cUxNUnVXSG45R09WLXBBTHVPOUlzbm1mMHNXZHlUZHM3MW5wOGIzbzhlU0F6cTdQQjg1QlV2ZVdDWEN2Wmctclo0SFA2U3RldGd5SnduUV9lVGxLblpBcnZjVzEtSUxlUGNCU3cxdlNMejk1Q09uNURQOEhnYTNfOW5UWXlGc0VZd2EwS3hfN1MyT2dwZGl0",
   "gas:CBMikAFBVV95cUxQREQzUXpSQjhzWURybU1xWmtnekQ5bk0wa2xQbFpWQXREcXlOTG93T3IyZmRSdlBZSWdVd2xkNV9idWJaR1ZHbUExQlJlWGV2ZjdtU2VXa1FPRlBKdXpmY0NORV9ZalhmYlN0UWpLWHE1OEdJdFp5MjBqQUNLb0tBX2dJQlVuZlV5dFBPWXlpcDk",
@@ -4991,7 +4990,8 @@
   "gas:CBMipgJBVV95cUxQalRlYWR5czNERTFoRkpRRmdxbWdQZTE2cHE2bi1zSTBNT3NBTE54cDRPSWpQUk9HWmk5STdwcUtfamk2SnF4ejQzend6M05kVW5WY0FvY1FPTVprYXYxZG1HTnlFZDN1S2hjaW54d296MEpIVDN1S3RMak5wZ3Y5UUZPaU9ma1hSV1NKMFhTZ0dEbjhfSjZyZVFmUm1SWDhQSjBZclJacWpUN0ZneE81ekw3eEQ5YndXZTZaaXpiQXBWUWd3eU10Z0g2NnVGQ2lrV0hJUGlwZ0l0Yzg5SXNLNHJ1V1dsWExVcTFpZDJFR21qYkEzMFdDUDhXMHJkRUl3VzZDTXpYTDIwNzVFTEo0Zl90eHF2MlNpU0pIbmZVOVd4ZHNRLXfSAasCQVVfeXFMT2ZqTXcwU2FxcWRBajkwQWgwNHlOUElic1V6RE9ocDdyNEI4SjIzRHBXQjhGeVJWMVVuSjV1LVpfLXY0ZVhJd0d1YS13NXpKdm5KUkwtcFBIVnZvYkxMZGxXQ2tGRkk3cVhOVV9tcU54Qm5ldldwTmtSal83S3R0MXg2RzA1NGF6eTVPYUF6b1lHNzJaY1JwOWdPUWZHZHh6cWIyUU9hTkozai1zcnphQUo1b3lESmVrbjlBSWJBZXo2VUZ4Vzg4X2RQNnZhNVlteWN0MG9KZTlrQ2pHZnBKaV9qeUlsS0tpT1ZEcVJZTWY0bUlnQmpJaHZMTzQzdkgzWmJmUTV1cmd2M3RPZnlpVUd0VDhmWTdNc0pMUUxLRzRGaEpqYmd3TktKSnM",
   "gas:CBMid0FVX3lxTE56WkkwQmt5ZlZXaVBmbjl6TDRDd1hKa2toNkpsOGl4dDgxbUg3Y1ZUOGN5T2JYaGZaSzRpbkhVMjFXdTZzWGhMWmR4R3Z0MUhjNnlPZzFtb1FGNjNtUFVwcFdLWF81Y1RDSGw5MmVYSFVidlZFVElR",
   "gas:CBMidEFVX3lxTE5VeEdkNDhwRDNpcU9sZDh0ZWhKenRHZVNZMWlkUnRuM1ZNVHAzN1VJZGQwc3g3THVEX1FqVnZYNmpGNkxzMk81QUpKUTlIb0dmVVJzRjV5aVJwZEZBT3Z3TGdqM0g0RDF6ZjZPbzc2dTJkZmVK",
-  "gas:CBMibkFVX3lxTE5vVHhoUzBBd3UxeHQwTXI1RXJkbVJ6S2tiOTV0SnVTaXRoakRqTVlkQm1GT200VXhnMGZwaWZkMzBFcjNsWEhGS09OaE1RZFdDeHZQSlExenJKeWZoUko1c0JXZjhUV1M2QXZQdmVB"
+  "gas:CBMibkFVX3lxTE5vVHhoUzBBd3UxeHQwTXI1RXJkbVJ6S2tiOTV0SnVTaXRoakRqTVlkQm1GT200VXhnMGZwaWZkMzBFcjNsWEhGS09OaE1RZFdDeHZQSlExenJKeWZoUko1c0JXZjhUV1M2QXZQdmVB",
+  "gas:CBMib0FVX3lxTE9BSnhiZVdFMXFSTlMyVlQxcUlGWDJRSXlmWUlVODlUZENSOG9xOWNuN1F0ckoteU5SWEdRbnF4bUtvUmdIQS1udGtiLVg4YW9IT0hWVnMzS3QxV1Q1WEFlVHlfWkM3NjV1UnpHZ1lrNA"
  ],
  "shows_last_day": "2026-12-25",
  "shows_init": "2026-10-22",
@@ -8111,10 +8111,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797827463.2733946,
-   "00|09|0中|0欧|0美|0英|11|12|13|19|1月|21|23|2月|30|90|BI|CB|I零|下均|中国|为北|了解|京时|以下|价利|信小|信心|值2|值微|储全|元区|全国|关注|内请|初值|利率|加哥|动指|北京|区1|历了|哥联|售差|售销|国1|国活|场报|均为|小程|差值|市场|序搜|微信|心指|报价|指数|提醒|搜索|数2|数初|日内|时间|更多|月C|月消|月芝|月贷|欧元|款市|注以|活动|消费|点关|率1|程序|索见|美国|者信|联储|芝加|英国|见闻|解更|请重|贷款|费者|醒日|重点|销售|间0|闻历|零售"
-  ],
   [
    1797828286.6316075,
    "An|c美|hr|ic|nt|op|pi|ro|th|夜盘|大至|幅扩|扩大|盘跌|美股|股夜|至近|跌幅|近4"
@@ -11310,10 +11306,13 @@
   [
    1798206461.6453986,
    "01|02|0美|10|12|19|1月|1这|20|22|25|2月|3月|51|52|55|5年|5美|6美|86|95|一家|一数|上涨|下调|下降|个季|为每|也低|买家|二个|于1|于生|产商|人士|付每|付的|以来|价格|价这|低于|低水|元也|元以|元的|全球|准价|出的|分日|创2|初提|判大|前季|升水|同意|向一|吨1|吨2|吨8|商支|商最|基准|士透|大幅|字低|季度|家全|家已|家正|就1|已同|幅下|平路|年1|并创|度下|度当|当前|当时|志着|情人|意就|报价|报道|据知|提出|支付|数字|日本|时为|最低|最初|月季|月期|月的|月至|期间|本买|本铝|来的|标志|格上|正谈|每吨|水平|水据|水较|水连|涨较|球生|生产|的升|的报|的最|的每|的船|着铝|知情|第二|续第|美元|至3|船货|调铝|谈判|货向|路透|较基|较当|这一|这标|连续|透露|道部|部分|铝买|铝升|间支|降5|降并|露部"
+  ],
+  [
+   1798207529.6288905,
+   "AI|I安|I怀|I的|一位|一议|一项|三分|上持|不清|与发|业以|中心|之二|了一|二的|于同|人工|人类|人美|代言|令英|以及|任与|伯纳|位政|何种|作出|保型|信任|全原|公开|其选|出的|分之|则公|前作|力于|包括|原则|及对|发展|同时|同的|员在|员尚|和英|国A|国和|国政|国议|国选|在这|场近|型数|失业|契约|姆令|威胁|存续|安全|宣布|对人|尚未|就A|展技|工智|已逐|布了|并不|并宣|府已|建信|开表|心的|怀有|怀疑|态英|恐惧|惧包|承诺|技术|括失|持何|持环|据中|支持|政府|政治|数据|时构|智能|有相|未就|本国|术并|构建|楚本|民对|民并|治代|派苦|清楚|渐疏|环保|疏远|疑派|的契|的威|的恐|的承|的监|的英|监管|相同|种立|立场|等一|管A|类存|纳姆|续的|美国|而致|胁英|能A|致力|苦等|英国|表态|言人|议员|议题|诺转|转而|近三|这一|远其|选前|选民|逐渐|项支|题上"
   ]
  ],
  "futu": [
-  "futu:1008170823",
   "futu:1008170765",
   "futu:1008170748",
   "futu:1008171894",
@@ -12112,7 +12111,8 @@
   "futu:1008319584",
   "futu:1008319579",
   "futu:1008319992",
-  "futu:1008319900"
+  "futu:1008319900",
+  "futu:1008320791"
  ],
  "news_recent": [
   [
