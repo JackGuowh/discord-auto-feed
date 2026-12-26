@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217748",
   "wscn:3217747",
   "wscn:3217757",
   "wscn:3217755",
@@ -1709,7 +1708,8 @@
   "wscn:3221212",
   "wscn:3221213",
   "wscn:3221236",
-  "wscn:3221241"
+  "wscn:3221241",
+  "wscn:3221248"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798285079.216119,
+ "congress_last_check": 1798286917.445722,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3637,7 +3637,7 @@
   "market_close:2026-12-25",
   "movers_post:2026-12-25"
  ],
- "earnings_last_check": 1798285935.9069536,
+ "earnings_last_check": 1798286860.6410747,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4084,7 +4084,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798285575.8608701,
+ "gas_last_check": 1798286797.4448779,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4194,7 +4194,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMifEFVX3lxTE40Z3k0MlZxQzNmNFVsTWhJUDE0ZzJYdGE2NkNDZGJJcFh0RzNoektHWV9Wc1VNc3ZSek5paHRpVmNZbVZSNGl3dlFVTlJ1c1RmZWdqU0hGQ0t0OWZtamdIU3lZY1k0dVgtbVBxdVRZNlJEOW1IUmxObnZ3cGc",
   "gas:CBMidkFVX3lxTE53SUI5TjZYR3RGSGdrQXJuZzQyeFBlbTRaMERIVHRnbXd1N2pIVzdWQzRyRVQ2TG1wVDBkanBRWjBTRDRFYVZpYmdIakx2S19YY0ppMncxcldPRC1mU1NHaHVzQXIyRk1sLWV1WXUzR2NWMk9XdUE",
   "gas:CBMi-AFBVV95cUxOY3EzczBvTVFRS1ZDMzIzdUpmMHMzcnUxOGVVdDBWVFN0OWZJQ2FsYWpxUklJRzcxTFRadnU4OE5oWU5jcmUzcHBHMURFUXJTY3dxaFZBYXMtZlFOT2hILU5qVHBnVXdiTzd2RlJ2MUNhdmdzMXA1VzZNMUZmUEJHcXdiRm94Ul92WHdUdVZiTzAzVDRQV3A2QXUyLVBMVDhlUm5WcEtlcVBGanQ5OE52OFlHeWlWZ0tOVk8zUFBIcjRvOXhiX3U1VEVNdmo2TzA3bHh2S3hmZVNLeEZNRVFndHNDUVlUcEQ1eVlzdUpIMk80TTNld0ZPXw",
   "gas:CBMiU0FVX3lxTE9NeDk5ZWhlV1hsOTdyX09KUDQyV2tDRm43cVBIY2FGUm5DVWdXRFdhX2c1dzhyT1hzNFFPRWVLeDlQelhOellkZFozaENBSnVVaWNB",
@@ -4993,7 +4992,8 @@
   "gas:CBMib0FVX3lxTE9BSnhiZVdFMXFSTlMyVlQxcUlGWDJRSXlmWUlVODlUZENSOG9xOWNuN1F0ckoteU5SWEdRbnF4bUtvUmdIQS1udGtiLVg4YW9IT0hWVnMzS3QxV1Q1WEFlVHlfWkM3NjV1UnpHZ1lrNA",
   "gas:CBMid0FVX3lxTE9ILVBoTHF1eDFiTnJxdDZpRS1qOFlqajF1T25hd3ZfTlBvdWZBcUk0RTVVNW5tc3E0dDBQNTJ6R21rbE5TQmo4T0NEX0Q3WFRxWGxvWTk0MGVhTTBNOExxeTZTTHZKRGFRWk8yZkFQTlpacDNsXzUw",
   "gas:CBMiWEFVX3lxTE1pRU9OQXBqbnlKQUFZRGt1cW1Jb1hTT1pHOGZJLXVGWnZsbTlZYmRNYkVCUlFqU0x4bmpUeVJ1U0FfR1VZY0ctWUNCT3pBaWpFVmtwY1dHUWY",
-  "gas:CBMimwFBVV95cUxPa2hvX2lPdU1YUE0wSHZhbHlHbXZSajFBMkJwY1c4YlhRZnJQekNLM1EzOEFDeGpFY0doY0FuNWxUY0FWS2YyMC1HVk5RUjh0NDd6Z1F2VnJaMUNQZlZibEtwd1RoNmlOcU1xNG4yWExqdlRicUZwMEVZeENXMzB1MXZKR0FhaW5UbmZlLXJVdTZGdk01UkRyOXNqZw"
+  "gas:CBMimwFBVV95cUxPa2hvX2lPdU1YUE0wSHZhbHlHbXZSajFBMkJwY1c4YlhRZnJQekNLM1EzOEFDeGpFY0doY0FuNWxUY0FWS2YyMC1HVk5RUjh0NDd6Z1F2VnJaMUNQZlZibEtwd1RoNmlOcU1xNG4yWExqdlRicUZwMEVZeENXMzB1MXZKR0FhaW5UbmZlLXJVdTZGdk01UkRyOXNqZw",
+  "gas:CBMiWkFVX3lxTE9ZSW5RSV84ck9qQkhHU0ZGWWNVaHJKNS0xdl9CZzFwdUxhT0x2aDg5Tk5YamRNeEJHZWNjOW9wMkQ0OFRsMzB3UFlIQ1cxOGREX3RHRTNZOXZPZw"
  ],
  "shows_last_day": "2026-12-25",
  "shows_init": "2026-10-22",
@@ -8114,10 +8114,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797856858.0230827,
-   "00|0美|12|15|20|50|MU|O目|UO|下调|从1|价从|元下|光科|将美|技M|斯研|标价|格斯|目标|研究|科技|究将|美元|美光|至1|调至|阿格"
-  ],
   [
    1797857780.3840866,
    "I超|SI|中心|为创|伙伴|伴加|作为|作伙|入白|创始|力中|加入|动力|劳动|合作|始合|宫S|文作|智能|甲骨|白宫|级智|能劳|超级|骨文"
@@ -11313,11 +11309,13 @@
   [
    1798286052.5708623,
    "0米|18|25|3天|50|8时|Ba|Ja|Za|ai|al|an|b其|di|id|i旗|ka|lJ|lZ|nk|no|ou|ub|下的|下知|与大|业工|主旅|之后|也无|事所|于事|于扎|从当|企业|伊拉|伊迪|作的|使馆|保持|储户|克真|其所|内取|内彻|再后|出各|南方|取出|各自|名企|后再|后悔|员工|周边|国大|在3|在扎|地时|大使|天内|少2|居民|属于|工作|工必|巴格|底离|当地|彻底|必须|悔也|户必|所有|扎伊|拉克|持至|方银|旅称|旗下|无济|时起|时间|最迟|有储|有在|期之|格达|民必|济于|的南|的员|的资|的距|真主|知名|离职|离隶|称巴|米的|美国|自的|至少|行B|资金|起与|距离|边居|达美|迟在|迪a|迪旗|逾期|金逾|银行|间1|隶属|须从|须在|须最|馆保|馆周"
+  ],
+  [
+   1798286734.0919144,
+   "下令|令在|伊拉|保措|克内|全境|全部|内政|国家|在巴|境部|安保|安全|家通|巴格|并收|报道|拉克|据国|措施|收紧|政部|格达|社报|紧安|署安|讯社|达全|通讯|道伊|部署|部长|部队|长下|队并"
   ]
  ],
  "futu": [
-  "futu:1008188535",
-  "futu:1008188438",
   "futu:1008189357",
   "futu:1008189201",
   "futu:1008189143",
@@ -12115,7 +12113,9 @@
   "futu:1008333558",
   "futu:1008333533",
   "futu:1008333523",
-  "futu:1008333504"
+  "futu:1008333504",
+  "futu:1008333647",
+  "futu:1008333646"
  ],
  "news_recent": [
   [
