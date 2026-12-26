@@ -3637,7 +3637,7 @@
   "market_close:2026-12-25",
   "movers_post:2026-12-25"
  ],
- "earnings_last_check": 1798300436.3349996,
+ "earnings_last_check": 1798301362.852318,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6378,7 +6378,6 @@
   "tg:disclosetv/22469"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45832",
   "tg:insiderpaper/45831",
   "tg:insiderpaper/45830",
   "tg:insiderpaper/45829",
@@ -7177,7 +7176,8 @@
   "tg:insiderpaper/46689",
   "tg:insiderpaper/46690",
   "tg:insiderpaper/46691",
-  "tg:insiderpaper/46692"
+  "tg:insiderpaper/46692",
+  "tg:insiderpaper/46693"
  ],
  "opt_daily": "2026-12-25",
  "opt_flow_last": 1793045302.4056692,
@@ -11317,9 +11317,6 @@
   ]
  ],
  "futu": [
-  "futu:1008196491",
-  "futu:1008196477",
-  "futu:1008196439",
   "futu:1008195808",
   "futu:1008195671",
   "futu:1008195358",
@@ -12116,7 +12113,10 @@
   "futu:1008334493",
   "futu:1008334438",
   "futu:1008334527",
-  "futu:1008334521"
+  "futu:1008334521",
+  "futu:1008334781",
+  "futu:1008334778",
+  "futu:1008334776"
  ],
  "news_recent": [
   [
