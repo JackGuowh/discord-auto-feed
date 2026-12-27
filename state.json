@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15852",
   "tg:WatcherGuru/15851",
   "tg:WatcherGuru/15850",
   "tg:WatcherGuru/15849",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16972",
   "tg:WatcherGuru/16973",
   "tg:WatcherGuru/16975",
-  "tg:WatcherGuru/16976"
+  "tg:WatcherGuru/16976",
+  "tg:WatcherGuru/16977"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798387848.5226927,
+ "congress_last_check": 1798389649.449229,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3638,7 +3638,7 @@
   "movers_post:2026-12-25",
   "weekly:2026-12-27"
  ],
- "earnings_last_check": 1798389510.7932358,
+ "earnings_last_check": 1798390369.7568347,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4085,7 +4085,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798389149.9528892,
+ "gas_last_check": 1798390370.0249162,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4195,7 +4195,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMidkFVX3lxTE9ZT214cXdfcW1taGg0NTdsMlQwR0NQM09BVjZoV1ZUNlNHWkJCUDdST0NiMXJ1bTFJdm9iRlNIRTBSbjRfMEh3MXc0UmxSVlJFeUVSYU9QZTZONFVCNlk3YzFCUzBTU0JXSUJ0RmVPMzZRZVEtc0HSAXZBVV95cUxPWU9teHF3X3FtbWhoNDU3bDJUMEdDUDNPQVY2aFdWVDZTR1pCQlA3Uk9DYjFydW0xSXZvYkZTSEUwUm40XzBIdzF3NFJsUlZSRXlFUmFPUGU2TjRVQjZZN2MxQlMwU1NCV0lCdEZlTzM2UWVRLXNB",
   "gas:CBMiUEFVX3lxTE10UjBDWFdiMWNzUTZEakhlU1gyTTV4U2Rkd0pKVkk1eDlxZlR4UjE3ZXcwcElCdy1sckgxd2staUxaZFNSX0p4djNhc2VaUjBk",
   "gas:CBMikgFBVV95cUxPWUdMekJjVDdTaTd3WGpiaGRtS1dfRHkzWV94cWg4bEJjYWQ5cFMxVEFIS3JMUmhvUTRGSUwzZFF0WFZtaUU3UHZPR2YxMXBmR0l6WWhFbm9PaWhCSjdMcF9FRjJjTm9KeFNuRjZXUFdBSTRyYW9nUDJuT241RkxBNTd5S0UzS1NrY1hCc253ZGlRdw",
   "gas:CBMiggFBVV95cUxQQ3ZQSW9pSG1rSzhhdjFLbG1lbkdjT3g1Y0hlM1dHVXJJRTdlenJsVURtbURuN2dVdGJFaEdzUVY4bTh0Z0Q4Tl8xNFo1bEFrSG43aWx4aDhHajVzSk52VlNaa3ZST01KQXFDaDU5UkxWTkw0SVZ0SWlURm1zZ3QzVjRB0gGCAUFVX3lxTFBDdlBJb2lIbWtLOGF2MUtsbWVuR2NPeDVjSGUzV0dVcklFN2V6cmxVRG1tRG43Z1V0YkVoR3NRVjhtOHRnRDhOXzE0WjVsQWtIbjdpbHhoOEdqNXNKTnZWU1prdlJPTUpBcUNoNTlSTFZOTDRJVnRJaVRGbXNndDNWNEE",
@@ -4994,7 +4993,8 @@
   "gas:CBMid0FVX3lxTE9NQ0dpbG45LTI2UWZJZDdrazdjTGNueU12ZkcxWFA2bnNsazMzSGpSVEtEMG5ZdzY0dVFWUHpSbnRxY0c2dFBOaTZ2U21HSmNuSy1QRUN3aWRJYW9MWlZhaER6ZUJoQ0wxQ3E3ck5oX2kzdGtBS3Jv",
   "gas:CBMilAFBVV95cUxPRjFWSnlZVU5EMHVkVHJ2WU9ab3VVWVNGYUtETDdXdm1YX3F3aUtmRzdzRkYzV2NKeWU2bjlya2N1RzNtSU1wci0xaXBHdlVaSy1nWW9aT2dJTUJCSFpjMnFxSXZPcHZSVkhLWU0xQ2NSaTlzYWNoNWlaeXpYZXNsSlMxTXdsVWFzWmhkU1VyWndLc3RL",
   "gas:CBMigwFBVV95cUxONGdHcmd0ZFFBdDg2X0NJN2hhRDRvWXlnV0JxNy1WaXlHWFhrZHBHSDhFa3hLVFdrekM3bGU4Ynh2bXl4UllVQ3BEZ2FwendmRVA2NGI3ZjlyVW1ieVJWQmE3VG5EYnVtRjdNeVc3amdjNjdkSC1GNlc1a0Z2OFJJUzV1SQ",
-  "gas:CBMihAFBVV95cUxOUmxteVBVWTY0bkRoU0VVc2JzT3R4cWQ0cDFVWjRjUjJDTkFiN3I3OWN1NkJENGh2Q0gzMjFXMURXX1YxTmhweDR5Skw5QlVZVHNNNjUzX3NselpudjA0V2JRUllWRGlsbEJBNFBzWV9rUVJxRkRhUXZ2U0pfVW44RWc1eG8"
+  "gas:CBMihAFBVV95cUxOUmxteVBVWTY0bkRoU0VVc2JzT3R4cWQ0cDFVWjRjUjJDTkFiN3I3OWN1NkJENGh2Q0gzMjFXMURXX1YxTmhweDR5Skw5QlVZVHNNNjUzX3NselpudjA0V2JRUllWRGlsbEJBNFBzWV9rUVJxRkRhUXZ2U0pfVW44RWc1eG8",
+  "gas:CBMiZEFVX3lxTFBGR0R1ekdFZ2ZOVmdMM3MtSHZOUW10Qkg0YjNhT1hLbC1RNlNlWEpHNm5ZdmQ2N3R1WFYwdDhpMElvTnJzS1ZZWEF0aFBpUmYzUy0xTlQ4bUpneDQ2SU9rbUs1cy0"
  ],
  "shows_last_day": "2026-12-27",
  "shows_init": "2026-10-22",
@@ -11318,11 +11318,6 @@
   ]
  ],
  "futu": [
-  "futu:1008241095",
-  "futu:1008240708",
-  "futu:1008240670",
-  "futu:1008240622",
-  "futu:1008240539",
   "futu:1008240406",
   "futu:1008241946",
   "futu:1008241826",
@@ -12117,7 +12112,12 @@
   "futu:1008343214",
   "futu:1008343211",
   "futu:1008343209",
-  "futu:1008343207"
+  "futu:1008343207",
+  "futu:1008343267",
+  "futu:1008343260",
+  "futu:1008343259",
+  "futu:1008343254",
+  "futu:1008343249"
  ],
  "news_recent": [
   [
