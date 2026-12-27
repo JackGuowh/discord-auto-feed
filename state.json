@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217769",
   "wscn:3217768",
   "wscn:3217767",
   "wscn:3217766",
@@ -1709,7 +1708,8 @@
   "wscn:3221277",
   "wscn:3221278",
   "wscn:3221296",
-  "wscn:3221303"
+  "wscn:3221303",
+  "wscn:3221346"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3638,7 +3638,7 @@
   "movers_post:2026-12-25",
   "weekly:2026-12-27"
  ],
- "earnings_last_check": 1798382359.2260475,
+ "earnings_last_check": 1798383040.4565396,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4085,7 +4085,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798381762.025185,
+ "gas_last_check": 1798382979.323493,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4195,7 +4195,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMisAFBVV95cUxQOWlqSS05WTNnS0h6VlFUd0l1YkZRN0p1bmdObmtUVHRIaUtER1hONEJVWEFaT1ltQUE0c2NMR2FmOWl1WnJvQXlzeUFzQ1pHRklqZFYxOFNSUXV1d0daUW5fbGxKOWhyM3Q5RnpJQXh5UDFBdG14YmdfbEFPMWk5ZVdhTF9vb053bE1ncmNvWUk4ZmtSUENjY25yR05IQ1M2dWVrMmV2Z29Zd2JubXk4TQ",
   "gas:CBMidkFVX3lxTE9ZT214cXdfcW1taGg0NTdsMlQwR0NQM09BVjZoV1ZUNlNHWkJCUDdST0NiMXJ1bTFJdm9iRlNIRTBSbjRfMEh3MXc0UmxSVlJFeUVSYU9QZTZONFVCNlk3YzFCUzBTU0JXSUJ0RmVPMzZRZVEtc0HSAXZBVV95cUxPWU9teHF3X3FtbWhoNDU3bDJUMEdDUDNPQVY2aFdWVDZTR1pCQlA3Uk9DYjFydW0xSXZvYkZTSEUwUm40XzBIdzF3NFJsUlZSRXlFUmFPUGU2TjRVQjZZN2MxQlMwU1NCV0lCdEZlTzM2UWVRLXNB",
   "gas:CBMiUEFVX3lxTE10UjBDWFdiMWNzUTZEakhlU1gyTTV4U2Rkd0pKVkk1eDlxZlR4UjE3ZXcwcElCdy1sckgxd2staUxaZFNSX0p4djNhc2VaUjBk",
   "gas:CBMikgFBVV95cUxPWUdMekJjVDdTaTd3WGpiaGRtS1dfRHkzWV94cWg4bEJjYWQ5cFMxVEFIS3JMUmhvUTRGSUwzZFF0WFZtaUU3UHZPR2YxMXBmR0l6WWhFbm9PaWhCSjdMcF9FRjJjTm9KeFNuRjZXUFdBSTRyYW9nUDJuT241RkxBNTd5S0UzS1NrY1hCc253ZGlRdw",
@@ -4994,7 +4993,8 @@
   "gas:CBMiqwFBVV95cUxNRVhsSGE4a1Fud1pMeDFKY2RGSDhXTkxBdFR1Y3RzalZ0bDg2andlbWozM2dzQUNVTDdjZkNsR08zMTdISVpPS3VrSlltYWs5dHBxTmZESzVOWVVYRHlrZmQxOEFaRnFuSl83LXpFXzI4SnJXU0pkTXFrV2IwQ1NBeXZJelJHT09KX3dfVFBKQXNkbjBod2x2SExHblhVdUlpSTRibFBoWnE3Mzg",
   "gas:CBMid0FVX3lxTE9NQ0dpbG45LTI2UWZJZDdrazdjTGNueU12ZkcxWFA2bnNsazMzSGpSVEtEMG5ZdzY0dVFWUHpSbnRxY0c2dFBOaTZ2U21HSmNuSy1QRUN3aWRJYW9MWlZhaER6ZUJoQ0wxQ3E3ck5oX2kzdGtBS3Jv",
   "gas:CBMilAFBVV95cUxPRjFWSnlZVU5EMHVkVHJ2WU9ab3VVWVNGYUtETDdXdm1YX3F3aUtmRzdzRkYzV2NKeWU2bjlya2N1RzNtSU1wci0xaXBHdlVaSy1nWW9aT2dJTUJCSFpjMnFxSXZPcHZSVkhLWU0xQ2NSaTlzYWNoNWlaeXpYZXNsSlMxTXdsVWFzWmhkU1VyWndLc3RL",
-  "gas:CBMigwFBVV95cUxONGdHcmd0ZFFBdDg2X0NJN2hhRDRvWXlnV0JxNy1WaXlHWFhrZHBHSDhFa3hLVFdrekM3bGU4Ynh2bXl4UllVQ3BEZ2FwendmRVA2NGI3ZjlyVW1ieVJWQmE3VG5EYnVtRjdNeVc3amdjNjdkSC1GNlc1a0Z2OFJJUzV1SQ"
+  "gas:CBMigwFBVV95cUxONGdHcmd0ZFFBdDg2X0NJN2hhRDRvWXlnV0JxNy1WaXlHWFhrZHBHSDhFa3hLVFdrekM3bGU4Ynh2bXl4UllVQ3BEZ2FwendmRVA2NGI3ZjlyVW1ieVJWQmE3VG5EYnVtRjdNeVc3amdjNjdkSC1GNlc1a0Z2OFJJUzV1SQ",
+  "gas:CBMihAFBVV95cUxOUmxteVBVWTY0bkRoU0VVc2JzT3R4cWQ0cDFVWjRjUjJDTkFiN3I3OWN1NkJENGh2Q0gzMjFXMURXX1YxTmhweDR5Skw5QlVZVHNNNjUzX3NselpudjA0V2JRUllWRGlsbEJBNFBzWV9rUVJxRkRhUXZ2U0pfVW44RWc1eG8"
  ],
  "shows_last_day": "2026-12-27",
  "shows_init": "2026-10-22",
@@ -8116,10 +8116,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797863596.6727092,
-   "3创|53|AN|An|NT|O跌|TO|cA|hr|ic|nt|op|pi|ro|th|两周|创两|周多|多来|大至|大跌|幅扩|扩大|最大|来最|至5|跌幅"
-  ],
   [
    1797863598.1952024,
    "00|04|05|08|0报|0指|10|11|12|13|14|1报|1日|1点|21|23|24|25|27|2月|32|36|3点|43|45|46|48|49|4报|4点|50|51|58|59|5点|61|64|66|73|7点|81|82|84|86|94|98|一开|上涨|克综|合指|周一|幅0|幅1|开盘|报2|报4|报7|指数|数1|斯指|斯达|日周|普5|月2|标普|涨2|涨5|涨幅|点标|点涨|点道|琼斯|盘上|纳斯|综合|达克|道琼"
@@ -11315,10 +11311,13 @@
   [
    1798370573.148814,
    "Ba|Ye|an|es|k的|nk|sB|三井|井住|住友|印度|友金|团敲|定收|度Y|收购|敲定|新闻|日经|的计|经新|融集|计划|购印|金融|闻三|集团"
+  ],
+  [
+   1798383103.8077512,
+   "02|12|20|26|27|2月|6日|6首|7年|AI|I参|下半|与几|与商|与多|与太|业公|业务|业大|业航|业链|也还|于昆|云以|云太|产业|人张|仑芯|以全|会与|会现|健男|全产|全栈|公司|几家|创业|到太|力公|力创|力场|务负|动联|半年|参与|司启|司联|合开|合探|合验|启动|商业|在进|场景|场获|基于|多家|大会|天的|太空|家太|射改|届未|展也|展芯|年下|年百|年进|度方|度昆|度智|开展|张健|快百|悉百|抗辐|探索|改造|方面|日自|昆仑|景百|智能|月2|未来|来太|栈A|正与|正基|每经|比较|焦到|片抗|现在|现场|男透|百度|的全|空产|空智|空算|等探|算力|索抗|索现|经网|联合|聚焦|能业|能云|自2|航天|芯与|芯正|芯片|获悉|行验|计2|证1|证每|负责|责人|较快|辐射|还比|进展|进行|透露|造等|造预|链聚|露预|面会|面正|预计|首届|验证"
   ]
  ],
  "futu": [
-  "futu:1008235192",
   "futu:1008235113",
   "futu:1008236619",
   "futu:1008237742",
@@ -12117,7 +12116,8 @@
   "futu:1008342253",
   "futu:1008342247",
   "futu:1008342402",
-  "futu:1008342401"
+  "futu:1008342401",
+  "futu:1008342493"
  ],
  "news_recent": [
   [
