@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43145",
   "truth:https://www.trumpstruth.org/statuses/43146",
   "truth:https://www.trumpstruth.org/statuses/43147",
   "truth:https://www.trumpstruth.org/statuses/43148",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44082",
   "truth:https://www.trumpstruth.org/statuses/44084",
   "truth:https://www.trumpstruth.org/statuses/44085",
-  "truth:https://www.trumpstruth.org/statuses/44086"
+  "truth:https://www.trumpstruth.org/statuses/44086",
+  "truth:https://www.trumpstruth.org/statuses/44087"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3637,7 +3637,7 @@
   "market_close:2026-12-25",
   "movers_post:2026-12-25"
  ],
- "earnings_last_check": 1798337450.3619773,
+ "earnings_last_check": 1798338129.292301,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -8116,10 +8116,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1797861885.5626316,
-   "1月|In|Me|Pl|Th|aP|at|eI|et|fo|he|io|la|ma|ms|nf|on|or|rm|s将|ta|tf|ti|于1|人工|使用|制员|员工|始限|将于|工人|工智|开始|智能|月开|用T|的使|能的|限制"
-  ],
-  [
    1797861945.6311193,
    "12|14|17|18|2月|41|4之|7上|8之|8日|FR|OF|R报|SO|一天|上个|个交|之前|交易|保隔|储数|利率|前一|国纽|基金|夜融|天报|报4|担保|据上|据美|效的|数据|日1|日担|日有|易日|月1|有效|率S|率报|的联|约联|纽约|美国|联储|联邦|融资|资利|邦基|金利|隔夜"
   ],
@@ -11314,11 +11310,13 @@
   [
    1798332581.6518164,
    "0纳|10|1c|2千|32|4E|4芯|AM|BM|DR|E芯|HB|K海|M4|MS|M出|M技|Om|RA|Ru|SK|SS|So|Ul|a后|a高|bi|cD|di|g对|g预|ia|in|lt|md|nU|ng|on|ra|tr|ub|一代|三星|下一|下半|与S|中使|乎旨|了更|于R|于其|于明|产似|产其|产品|产将|代1|代产|代八|似乎|使用|供商|储容|兆比|先进|八层|六代|其H|其下|其存|决于|出M|出时|出货|分析|前代|力士|千兆|半年|取决|可实|可能|后续|向多|周日|品而|商用|国S|在向|士周|士的|士相|多家|大批|大规|始推|始量|存储|实现|实际|客户|家客|容量|对此|将与|将取|层H|已开|师M|席分|年三|年下|年开|开始|当S|户提|批量|技术|推出|提供|日表|旨在|早可|时间|明年|星的|更先|最早|本最|本的|术可|析师|样品|模量|次量|此次|此表|比特|海力|片O|片中|片其|片采|版本|特的|现3|用了|用样|用的|的H|的前|的推|的第|的裸|相当|示已|示此|第六|米级|级1|级首|纳米|续版|而非|能于|芯片|表示|裸片|规模|计明|该版|货实|货量|进的|采用|量产|量出|量将|量高|间该|际大|非大|韩国|预计|首席|高于|高级"
+  ],
+  [
+   1798337889.787582,
+   "2股|CX|O将|PC|SP|Sp|XO|XS|ac|ce|eX|pa|一位|上周|之后|位在|儿童|克S|入2|划转|后才|向美|周首|国每|在上|完成|将尽|尽快|快向|成账|户申|才完|斯克|次划|每一|申领|的儿|童转|美国|股票|股股|认领|账户|转之|转入|领的|领认|首次|马斯"
   ]
  ],
  "futu": [
-  "futu:1008209503",
-  "futu:1008209492",
   "futu:1008209394",
   "futu:1008209102",
   "futu:1008209089",
@@ -12116,7 +12114,9 @@
   "futu:1008336309",
   "futu:1008336288",
   "futu:1008336393",
-  "futu:1008336344"
+  "futu:1008336344",
+  "futu:1008336444",
+  "futu:1008336432"
  ],
  "news_recent": [
   [
