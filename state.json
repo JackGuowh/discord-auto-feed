@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15867",
   "tg:WatcherGuru/15865",
   "tg:WatcherGuru/15864",
   "tg:WatcherGuru/15863",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16978",
   "tg:WatcherGuru/16979",
   "tg:WatcherGuru/16980",
-  "tg:WatcherGuru/16981"
+  "tg:WatcherGuru/16981",
+  "tg:WatcherGuru/16983"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3638,7 +3638,7 @@
   "movers_post:2026-12-25",
   "weekly:2026-12-27"
  ],
- "earnings_last_check": 1798424860.1131148,
+ "earnings_last_check": 1798425728.1567385,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -11321,17 +11321,6 @@
   ]
  ],
  "futu": [
-  "futu:1008257398",
-  "futu:1008257319",
-  "futu:1008258019",
-  "futu:1008257903",
-  "futu:1008258801",
-  "futu:1008258783",
-  "futu:1008258566",
-  "futu:1008258449",
-  "futu:1008259409",
-  "futu:1008259280",
-  "futu:1008259277",
   "futu:1008259269",
   "futu:1008259233",
   "futu:1008259212",
@@ -12120,13 +12109,20 @@
   "futu:1008356423",
   "futu:1008356183",
   "futu:1008355864",
-  "futu:1008355515"
+  "futu:1008355515",
+  "futu:1008357221",
+  "futu:1008357210",
+  "futu:1008357201",
+  "futu:1008357202",
+  "futu:1008357060",
+  "futu:1008356942",
+  "futu:1008356880",
+  "futu:1008356787",
+  "futu:1008356715",
+  "futu:1008356699",
+  "futu:1008356643"
  ],
  "news_recent": [
-  [
-   1797018147.2881408,
-   "balanced broadly cook fed job market"
-  ],
   [
    1797018149.3995419,
    "cook decision drove fed focus inflation main rates"
@@ -15322,6 +15318,10 @@
   [
    1798422452.0234406,
    "altman bernie billionaires building bunkers ceo don doomsday know openai other preparing sam sanders senator they what"
+  ],
+  [
+   1798425426.268043,
+   "dangerous enemy federal president reserve states trump united"
   ]
  ],
  "opt_daily_embed": {
