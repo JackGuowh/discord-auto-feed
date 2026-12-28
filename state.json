@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15848",
   "tg:WatcherGuru/15867",
   "tg:WatcherGuru/15865",
   "tg:WatcherGuru/15864",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16977",
   "tg:WatcherGuru/16978",
   "tg:WatcherGuru/16979",
-  "tg:WatcherGuru/16980"
+  "tg:WatcherGuru/16980",
+  "tg:WatcherGuru/16981"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3638,7 +3638,7 @@
   "movers_post:2026-12-25",
   "weekly:2026-12-27"
  ],
- "earnings_last_check": 1798421648.2003453,
+ "earnings_last_check": 1798422512.2484186,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4085,7 +4085,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798421191.3536346,
+ "gas_last_check": 1798422391.8089266,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11321,12 +11321,6 @@
   ]
  ],
  "futu": [
-  "futu:1008254182",
-  "futu:1008254128",
-  "futu:1008254096",
-  "futu:1008254016",
-  "futu:1008255372",
-  "futu:1008255335",
   "futu:1008255083",
   "futu:1008254903",
   "futu:1008256320",
@@ -12120,13 +12114,15 @@
   "futu:1008349464",
   "futu:1008349447",
   "futu:1008349440",
-  "futu:1008349438"
+  "futu:1008349438",
+  "futu:1008351321",
+  "futu:1008351188",
+  "futu:1008350024",
+  "futu:1008349966",
+  "futu:1008349948",
+  "futu:1008349922"
  ],
  "news_recent": [
-  [
-   1797018144.9249685,
-   "based become broad cook fed inflation"
-  ],
   [
    1797018147.2881408,
    "balanced broadly cook fed job market"
@@ -15322,6 +15318,10 @@
   [
    1798408425.6260705,
    "advanced china chip exports lead president restricting trump war warns world"
+  ],
+  [
+   1798422452.0234406,
+   "altman bernie billionaires building bunkers ceo don doomsday know openai other preparing sam sanders senator they what"
   ]
  ],
  "opt_daily_embed": {
