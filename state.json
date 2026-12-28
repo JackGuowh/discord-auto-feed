@@ -3638,7 +3638,7 @@
   "movers_post:2026-12-25",
   "weekly:2026-12-27"
  ],
- "earnings_last_check": 1798450527.4850688,
+ "earnings_last_check": 1798451444.6147153,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6387,7 +6387,6 @@
   "tg:disclosetv/22485"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45849",
   "tg:insiderpaper/45848",
   "tg:insiderpaper/45846",
   "tg:insiderpaper/45845",
@@ -7186,7 +7185,8 @@
   "tg:insiderpaper/46702",
   "tg:insiderpaper/46704",
   "tg:insiderpaper/46705",
-  "tg:insiderpaper/46706"
+  "tg:insiderpaper/46706",
+  "tg:insiderpaper/46708"
  ],
  "opt_daily": "2026-12-25",
  "opt_flow_last": 1793045302.4056692,
@@ -7321,10 +7321,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154004",
-  "tg:FinancialJuice/154003",
-  "tg:FinancialJuice/154025",
-  "tg:FinancialJuice/154024",
   "tg:FinancialJuice/154023",
   "tg:FinancialJuice/154022",
   "tg:FinancialJuice/154021",
@@ -8120,7 +8116,11 @@
   "tg:FinancialJuice/154813",
   "tg:FinancialJuice/154812",
   "tg:FinancialJuice/154811",
-  "tg:FinancialJuice/154810"
+  "tg:FinancialJuice/154810",
+  "tg:FinancialJuice/154818",
+  "tg:FinancialJuice/154817",
+  "tg:FinancialJuice/154816",
+  "tg:FinancialJuice/154815"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11326,16 +11326,6 @@
   ]
  ],
  "futu": [
-  "futu:1008294768",
-  "futu:1008294481",
-  "futu:1008297600",
-  "futu:1008298640",
-  "futu:1008298499",
-  "futu:1008301657",
-  "futu:1008301654",
-  "futu:1008301594",
-  "futu:1008301586",
-  "futu:1008301448",
   "futu:1008301452",
   "futu:1008301252",
   "futu:1008302909",
@@ -12125,13 +12115,19 @@
   "futu:1008379986",
   "futu:1008379956",
   "futu:1008379835",
-  "futu:1008379601"
+  "futu:1008379601",
+  "futu:1008382188",
+  "futu:1008382095",
+  "futu:1008382080",
+  "futu:1008382072",
+  "futu:1008381970",
+  "futu:1008381958",
+  "futu:1008381813",
+  "futu:1008381516",
+  "futu:1008381469",
+  "futu:1008381379"
  ],
  "news_recent": [
-  [
-   1797018262.0989923,
-   "cook fed hard jobless mainly now payroll rate read right signal watching"
-  ],
   [
    1797018264.0696616,
    "cook fairly fed labor market seems stable"
@@ -15327,6 +15323,10 @@
   [
    1798447574.5965524,
    "away citizens cuba embassy facilities food government military russian stay stock warns water"
+  ],
+  [
+   1798450964.0579474,
+   "attack breaking citizens cuba death declares deputy destroyed developing drone embassy explosions facility far follow food foreign further havana here homeland insiderpaper know larger launches military minister missile much naval operation overcome planned programs reported reportedly responds retaliates russian shall shipyard stock story strikes successful targeted tells threatens trump unless updates urges water what"
   ]
  ],
  "opt_daily_embed": {
