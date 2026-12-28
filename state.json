@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217802",
   "wscn:3217807",
   "wscn:3217809",
   "wscn:3217814",
@@ -1709,7 +1708,8 @@
   "wscn:3221812",
   "wscn:3221838",
   "wscn:3221863",
-  "wscn:3221860"
+  "wscn:3221860",
+  "wscn:3221874"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798461320.9373903,
+ "congress_last_check": 1798463156.8591292,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3638,7 +3638,7 @@
   "movers_post:2026-12-25",
   "weekly:2026-12-27"
  ],
- "earnings_last_check": 1798462537.6113474,
+ "earnings_last_check": 1798463337.085748,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6394,7 +6394,6 @@
   "tg:disclosetv/22492"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45877",
   "tg:insiderpaper/45876",
   "tg:insiderpaper/45875",
   "tg:insiderpaper/45874",
@@ -7193,7 +7192,8 @@
   "tg:insiderpaper/46708",
   "tg:insiderpaper/46709",
   "tg:insiderpaper/46710",
-  "tg:insiderpaper/46711"
+  "tg:insiderpaper/46711",
+  "tg:insiderpaper/46712"
  ],
  "opt_daily": "2026-12-25",
  "opt_flow_last": 1793045302.4056692,
@@ -7328,12 +7328,6 @@
  "opt_weekly": "2026-12-21",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154026",
-  "tg:FinancialJuice/154033",
-  "tg:FinancialJuice/154032",
-  "tg:FinancialJuice/154034",
-  "tg:FinancialJuice/154037",
-  "tg:FinancialJuice/154036",
   "tg:FinancialJuice/154035",
   "tg:FinancialJuice/154044",
   "tg:FinancialJuice/154043",
@@ -8127,14 +8121,16 @@
   "tg:FinancialJuice/154833",
   "tg:FinancialJuice/154832",
   "tg:FinancialJuice/154836",
-  "tg:FinancialJuice/154835"
+  "tg:FinancialJuice/154835",
+  "tg:FinancialJuice/154839",
+  "tg:FinancialJuice/154837",
+  "tg:FinancialJuice/154842",
+  "tg:FinancialJuice/154841",
+  "tg:FinancialJuice/154840",
+  "tg:FinancialJuice/154838"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797879566.7707732,
-   "00|02|05|0亿|10|11|1月|20|22|23|26|3年|58|6年|8亿|AI|Ca|GI|IM|I热|Mi|Mo|M董|PG|Pl|Pr|ac|am|at|ce|eC|eP|em|en|ik|io|it|iv|ke|la|me|mp|ni|nt|n指|on|or|pi|ri|r的|tM|te|to|va|一步|三年|且更|业融|两倍|事总|交易|产管|人向|亿美|企业|会吸|传统|供应|倍多|倍根|债务|债发|债市|债收|债的|元是|元的|入该|全球|公司|具定|内规|出私|出规|创纪|到创|制化|加正|务市|动拥|募债|化且|升资|历史|发行|受A|可能|史的|司表|向市|吸引|和复|团的|在推|在超|场P|场三|场推|场正|场资|增加|复杂|多投|多的|多高|大更|定制|将进|市场|师预|年1|年内|年历|年的|年筹|应量|底全|引更|录的|性的|总经|截至|投资|拥有|指出|据P|据截|推出|推动|推高|攀升|收益|数据|明年|易供|是2|更具|更复|更多|更大|最终|月底|有百|杂性|杂的|来越|根据|模更|模翻|正在|步攀|涉足|涌入|潮推|热潮|率这|球私|理M|理公|略师|畴越|百年|的1|的2|的两|的交|的企|的发|的增|的收|的数|的私|的策|益率|盛集|示交|私募|策略|筹集|管理|纪录|终可|经理|统的|美元|翻倍|者涉|者涌|能会|至2|范畴|董事|融资|行人|行量|表示|规模|计明|该债|资产|资者|资范|超越|越传|越多|越来|足该|达到|还将|这最|进一|量和|量达|量还|集团|集的|预计|高盛|高私"
-  ],
   [
    1797879866.9807937,
    "Fa|Hu|Sc|ac|ce|ch|er|e之|gF|gg|gi|hu|in|me|ng|r英|ug|um|与H|主党|之间|交易|人S|伟达|党领|加重|参议|反垄|国参|垄断|导人|断顾|易加|民主|的交|美国|英伟|议院|达与|重反|间的|院民|顾虑|领导"
@@ -11330,19 +11326,13 @@
   [
    1798461618.353252,
    "2皇|32|34|36|6嘉|下跌|前下|加勒|勒比|华集|嘉年|团下|威邮|家加|年华|念股|挪威|概念|比下|皇家|盘前|美股|股盘|股邮|跌3|跌挪|轮下|轮概|邮轮|集团"
+  ],
+  [
+   1798463394.510075,
+   "与古|了交|交谈|务卿|卿鲁|古巴|国务|国国|国总|奥与|巴进|总统|普美|朗普|比奥|特朗|统特|美国|行了|进行|鲁比"
   ]
  ],
  "futu": [
-  "futu:1008323592",
-  "futu:1008323998",
-  "futu:1008324424",
-  "futu:1008324420",
-  "futu:1008324665",
-  "futu:1008324658",
-  "futu:1008324608",
-  "futu:1008324606",
-  "futu:1008324910",
-  "futu:1008325032",
   "futu:1008324956",
   "futu:1008325200",
   "futu:1008325268",
@@ -12132,17 +12122,19 @@
   "futu:1008392631",
   "futu:1008392505",
   "futu:1008393287",
-  "futu:1008393150"
+  "futu:1008393150",
+  "futu:1008394643",
+  "futu:1008394627",
+  "futu:1008394600",
+  "futu:1008394460",
+  "futu:1008394418",
+  "futu:1008394306",
+  "futu:1008394284",
+  "futu:1008394048",
+  "futu:1008394035",
+  "futu:1008393716"
  ],
  "news_recent": [
-  [
-   1797018264.0696616,
-   "cook fairly fed labor market seems stable"
-  ],
-  [
-   1797018382.9231415,
-   "based broad cook fed functioning indicators markets range"
-  ],
   [
    1797018830.6841197,
    "$84 bbl brent crude down futures settle"
@@ -15334,6 +15326,14 @@
   [
    1798450964.0579474,
    "attack breaking citizens cuba death declares deputy destroyed developing drone embassy explosions facility far follow food foreign further havana here homeland insiderpaper know larger launches military minister missile much naval operation overcome planned programs reported reportedly responds retaliates russian shall shipyard stock story strikes successful targeted tells threatens trump unless updates urges water what"
+  ],
+  [
+   1798462916.8011236,
+   "1st 2026 28th ahead com december economic features financialjuice https indicators january week"
+  ],
+  [
+   1798463276.450308,
+   "255 barrels crude fell last level lowest mln oil petroleum record reserve stocks strategic week"
   ]
  ],
  "opt_daily_embed": {
