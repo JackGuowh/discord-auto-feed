@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217841",
-  "wscn:3217840",
-  "wscn:3217839",
   "wscn:3217838",
   "wscn:3217856",
   "wscn:3217855",
@@ -1709,7 +1706,10 @@
   "wscn:3221938",
   "wscn:3221936",
   "wscn:3221934",
-  "wscn:3221933"
+  "wscn:3221933",
+  "wscn:3221944",
+  "wscn:3221943",
+  "wscn:3221941"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3640,7 +3640,7 @@
   "market_fg:2026-12-28",
   "movers_pre:2026-12-28"
  ],
- "earnings_last_check": 1798470579.8196547,
+ "earnings_last_check": 1798471438.1607723,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4087,7 +4087,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798470099.5342867,
+ "gas_last_check": 1798471317.455582,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4197,7 +4197,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi1AFBVV95cUxNeEdkTEJaajZZWkRBMlRBMUYtWUFkaUhKSFRVc0R3eG1DaUhCa3d2d05lTVFpbTdDcmNJeHVnS1dYTmhVbl9VdTFRcjlTcFV1ZnFNRlFqVUxmbk5tbHU0cjNSU2NyWmZVdnQxU1A5YlRlbVdqbFlobENzY01JOHZoY3FYOWJBcDh5cWg4emw1YWMzZ3V2NWlrbUJKRWhFZDJjVmFqUGdYSHlvT0ktS0FhLTJmUzhNZWJHbzNzVk5RdWR4MWVxS3BpYkVqSUJKc0FoeXpaSg",
   "gas:CBMivgFBVV95cUxPTHhzYlhmMWpkVzdEeXp3RTJLenFNRnlKRXM3a1BlcWs2OVlfWmZOdDNWT3EwMzdfUzJkYXVkSkgxMUVtZFRkeXN1bE5Oand0TFZ5LXNuamVfWlUwdkNrSnpvY3BMbnN3MWVLTDdVT0VHcUR0OC1WVy1BUHB2N1hfaGp1REVfbmpsX3hicGc3Wl9yUGo4UWdkbFJZcXNGRGxrbFB3SXhrZFBVd0YwY0lNdU9HbEw1WHVONDQ0aWtR",
   "gas:CBMivwFBVV95cUxPVlp2WTBNZkZwTm84SWNuZHg5ZkVWN2RMLW9PbFZUYnl3THFPTmw4SVNpS2t1cUREeWdhaVpuTHVPMEVoMFVEb0s2T05EWS1DVzBETDdVV2Z6ZGRZRWdzb3dxZHd1bGhkQ2xHNFM1QjlZNVVXTGNleVE2STVBY0c3MGd1WUF5Nm96bjMxNmdHWU8tZGVhcjlBSGIzSkpSN0d3MjF2OWtuaWcwZlJwVVAyWWtnOGpQYlZRdTRZbWRVYw",
   "gas:CBMiuAFBVV95cUxOUm9DYXpYOXI1bk1IWFZhOEpUUXRVcGJaaGU2NUZvQTVrWW5jTk9adlJiY0VpTUlscmpKSWZhTXVTRWFCMC1BT0o0Q3UxM0NkeXRMYXhhQW40Sld2Y2ZEOER3T1JHRUNkdjZkcFBGTmxXVFA3eTVDMHd0UUE0TkVfdVN1RUtpYnpockwxdkpHRmRFYWlKeUFkOWVWN1ZIM2hnS3Z3RzI5Q3BSSjMxenhlVlp6VG5ZZlFE",
@@ -4996,7 +4995,8 @@
   "gas:CBMijAFBVV95cUxQM0wtYkdDYUNraS1yUzU5Rmt4U25sNWpnZG5LR1ZnWFVCUUZubU1oWkNOQmlaZWdEYkVacHh5N2ZwUXdmbUJJV1F1Y2xMY3FBekttQnEyaFNUVlRhb21CNXZ1Q0JKQ3ItNVllbThDdnNqd0I0ZnlvWmYzdG40bmgxVlAwVFg2a1NMT3R3dQ",
   "gas:CBMi6gFBVV95cUxNLXRQV3JmcDd5WjhBNVRFQlI1NC1OekVRbVRZSUkwcVY1elMxOVc3a2d6ZFJZSUdhX2tuMHpMSnB5aHpmX2F1b1lZWTJCZFJqTk5NMFVfU2hENTVNOWZZcnd5cEJHX2FpVW9qTWNxNEtDY0lVelRHdWpud1JXT2RDQkt4bFRJRlU0cUhEdEp6UGlvRzRDVTNOUTZVTXRrcERfLWZ0eUtuR1hqNFgwV1pMQzBmN1h4Ty1zVFROc1FnWW5NdTgtcWlDb2piMTZOU2F3V2hsNzlYZlBnZHZndDlqNXV0ZHo4X0FQemc",
   "gas:CBMilAFBVV95cUxNWFg4cDJ5NTNVeHVjSkpwQmlVRm5yeTU0N1FWMkM4bENPM0JJM0JUT2U5cWdzeG03ZF9lbEJVUVBZai1oMUhSMmEzbUtRNnhhMGotVUJySzB5cDR2ZzlibS11VHNvZnV0WHFjTC1PNDhEYlBEckRmTTVZWDJJMVdEUHd5YTQyNzJjU2FFVHhXVHZHaVhB",
-  "gas:CBMirAFBVV95cUxPZ3NmRmM3cEg5YjBodE05dnRXSkY1WkQ2NW1GNkh1VHlidEEzazE2eF9hYmNvMHZLR0pXNUtrQ25QNlpzR3F1MUxwWGFSOTFnNFFLRmVTNGkxRTV3WnpJbllteWRTbG1qRDFIbGlyNHhrMjFISlllVDEzTmZnSzlkMGdMZGJUcEJDMkhhZ1FMU2VBRV9oSVRDdHNQbzhsZkc5R051LW13UW12SnpI"
+  "gas:CBMirAFBVV95cUxPZ3NmRmM3cEg5YjBodE05dnRXSkY1WkQ2NW1GNkh1VHlidEEzazE2eF9hYmNvMHZLR0pXNUtrQ25QNlpzR3F1MUxwWGFSOTFnNFFLRmVTNGkxRTV3WnpJbllteWRTbG1qRDFIbGlyNHhrMjFISlllVDEzTmZnSzlkMGdMZGJUcEJDMkhhZ1FMU2VBRV9oSVRDdHNQbzhsZkc5R051LW13UW12SnpI",
+  "gas:CBMitgFBVV95cUxPdjhKNHAxbUhaaFpFQ3NELTNINGh0N2hUc3JVTGFRU05oT0FfeTM5MG1IaTZzS3NJb2NOQWFhYXRHRnJWQ0pqMkxfOTM4SmZPc05XSlV6Q0hPZlliM1J2X09xQkQwLXp6N1UwX1ctQkNBenFmQXB2SGhTbEd4Q3ZlWmJ4ekNqd21iOXNKekZlMUJzejljd0J6aUQxRlFLODR4Vko2Z0JHRW5KdENvUldBR2ZwRjNVUQ"
  ],
  "shows_last_day": "2026-12-28",
  "shows_init": "2026-10-22",
@@ -6399,10 +6399,6 @@
   "tg:disclosetv/22495"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45863",
-  "tg:insiderpaper/45862",
-  "tg:insiderpaper/45861",
-  "tg:insiderpaper/45860",
   "tg:insiderpaper/45859",
   "tg:insiderpaper/45858",
   "tg:insiderpaper/45857",
@@ -7198,7 +7194,11 @@
   "tg:insiderpaper/46720",
   "tg:insiderpaper/46719",
   "tg:insiderpaper/46723",
-  "tg:insiderpaper/46722"
+  "tg:insiderpaper/46722",
+  "tg:insiderpaper/46727",
+  "tg:insiderpaper/46726",
+  "tg:insiderpaper/46725",
+  "tg:insiderpaper/46724"
  ],
  "opt_daily": "2026-12-25",
  "opt_flow_last": 1793045302.4056692,
@@ -7333,10 +7333,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154068",
-  "tg:FinancialJuice/154067",
-  "tg:FinancialJuice/154066",
-  "tg:FinancialJuice/154071",
   "tg:FinancialJuice/154073",
   "tg:FinancialJuice/154072",
   "tg:FinancialJuice/154076",
@@ -8132,26 +8128,14 @@
   "tg:FinancialJuice/154868",
   "tg:FinancialJuice/154867",
   "tg:FinancialJuice/154866",
-  "tg:FinancialJuice/154865"
+  "tg:FinancialJuice/154865",
+  "tg:FinancialJuice/154877",
+  "tg:FinancialJuice/154876",
+  "tg:FinancialJuice/154875",
+  "tg:FinancialJuice/154874"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797886429.4090283,
-   "11|12|13|1报|1日|21|23|27|2月|32|34|3蔚|48|4H|54|6点|75|86|94|99|H股|一1|上涨|业公|亚太|以来|价格|公司|分股|初以|前涨|动汽|博电|司目|周一|回报|团涨|太盘|小鹏|尾盘|彭博|成分|报2|报指|持续|指数|收涨|数涨|日纽|月2|来持|来集|格回|汽车|洲锂|涨1|涨2|涨9|涨成|点亚|电动|盘初|盘彭|目前|约尾|纽约|续上|美洲|股小|股美|蔚来|车价|锂业|集团|鹏收"
-  ],
-  [
-   1797886730.3358526,
-   "AO|DA|NV|O看|VD|不持|任何|伟达|伯里|何头|克尔|出所|前不|卖出|大空|头寸|头迈|尔伯|已卖|所持|持有|持英|有任|期权|权目|涨期|目前|看涨|空头|英伟|达N|迈克|里已"
-  ],
-  [
-   1797886816.095414,
-   "00|02|05|06|08|0指|10|12|15|16|1A|1科|28|2S|2光|2成|2能|2超|3拉|49|50|5科|5表|6半|6整|6电|71|85|8存|8核|9C|9N|AB|AD|AL|AM|Au|A至|B跌|CE|CP|DA|DR|Do|EG|G奈|G谷|IS|LA|MD|Mo|Ne|PR|RA|RG|RT|SR|Sh|St|TI|TM|as|at|bi|da|de|eb|eg|es|e博|fy|gy|hT|ho|if|il|iu|k高|le|ob|od|oo|op|or|pi|ra|rd|sh|sk|s集|te|to|tr|us|ut|y初|y阿|七巨|中S|低走|体指|体设|体高|信板|信网|值科|储芯|光通|克1|分股|初步|半导|博通|后纳|团跌|块涨|城半|备指|多跌|大市|头指|奈飞|姆研|存储|导体|少涨|巨头|市值|应用|开低|成分|技板|技股|拉姆|指数|收涨|数初|数涨|数跌|整体|料科|斯达|斯麦|普5|材料|板块|标普|核电|歌A|步收|涨0|涨1|涨2|涨4|涨超|源板|片指|现靠|用材|电信|电股|研究|磊至|科技|科磊|究应|约3|纳斯|络指|网络|美股|股C|股七|股中|股指|股费|能源|至多|至少|芯片|表现|设备|谷歌|费城|走标|超2|超大|跌0|跌1|跌2|跌4|跌7|跌8|跌约|达克|通信|通至|阿斯|集团|靠后|飞D|高开|高通|麦A"
-  ],
-  [
-   1797886936.037129,
-   "02|20|27|7年|B附|GS|IB|SI|临更|储摩|全球|加资|国银|在2|大通|将在|年面|性银|摩根|更高|本要|根大|球系|的全|系统|统重|美国|美联|联储|行G|行将|要性|要求|资本|通美|重要|银行|附加|面临|高的"
-  ],
   [
    1797886937.460403,
    "12|2创|2月|42|7日|An|c收|hr|ic|nt|op|pi|ro|th|以来|创1|单日|大单|收跌|日以|日跌|最大|月7|来最|跌4|跌幅"
@@ -11335,25 +11319,25 @@
   [
    1798470636.137432,
    "0美|12|2在|79|80|89|98|9美|I原|TI|WT|之际|亚太|位心|低7|元整|元走|关口|内当|初刷|刷新|前跌|原油|口日|在美|太盘|强之|当前|心理|数位|整数|新的|日低|日内|期货|油期|理关|的日|盘初|破8|美元|货跌|走强|超1|跌破|跌超|近亚|逼近|际逼"
+  ],
+  [
+   1798471135.0620952,
+   "不会|不满|们就|会收|古巴|国总|如果|就不|巴不|总统|我们|收手|方要|普如|朗普|果古|求我|满足|特朗|统特|美国|美方|要求|足美"
+  ],
+  [
+   1798471375.9662454,
+   "一些|一在|一小|一直|一项|上表|下无|不要|不过|两国|中一|中无|为了|为其|为如|为无|举行|之后|之间|也警|了保|了彻|事情|事打|事目|些系|人攻|人机|人民|人难|他也|他们|他还|令人|以及|以置|们一|们始|们将|们就|们愿|们真|们能|会上|会采|但之|但目|佛罗|保护|保留|信特|做出|做好|先进|其中|其对|具威|再次|军事|准备|出已|出的|击他|击特|击系|击辩|划对|判但|判失|到前|制造|前所|前认|力回|力的|功并|动军|动取|动特|动用|动的|卫美|及水|及空|发动|发和|发布|取得|取报|取更|取行|古两|古巴|可能|后我|告古|告诉|周一|和捍|和测|器其|器计|回击|因为|园举|国之|国人|国可|国总|国本|图报|土构|在佛|在秘|地告|声称|备但|复他|复因|复行|多行|失败|好再|如果|始终|威胁|实施|实现|密制|密推|对古|对美|导弹|将遭|小段|就会|就是|州海|已做|已实|巴一|巴不|巴发|巴政|布会|常明|并表|庄园|底成|府一|度令|弹以|彻底|得了|性的|总统|情就|意给|愚蠢|愿意|成功|成直|我们|我要|所有|所未|打击|护和|护声|报复|指出|捍卫|接威|推进|攻击|政府|政权|新闻|方已|施报|无人|无需|时间|明确|是试|普为|普周|普指|普称|普表|普说|暗示|更多|最愚|有选|朗普|未见|本土|机极|权他|极具|构成|果他|果美|标不|次动|次发|次行|此次|武力|武器|段时|民我|水下|测试|海湖|涉及|湖庄|特朗|现军|用武|留所|的事|的先|的军|的准|的实|的导|的新|的最|的武|的谈|目前|目标|直在|直接|真的|研发|确地|示为|示古|示如|示美|秘密|称古|称此|程度|空中|系统|终保|给他|统特|统的|罗里|置信|美古|美国|美方|胁性|胁特|能做|能再|蠢的|行动|行的|行谈|表示|要采|要非|见的|警告|计划|认为|诉古|试图|试涉|说我|谈判|败美|辩护|达州|过他|还暗|进一|进程|进行|选项|造研|遭到|采取|里达|间的|间进|闻发|难以|需采|非常|项我|项武"
+  ],
+  [
+   1798471555.0487955,
+   "0万|17|19|25|2亿|2年|37|55|57|70|72|7亿|82|98|PR|R中|SP|一部|一项|万桶|上周|下自|中的|中释|了约|亿桶|从该|以来|低水|储备|减少|分该|创下|协议|原油|周美|国战|国能|国达|备S|备中|备库|存减|存降|定从|少了|少是|平最|平根|年有|库中|库存|录以|成的|战略|据上|据美|放1|数据|是美|最低|最近|有记|来的|根据|桶创|桶原|桶降|水平|油储|油库|源部|略石|的一|的原|的库|的数|的最|的石|石油|约3|美国|能源|自1|至2|至自|规定|议的|议规|记录|该储|该协|达成|近的|部分|部的|释放|降至|项协"
+  ],
+  [
+   1798471556.5771189,
+   "12|28|2月|8日|CC|CT|TV|V国|了钉|今天|公地|到古|刺带|前已|办公|加强|卫今|卫门|古巴|台记|命宫|哈瓦|国际|在现|地加|地点|场看|天1|安置|宫政|已经|巴政|巴首|带C|府办|强警|总台|政府|日总|时讯|月2|点加|现场|瓦那|看到|经安|置了|者在|警卫|记者|那革|都哈|钉刺|门前|际时|革命|首都"
   ]
  ],
  "futu": [
-  "futu:1008333533",
-  "futu:1008333523",
-  "futu:1008333504",
-  "futu:1008333647",
-  "futu:1008333646",
-  "futu:1008333720",
-  "futu:1008333718",
-  "futu:1008333692",
-  "futu:1008333682",
-  "futu:1008333656",
-  "futu:1008333749",
-  "futu:1008333848",
-  "futu:1008333845",
-  "futu:1008333837",
-  "futu:1008333824",
-  "futu:1008333811",
   "futu:1008333898",
   "futu:1008333872",
   "futu:1008333957",
@@ -12137,7 +12121,23 @@
   "futu:1008402867",
   "futu:1008402810",
   "futu:1008402672",
-  "futu:1008402673"
+  "futu:1008402673",
+  "futu:1008404358",
+  "futu:1008404327",
+  "futu:1008404325",
+  "futu:1008403955",
+  "futu:1008404286",
+  "futu:1008404240",
+  "futu:1008404158",
+  "futu:1008404159",
+  "futu:1008404132",
+  "futu:1008404097",
+  "futu:1008404018",
+  "futu:1008404013",
+  "futu:1008404000",
+  "futu:1008403993",
+  "futu:1008403988",
+  "futu:1008403780"
  ],
  "news_recent": [
   [
