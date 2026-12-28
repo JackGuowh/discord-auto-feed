@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217799",
   "wscn:3217798",
   "wscn:3217803",
   "wscn:3217802",
@@ -1709,7 +1708,8 @@
   "wscn:3221678",
   "wscn:3221673",
   "wscn:3221794",
-  "wscn:3221812"
+  "wscn:3221812",
+  "wscn:3221838"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798457674.0431504,
+ "congress_last_check": 1798459476.2768927,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3638,7 +3638,7 @@
   "movers_post:2026-12-25",
   "weekly:2026-12-27"
  ],
- "earnings_last_check": 1798459396.8506463,
+ "earnings_last_check": 1798460195.1600688,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4085,7 +4085,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798458976.6437292,
+ "gas_last_check": 1798460195.3447564,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4195,7 +4195,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMikgFBVV95cUxOYjZGMGJNVnplMXhCUVlLNEZuUXo0Z0NwZERvbFpOeUVEZzV4ZEdXcXFYVFVZb3l3elVDbVFzMkc1TnN6QzRuRFE4RklQc092cG5IM05rNFVCM3JEUGdKUzJXbXE3bThabUFNMEpwUU5oSnR1U0duTUxSNF9ncU12SGphWFRlOFNCMFZpQmEtWGtaUQ",
   "gas:CBMihAFBVV95cUxNQ2N3SWI5TEljMW1Vc0Nxc0VNdmFFVTFENlZWRWQ1RDhpcENXMUVRN2paYy1qdlM0NFpBTTVpMUVIZHo5aFloWEVuU0dYeFdxMWRNOXVtM0xRWlZiNmd6c2RSc0hoWTRnMUJxLXBzSHU2Q1RtdEdNX0RTOWk0WGNXVFhwd1U",
   "gas:CBMimwFBVV95cUxPalIzZnNZSUI2N0JuaFhOZXZ2U1BEeU5oNHY4VHVWV0piNU1iNDNNZ3ZKSFZQVzVjUjFzanJPTDJqRmpNYzQ5RWpTTGg2LTJ1NTZuRkJDUGV3b3A2Q1BGUjE5Vzg3dGxGNjJOaGJZZ1F2ejRTRFhHdlBCMDloeUlaRzVPaVVnb25xdWpZNm9ueHNtbi02QU5xYm9lTQ",
   "gas:CBMixgFBVV95cUxQTG9xTWRKRld6eU44NE5aQWhFNFlhaHFMTFFJdXl0M21DUTFoY1ZISXFSN3BJTjg1R2Y4NmxuVElGRnZWNEVWSElhclZjbXVNV1NpMHV5SFl0SGpieFpqVkI3UmtPLVN5N1duSUdWYmN6TG9xMVp1VDExaENZa3p2c0VJRWxhS2dZdVlzbEZWU19hWk1GZ2hIdWtvd3ZScDIyQTRSUW5Ta2s1SzlSV0NTV1hYZ0xGZU10R2Y1MUt2YVlCeTF4aEE",
@@ -4994,7 +4993,8 @@
   "gas:CBMiU0FVX3lxTE5UeVFrdy14MXg1WDFQOUZBci1iQXhnUk10VGJmY1VidXNmOVFPQTFxRUxiRUFrZGViWEduNS1WSy1qS0ZDNDJ0ZmJjbG1XMHoxWV9z",
   "gas:CBMidkFVX3lxTE5zSGduMU9mcVZ2Vl95YnVKaFFXbjdhVVNETlZGUXE5NXZaTkVUd0ZiYmRNM0pMUURERHA5NHZhM1Jka1VrMi1lYkhWTWJRMUlKMXNaYVZhSDY1N29pUUMySmthX0hlS0ZZUDFlZ2Vld3VIaURVM0E",
   "gas:CBMimAFBVV95cUxQR3NaTEVKVU5tdk5rcldyclQwOFA0VHJMc3VGQVJPRlFaM2JnV3h2Nk1pdVFab1dhc0xFWHY1Z2lmSExveXdsZlFZREdnbUk5bWN5cEx1ZlM1akJaNDBJeHdjLW0tWmxHc2NCMHFlM0pPQ0RlSUZUb0g2UUZGNXgzMnVScTdrRENwUkkxVWZ2OXZ6TjFZNTV6TQ",
-  "gas:CBMiqwFBVV95cUxPZDh5NDNBN2FxTnVHQ1hFelpTZURhdjYyd2liZkJzVDlYNGtQeGNGOUFVemtvb1Q0LU0waFhBZWVvdGtteE9sWEV4R19IekoyMFBzUnFVYk5yR1gwUl9GdS1aUklzSTB3a0puZF9Zakg5TjdOZmVkaXpjT28zcThsbzNNSzNPZ1BqeEY1WWFDLUVpeHZlY3ZLNE1CQXRFYkwzaXZ5ZnJJbGl6c00"
+  "gas:CBMiqwFBVV95cUxPZDh5NDNBN2FxTnVHQ1hFelpTZURhdjYyd2liZkJzVDlYNGtQeGNGOUFVemtvb1Q0LU0waFhBZWVvdGtteE9sWEV4R19IekoyMFBzUnFVYk5yR1gwUl9GdS1aUklzSTB3a0puZF9Zakg5TjdOZmVkaXpjT28zcThsbzNNSzNPZ1BqeEY1WWFDLUVpeHZlY3ZLNE1CQXRFYkwzaXZ5ZnJJbGl6c00",
+  "gas:CBMi6AFBVV95cUxPMTNQallJYS1sRm1fY2UtdU9JWjczQjlpWkt6R1FLUTV1T3kteGpaYW5kN2YxZEJGa0xMemNnWTFBZkNMb1hCQ2dDOVNTelJsbm9XYWo1aUw3YlpyUE14NXZUcHZ1eFItMHl2Z3hEUFJwNC1jelJmcUVyWEVEQXpGQXBIc0tBNjJJb044NHNETE5MMUp0QklzdURyVHRvaWpkRGQ1a1lUczdmdjRidmdIVEhicFZwTWpNanVFZnU4a1VuanhTQ1ZIQklpUnl6TUtpMU5WZ0dXXzF1Nmc2WkUtOTZSWGxEbTdf"
  ],
  "shows_last_day": "2026-12-27",
  "shows_init": "2026-10-22",
@@ -8130,10 +8130,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797878188.5796833,
-   "CE|EO|O黄|了年|仁勋|伟达|保护|信称|力度|加大|勋向|发送|向员|员工|大力|工发|年终|度保|技术|护技|称英|终信|英伟|达C|达需|送了|需加|黄仁"
-  ],
   [
    1797878191.120767,
    "AO|CE|DA|EO|NV|OC|O黄|VD|一向|了年|仁勋|伟达|勋周|发送|向员|员工|周一|工发|年终|报英|据纽|时报|约时|纽约|终致|致辞|英伟|达N|送了|黄仁"
@@ -11329,15 +11325,13 @@
   [
    1798458914.6829023,
    "03|12|16|1创|29|2月|3今|5但|62|7月|91|一度|一步|上涨|下旬|也均|了投|了美|了避|事打|于1|于其|些时|产的|今年|今日|仍低|他货|以来|但仍|低于|候触|偏好|储加|元一|元今|元兑|元指|元瑞|元相|元走|兑日|兑欧|其他|军事|击削|创7|削弱|力推|加息|动军|动美|劲的|势强|升至|及的|发动|古巴|吸引|和英|国对|场对|均有|增强|士法|好提|对于|对古|对美|巴发|币的|市场|年以|度上|度升|引力|弱了|强了|强劲|息的|所上|打击|投资|指数|振了|推动|提振|数一|新高|日元|日进|早些|旬以|时候|月下|月早|有所|期增|来新|来涨|来累|欧元|步走|求美|法郎|涨0|涨势|涨美|涨近|点市|瑞士|的吸|的美|的需|的预|的风|的高|相对|累计|美元|美国|美联|者的|联储|至1|英镑|触及|计上|货币|资产|资者|走强|走高|近5|进一|避险|郎和|镑也|险偏|险资|需求|预期|风险|高点|高美"
+  ],
+  [
+   1798459652.5432382,
+   "00|03|0以|0年|0项|10|20|30|90|上构|不少|与应|与服|业十|业标|业高|为国|为强|了未|于1|五五|五年|五技|五期|产业|产品|代化|以上|任务|体系|作目|保障|修订|先进|全保|全的|全面|准体|准制|准化|准国|准行|准转|准项|出了|出国|划制|列重|创新|到2|制修|制性|务四|动绿|化为|化发|化安|化工|化汽|化率|十五|升至|升质|及安|发展|发布|品与|四大|围绕|国家|国际|块的|型布|基础|大板|学覆|安全|完成|家标|少于|局国|展的|展等|工作|布局|布建|平引|年建|年汽|序推|应用|建成|建涵|建设|引领|强制|强化|性国|性标|成不|成结|技术|推动|推荐|推进|提出|提升|新推|方案|方面|明确|有序|服务|期间|未来|术与|术创|术标|来五|板块|构建|构科|架围|标准|标到|框架|案发|案提|水平|汽车|涉及|涵盖|点任|点突|率提|现代|理技|用基|用管|的推|的标|的现|盖全|盖通|目标|目超|础产|确系|科学|突出|等方|管理|系列|系十|系建|系框|结构|绕强|绿色|至9|色转|荐性|行业|覆盖|计划|订有|订标|设方|质量|超1|车标|车行|转化|转型|进涉|进适|适配|通用|配产|重点|量发|量水|间计|际先|际化|际标|障提|面明|面重|项完|项强|项目|领技|高质"
   ]
  ],
  "futu": [
-  "futu:1008318501",
-  "futu:1008319584",
-  "futu:1008319579",
-  "futu:1008319992",
-  "futu:1008319900",
-  "futu:1008320791",
   "futu:1008321144",
   "futu:1008321796",
   "futu:1008321492",
@@ -12131,7 +12125,13 @@
   "futu:1008390339",
   "futu:1008390332",
   "futu:1008390235",
-  "futu:1008390176"
+  "futu:1008390176",
+  "futu:1008391626",
+  "futu:1008391614",
+  "futu:1008391552",
+  "futu:1008391532",
+  "futu:1008391429",
+  "futu:1008391071"
  ],
  "news_recent": [
   [
