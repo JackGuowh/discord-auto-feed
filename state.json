@@ -3638,7 +3638,7 @@
   "movers_post:2026-12-25",
   "weekly:2026-12-27"
  ],
- "earnings_last_check": 1798460195.1600688,
+ "earnings_last_check": 1798461056.8197675,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6393,7 +6393,6 @@
   "tg:disclosetv/22491"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45845",
   "tg:insiderpaper/45877",
   "tg:insiderpaper/45876",
   "tg:insiderpaper/45875",
@@ -7192,7 +7191,8 @@
   "tg:insiderpaper/46706",
   "tg:insiderpaper/46708",
   "tg:insiderpaper/46709",
-  "tg:insiderpaper/46710"
+  "tg:insiderpaper/46710",
+  "tg:insiderpaper/46711"
  ],
  "opt_daily": "2026-12-25",
  "opt_flow_last": 1793045302.4056692,
@@ -11332,9 +11332,6 @@
   ]
  ],
  "futu": [
-  "futu:1008321144",
-  "futu:1008321796",
-  "futu:1008321492",
   "futu:1008321412",
   "futu:1008322414",
   "futu:1008322388",
@@ -12131,7 +12128,10 @@
   "futu:1008391552",
   "futu:1008391532",
   "futu:1008391429",
-  "futu:1008391071"
+  "futu:1008391071",
+  "futu:1008392097",
+  "futu:1008391814",
+  "futu:1008391714"
  ],
  "news_recent": [
   [
@@ -15343,5 +15343,5 @@
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
  },
- "opt_daily_posted": "2026-12-25"
+ "opt_daily_posted": "2026-12-28"
 }
