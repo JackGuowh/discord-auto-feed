@@ -86,16 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43183",
-  "truth:https://www.trumpstruth.org/statuses/43184",
-  "truth:https://www.trumpstruth.org/statuses/43178",
-  "truth:https://www.trumpstruth.org/statuses/43179",
-  "truth:https://www.trumpstruth.org/statuses/43180",
-  "truth:https://www.trumpstruth.org/statuses/43181",
-  "truth:https://www.trumpstruth.org/statuses/43182",
-  "truth:https://www.trumpstruth.org/statuses/43185",
-  "truth:https://www.trumpstruth.org/statuses/43186",
-  "truth:https://www.trumpstruth.org/statuses/43187",
   "truth:https://www.trumpstruth.org/statuses/43177",
   "truth:https://www.trumpstruth.org/statuses/43167",
   "truth:https://www.trumpstruth.org/statuses/43169",
@@ -885,7 +875,17 @@
   "truth:https://www.trumpstruth.org/statuses/44094",
   "truth:https://www.trumpstruth.org/statuses/44097",
   "truth:https://www.trumpstruth.org/statuses/44095",
-  "truth:https://www.trumpstruth.org/statuses/44096"
+  "truth:https://www.trumpstruth.org/statuses/44096",
+  "truth:https://www.trumpstruth.org/statuses/44107",
+  "truth:https://www.trumpstruth.org/statuses/44102",
+  "truth:https://www.trumpstruth.org/statuses/44103",
+  "truth:https://www.trumpstruth.org/statuses/44104",
+  "truth:https://www.trumpstruth.org/statuses/44105",
+  "truth:https://www.trumpstruth.org/statuses/44106",
+  "truth:https://www.trumpstruth.org/statuses/44098",
+  "truth:https://www.trumpstruth.org/statuses/44099",
+  "truth:https://www.trumpstruth.org/statuses/44100",
+  "truth:https://www.trumpstruth.org/statuses/44101"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798439224.0022955,
+ "congress_last_check": 1798441043.1872547,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3638,7 +3638,7 @@
   "movers_post:2026-12-25",
   "weekly:2026-12-27"
  ],
- "earnings_last_check": 1798440895.1770234,
+ "earnings_last_check": 1798441649.894996,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -11321,12 +11321,6 @@
   ]
  ],
  "futu": [
-  "futu:1008266093",
-  "futu:1008266092",
-  "futu:1008266232",
-  "futu:1008266225",
-  "futu:1008266222",
-  "futu:1008266190",
   "futu:1008266145",
   "futu:1008266146",
   "futu:1008266641",
@@ -12120,7 +12114,13 @@
   "futu:1008365451",
   "futu:1008365379",
   "futu:1008365328",
-  "futu:1008365262"
+  "futu:1008365262",
+  "futu:1008366063",
+  "futu:1008366057",
+  "futu:1008366051",
+  "futu:1008365789",
+  "futu:1008365734",
+  "futu:1008365553"
  ],
  "news_recent": [
   [
