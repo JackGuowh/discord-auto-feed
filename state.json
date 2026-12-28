@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43167",
   "truth:https://www.trumpstruth.org/statuses/43169",
   "truth:https://www.trumpstruth.org/statuses/43170",
   "truth:https://www.trumpstruth.org/statuses/43164",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44099",
   "truth:https://www.trumpstruth.org/statuses/44100",
   "truth:https://www.trumpstruth.org/statuses/44101",
-  "truth:https://www.trumpstruth.org/statuses/44108"
+  "truth:https://www.trumpstruth.org/statuses/44108",
+  "truth:https://www.trumpstruth.org/statuses/44109"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3217813",
-  "wscn:3217811",
-  "wscn:3217815",
-  "wscn:3217816",
-  "wscn:3217823",
   "wscn:3217822",
   "wscn:3217821",
   "wscn:3217820",
@@ -1709,7 +1704,12 @@
   "wscn:3221874",
   "wscn:3221875",
   "wscn:3221588",
-  "wscn:3221879"
+  "wscn:3221879",
+  "wscn:3221885",
+  "wscn:3221884",
+  "wscn:3221883",
+  "wscn:3221882",
+  "wscn:3221880"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798463156.8591292,
+ "congress_last_check": 1798464993.7249827,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3636,9 +3636,10 @@
   "movers_pre:2026-12-25",
   "market_close:2026-12-25",
   "movers_post:2026-12-25",
-  "weekly:2026-12-27"
+  "weekly:2026-12-27",
+  "market_fg:2026-12-28"
  ],
- "earnings_last_check": 1798464203.4844368,
+ "earnings_last_check": 1798465053.3669312,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4085,7 +4086,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798463899.3339524,
+ "gas_last_check": 1798465113.718086,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4195,8 +4196,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMirwFBVV95cUxPYlJlNjdSS3VYbVBOQ0xFVV8za1AtdER3alJFTUVMSS1fMEgzN2wyTGVUQ3RNSU1mYWNXSjdnOERtSS1ETWlwdk95YnF5RHJ5OE1McTFUbHJ3V1h0b3F2RWxwQnliYm9ZUVkxcFJWTkYtU2JsSUhSZ2pjQ2E0VmhRZ2hGTmFDdmNIbmZERU9RR1NqUTROd0cxaU5DSklkMlZlNWluOTZMX3lCVUhfRkNB",
-  "gas:CBMiswFBVV95cUxNRmNxN0FOQVFpMDFGVWljZzFoSjRvdW4ycm9tREdJSEx1WjhZVmc5TThxVDd3cnYtdXhfNnBBVEFxVVpRY0xaN1NWTFZqeUxvUUw4Qm5JMENlb2FWT0Rrdk1QR2s1S3U5TVd6ckd0UkswOE9LaUNlSjBab21uOHlldnIxeWF1SWM2dTJFUWlaT1lPeXhpWmtGS1dxLXd1NExWaExXT2syTER5U1R1cVpmbHVTYw",
   "gas:CBMivwFBVV95cUxQTjFGVWQ4ZTRaZFo4THRraUt2VHZwWmNDV2F6ZW02Zk93T0NwUzJKM0V1WEhLa1ZnNnl6azFxNnYzeEtjZ3BIRzJwczM0cUZTR3VhNkJYeGItTWtSNl9iN2h1WGxfaUx4YnAwMFZRbGFKRmVXeGs1Sy1NMmNoSkV4NXNmOVJXTkpJZ3k0VDdEaVFVWlZlVFdOTV9RNFVMU0p1Uk9lSmViVHlXRWZJNHhEYzdsODVZZVU1aU85amxXOA",
   "gas:CBMi1AFBVV95cUxNeEdkTEJaajZZWkRBMlRBMUYtWUFkaUhKSFRVc0R3eG1DaUhCa3d2d05lTVFpbTdDcmNJeHVnS1dYTmhVbl9VdTFRcjlTcFV1ZnFNRlFqVUxmbk5tbHU0cjNSU2NyWmZVdnQxU1A5YlRlbVdqbFlobENzY01JOHZoY3FYOWJBcDh5cWg4emw1YWMzZ3V2NWlrbUJKRWhFZDJjVmFqUGdYSHlvT0ktS0FhLTJmUzhNZWJHbzNzVk5RdWR4MWVxS3BpYkVqSUJKc0FoeXpaSg",
   "gas:CBMivgFBVV95cUxPTHhzYlhmMWpkVzdEeXp3RTJLenFNRnlKRXM3a1BlcWs2OVlfWmZOdDNWT3EwMzdfUzJkYXVkSkgxMUVtZFRkeXN1bE5Oand0TFZ5LXNuamVfWlUwdkNrSnpvY3BMbnN3MWVLTDdVT0VHcUR0OC1WVy1BUHB2N1hfaGp1REVfbmpsX3hicGc3Wl9yUGo4UWdkbFJZcXNGRGxrbFB3SXhrZFBVd0YwY0lNdU9HbEw1WHVONDQ0aWtR",
@@ -4994,7 +4993,9 @@
   "gas:CBMi6AFBVV95cUxPMTNQallJYS1sRm1fY2UtdU9JWjczQjlpWkt6R1FLUTV1T3kteGpaYW5kN2YxZEJGa0xMemNnWTFBZkNMb1hCQ2dDOVNTelJsbm9XYWo1aUw3YlpyUE14NXZUcHZ1eFItMHl2Z3hEUFJwNC1jelJmcUVyWEVEQXpGQXBIc0tBNjJJb044NHNETE5MMUp0QklzdURyVHRvaWpkRGQ1a1lUczdmdjRidmdIVEhicFZwTWpNanVFZnU4a1VuanhTQ1ZIQklpUnl6TUtpMU5WZ0dXXzF1Nmc2WkUtOTZSWGxEbTdf",
   "gas:CBMi7gFBVV95cUxPTFRvdXpQWWhMODlKS2lOSE4xdGgtbVdCTFJablhvMVNKT01iLUlIVWtJeVVUbUppQXBhYThta3FwQTZ1MVNsVV9hRFN3MXF5ZDkxVHIxd3ZKcDFaT25ZeVJuV2NoU1U2UW1OTUZBM3lOVE9UOUhVWUJnWlJNdHJxWUJHZm8wMmMtSjRzdVZuZVJoRXdZZm1JX2t5VDNNOVB2ZFZjbXV5TGhVVGZVNE5JOFRQXzFzOHYxR1dSWHRYRDhlVjFyN3NieXVOWHZEVGQ3dzF0Yk8xaUhBTUZ3X09zMXRDNVhvWnI4SlBsbE1R0gHzAUFVX3lxTE5FZHFfdDlZcm1LUmhYdHBTSGpMUm85RmdWOV94eTU1Ml91XzY5TnQxYW5sNVlaV2NIMFJNTzQ1RkZ5SG5QWVYzajZ2bTVmOG9fQUx6dkUyRVhCT0xmM0Q0QW9ST3BmZWw1blhCRFcwbXZLR2RRNVY0R1dJQ1BVZ3p2TDl5cDJaX2ZXd3dRaXFyYzk2OVpaci0ycWh3U0RsQ0RKRnU5a0VvRmxOQmNqNTlzZ0x2QWgtZzJ0Q0owQ0QzNDhySGVRYmJ4NVlWUlZfZXBSYWhKLU9UT25SSFNBUVlZMHRnWnUtVjhoMV9MLVdLZWE1SQ",
   "gas:CBMiuwFBVV95cUxQM0pNZHNuYnZmb2pza1J0Tzk5cUJ4bm9WWnlPRzNySlZGY1pjOElmWTBQVHpMUHpsNHhzb0ZPZFhwdEk4WUlYSnVsejVkM29MTHhUWk9Zekd2dTBrZ2tfRmFsU0NNWENsWDNuZzlLSDRRVW43NUh2M29acEFTelgxaFdWQnNQT2hDb3IzVWJIRmlZb1JaWURHQnFXcTJpMmp5cnpNYVZuNFB6YkJOaUxIc3VNUHR5elFGeDVJ",
-  "gas:CBMijAFBVV95cUxQM0wtYkdDYUNraS1yUzU5Rmt4U25sNWpnZG5LR1ZnWFVCUUZubU1oWkNOQmlaZWdEYkVacHh5N2ZwUXdmbUJJV1F1Y2xMY3FBekttQnEyaFNUVlRhb21CNXZ1Q0JKQ3ItNVllbThDdnNqd0I0ZnlvWmYzdG40bmgxVlAwVFg2a1NMT3R3dQ"
+  "gas:CBMijAFBVV95cUxQM0wtYkdDYUNraS1yUzU5Rmt4U25sNWpnZG5LR1ZnWFVCUUZubU1oWkNOQmlaZWdEYkVacHh5N2ZwUXdmbUJJV1F1Y2xMY3FBekttQnEyaFNUVlRhb21CNXZ1Q0JKQ3ItNVllbThDdnNqd0I0ZnlvWmYzdG40bmgxVlAwVFg2a1NMT3R3dQ",
+  "gas:CBMi6gFBVV95cUxNLXRQV3JmcDd5WjhBNVRFQlI1NC1OekVRbVRZSUkwcVY1elMxOVc3a2d6ZFJZSUdhX2tuMHpMSnB5aHpmX2F1b1lZWTJCZFJqTk5NMFVfU2hENTVNOWZZcnd5cEJHX2FpVW9qTWNxNEtDY0lVelRHdWpud1JXT2RDQkt4bFRJRlU0cUhEdEp6UGlvRzRDVTNOUTZVTXRrcERfLWZ0eUtuR1hqNFgwV1pMQzBmN1h4Ty1zVFROc1FnWW5NdTgtcWlDb2piMTZOU2F3V2hsNzlYZlBnZHZndDlqNXV0ZHo4X0FQemc",
+  "gas:CBMilAFBVV95cUxNWFg4cDJ5NTNVeHVjSkpwQmlVRm5yeTU0N1FWMkM4bENPM0JJM0JUT2U5cWdzeG03ZF9lbEJVUVBZai1oMUhSMmEzbUtRNnhhMGotVUJySzB5cDR2ZzlibS11VHNvZnV0WHFjTC1PNDhEYlBEckRmTTVZWDJJMVdEUHd5YTQyNzJjU2FFVHhXVHZHaVhB"
  ],
  "shows_last_day": "2026-12-27",
  "shows_init": "2026-10-22",
@@ -6392,11 +6393,10 @@
   "tg:disclosetv/22489",
   "tg:disclosetv/22491",
   "tg:disclosetv/22492",
-  "tg:disclosetv/22493"
+  "tg:disclosetv/22493",
+  "tg:disclosetv/22494"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45875",
-  "tg:insiderpaper/45874",
   "tg:insiderpaper/45873",
   "tg:insiderpaper/45872",
   "tg:insiderpaper/45869",
@@ -7194,7 +7194,9 @@
   "tg:insiderpaper/46710",
   "tg:insiderpaper/46711",
   "tg:insiderpaper/46712",
-  "tg:insiderpaper/46713"
+  "tg:insiderpaper/46713",
+  "tg:insiderpaper/46715",
+  "tg:insiderpaper/46714"
  ],
  "opt_daily": "2026-12-25",
  "opt_flow_last": 1793045302.4056692,
@@ -7326,13 +7328,9 @@
   "2026-10-26:NVDA:2026-10-30:C:205.0",
   "2026-10-26:TSLA:2026-10-30:P:385.0"
  ],
- "opt_weekly": "2026-12-21",
+ "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154044",
-  "tg:FinancialJuice/154043",
-  "tg:FinancialJuice/154042",
-  "tg:FinancialJuice/154041",
   "tg:FinancialJuice/154040",
   "tg:FinancialJuice/154039",
   "tg:FinancialJuice/154038",
@@ -8128,34 +8126,14 @@
   "tg:FinancialJuice/154841",
   "tg:FinancialJuice/154840",
   "tg:FinancialJuice/154838",
-  "tg:FinancialJuice/154843"
+  "tg:FinancialJuice/154843",
+  "tg:FinancialJuice/154847",
+  "tg:FinancialJuice/154846",
+  "tg:FinancialJuice/154845",
+  "tg:FinancialJuice/154844"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797880862.6088643,
-   "0亿|10|41|AI|GP|GQ|G在|I保|I应|I的|Ja|Pa|QG|Ra|ai|aj|ar|er|in|iv|ji|ne|n依|rs|rt|s联|tn|vJ|一贾|上的|下基|且面|业在|业预|中表|临华|为同|为市|之一|也支|了4|了企|了其|于进|人贾|亿美|今年|仍对|他的|们忽|企业|依然|保持|倾向|元的|元资|其对|其旗|其策|减而|出潜|分行|创始|别中|力部|华尔|合创|同类|后仍|向于|向的|因R|因倾|因认|在该|在遭|场对|坚持|基金|增无|外流|头们|始人|对A|导致|尔街|尽管|差的|市场|常规|年遭|应用|忽视|意愿|愿暴|成为|技术|投资|押注|持他|持其|持看|撤资|支出|支持|旗下|无减|时是|是逆|暴露|最差|有增|有时|术上|求依|注贾|注这|流后|测也|涨尽|涨押|潜力|然坚|然有|现最|甚至|用的|略的|疑G|的基|的投|的支|的看|的观|的质|的需|的风|看涨|种意|空头|策略|管今|类别|美元|者撤|而空|联合|至有|致其|行业|行超|街的|表现|观点|规甚|视了|认为|该技|质疑|贾因|资且|资押|资者|资金|超常|这种|进行|逆向|遇4|遇了|遭遇|部分|金之|金外|金成|险导|需求|露了|面临|预测|风险"
-  ],
-  [
-   1797881043.406027,
-   "00|02|0指|0点|0的|19|20|27|50|70|7年|87|9的|AI|I和|Mi|Wi|eW|ik|il|ke|ls|n表|on|so|上涨|丹利|为2|为近|之路|了障|于8|五收|他对|他建|价有|价还|优质|体板|克威|其是|其目|利的|加对|劲反|半导|反弹|口尤|周五|周期|味着|和半|在2|增加|士丹|大摩|威尔|对优|对美|导体|将在|将迎|尔逊|尤其|已畅|常看|幅他|年将|年底|年的|并预|底收|建议|弹之|弹扫|弹距|强劲|意味|扫清|投资|指数|摩标|摩根|收于|收盘|敞口|数在|数将|数强|无阻|是A|普5|暴跌|有2|有约|期的|期股|来强|板块|极增|标价|标普|根士|测意|涨幅|涨空|涨认|清了|点威|畅通|的上|的强|的敞|的暴|的涨|的迈|的预|盘价|目标|看涨|着较|碍标|示他|离其|积极|空间|约1|美股|者积|股的|股非|表示|计该|认为|议投|该指|质周|资者|跌为|距离|路已|较周|迈克|迎来|近期|还有|逊M|逊的|通无|间并|阻摩|障碍|非常|预测|预计"
-  ],
-  [
-   1797881503.590053,
-   "An|Op|So|c发|et|hr|ic|ne|nn|nt|on|op|pi|pu|ro|s模|th|t模|us|与S|发布|型与|型的|布O|新版|模型|版本|的新"
-  ],
-  [
-   1797881505.1196625,
-   "04|0美|19|1月|24|2美|32|33|34|42|47|49|4美|70|81|90|94|99|EX|I1|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
-  ],
-  [
-   1797881801.8024063,
-   "02|1月|20|27|7年|AI|Al|Br|CR|C大|EF|FC|I对|Ni|OB|RE|To|ad|an|at|bl|ck|dd|dm|d和|ea|en|ew|ic|ie|in|io|is|kO|la|lu|mi|nT|ne|ni|n以|n在|od|on|ra|ri|st|ti|tr|ue|wb|一个|一次|上该|不同|不止|不确|与往|且可|且由|业地|个广|中写|举行|也仍|于1|产的|产融|产证|人工|仍是|以及|会C|会上|会前|会弥|使投|储可|充满|其每|写道|划而|利率|券化|前市|剧烈|动的|动迫|化以|化报|协会|即将|及人|及美|取的|变化|变计|可能|同2|告2|告中|周资|和N|响也|商业|因此|围很|国银|在其|在即|地产|场充|场因|场波|增长|大会|宏观|定且|定性|定的|对商|对措|导致|将于|工智|市场|师A|年C|年不|年可|广泛|应对|府n|弥漫|影响|往年|很可|性美|投资|报告|据驱|措施|改变|政府|数据|新的|施很|时改|是未|智能|月举|未知|次新|止一|此不|每周|氛围|泛不|波动|济增|满不|漫在|烈的|率通|由宏|略师|的变|的商|的市|的应|的影|的氛|的蓝|着一|知数|确定|示与|示着|策略|经济|美国|美联|者随|而且|联储|胀经|能A|能不|能会|能导|能采|能预|致剧|色政|蓝色|融资|行的|行策|行表|行警|表示|观数|警告|计划|证券|该行|资产|资协|资者|迫使|通胀|道利|采取|银行|长的|随时|预示|驱动"
-  ],
-  [
-   1797881862.622639,
-   "56|6和|AN|An|Cl|NT|Op|O推|So|TO|au|cA|de|eO|et|hr|ic|la|ne|nn|nt|on|op|pi|pu|ro|s5|t5|th|ud|us|出C|和S|推出"
-  ],
   [
    1797881922.4023488,
    "0美|10|2美|56|6定|AN|An|NT|O将|So|TO|cA|et|hr|ic|ne|nn|nt|on|op|pi|ro|t5|th|万输|为每|价为|元1|元2|元每|入词|出词|定价|将S|每百|百万|美元|词元|输入|输出"
@@ -11331,19 +11309,33 @@
   [
    1798464198.6669297,
    "02|0台|0据|10|20|27|51|7年|一先|不一|不评|与用|个别|为主|以策|价以|价幅|价方|价格|依据|先进|出不|别客|制程|前已|台积|向为|外指|多次|定价|定依|定先|定案|客户|对外|导向|已多|已确|幅度|幅约|年涨|并强|度不|强调|户采|报道|指出|据个|据报|方案|格问|案已|案涨|案确|次对|此前|涨5|涨价|涨幅|用制|用量|电2|电此|略导|确定|积电|程与|程定|程涨|策略|约5|论价|评论|调定|进制|道台|采用|量涨|问题|题并"
+  ],
+  [
+   1798464577.6728988,
+   "12|28|2月|3D|6封|8日|AM|BM|DR|D堆|HB|K海|M命|M性|M目|PT|RA|SK|T6|sH|业内|为s|为位|于忠|于验|位于|公司|其3|内消|出样|力士|北道|厂订|叠D|司已|名为|命名|品公|国经|堆叠|士近|备用|封装|将其|州的|工厂|已为|年推|引业|忠清|性能|息报|报道|据韩|推出|援引|新闻|日援|明年|是明|月2|期将|标是|样品|济新|海力|消息|清北|清州|用于|的P|目标|经济|装工|订购|设备|证s|购设|近期|道S|道清|闻1|韩国|验证"
+  ],
+  [
+   1798464637.3411984,
+   "11|14|16|1月|27|46|49|4亿|5亿|62|64|7亿|95|亿美|值1|元前|元预|前值|品贸|商品|国1|帐1|易帐|月商|期1|美元|美国|贸易|预期"
+  ],
+  [
+   1798464638.763211,
+   "02|07|11|1月|2预|7前|值0|值1|初值|前值|发库|国1|存环|库存|批发|月批|期0|比初|环比|美国|预期"
+  ],
+  [
+   1798464640.1939304,
+   "01|05|08|11|1月|1预|5前|值0|前值|售库|国1|存环|库存|月零|期0|比0|环比|美国|零售|预期"
+  ],
+  [
+   1798464810.8433735,
+   "01|02|05|10|11|13|1恒|20|22|25|27|28|2纳|38|51|5指|5沪|7年|8年|AI|BM|GP|HB|I健|I芯|K海|M样|PU|SK|U上|U复|sH|一美|上安|下跌|不会|中泄|了自|了解|事打|事设|亚马|代码|价方|价预|会再|伟达|你需|信息|健康|先进|全公|全成|全球|公司|内存|内部|再次|军事|军对|准打|出s|出了|击哈|击美|击英|列出|到2|制程|前你|前短|力士|功不|动军|动完|助手|升台|升温|单排|发动|叠在|古巴|台积|司称|周一|品把|哈瓦|四年|团队|国对|在G|在代|在测|士拟|复杂|存直|安全|完全|定2|实施|对G|对古|巴发|巴实|幅5|年推|年涨|年连|应对|度飙|康助|恒指|息还|成功|手在|打击|技股|把内|报道|拟明|指收|指数|指盘|排到|接叠|推出|摧毁|收跌|数下|敲定|方案|施精|施遭|日经|明年|普称|普跌|曝敲|朗普|期升|期指|杂度|样品|案先|次打|毁特|水科|沪指|泄露|测试|海力|涨价|涨幅|温报|港军|潜在|片测|特朗|球要|瓦那|电被|的全|盘前|直接|短线|码缺|科技|积电|称亚|称行|程涨|米订|精准|纳米|线跳|组A|经2|续四|缺陷|美军|美国|美股|股普|股期|股盘|自身|芯片|英伟|行动|被曝|要了|要闻|解的|订单|设施|试中|试团|跌0|跌1|跌美|跳水|身潜|达重|还列|进制|连续|逊A|道S|遭摧|那港|部信|重组|闻美|队应|陷日|需要|露内|预期|飙升|马逊"
+  ],
+  [
+   1798464871.2501922,
+   "02|20|27|7年|CE|EO|ES|FF|FI|FR|IE|O旗|R将|S上|上推|下F|产加|作及|具身|出新|加速|动美|厂试|及启|合作|启动|品开|国工|国际|在2|子展|将通|展C|展教|工厂|年国|建设|开展|态系|拉第|推出|教育|新品|旗下|智能|未来|来F|法拉|消费|生产|生态|电子|第未|系统|统建|美国|育合|能生|试生|费电|身智|过在|通过|速具|际消"
   ]
  ],
  "futu": [
-  "futu:1008326070",
-  "futu:1008326224",
-  "futu:1008326223",
-  "futu:1008326393",
-  "futu:1008326379",
-  "futu:1008326372",
-  "futu:1008326536",
-  "futu:1008326533",
-  "futu:1008326562",
-  "futu:1008326682",
   "futu:1008326718",
   "futu:1008327639",
   "futu:1008327592",
@@ -12133,13 +12125,19 @@
   "futu:1008394939",
   "futu:1008394940",
   "futu:1008394923",
-  "futu:1008394720"
+  "futu:1008394720",
+  "futu:1008396397",
+  "futu:1008396393",
+  "futu:1008396094",
+  "futu:1008396093",
+  "futu:1008396072",
+  "futu:1008396014",
+  "futu:1008395725",
+  "futu:1008395683",
+  "futu:1008395684",
+  "futu:1008395664"
  ],
  "news_recent": [
-  [
-   1797018830.6841197,
-   "$84 bbl brent crude down futures settle"
-  ],
   [
    1797018954.9991472,
    "becoming biggest cook expectations fear fed inflation unanchored"
@@ -15335,6 +15333,10 @@
   [
    1798463276.450308,
    "255 barrels crude fell last level lowest mln oil petroleum record reserve stocks strategic week"
+  ],
+  [
+   1798464753.302131,
+   "$macro 146 149 162 68b actual advance balance forecast goods previous trade"
   ]
  ],
  "opt_daily_embed": {
