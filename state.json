@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3218698",
-  "wscn:3218697",
   "wscn:3218696",
   "wscn:3218695",
   "wscn:3218694",
@@ -1709,7 +1707,9 @@
   "wscn:3222772",
   "wscn:3222780",
   "wscn:3222779",
-  "wscn:3222778"
+  "wscn:3222778",
+  "wscn:3222782",
+  "wscn:3222781"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15874",
   "tg:WatcherGuru/15875",
   "tg:WatcherGuru/15876",
   "tg:WatcherGuru/15878",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16989",
   "tg:WatcherGuru/16990",
   "tg:WatcherGuru/16991",
-  "tg:WatcherGuru/16992"
+  "tg:WatcherGuru/16992",
+  "tg:WatcherGuru/16993"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3644,7 +3644,7 @@
   "market_fg:2026-12-29",
   "movers_pre:2026-12-29"
  ],
- "earnings_last_check": 1798567292.3160045,
+ "earnings_last_check": 1798568154.1461918,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6425,7 +6425,6 @@
   "tg:disclosetv/22517"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45914",
   "tg:insiderpaper/45919",
   "tg:insiderpaper/45939",
   "tg:insiderpaper/45938",
@@ -7224,7 +7223,8 @@
   "tg:insiderpaper/46767",
   "tg:insiderpaper/46768",
   "tg:insiderpaper/46769",
-  "tg:insiderpaper/46770"
+  "tg:insiderpaper/46770",
+  "tg:insiderpaper/46771"
  ],
  "opt_daily": "2026-12-28",
  "opt_flow_last": 1793045302.4056692,
@@ -8162,14 +8162,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797967867.3382905,
-   "03|0美|13|1月|21|25|2月|33|34|35|3美|42|43|4美|50|57|79|84|90|EX|I2|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
-  ],
-  [
-   1797968047.3381603,
-   "2亿|62|A估|MA|MM|业提|中心|为投|为覆|主任|举将|义务|了信|了对|了拜|了用|事务|于评|产管|人财|亿美|以覆|任称|企业|估承|估计|低了|低近|供额|保并|保要|保规|信用|修订|债券|健康|元的|充信|充财|免了|况的|减少|则变|则美|券以|务主|务健|务担|务风|变更|和硫|国总|国海|外债|多样|天然|失败|定的|对近|将减|少6|局M|并降|府时|府降|废弃|康状|弃成|役废|役成|心海|性中|总统|成本|承租|投机|担保|拜登|持有|据生|提供|政府|时期|时的|普政|普的|更豁|最终|有者|朗普|期为|本的|本而|机级|样性|槛据|此举|气和|气租|求修|求美|油天|油气|洋事|洋矿|海油|海洋|海石|然气|物多|特朗|状况|理局|生物|用于|用担|用评|登政|的义|的企|的信|的政|的融|的补|的财|的退|盖退|盖项|目失|石油|矿产|矿租|硫矿|确定|租人|租赁|称该|管理|级为|级的|级门|终确|统特|美元|美国|者的|而最|融资|补充|要求|覆盖|规则|计此|订了|评估|评级|该规|豁免|财务|败时|赁持|赁的|资担|近海|退役|门槛|降低|险要|项目|额外|风险"
-  ],
   [
    1797968049.559893,
    "16|6次|Sp|X开|ac|ce|eX|pa|入大|再入|启星|大气|层直|开启|提醒|星舰|次飞|气层|直播|第1|舰第|行再|醒S|飞行"
@@ -11361,10 +11353,17 @@
   [
    1798567049.8896587,
    "Co|Ka|al|as|ba|e上|hi|iC|in|ls|nb|oi|se|sh|上的|交易|停K|单只|只股|叫停|合约|国法|永续|法院|的单|票永|约交|续合|美国|股票|院叫"
+  ],
+  [
+   1798567489.4849362,
+   "06|15|22|5C|6C|BO|CB|CM|Co|E涨|E集|ME|OE|as|ba|e跌|in|nb|oi|se|团涨|大至|幅扩|扩大|涨0|涨幅|至1|跌2|集团"
+  ],
+  [
+   1798568209.4869435,
+   "12|1家|25|29|2月|5亿|72|85|9日|P使|RP|RR|上个|个交|为7|二1|交易|亿美|使用|储隔|元交|协议|周二|回购|夜逆|家上|对手|手1|报8|日报|日美|易对|易日|月2|模为|用规|美元|美联|联储|规模|议R|购协|逆回|隔夜"
   ]
  ],
  "futu": [
-  "futu:1008390627",
   "futu:1008390602",
   "futu:1008390603",
   "futu:1008390339",
@@ -12163,13 +12162,10 @@
   "futu:1008501688",
   "futu:1008502454",
   "futu:1008502165",
-  "futu:1008501850"
+  "futu:1008501850",
+  "futu:1008502629"
  ],
  "news_recent": [
-  [
-   1797096641.4283595,
-   "365 clients desktop errors implemented microsoft recovery remediation shows sign steps telemetry users"
-  ],
   [
    1797098306.1433299,
    "abc conjecture famous hypothesis including manuscripts mathematical mathematics openai presenting problems proofs published purported riemann schanuel some unsolved"
@@ -15365,6 +15361,10 @@
   [
    1798567410.3931162,
    "$macro 708 985 actual forecast high previous year yield"
+  ],
+  [
+   1798568150.7084718,
+   "blocks coinbase federal judge kalshi launch perps stock weeks"
   ]
  ],
  "opt_daily_embed": {
