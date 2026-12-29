@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43165",
   "truth:https://www.trumpstruth.org/statuses/43166",
   "truth:https://www.trumpstruth.org/statuses/43171",
   "truth:https://www.trumpstruth.org/statuses/43172",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44109",
   "truth:https://www.trumpstruth.org/statuses/44110",
   "truth:https://www.trumpstruth.org/statuses/44111",
-  "truth:https://www.trumpstruth.org/statuses/44112"
+  "truth:https://www.trumpstruth.org/statuses/44112",
+  "truth:https://www.trumpstruth.org/statuses/44113"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798505382.6419957,
+ "congress_last_check": 1798507840.3542874,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3642,7 +3642,7 @@
   "market_close:2026-12-28",
   "movers_post:2026-12-28"
  ],
- "earnings_last_check": 1798506789.034004,
+ "earnings_last_check": 1798508496.4333127,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4089,7 +4089,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798505921.6474974,
+ "gas_last_check": 1798507860.8739712,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7352,8 +7352,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154097",
-  "tg:FinancialJuice/154096",
   "tg:FinancialJuice/154098",
   "tg:FinancialJuice/154099",
   "tg:FinancialJuice/154108",
@@ -8151,7 +8149,9 @@
   "tg:FinancialJuice/154898",
   "tg:FinancialJuice/154899",
   "tg:FinancialJuice/154900",
-  "tg:FinancialJuice/154901"
+  "tg:FinancialJuice/154901",
+  "tg:FinancialJuice/154903",
+  "tg:FinancialJuice/154902"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11357,24 +11357,6 @@
   ]
  ],
  "futu": [
-  "futu:1008341471",
-  "futu:1008341699",
-  "futu:1008341674",
-  "futu:1008341670",
-  "futu:1008341876",
-  "futu:1008341798",
-  "futu:1008341956",
-  "futu:1008342331",
-  "futu:1008342319",
-  "futu:1008342297",
-  "futu:1008342253",
-  "futu:1008342247",
-  "futu:1008342402",
-  "futu:1008342401",
-  "futu:1008342493",
-  "futu:1008342591",
-  "futu:1008342685",
-  "futu:1008342785",
   "futu:1008342901",
   "futu:1008343023",
   "futu:1008343018",
@@ -12156,7 +12138,25 @@
   "futu:1008423615",
   "futu:1008423253",
   "futu:1008423174",
-  "futu:1008423119"
+  "futu:1008423119",
+  "futu:1008425838",
+  "futu:1008425624",
+  "futu:1008425625",
+  "futu:1008425366",
+  "futu:1008425301",
+  "futu:1008424956",
+  "futu:1008424905",
+  "futu:1008424544",
+  "futu:1008424475",
+  "futu:1008424429",
+  "futu:1008424389",
+  "futu:1008424339",
+  "futu:1008424293",
+  "futu:1008424234",
+  "futu:1008424183",
+  "futu:1008424170",
+  "futu:1008424165",
+  "futu:1008424135"
  ],
  "news_recent": [
   [
