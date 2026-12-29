@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3218661",
-  "wscn:3218660",
-  "wscn:3218659",
-  "wscn:3218666",
-  "wscn:3218665",
   "wscn:3218664",
   "wscn:3218675",
   "wscn:3218674",
@@ -1709,7 +1704,12 @@
   "wscn:3222736",
   "wscn:3222744",
   "wscn:3222741",
-  "wscn:3222747"
+  "wscn:3222747",
+  "wscn:3222753",
+  "wscn:3222752",
+  "wscn:3222751",
+  "wscn:3222750",
+  "wscn:3222749"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3644,7 +3644,7 @@
   "market_fg:2026-12-29",
   "movers_pre:2026-12-29"
  ],
- "earnings_last_check": 1798561772.3375325,
+ "earnings_last_check": 1798562416.3453608,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4091,7 +4091,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798560890.5083363,
+ "gas_last_check": 1798562116.7184775,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4201,8 +4201,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiwwFBVV95cUxNaUdxSVlteElFOUdFekI1QTJIaG5QYXh3akFPWTJab3dROS1sVWh2N3FERDk5VVRfejA2UDgyRHRKbWo5T1lzbXlPbmtoU0FiTHBPX1VQRGpFcVR6S0pFRUpHbGNhRHg5ZmpaTHJWMUxOeGJ0cVYwV00yTWphTzRfb1YtcEczTVV5anloNTJTNVRma1VQSzZleUZrcW53OGswQ1RvdGFQX1czOWxlcTR6Y3JyRC1fVnctUmFibjc2SG1UZlE",
-  "gas:CBMi1wFBVV95cUxOYXdtMkU3TndkN3RHN2RwSUlHRk1xak5XSWdUYmhPaHJvMUZXSjhDT09xdkdlSnRZWWRWWHJXV3BfcFVOVDVMSENKdnZfZkRySkVlLXFIVmlnWEtqU1htZGFjcVZwSGw5TTl0OWpYU3pCOFdvcF94V3VMRllBWTlvVE40SHg5SHVxeVhOczhPM0RHLVFxYkFtZVA2ZDNRdDFlNXR6ZUY0MlFvZzdQSmxjdTVIYU5CaFNFTXRZOTJLVjRzNG9IT1JwZU90alZMTlRYYUdYNHc4WQ",
   "gas:CBMiuwFBVV95cUxPbkpacjJOd2lGb1h3bVVpdFZlLXVFdDhOR2xoUDhlVGZFbFZlZjFrVkZrNEhWdkxNeWZqWlBwWmw3OWp4YW4yMGN3TFEyZ29md0JYNmtHT2Q3S1BBWWhFajNfZDdoT0Zpd3pMTTZ4eHdBNXFHczFRbDRySlY4R2ttWnhNLTh5X002Q3lKc2loOWtxZkdJMDFtT2ZmNGt4MWEyTlJDWUhCS3VjcUJlbUpuMm1nUFlHNDlVckRN",
   "gas:CBMi9gFBVV95cUxPZ2hjUHo0Zk9pSDFEM0JKR1RVNkIxX3dKS1pneGd6Mk8tLTJTT0tYQlRoMVVORno1QTBOclR2c09HMEFlNWlWMHQxejFRMVdoelBKMlkwMGc1TXNmUE4yN2JJNjZUb2U4U2tXUFdrclJVWDRWbzFKdWVvOC03Ym5oMjAyaGpJTGp5MWliUy1PN1dhUmdhaDA2Z0d0NGl2dno2QU9pcTIwYmZKUU5wbmpSZXMyMjk4Mk9VeWpqeFRQYlZxUmRnRDFhamZFUHM2Q05QQlJLUlQwZEJPYlAyWE9tcjBuTDZHall1SzJ5eUQyREd2UUtRaEE",
   "gas:CBMixwFBVV95cUxNSEdoVDR0bG5sTmdfdW1qSVd0bHJsNkxGNFNvSGp6cDFCVmo0bkNITUdLRUZybUp0STcwa1NkclVfM2d5amZ3RXliZTZtUjlwNmRxVm5JT2REblVmd0pqRXlzWHhSUFRxNHVRazVwYUxSQmF2ekhJYXROS0tUb2k4VG4wYl82UjFna3FKNXFQZnF6NlBTdzQyc2JNaHAxV3hJRHM2d19yMFhCV19xNHRmcHdPbVJETW1mRTlZcFRmQ3dYLWdpZkdr",
@@ -5000,7 +4998,9 @@
   "gas:CBMimwFBVV95cUxPZmJyY3dsdkZ5c2pNb216Uzh3VkRzMHNRMkhYQ3JpQ2M0dW5zOXhPQUE2Mk84MDM1VUZDRnQyY2tUd2ptTXJlVWNPQ1NSRnladlpPbmhBVjRINGxOcHJQNW9GUTNrTE14TDV0bEdIM0lIS210NHBld2UtTVMtZWZ2djlsaGgtR0stWUUzMTdkSjA1cVZPOTRsanVubw",
   "gas:CBMiogFBVV95cUxQaTdCeHFrX2F5d0dzMVBmQm9HMUZWc0JMOU9oOWNkRFNFX1dMX1JhNERhUU1NSE96SWtYT25fY3ViUk5QMllhTndYUDdSZ2k2TFdnWFc2VUJLLWU0Mk52elpGWjdoUlBxQ1EtU1E2OVl0WUxxOXdkWl9iejJrX1pnTm04T1lleHg2Tlk2NWZiRHoxc0gwWFpIejhIdDJFYVpFOVE",
   "gas:CBMixgFBVV95cUxNOG0zOGpWWlBRYjVBTVpzMDU3S1Fib3F6QWUyNzQwNWRtVEFrY2dzU0dTdnJiN0ppbl9wRTVjMjlqbjlEVFBTbS1oYi0yZ3ZVendCTUhhcmJlbHluSDdUSGFuY1pESWVyUkVJcGFvU3FJaUEzRlVRejBEbzFuYnM2dC1Qd3ViTWo5UGZIdS10REZMbkpsOGdhUjFDLTdvWVI2M19tTDZNdlhPREZTd3F0d3l4cUN2dWZtNE9lVTZHeVMybXZCVXc",
-  "gas:CBMiywFBVV95cUxQYzlCZExOdXZacnVFSTgzUkRfVVJIcnhIeDRJNW1xb1NQRzF5SU1aa1FfZTVoUnVYd2RPYjRVY1RQMGxFbXZ1N01malJ0TnRUSDE4RllEbTZkRjFpTjZKSmFiQTFhZWdEandsV25wemRvRjJXSjJxYW9PRjJnVlU1NUVraXcweVJLak1ZTVI0S1RHak9UdUJYRmJjSFhFM053N3kwQmY0dE83QUtjaHQ5VmdvdjFSelZJNXdSRXFMRmZSbXVXNVozalU2VQ"
+  "gas:CBMiywFBVV95cUxQYzlCZExOdXZacnVFSTgzUkRfVVJIcnhIeDRJNW1xb1NQRzF5SU1aa1FfZTVoUnVYd2RPYjRVY1RQMGxFbXZ1N01malJ0TnRUSDE4RllEbTZkRjFpTjZKSmFiQTFhZWdEandsV25wemRvRjJXSjJxYW9PRjJnVlU1NUVraXcweVJLak1ZTVI0S1RHak9UdUJYRmJjSFhFM053N3kwQmY0dE83QUtjaHQ5VmdvdjFSelZJNXdSRXFMRmZSbXVXNVozalU2VQ",
+  "gas:CBMi3wFBVV95cUxNNlQycWNTRkNxOU5NWDJHbW9RV3ZPV0EtWFkyOUFRaGRKeFBXc2tTV1lsNkE3ZFNKZnVxSV9pVmNHY1ZMSllTWW5GcFRXdkx2a3V6cFBXaDZRZEhwQXU2LV81V1c2QW9kaG5rZ19hU0lnNWFBbDlWMzhhWGtWQ1R6ZHo1OG5icVVPZ2pva08yVHFCdmVfdEtSaTQyc21SeWdQOXpySG1uR3dwWllrdFlpdXQ2Z29iUWNnRXlQdW9Qcks2LXJteFcwa2w1V3ZzRmlCUHd1ZzBRekFTNGxhQWs0",
+  "gas:CBMi1gFBVV95cUxNaC1jaGg1aW9rRjR3SklRaEhEazBOQlQxc3Q2SXpMS1daTHhCRkFzd3VWcUNOU3NoQmxTZUFkbTBmU0E0aEZ3blpCNTdxZldZUzlrMUVvSUlQMXpsNmtTQU1Fd0YzVWNPVkh4aXJIMVJCbjZqR1phWnhRbF9iSnlQa2s3QUhCekN1WnZ4V2YxSVFwcVlkTThmM0txQkkzT3BaNjZQQTNBODVoVnZRbXRCd1N0M2UtSENsMDY5SEg2ZGlnaktBb0JHSTRCSTRkM1FmQU5Mdk5R"
  ],
  "shows_last_day": "2026-12-29",
  "shows_init": "2026-10-22",
@@ -6419,10 +6419,11 @@
   "tg:disclosetv/22511",
   "tg:disclosetv/22512",
   "tg:disclosetv/22513",
-  "tg:disclosetv/22514"
+  "tg:disclosetv/22514",
+  "tg:disclosetv/22516",
+  "tg:disclosetv/22515"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45913",
   "tg:insiderpaper/45917",
   "tg:insiderpaper/45916",
   "tg:insiderpaper/45915",
@@ -7221,7 +7222,8 @@
   "tg:insiderpaper/46764",
   "tg:insiderpaper/46763",
   "tg:insiderpaper/46765",
-  "tg:insiderpaper/46766"
+  "tg:insiderpaper/46766",
+  "tg:insiderpaper/46767"
  ],
  "opt_daily": "2026-12-28",
  "opt_flow_last": 1793045302.4056692,
@@ -8159,14 +8161,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797962373.7766576,
-   "AN|An|Cl|NT|O发|TO|au|cA|de|e会|hr|ic|la|nt|op|pi|ro|th|ud|上大|不会|为C|会但|会发|但它|发布|发现|名为|吗不|大忙|它能|布名|帮上|忙的|文章|暗物|物质|现暗|的研|研究|究文|能帮|质吗"
-  ],
-  [
-   1797962820.0133758,
-   "0年|0至|10|20|CE|EO|No|O应|Pr|io|oP|or|ri|rs|s播|一个|一天|一我|一样|万一|与董|业务|个团|个新|中解|临时|了一|了最|事会|交车|人能|仁勋|仅仅|仅几|今天|他在|他说|以后|任尚|任计|任首|会合|会是|伟达|作临|作提|供应|保英|像被|公交|公司|其业|几年|出了|划涵|划黄|制定|务等|务计|勋暗|勋表|卸任|叫作|可能|司并|司未|合作|合领|后甚|后谁|和财|售供|因此|团队|在N|多年|够确|天可|天没|官的|官黄|定C|定多|客节|导公|尚早|就像|己卸|己真|席执|席运|年以|年的|并没|应急|应链|很遥|急继|想叫|感觉|我感|我最|我被|执行|提出|撞了|播客|新构|早英|时管|时首|是最|暗示|最近|最适|有人|有设|未来|机构|来1|构因|构想|样而|此我|没有|涵盖|理和|理机|甚至|的就|的那|的首|盖销|目中|真的|确保|确定|示万|示离|示自|离任|立临|等职|管理|继任|继续|续执|而公|职能|能够|能还|能黄|自己|至2|至仅|节目|英伟|营团|董事|行其|行官|表示|被公|被撞|觉自|解释|计划|设立|说今|说这|谁会|财务|车撞|达制|达继|达首|运营|近与|近我|还很|这个|远他|适合|遥远|那一|释说|链管|销售|队他|队能|领导|首席|黄仁"
-  ],
   [
    1797962878.7802875,
    "00|09|0亿|0年|0指|12|20|2月|32|50|5百|6不|95|9较|A买|CT|TA|一份|一规|上周|下跌|不过|中午|中处|中援|中旬|为势|为美|买入|买卖|买家|买盘|二中|于第|五在|交易|亿美|以来|份报|低点|供支|元美|入3|其模|养老|冲基|减弱|分位|前买|前后|势头|化交|午前|卖预|历次|反弹|可能|后标|告中|员预|周二|周五|和C|和对|在2|在一|在月|场反|型称|基金|处于|头减|家为|对冲|将支|市场|幅度|年以|底前|度收|引其|弱的|弹幅|弹提|弹高|成为|报告|指数|按金|提供|援引|撑标|撑纽|支撑|收窄|数下|数反|旬低|时间|易员|易策|易部|普5|月中|月底|来的|标普|模在|模型|次买|正成|测中|点的|略基|百分|的交|的历|的反|的市|盘将|盛交|盛的|示养|称养|窄至|第9|策略|算这|系统|约6|约时|纽约|统化|美元|美股|老基|股买|股按|能在|至约|表示|规模|计养|计算|跌0|较1|过高|这一|部门|金可|金和|金正|金系|金额|门上|门表|间周|预测|预计|额计|高盛"
@@ -11358,14 +11352,17 @@
   [
    1798561230.0272503,
    "02|0亿|20|27|30|55|5亿|7年|Av|We|aW|ei|in|iv|n表|va|vi|一季|一解|一项|万起|专注|中几|乎所|事务|事抛|于2|于其|些案|产品|人的|亿美|他滑|付首|以解|件中|作出|使公|使命|儿爽|元和|元滑|元的|公司|其他|其婴|其开|决数|决方|几乎|凡支|出回|副总|务所|务的|医疗|协议|卵巢|原告|及其|发挽|司将|司能|司表|司负|后强|后继|告律|告的|命的|和作|和医|和解|品和|品导|器械|回应|在该|在身|够将|婴儿|季度|导致|将于|将此|巢癌|已获|师事|年第|并称|应的|度支|开发|强生|律师|得原|得这|总裁|所和|所有|批3|抛在|持后|持强|指控|挽救|控其|推进|支付|支持|救生|数万|方案|有原|案件|案使|案已|案获|械的|款项|正推|此事|注于|滑石|爽身|生公|生命|生推|疗器|癌的|的使|的副|的和|的支|的索|的药|的诉|的非|石粉|示在|示正|称该|第一|粉产|粉及|粉和|索赔|继续|续专|美元|能够|致卵|药品|获得|表示|裁A|解决|解协|解强|解方|解款|议以|讼事|讼并|诉讼|该和|负责|责诉|赔人|起指|身后|身粉|这一|这些|进5|进一|非凡|项5|项这|首批"
+  ],
+  [
+   1798561930.7975886,
+   "24|28|42|4投|84|倍数|债得|六周|利率|卖六|周期|国债|国财|得标|投标|拍卖|政部|数2|期国|标倍|标利|率4|美国|财政|部拍"
+  ],
+  [
+   1798562411.520584,
+   "Ad|An|Bu|Cl|Co|In|Os|an|au|cC|c一|c工|dd|de|dy|eC|er|es|e桌|e项|hr|ic|id|in|i表|la|ma|ne|ni|ns|nt|od|op|pi|ro|sI|si|sm|ss|th|ud|us|yO|一名|一项|不可|中悄|们很|件在|作的|作间|全不|公司|分批|反欺|受A|可接|司在|名工|在A|在C|完全|就C|就公|工作|工程|师就|应用|很抱|悄然|想说|我们|我想|批评|抱歉|接受|桌面|欺诈|歉B|歉该|歉那|比作|测试|然进|用中|的A|的一|目工|示我|程师|端测|者比|致歉|行的|表示|被部|评者|诈测|试致|试被|试道|该测|说我|谍软|软件|进行|道歉|那完|部分|间谍|面应|面端|项反|项目"
   ]
  ],
  "futu": [
-  "futu:1008388060",
-  "futu:1008387961",
-  "futu:1008387862",
-  "futu:1008387837",
-  "futu:1008387738",
   "futu:1008389262",
   "futu:1008389086",
   "futu:1008389005",
@@ -12160,13 +12157,14 @@
   "futu:1008498452",
   "futu:1008498419",
   "futu:1008498406",
-  "futu:1008498373"
+  "futu:1008498373",
+  "futu:1008499134",
+  "futu:1008499048",
+  "futu:1008499008",
+  "futu:1008498973",
+  "futu:1008498966"
  ],
  "news_recent": [
-  [
-   1797076374.8020904,
-   "according agency atomic authority breach britain cyber energy hit incident linked microsoft nuclear sunday times vulnerability"
-  ],
   [
    1797079303.7511096,
    "access atomic authority email energy including microsoft services staff teams unable"
@@ -15362,6 +15360,10 @@
   [
    1798560710.0465431,
    "altman among breaking ceos com congress elon follow https insiderpaper lawmaker mark musk news read sam testify zuckerberg"
+  ],
+  [
+   1798562113.2050066,
+   "0g60w3s4fp attacker carbon cloud code december disclose environment exfiltrated gemini google here https hydrogen models read testing unknown www"
   ]
  ],
  "opt_daily_embed": {
