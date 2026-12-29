@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798522541.853554,
+ "congress_last_check": 1798524386.7064974,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3642,7 +3642,7 @@
   "market_close:2026-12-28",
   "movers_post:2026-12-28"
  ],
- "earnings_last_check": 1798523822.910552,
+ "earnings_last_check": 1798524686.5387805,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7352,7 +7352,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154139",
   "tg:FinancialJuice/154138",
   "tg:FinancialJuice/154137",
   "tg:FinancialJuice/154136",
@@ -8151,7 +8150,8 @@
   "tg:FinancialJuice/154933",
   "tg:FinancialJuice/154939",
   "tg:FinancialJuice/154940",
-  "tg:FinancialJuice/154941"
+  "tg:FinancialJuice/154941",
+  "tg:FinancialJuice/154942"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11357,15 +11357,6 @@
   ]
  ],
  "futu": [
-  "futu:1008351188",
-  "futu:1008350024",
-  "futu:1008349966",
-  "futu:1008349948",
-  "futu:1008349922",
-  "futu:1008353245",
-  "futu:1008352628",
-  "futu:1008352101",
-  "futu:1008355348",
   "futu:1008354698",
   "futu:1008354346",
   "futu:1008353928",
@@ -12156,13 +12147,18 @@
   "futu:1008442684",
   "futu:1008443635",
   "futu:1008443357",
-  "futu:1008443353"
+  "futu:1008443353",
+  "futu:1008444423",
+  "futu:1008444387",
+  "futu:1008444262",
+  "futu:1008444065",
+  "futu:1008444056",
+  "futu:1008443876",
+  "futu:1008443730",
+  "futu:1008443728",
+  "futu:1008443720"
  ],
  "news_recent": [
-  [
-   1797024318.7012558,
-   "$gme biden changes era gamestop issue proposes responded rules sec selling short"
-  ],
   [
    1797025059.904617,
    "$nvda business extra giving hires insider newer nvidia stock"
@@ -15358,6 +15354,10 @@
   [
    1798520613.792022,
    "alibaba baidu bhp citigroup com didi disposed holding kingdom lyft meta platforms rio shares telefonica tencent tinto uber"
+  ],
+  [
+   1798524086.1146731,
+   "december global manufacturing november pmi russia versus"
   ]
  ],
  "opt_daily_embed": {
