@@ -3642,7 +3642,7 @@
   "market_close:2026-12-28",
   "movers_post:2026-12-28"
  ],
- "earnings_last_check": 1798519802.2560241,
+ "earnings_last_check": 1798520674.3480127,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4089,7 +4089,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798518939.3112597,
+ "gas_last_check": 1798520194.3656158,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7352,7 +7352,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154134",
   "tg:FinancialJuice/154139",
   "tg:FinancialJuice/154138",
   "tg:FinancialJuice/154137",
@@ -8151,7 +8150,8 @@
   "tg:FinancialJuice/154934",
   "tg:FinancialJuice/154933",
   "tg:FinancialJuice/154939",
-  "tg:FinancialJuice/154940"
+  "tg:FinancialJuice/154940",
+  "tg:FinancialJuice/154941"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11357,12 +11357,6 @@
   ]
  ],
  "futu": [
-  "futu:1008346788",
-  "futu:1008346748",
-  "futu:1008347015",
-  "futu:1008347338",
-  "futu:1008347313",
-  "futu:1008347598",
   "futu:1008347541",
   "futu:1008347542",
   "futu:1008347531",
@@ -12156,13 +12150,15 @@
   "futu:1008440019",
   "futu:1008439986",
   "futu:1008439976",
-  "futu:1008440913"
+  "futu:1008440913",
+  "futu:1008441557",
+  "futu:1008441553",
+  "futu:1008441338",
+  "futu:1008441242",
+  "futu:1008441130",
+  "futu:1008441035"
  ],
  "news_recent": [
-  [
-   1797024157.2537212,
-   "2027 american corporate fitch neutral north outlook policy ratings rising uncertainty"
-  ],
   [
    1797024318.7012558,
    "$gme biden changes era gamestop issue proposes responded rules sec selling short"
@@ -15358,6 +15354,10 @@
   [
    1798500063.3733382,
    "crude fall level lowest oil petroleum record reserve stocks strategic"
+  ],
+  [
+   1798520613.792022,
+   "alibaba baidu bhp citigroup com didi disposed holding kingdom lyft meta platforms rio shares telefonica tencent tinto uber"
   ]
  ],
  "opt_daily_embed": {
