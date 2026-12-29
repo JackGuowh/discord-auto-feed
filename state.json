@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798529892.145205,
+ "congress_last_check": 1798531738.750064,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3642,7 +3642,7 @@
   "market_close:2026-12-28",
   "movers_post:2026-12-28"
  ],
- "earnings_last_check": 1798530939.1374667,
+ "earnings_last_check": 1798531801.1958876,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4089,7 +4089,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798530071.8968413,
+ "gas_last_check": 1798531319.204251,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6418,7 +6418,6 @@
   "tg:disclosetv/22512"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45898",
   "tg:insiderpaper/45897",
   "tg:insiderpaper/45895",
   "tg:insiderpaper/45894",
@@ -7217,7 +7216,8 @@
   "tg:insiderpaper/46742",
   "tg:insiderpaper/46743",
   "tg:insiderpaper/46744",
-  "tg:insiderpaper/46745"
+  "tg:insiderpaper/46745",
+  "tg:insiderpaper/46746"
  ],
  "opt_daily": "2026-12-28",
  "opt_flow_last": 1793045302.4056692,
@@ -7352,7 +7352,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154138",
   "tg:FinancialJuice/154137",
   "tg:FinancialJuice/154136",
   "tg:FinancialJuice/154142",
@@ -8151,7 +8150,8 @@
   "tg:FinancialJuice/154939",
   "tg:FinancialJuice/154940",
   "tg:FinancialJuice/154941",
-  "tg:FinancialJuice/154942"
+  "tg:FinancialJuice/154942",
+  "tg:FinancialJuice/154943"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11357,15 +11357,6 @@
   ]
  ],
  "futu": [
-  "futu:1008360519",
-  "futu:1008360479",
-  "futu:1008360311",
-  "futu:1008360277",
-  "futu:1008360197",
-  "futu:1008360718",
-  "futu:1008360681",
-  "futu:1008360646",
-  "futu:1008360617",
   "futu:1008361273",
   "futu:1008361203",
   "futu:1008361180",
@@ -12156,7 +12147,16 @@
   "futu:1008449399",
   "futu:1008451171",
   "futu:1008451121",
-  "futu:1008451115"
+  "futu:1008451115",
+  "futu:1008452894",
+  "futu:1008452520",
+  "futu:1008452524",
+  "futu:1008452322",
+  "futu:1008452323",
+  "futu:1008452163",
+  "futu:1008451957",
+  "futu:1008451835",
+  "futu:1008451818"
  ],
  "news_recent": [
   [
