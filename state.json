@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3218658",
-  "wscn:3218657",
   "wscn:3218656",
   "wscn:3218661",
   "wscn:3218660",
@@ -1709,7 +1707,9 @@
   "wscn:3222739",
   "wscn:3222738",
   "wscn:3222737",
-  "wscn:3222736"
+  "wscn:3222736",
+  "wscn:3222744",
+  "wscn:3222741"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15869",
   "tg:WatcherGuru/15868",
   "tg:WatcherGuru/15874",
   "tg:WatcherGuru/15875",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16987",
   "tg:WatcherGuru/16988",
   "tg:WatcherGuru/16989",
-  "tg:WatcherGuru/16990"
+  "tg:WatcherGuru/16990",
+  "tg:WatcherGuru/16991"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798559102.1658146,
+ "congress_last_check": 1798560951.545887,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3644,7 +3644,7 @@
   "market_fg:2026-12-29",
   "movers_pre:2026-12-29"
  ],
- "earnings_last_check": 1798560088.680095,
+ "earnings_last_check": 1798560951.9075215,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4091,7 +4091,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798559688.9995759,
+ "gas_last_check": 1798560890.5083363,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6418,10 +6418,10 @@
   "tg:disclosetv/22510",
   "tg:disclosetv/22511",
   "tg:disclosetv/22512",
-  "tg:disclosetv/22513"
+  "tg:disclosetv/22513",
+  "tg:disclosetv/22514"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45909",
   "tg:insiderpaper/45912",
   "tg:insiderpaper/45913",
   "tg:insiderpaper/45917",
@@ -7220,7 +7220,8 @@
   "tg:insiderpaper/46761",
   "tg:insiderpaper/46762",
   "tg:insiderpaper/46764",
-  "tg:insiderpaper/46763"
+  "tg:insiderpaper/46763",
+  "tg:insiderpaper/46765"
  ],
  "opt_daily": "2026-12-28",
  "opt_flow_last": 1793045302.4056692,
@@ -8158,14 +8159,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797961713.4155777,
-   "2月|37|7年|CD|C表|C计|DC|一份|一部|三年|上不|不愿|与预|中心|中的|临床|为他|为缺|为遏|主观|乏资|于疫|人们|他们|以及|们主|们未|任并|份包|份发|传播|低以|作为|供技|信任|偏低|分C|划的|划重|制与|制该|力查|动战|动疫|努力|包含|区中|区信|南并|及病|发布|可衡|向海|含明|和可|因为|国大|国疾|国至|在2|在社|外实|大移|大约|实验|室提|将在|将扩|少需|布一|年时|年的|并努|并向|广泛|床指|度目|延的|建社|心C|愿接|战略|所更|才能|扩大|技术|指南|接种|控制|控美|提供|播美|新临|时间|明人|明确|是因|更广|更新|月份|未接|术物|机构|构将|查明|标的|毒在|泛计|海外|消除|源还|物资|率偏|由于|疫苗|疹作|疹美|疾控|疾病|病控|病毒|病蔓|的一|的传|的时|的更|的详|目标|确里|碑和|示由|社区|种率|种疫|种诊|种该|移动|程碑|约需|细行|缺乏|美国|能消|至少|苗接|苗是|蔓延|行动|衡量|表示|要3|要三|观上|计划|诊所|该机|该疾|详细|资源|资还|还将|还是|进度|遏制|部分|里程|重建|量进|间才|防中|除麻|需要|预防|验室|麻疹"
-  ],
-  [
-   1797961833.4293568,
-   "02|03|04|06|08|0区|0年|10|12|14|18|20|21|22|23|25|28|2个|2希|2日|2月|30|32|33|34|36|37|38|3个|3日|40|41|42|43|46|4个|4日|52|57|5上|60|65|69|6西|74|7两|7个|80|83|86|89|8个|8区|92|93|99|9个|三1|上方|两年|个基|于3|交投|债希|债意|债收|内交|分时|利1|利差|刷新|区间|周三|国1|国债|基点|多涨|大利|大部|尾盘|差涨|市尾|希债|希腊|年期|德债|德国|意债|意大|投于|报1|报3|持稳|收益|新日|方两|日内|日欧|日高|早盘|时间|月2|期国|期德|期法|期的|欧市|法债|法国|涨1|涨2|涨3|涨5|涨7|涨8|涨9|涨超|点3|点刷|点周|点意|点报|点法|牙1|率利|率涨|率至|班牙|的债|益率|盘德|盘高|稳于|绝大|腊1|至3|至4|至多|西班|走绝|超3|超9|部分|间3|间持|间早|高至|高走"
-  ],
   [
    1797961952.869678,
    "01|03|07|0美|10|11|19|1报|25|26|35|36|4美|50|54|55|5报|65|68|7报|82|93|E期|LM|ME|元吨|吨L|报1|报2|报3|期铜|期铝|期锌|涨0|美元|跌0|跌1|铜跌|铝跌|锌涨"
@@ -11357,19 +11350,17 @@
   [
    1798560145.2132053,
    "A第|EI|IA|三季|信息|出口|创历|历史|口创|史新|哥管|国对|国能|墨西|天然|季度|对墨|度美|息署|新高|气出|源信|然气|第三|管道|署E|美国|能源|西哥|道天"
+  ],
+  [
+   1798560288.3583195,
+   "Li|Lu|Sp|ac|ar|ce|ex|in|k提|na|nk|pa|rL|un|x部|与地|之间|供月|信服|地球|提供|月球|服务|球与|球之|的通|署L|通信|部署|间的"
+  ],
+  [
+   1798560528.3754463,
+   "0号|10|28|29|8日|9日|一行|一贯|上表|下令|不支|不能|与美|且一|为维|为美|乏正|事手|事打|事目|事行|于推|交大|交媒|交解|人2|令空|以来|众聚|伯纳|体上|体说|使馆|保持|关重|军事|决正|决英|击新|击缺|利班|力于|动伯|动军|动局|动缺|动英|势降|华社|参与|反对|发动|发言|古军|古巴|号和|名英|和外|和美|唐宁|国不|国外|国大|国对|国总|国政|国未|国民|国等|国致|国长|国际|国首|国驻|在社|在英|外交|大使|大臣|天在|天对|姆2|姆当|媒体|宁街|官邸|实施|对古|对媒|对新|对美|局势|巴军|巴发|巴实|巴问|府发|府认|当天|当理|德当|总统|手段|打击|抗议|护国|持美|持联|持这|推动|支持|政府|数百|新华|方认|方面|施禁|无法|日下|日对|日晚|日表|晚数|普2|朗普|期以|未参|来对|标2|正与|正当|段解|民众|法至|法通|特朗|班德|理由|由古|由英|百名|目标|相不|相伯|相官|示美|示英|社交|社记|禁运|空袭|等方|米利|系英|级和|纳姆|统特|维护|缺乏|美国|者表|联系|聚集|能支|臣米|至关|致力|英国|英方|行动|街1|表示|袭古|要且|解决|言人|认为|议美|记者|说英|贯反|过军|运美|近抗|这一|通过|邸唐|重要|长期|问题|附近|际法|降级|集在|面保|题无|馆附|首相|驻英"
   ]
  ],
  "futu": [
-  "futu:1008386304",
-  "futu:1008386269",
-  "futu:1008386195",
-  "futu:1008387392",
-  "futu:1008387323",
-  "futu:1008387291",
-  "futu:1008387285",
-  "futu:1008387205",
-  "futu:1008387181",
-  "futu:1008387103",
   "futu:1008387058",
   "futu:1008387041",
   "futu:1008386985",
@@ -12159,17 +12150,19 @@
   "futu:1008496030",
   "futu:1008497681",
   "futu:1008497151",
-  "futu:1008497038"
+  "futu:1008497038",
+  "futu:1008498359",
+  "futu:1008498336",
+  "futu:1008498321",
+  "futu:1008498312",
+  "futu:1008498310",
+  "futu:1008498303",
+  "futu:1008498023",
+  "futu:1008497905",
+  "futu:1008497856",
+  "futu:1008497816"
  ],
  "news_recent": [
-  [
-   1797040249.2005348,
-   "avoid continues enough government legislation passage saturday secures senate shutdown votes voting"
-  ],
-  [
-   1797040689.4003875,
-   "approves avoiding bill finance government law march senate sends shutdown sign through trump"
-  ],
   [
    1797076374.8020904,
    "according agency atomic authority breach britain cyber energy hit incident linked microsoft nuclear sunday times vulnerability"
@@ -15361,6 +15354,14 @@
   [
    1798559545.463725,
    "$zec become end fully january quantum resistant zcash"
+  ],
+  [
+   1798560171.4718614,
+   "anthropic axios canceling claude hidden subscriptions their tool tracking users"
+  ],
+  [
+   1798560710.0465431,
+   "altman among breaking ceos com congress elon follow https insiderpaper lawmaker mark musk news read sam testify zuckerberg"
   ]
  ],
  "opt_daily_embed": {
