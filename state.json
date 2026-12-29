@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43166",
-  "truth:https://www.trumpstruth.org/statuses/43171",
   "truth:https://www.trumpstruth.org/statuses/43172",
   "truth:https://www.trumpstruth.org/statuses/43162",
   "truth:https://www.trumpstruth.org/statuses/43163",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/44110",
   "truth:https://www.trumpstruth.org/statuses/44111",
   "truth:https://www.trumpstruth.org/statuses/44112",
-  "truth:https://www.trumpstruth.org/statuses/44113"
+  "truth:https://www.trumpstruth.org/statuses/44113",
+  "truth:https://www.trumpstruth.org/statuses/44114",
+  "truth:https://www.trumpstruth.org/statuses/44115"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798544548.2293022,
+ "congress_last_check": 1798546387.9013672,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3642,7 +3642,7 @@
   "market_close:2026-12-28",
   "movers_post:2026-12-28"
  ],
- "earnings_last_check": 1798545586.855288,
+ "earnings_last_check": 1798546209.2534153,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4089,7 +4089,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798544926.9916687,
+ "gas_last_check": 1798546147.3539064,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11357,13 +11357,6 @@
   ]
  ],
  "futu": [
-  "futu:1008372324",
-  "futu:1008372081",
-  "futu:1008375799",
-  "futu:1008375697",
-  "futu:1008375576",
-  "futu:1008375393",
-  "futu:1008375293",
   "futu:1008375237",
   "futu:1008374843",
   "futu:1008374706",
@@ -12156,7 +12149,14 @@
   "futu:1008476257",
   "futu:1008478196",
   "futu:1008478123",
-  "futu:1008477281"
+  "futu:1008477281",
+  "futu:1008479706",
+  "futu:1008479258",
+  "futu:1008479064",
+  "futu:1008478858",
+  "futu:1008478852",
+  "futu:1008478582",
+  "futu:1008478344"
  ],
  "news_recent": [
   [
