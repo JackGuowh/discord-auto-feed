@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3218675",
-  "wscn:3218674",
-  "wscn:3218673",
   "wscn:3218671",
   "wscn:3218670",
   "wscn:3218669",
@@ -1709,7 +1706,10 @@
   "wscn:3222751",
   "wscn:3222750",
   "wscn:3222749",
-  "wscn:3222758"
+  "wscn:3222758",
+  "wscn:3222763",
+  "wscn:3222761",
+  "wscn:3222760"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15868",
   "tg:WatcherGuru/15874",
   "tg:WatcherGuru/15875",
   "tg:WatcherGuru/15876",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16988",
   "tg:WatcherGuru/16989",
   "tg:WatcherGuru/16990",
-  "tg:WatcherGuru/16991"
+  "tg:WatcherGuru/16991",
+  "tg:WatcherGuru/16992"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3644,7 +3644,7 @@
   "market_fg:2026-12-29",
   "movers_pre:2026-12-29"
  ],
- "earnings_last_check": 1798563333.4412284,
+ "earnings_last_check": 1798564191.0946414,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7359,8 +7359,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154156",
-  "tg:FinancialJuice/154155",
   "tg:FinancialJuice/154154",
   "tg:FinancialJuice/154153",
   "tg:FinancialJuice/154152",
@@ -8158,22 +8156,12 @@
   "tg:FinancialJuice/154969",
   "tg:FinancialJuice/154972",
   "tg:FinancialJuice/154971",
-  "tg:FinancialJuice/154970"
+  "tg:FinancialJuice/154970",
+  "tg:FinancialJuice/154974",
+  "tg:FinancialJuice/154973"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797963382.0008924,
-   "26|29|2亿|4家|62|6亿|6日|8月|96|P使|RP|RR|三8|上个|个交|为2|交易|亿美|使用|储隔|元交|协议|周三|回购|夜逆|家上|对手|手4|报2|日报|日美|易对|易日|月6|模为|用规|美元|美联|联储|规模|议R|购协|逆回|隔夜"
-  ],
-  [
-   1797963384.2725453,
-   "26|2亿|4个|62|个对|中总|了4|亿美|作中|储在|利率|回购|固定|在固|定利|对手|总计|手方|接纳|操作|方的|率逆|的2|纳了|美元|美联|联储|计接|购操|逆回"
-  ],
-  [
-   1797963863.2950912,
-   "00|02|0亿|0年|16|20|25|27|28|32|33|36|4亿|5亿|5年|5百|64|65|75|89|95|A预|CT|TA|一个|一规|上周|上涨|上行|下买|不排|不过|个月|为美|也可|也累|买入|买卖|买家|于2|于支|交易|亿美|今年|仍将|仓股|以来|但预|位此|体仍|元不|元市|元美|元股|入3|入约|入规|全年|养老|内涨|冲基|净买|出现|分位|分回|分布|前将|前市|前积|加股|动率|动系|动高|助于|化交|化策|卖金|及对|反弹|可能|合大|吐涨|周将|周推|品交|商品|回吐|回落|回补|回调|国股|在市|在月|场持|场整|场波|场的|型预|基金|增加|处于|外商|大不|大幅|头上|头持|家有|对冲|将买|将在|将维|市场|布的|幅上|幅的|幅较|平情|年以|年全|年底|年的|底前|弹高|情景|成为|或达|户投|投资|持仓|持平|持缓|排除|推动|提醒|撑近|支撑|散户|整体|时间|易策|易部|易顾|景下|月买|月底|有助|期出|期反|期美|未来|本周|来一|来也|来买|极回|模型|模处|模或|正成|此前|此外|步上|波动|测分|涨幅|涨散|率回|现回|略基|百分|的2|的可|的第|的重|的高|盛交|盛提|盛模|盛追|短时|短期|示养|票组|票超|票这|票配|积极|空头|第9|策略|系统|累计|约2|约3|组合|统化|维持|缓步|置对|美元|美国|美股|老金|者今|股市|股未|股短|股票|能但|能推|落也|行趋|补空|表示|要买|规模|计养|计净|计年|计本|调部|资者|超过|趋势|踪的|较大|达1|过2|过高|近期|这一|追踪|部分|部门|配置|醒近|重要|金及|金在|金基|金增|金正|金此|金系|金额|门表|问C|间内|除短|顾问|预测|预计|额预|高盛|高空"
-  ],
   [
    1797964188.9840958,
    "02|20|27|7年|BS|N预|SN|UB|业增|价走|低能|在2|增长|将在|年放|投资|放缓|期油|油价|源行|瑞银|着投|者预|能源|行业|计随|资者|走低|银U|长将|随着|预期|预计"
@@ -11361,17 +11349,21 @@
   [
    1798563329.4438658,
    "12|17|28|2月|7万|8日|AI|An|Cl|C许|IT|I公|MI|NC|TN|au|c及|c遭|de|e近|hr|ic|la|nt|op|pi|ro|th|ud|万个|三方|上已|个公|人工|仓库|代码|全球|公司|公开|其研|到全|制央|制据|区抵|协议|及其|发的|发者|可协|台上|司A|名代|国A|国人|型C|大模|央视|工智|已有|平台|库采|开代|开发|截至|托管|抵制|据第|新闻|方统|日全|智能|月2|有超|期遭|模型|球开|球知|用M|的大|知名|码仓|码托|研发|社区|第三|管平|统计|美国|者社|能公|至1|视新|计截|议美|许可|超过|过1|近期|遭全|遭到|采用"
+  ],
+  [
+   1798563588.4045286,
+   "02|20|27|7年|下降|产量|份后|会预|创纪|协会|后2|圭大|大豆|将下|巴拉|年产|年份|录年|拉圭|纪录|计创|豆协|量将|预计"
+  ],
+  [
+   1798563771.2993367,
+   "02|20|27|7年|Al|ab|be|et|ha|lp|ph|t旗|下谷|与英|为替|产量|人士|代方|伟达|体作|作为|半导|和超|士透|威半|客户|导体|将与|将谷|平英|年芯|情人|意讨|愿意|户越|持平|据知|方案|旗下|替代|来越|案路|歌和|歌预|片产|片的|的客|知情|芯片|英伟|计2|讨论|论将|谷歌|超威|越愿|越来|路透|达持|达芯|透露|量将|露A|预计"
+  ],
+  [
+   1798563773.8960443,
+   "02|20|27|7年|AO|Ad|Al|DA|De|GL|GO|LO|Mi|NV|OG|OO|O旗|O相|VD|ab|an|be|ce|cr|dM|dv|ed|es|et|ev|ha|ic|lp|nc|oD|ph|ro|s视|tG|va|vi|下的|与英|为替|产量|人士|代选|伟达|到与|和A|在2|士A|客户|将在|将谷|年达|当的|息人|意将|愿意|户越|旗下|替代|来越|歌和|歌预|消息|片产|片客|的芯|的谷|相当|芯片|英伟|视为|计将|谷歌|越愿|越来|达N|达到|达的|选择|量英|预计"
   ]
  ],
  "futu": [
-  "futu:1008388562",
-  "futu:1008388424",
-  "futu:1008388380",
-  "futu:1008388367",
-  "futu:1008390130",
-  "futu:1008390109",
-  "futu:1008390097",
-  "futu:1008390098",
   "futu:1008390094",
   "futu:1008390089",
   "futu:1008389977",
@@ -12163,21 +12155,17 @@
   "futu:1008498966",
   "futu:1008499773",
   "futu:1008499493",
-  "futu:1008499365"
+  "futu:1008499365",
+  "futu:1008500335",
+  "futu:1008500323",
+  "futu:1008500317",
+  "futu:1008500298",
+  "futu:1008500192",
+  "futu:1008500151",
+  "futu:1008500123",
+  "futu:1008499826"
  ],
  "news_recent": [
-  [
-   1797079303.7511096,
-   "access atomic authority email energy including microsoft services staff teams unable"
-  ],
-  [
-   1797087712.8946166,
-   "earths economic establish fair house including meeting official rare reciprocal relationship tone trump white"
-  ],
-  [
-   1797088011.0541184,
-   "america bank bear flashing market news now red signs source terminal warning"
-  ],
   [
    1797088648.9469373,
    "365 clients desktop errors investigating microsoft sign"
@@ -15365,6 +15353,18 @@
   [
    1798562113.2050066,
    "0g60w3s4fp attacker carbon cloud code december disclose environment exfiltrated gemini google here https hydrogen models read testing unknown www"
+  ],
+  [
+   1798563776.5311887,
+   "$googl $nvda 2027 alphabet chip expects google match nvidia production sources volumes"
+  ],
+  [
+   1798563779.421892,
+   "$amd $googl $nvda advanced alternatives chip customers devices discuss google increasingly micro nvidia source willing"
+  ],
+  [
+   1798564011.0585968,
+   "4th border cross digital enable federal fednow instant january payment prepares reserve starting support system transactions"
   ]
  ],
  "opt_daily_embed": {
