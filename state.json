@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3218633",
-  "wscn:3218632",
-  "wscn:3218639",
   "wscn:3218642",
   "wscn:3218641",
   "wscn:3218640",
@@ -1709,7 +1706,10 @@
   "wscn:3222724",
   "wscn:3222723",
   "wscn:3222722",
-  "wscn:3222721"
+  "wscn:3222721",
+  "wscn:3222729",
+  "wscn:3222728",
+  "wscn:3222727"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3644,7 +3644,7 @@
   "market_fg:2026-12-29",
   "movers_pre:2026-12-29"
  ],
- "earnings_last_check": 1798557715.1962295,
+ "earnings_last_check": 1798558420.4738655,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4091,7 +4091,7 @@
   "er:2026-12-22:KBH",
   "er:2026-12-23:GSHD"
  ],
- "gas_last_check": 1798557257.6298952,
+ "gas_last_check": 1798558481.6909027,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4201,7 +4201,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiXEFVX3lxTE50cjhZRjVfbXU2WVJsLWhmNVpLNkJlc2JXMFM1U2l5MUxsR2g5YU9fV2lWa3FOMzFtLU4tN2prcGNGeHppQzZNOUxnTm9YbVVVTW43QXdPajBhNEFq",
   "gas:CBMiwwFBVV95cUxNaUdxSVlteElFOUdFekI1QTJIaG5QYXh3akFPWTJab3dROS1sVWh2N3FERDk5VVRfejA2UDgyRHRKbWo5T1lzbXlPbmtoU0FiTHBPX1VQRGpFcVR6S0pFRUpHbGNhRHg5ZmpaTHJWMUxOeGJ0cVYwV00yTWphTzRfb1YtcEczTVV5anloNTJTNVRma1VQSzZleUZrcW53OGswQ1RvdGFQX1czOWxlcTR6Y3JyRC1fVnctUmFibjc2SG1UZlE",
   "gas:CBMi1wFBVV95cUxOYXdtMkU3TndkN3RHN2RwSUlHRk1xak5XSWdUYmhPaHJvMUZXSjhDT09xdkdlSnRZWWRWWHJXV3BfcFVOVDVMSENKdnZfZkRySkVlLXFIVmlnWEtqU1htZGFjcVZwSGw5TTl0OWpYU3pCOFdvcF94V3VMRllBWTlvVE40SHg5SHVxeVhOczhPM0RHLVFxYkFtZVA2ZDNRdDFlNXR6ZUY0MlFvZzdQSmxjdTVIYU5CaFNFTXRZOTJLVjRzNG9IT1JwZU90alZMTlRYYUdYNHc4WQ",
   "gas:CBMiuwFBVV95cUxPbkpacjJOd2lGb1h3bVVpdFZlLXVFdDhOR2xoUDhlVGZFbFZlZjFrVkZrNEhWdkxNeWZqWlBwWmw3OWp4YW4yMGN3TFEyZ29md0JYNmtHT2Q3S1BBWWhFajNfZDdoT0Zpd3pMTTZ4eHdBNXFHczFRbDRySlY4R2ttWnhNLTh5X002Q3lKc2loOWtxZkdJMDFtT2ZmNGt4MWEyTlJDWUhCS3VjcUJlbUpuMm1nUFlHNDlVckRN",
@@ -5000,7 +4999,8 @@
   "gas:CBMiowFBVV95cUxOOFlYN0xpcjlLTnByd0w0YXdad1p5RHRXbzBPdWRiRXJPRUl6LUU5b1NmLXpQUnQyTE1tUk9LdU5uc3pFNC1qNGMzWTJKTXg1b1NkWnh5Z0U1c3ZGMlFocWt2RGRsQV94TDFCS3d2N2NhdUdOdUNyLWhKLXpRV0Z1MmVNbnBoTjFIYnlsUE9XLWlPaFgzVGF5Z0syOUFpYURELTFr",
   "gas:CBMimwFBVV95cUxPZmJyY3dsdkZ5c2pNb216Uzh3VkRzMHNRMkhYQ3JpQ2M0dW5zOXhPQUE2Mk84MDM1VUZDRnQyY2tUd2ptTXJlVWNPQ1NSRnladlpPbmhBVjRINGxOcHJQNW9GUTNrTE14TDV0bEdIM0lIS210NHBld2UtTVMtZWZ2djlsaGgtR0stWUUzMTdkSjA1cVZPOTRsanVubw",
   "gas:CBMiogFBVV95cUxQaTdCeHFrX2F5d0dzMVBmQm9HMUZWc0JMOU9oOWNkRFNFX1dMX1JhNERhUU1NSE96SWtYT25fY3ViUk5QMllhTndYUDdSZ2k2TFdnWFc2VUJLLWU0Mk52elpGWjdoUlBxQ1EtU1E2OVl0WUxxOXdkWl9iejJrX1pnTm04T1lleHg2Tlk2NWZiRHoxc0gwWFpIejhIdDJFYVpFOVE",
-  "gas:CBMixgFBVV95cUxNOG0zOGpWWlBRYjVBTVpzMDU3S1Fib3F6QWUyNzQwNWRtVEFrY2dzU0dTdnJiN0ppbl9wRTVjMjlqbjlEVFBTbS1oYi0yZ3ZVendCTUhhcmJlbHluSDdUSGFuY1pESWVyUkVJcGFvU3FJaUEzRlVRejBEbzFuYnM2dC1Qd3ViTWo5UGZIdS10REZMbkpsOGdhUjFDLTdvWVI2M19tTDZNdlhPREZTd3F0d3l4cUN2dWZtNE9lVTZHeVMybXZCVXc"
+  "gas:CBMixgFBVV95cUxNOG0zOGpWWlBRYjVBTVpzMDU3S1Fib3F6QWUyNzQwNWRtVEFrY2dzU0dTdnJiN0ppbl9wRTVjMjlqbjlEVFBTbS1oYi0yZ3ZVendCTUhhcmJlbHluSDdUSGFuY1pESWVyUkVJcGFvU3FJaUEzRlVRejBEbzFuYnM2dC1Qd3ViTWo5UGZIdS10REZMbkpsOGdhUjFDLTdvWVI2M19tTDZNdlhPREZTd3F0d3l4cUN2dWZtNE9lVTZHeVMybXZCVXc",
+  "gas:CBMiywFBVV95cUxQYzlCZExOdXZacnVFSTgzUkRfVVJIcnhIeDRJNW1xb1NQRzF5SU1aa1FfZTVoUnVYd2RPYjRVY1RQMGxFbXZ1N01malJ0TnRUSDE4RllEbTZkRjFpTjZKSmFiQTFhZWdEandsV25wemRvRjJXSjJxYW9PRjJnVlU1NUVraXcweVJLak1ZTVI0S1RHak9UdUJYRmJjSFhFM053N3kwQmY0dE83QUtjaHQ5VmdvdjFSelZJNXdSRXFMRmZSbXVXNVozalU2VQ"
  ],
  "shows_last_day": "2026-12-29",
  "shows_init": "2026-10-22",
@@ -8157,18 +8157,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1797959487.808712,
-   "1月|于1|份发|发布|将于|币申|布新|应用|文将|新的|月份|用货|甲骨|申请|的应|货币|骨文"
-  ],
-  [
-   1797959847.8105931,
-   "0条|23|30|Me|Pl|aP|at|et|fo|la|ms|or|rm|s无|ta|tf|动用|博法|告欺|对广|广告|彭博|指控|控动|无法|条款|欺诈|款彭|法律|法针|用2|诈指|针对"
-  ],
-  [
-   1797959968.6222024,
-   "0条|23|30|AO|ET|ME|Me|O不|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|不能|为理|为的|以通|信规|其广|告欺|回针|场消|对其|市场|广告|息M|条为|欺骗|求法|法第|法院|消息|理由|由要|的诉|第2|能以|范法|行为|要求|规范|诉讼|通信|针对|院驳|驳回|骗行"
-  ],
   [
    1797960082.0746534,
    "00|02|0指|10|1现|22|25|26|38|5张|6成|80|81|AN|An|NT|S盘|TU|T期|US|cA|hr|ic|nt|op|pi|ro|th|下跌|中下|为2|买盘|交量|交额|价格|克1|入纳|击查|到3|动买|动较|参考|受纳|可参|后的|响A|大请|幅为|张详|影响|情可|意风|成交|指数|排行|数后|斯达|最高|期权|权价|权排|权涨|权链|权页|查看|格波|波动|注意|涨跌|潮影|点击|现最|的期|的看|的被|盘中|盘退|看A|看跌|纳入|纳斯|考期|行期|被动|详情|请注|跌8|跌幅|跌期|较大|达克|达到|退潮|量达|险点|面的|页面|额的|风险|高成"
@@ -11356,13 +11344,21 @@
   [
    1798557653.0733047,
    "2刷|Sp|X涨|ac|ce|eX|pa|下太|克旗|公S|刷新|大至|太空|幅扩|扩大|探索|斯克|新日|旗下|日高|涨幅|空探|索公|至2|马斯"
+  ],
+  [
+   1798558178.1321137,
+   "0万|15|35|50|5万|66|6万|Ja|Mi|av|ei|er|ie|il|i总|le|rM|vi|万美|上调|不可|不是|个人|之前|之家|了1|于此|人可|人的|从此|付款|以在|价格|像之|元提|元此|元这|元阿|元高|入籍|其投|再付|划的|前宣|前规|动该|升至|口之|可以|可退|后再|后方|启动|哈维|四口|在入|在敲|在申|外申|定启|定的|宣布|家的|将个|将其|将升|将黄|尔米|布的|府正|廷将|总统|或称|批后|投资|护照|捐款|提高|政府|敲定|新规|方案|时付|明哈|是像|最后|样在|根廷|格上|案新|款四|款而|款额|正在|此前|此外|照价|照的|用将|申请|的3|的5|的不|的价|的最|的费|的那|称黄|籍或|籍申|米莱|统政|维尔|美元|而不|至5|至6|莱J|获批|表明|规定|规将|计划|该计|请人|请时|请获|调至|费用|资入|还捐|这表|退还|那样|金护|阿根|额从|高了|高于|黄金"
+  ],
+  [
+   1798558238.4856079,
+   "05|0兆|13|26|30|34|45|50|5兆|65|为1|为2|二将|估计|体预|值需|停电|兆瓦|出现|发电|口达|古巴|可用|周二|在用|媒体|容量|导致|将出|峰值|峰时|巴媒|时段|段可|求为|现停|瓦导|瓦而|用发|用电|电在|电容|电高|缺口|而峰|致缺|计为|计周|达1|量估|需求|预计|高峰"
+  ],
+  [
+   1798558478.8529332,
+   "05|12|17|28|2月|31|5颗|60|7颗|88|8日|8颗|CC|C申|FC|Lu|Sp|X将|X已|ac|ar|ce|eX|in|k定|k的|li|na|nk|pa|rl|un|一份|一套|上人|与定|业月|中2|为L|为月|为未|主干|之外|于保|交的|人员|他地|以及|件显|任务|份1|份新|会F|传输|位为|位服|余3|使用|供支|供月|供通|保障|信主|信委|信服|信流|信绝|信网|像导|光链|免许|入星|全新|共计|其中|其他|其余|分通|分配|务S|务其|务的|包括|卫星|及其|及商|发射|可为|可包|可发|可提|同时|名为|向美|员会|员的|商业|器上|器提|围之|国联|地月|外的|多项|大部|天器|套名|委员|定位|导航|射器|射并|将L|将环|将通|已向|干远|并运|府及|影像|往返|批卫|投射|括使|接入|提交|提供|撑这|支撑|政府|文件|新提|新月|无线|日提|时可|时要|星其|星同|星将|星舰|星链|显示|月2|月往|月球|有频|服务|期还|未来|来政|求多|流量|激光|环绕|现有|球任|球影|球表|球质|球运|球通|用于|用现|申请|电频|的全|的文|的无|的申|的通|示S|线电|绕月|络传|络共|绝大|网络|美国|联邦|航与|航天|舰以|范围|营一|行为|表面|要求|计6|许可|请同|请许|谱分|豁免|质量|路接|输这|过激|运营|运行|返航|还可|这份|这批|远期|通信|通过|邦通|部分|配范|量将|量投|链网|链路|障星|面提|项豁|频率|频谱|颗卫|颗用"
   ]
  ],
  "futu": [
-  "futu:1008385950",
-  "futu:1008385942",
-  "futu:1008385809",
-  "futu:1008385697",
   "futu:1008385422",
   "futu:1008385288",
   "futu:1008385201",
@@ -12158,7 +12154,11 @@
   "futu:1008494570",
   "futu:1008494429",
   "futu:1008494415",
-  "futu:1008494403"
+  "futu:1008494403",
+  "futu:1008495904",
+  "futu:1008495900",
+  "futu:1008495863",
+  "futu:1008495341"
  ],
  "news_recent": [
   [
