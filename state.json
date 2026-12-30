@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219348",
-  "wscn:3219357",
   "wscn:3219356",
   "wscn:3219342",
   "wscn:3219366",
@@ -1709,7 +1707,9 @@
   "wscn:3223760",
   "wscn:3223759",
   "wscn:3223758",
-  "wscn:3223757"
+  "wscn:3223757",
+  "wscn:3223762",
+  "wscn:3223761"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15889",
   "tg:WatcherGuru/15891",
   "tg:WatcherGuru/15893",
   "tg:WatcherGuru/15894",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16999",
   "tg:WatcherGuru/17000",
   "tg:WatcherGuru/17001",
-  "tg:WatcherGuru/17002"
+  "tg:WatcherGuru/17002",
+  "tg:WatcherGuru/17003"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3648,7 +3648,7 @@
   "market_fg:2026-12-30",
   "movers_pre:2026-12-30"
  ],
- "earnings_last_check": 1798659030.200582,
+ "earnings_last_check": 1798659850.4993496,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4096,7 +4096,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798658217.1729145,
+ "gas_last_check": 1798659450.4736767,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7373,11 +7373,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154276",
-  "tg:FinancialJuice/154275",
-  "tg:FinancialJuice/154274",
-  "tg:FinancialJuice/154273",
-  "tg:FinancialJuice/154272",
   "tg:FinancialJuice/154271",
   "tg:FinancialJuice/154306",
   "tg:FinancialJuice/154305",
@@ -8172,22 +8167,15 @@
   "tg:FinancialJuice/155087",
   "tg:FinancialJuice/155086",
   "tg:FinancialJuice/155085",
-  "tg:FinancialJuice/155084"
+  "tg:FinancialJuice/155084",
+  "tg:FinancialJuice/155092",
+  "tg:FinancialJuice/155091",
+  "tg:FinancialJuice/155090",
+  "tg:FinancialJuice/155089",
+  "tg:FinancialJuice/155088"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798057274.3208792,
-   "为代|书长|代理|任命|会任|副秘|华社|合国|命联|国副|国大|大会|德为|拉德|新华|波拉|理秘|秘书|联合|长新|长波"
-  ],
-  [
-   1798057394.3082933,
-   "00|02|06|09|10|11|12|15|23|24|26|2月|2点|36|3日|4报|51|52|59|5点|60|61|62|63|65|67|69|75|81|8点|95|98|99|9报|CE|E美|E通|IC|PC|三1|上涨|为1|交投|元指|内交|区间|博美|发布|后继|周三|国P|尾盘|布后|彭博|投区|报1|指数|指标|数涨|日内|日纽|月2|标发|涨0|涨彭|点日|点美|盘I|约尾|纽约|继续|续上|美元|美国|胀指|通胀|间为"
-  ],
-  [
-   1798057754.7194078,
-   "AP|AV|EA|GO|LE|OO|O股|PS|S押|VG|伯里|做多|入营|公司|博通|及长|司进|增长|多博|大空|头伯|押注|收超|期期|期权|权L|注该|票及|空头|股票|营收|该公|超高|进入|通A|速增|里做|长期|长阶|阶段|高速"
-  ],
   [
    1798057955.741769,
    "06|12|22|26|2日|2月|50|66|6手|C1|CF|EX|FT|I原|ME|NY|TC|TI|WT|XW|YM|交易|会C|净多|加1|原油|合约|员会|周投|品期|商品|国商|增加|多头|头头|头寸|委员|寸增|当周|所持|手合|投机|持N|日当|易委|月2|期货|机者|油净|约至|美国|者所|至5|货交"
@@ -11375,15 +11363,21 @@
   [
    1798659026.574041,
    "01|06|07|0台|0美|10|14|18|1A|1英|1阿|20|21|22|29|2英|32|46|61|6高|78|80|9博|AM|D跌|MD|伟达|体指|光跌|半导|博通|台积|城半|导体|尔跌|指数|数跌|斯麦|特尔|电跌|积电|美光|美股|股费|英伟|英特|费城|跌0|跌1|跌2|跌3|达跌|通跌|阿斯|高通|麦跌"
+  ],
+  [
+   1798659125.9678853,
+   "1月|23|25|26|27|29|2月|32|36|39|48|57|5美|63|6报|6美|74|76|7美|85|87|8美|98|EX|I2|ME|NY|TI|WT|X1|X2|YM|万英|仑N|位N|元加|元桶|元百|元跌|加仑|单位|原油|取暖|天然|幅3|报2|报7|收报|收跌|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收|跌2|跌幅"
+  ],
+  [
+   1798659128.1107702,
+   "02|0月|10|12|1月|20|25|26|27|28|29|2月|3月|5个|6年|7年|8年|9年|一次|三次|上移|不大|不确|个基|中值|中出|为1|为2|为加|于市|人员|人指|从此|以来|价所|会议|但对|低于|体变|作人|作负|值显|储1|公开|出市|出现|出自|判断|利率|加息|化不|受访|变化|可能|各加|含的|员指|和2|和次|在更|场定|场操|场认|场隐|场预|均为|基点|大不|大大|大致|存在|定价|定性|对1|对应|将累|工作|市场|年1|年3|年和|年期|年末|应从|开市|径总|径有|径略|径调|性该|总体|息2|息一|息三|息的|所上|所隐|指出|操作|政策|断存|显示|更大|最有|最高|月会|月加|月各|月和|有可|有所|期为|期政|期调|期路|期间|末累|来市|果均|查中|查显|次2|次会|次受|次年|次每|此次|每次|测中|测的|点但|点工|率最|率路|率预|现频|略低|的判|的利|的市|的结|的路|的近|的预|确定|示2|示公|示受|移市|策利|累计|纪要|结果|美联|者的|者预|联储|能的|自1|至2|致对|要显|计加|计降|认为|议以|议最|议纪|议至|访者|该部|调查|负责|责人|路径|近期|部门|门的|间将|降息|隐含|预期|预测|频率|高的"
+  ],
+  [
+   1798659306.1947207,
+   "Pr|TV|V发|es|re|sT|ss|了伊|伊朗|发布|布了|新照|最新|最高|朗P|朗最|照片|的最|袖的|领袖|高领"
   ]
  ],
  "futu": [
-  "futu:1008481796",
-  "futu:1008481797",
-  "futu:1008481748",
-  "futu:1008483666",
-  "futu:1008483580",
-  "futu:1008483054",
   "futu:1008482999",
   "futu:1008482962",
   "futu:1008482719",
@@ -12177,29 +12171,15 @@
   "futu:1008612655",
   "futu:1008613246",
   "futu:1008613054",
-  "futu:1008613052"
+  "futu:1008613052",
+  "futu:1008613889",
+  "futu:1008613876",
+  "futu:1008613679",
+  "futu:1008613590",
+  "futu:1008613572",
+  "futu:1008613560"
  ],
  "news_recent": [
-  [
-   1797255635.8925428,
-   "agencies along data department disclosure energy federal following fresh government hacks hit local microsoft nasa nearly office other patent powered reuters reviewed software state wave weakness"
-  ],
-  [
-   1797255688.9953125,
-   "aluminum intervention lme makes market rein squeeze third"
-  ],
-  [
-   1797256823.5396764,
-   "december effective fed funds rate"
-  ],
-  [
-   1797257241.373532,
-   "$spcx accounts dept first receive shares spacex treasury trump"
-  ],
-  [
-   1797258700.8846517,
-   "$macro 100 500 dow imbalance mag mln moo nasdaq"
-  ],
   [
    1797258816.779788,
    "$aapl apple ban court declines dispute hear import led masimo patent supreme watch"
@@ -15379,6 +15359,26 @@
   [
    1798657896.4113364,
    "all another fed hike interest likely nearly necessary officials rate say"
+  ],
+  [
+   1798659130.707282,
+   "$76 barrel crude down futures nymex settle wti"
+  ],
+  [
+   1798659132.6648464,
+   "3985 futures gallon gasoline jan nymex settle"
+  ],
+  [
+   1798659187.3132358,
+   "7480 feb futures gas mmbtu nat nymex settle"
+  ],
+  [
+   1798659426.8056052,
+   "cyberattacks economy fed officials threaten warn"
+  ],
+  [
+   1798659847.7951133,
+   "$87 bbl brent crude down futures settle"
   ]
  ],
  "opt_daily_embed": {
