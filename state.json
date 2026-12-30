@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219235",
   "wscn:3219234",
   "wscn:3219233",
   "wscn:3219232",
@@ -1709,7 +1708,8 @@
   "wscn:3223155",
   "wscn:3223178",
   "wscn:3223192",
-  "wscn:3223247"
+  "wscn:3223247",
+  "wscn:3223491"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798626881.1354983,
+ "congress_last_check": 1798628717.3892305,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3646,7 +3646,7 @@
   "market_close:2026-12-29",
   "movers_post:2026-12-29"
  ],
- "earnings_last_check": 1798628219.2505474,
+ "earnings_last_check": 1798628897.0675786,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4094,7 +4094,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798627300.7509365,
+ "gas_last_check": 1798628537.0677748,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4204,7 +4204,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiY0FVX3lxTE1YMk1UVlpCWnRTUG5wZUtDZDVfWGw2NWFIN184aFBVZ3Q5QW9JOGtSVmVQYms4RlduVjMyTU1IaENUdFJybVJlY0ZCUUZEMXdIQzN0a0VqZTU4Y202TDVsa3o4MA",
   "gas:CBMiXkFVX3lxTE5XaGhFb09IS2V0RU5qNF8wQjBHLWQxMDJGazVieGFMeE5PVkVIZ2wwaUxPVXo0WThuQmlmbnRvZHN2U21Gb2RsclFyWElsT3NWUHQxc1lrWEhoNUN6VkE",
   "gas:CBMiZ0FVX3lxTFBNU2NRMVRCdEZkT00wNm5Gd1ZteF9ralMzNExpREtRMjZycHZPTkZ6QjhJZlB4MzgycW5ad2E3LUhzR3JUS21vN1dULXZNT2xVSmE3MHhBekh5cjdLLTVlQkJyczhaT0k",
   "gas:CBMiwAFBVV95cUxNRDVkX0hpbWRfN0VIR0JYc0VJRDdlYlQ2bEFnSTBVT1E1Y3ZqVXpCalg3bEU3REl5QjhlV3gwM0NoM2tCV0VqdW5TLTdkOG9jWmRNdHo1c1BOMXQxeHNoZnhhVG5UbjctNmhVNGFwbng3ZXhGQzVlQVRzU0otaEtEdFRSTEswQkJ0bW16NXNjV3NvZzE3T3VZdG42QXBaOGZVbVJLTVhMTFdEandrd244Z21oUGJ2TG9sQWFkM2t4eFQ",
@@ -5003,7 +5002,8 @@
   "gas:CBMiqwFBVV95cUxQcWYzdktHYW1PUmU5bXowdE1MemgzajNQNUVxdGpjbWYxU2hLbHh3SkEtaTh0NGpFeHBOZTlBZ25mZUZjMWVTWGNuSDlDN2JaSUJTLXdHNXpfcTJSS3RsbjhJNWF1WFI5eENtRUFWTFZiVThsNHBqLUd5Zko5V241R3VKQW5EUlNtakYzSkY4RnpXZDZZYTJ2WW5sNm5mS1Q2SHg3NFdsWXN5MFE",
   "gas:CBMipwFBVV95cUxPeUNYVEYwejIwN2swZ29haFlfVDBuU1VTYVd6cDhOby1iMVB4ZDhvRHZQaVF3ZHZlMnQtTTFKdnlfWFA4ek42UTh6M3Q5VGNodS13cXNrU2N2SUhqNFdJd01QZGdBbkFYczRXNTR4TzRTTlpmb2w3SDZUR1l4dWQwRDhtS2RSN0ZTY3JYSnNZVjgyRWh2b2s0c2hudkhsMC1OQkJGVXVPTQ",
   "gas:CBMiaEFVX3lxTE14R3JIWHhvZUhfMTcyTzQ2SktRaTc3RGJWTG5uMjBGajlHX1BDOXhWMmo1bV9zeEtHZ0ppdnp0OUh3Ylk5cE96alJYNVJYdU4wWV9xbDNBUE96Z2NMWGFjY2FKRldlaF8z",
-  "gas:CBMimwJBVV95cUxPeVZYdklNbzFrcjRiSFJrdzExd0x1ZVJENlZYb0E3dXg5MGlseElobUhCdy1yVUlMRHhaUkpVV1ZQendjbWY4azJDdmZlUVBHckM3bVp1VGN4NEpXekN6UGZKSjFKMzM1N2tvNlBUV082N29DdktBUDRFZXRzSmJTZ2h2LVIweWNyUFRiZloybnEtY3g3YWxTa2dCb2xBMUhzOFBQOVdubmtjaC14ZzlhRTFqTEh2YlpqMEVaVDBQdGJ0ZU84bTduOHRTaUc1d1YzLUhHZGFBLVhsNjZDMFNtTDBLUnM3QzVLSFU1ZFMxTFByT1Fad2M1RmlnTXh1TGlFQlRGZ0lwX09rNEVscXR5OXNYcDJfSlZaeXNv"
+  "gas:CBMimwJBVV95cUxPeVZYdklNbzFrcjRiSFJrdzExd0x1ZVJENlZYb0E3dXg5MGlseElobUhCdy1yVUlMRHhaUkpVV1ZQendjbWY4azJDdmZlUVBHckM3bVp1VGN4NEpXekN6UGZKSjFKMzM1N2tvNlBUV082N29DdktBUDRFZXRzSmJTZ2h2LVIweWNyUFRiZloybnEtY3g3YWxTa2dCb2xBMUhzOFBQOVdubmtjaC14ZzlhRTFqTEh2YlpqMEVaVDBQdGJ0ZU84bTduOHRTaUc1d1YzLUhHZGFBLVhsNjZDMFNtTDBLUnM3QzVLSFU1ZFMxTFByT1Fad2M1RmlnTXh1TGlFQlRGZ0lwX09rNEVscXR5OXNYcDJfSlZaeXNv",
+  "gas:CBMiwwFBVV95cUxQSVV6U3lMbTVITnlJd0tqakxSM1UwWklZS0Z6MG5xdnI3RmVMTmZqWWJ2aVpUa2JUaGRLN1FOUkE3M0w5aG0yM1hXaDBrLVJZRHRjRmE5LWhnS2huNlBXX2NfNDE5MUR5UktVdURGb3pLQ1NXZWZudkp0V2dGZGtCX3ZXcHVYWnNrdUp6Ym9jS0ZBYkE5U3pJOUM5N1kxdFFjUlpnOGtuQU54VVhvNlY3REhRV09kWUJ0NHNlYjJmbG1mcFk"
  ],
  "shows_last_day": "2026-12-29",
  "shows_init": "2026-10-22",
@@ -8169,10 +8169,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798032655.6817253,
-   "25|26|5初|6预|CE|E物|PC|三季|个人|人消|价指|值2|出P|初值|化季|国三|季度|季环|年化|度核|心个|指数|支出|数年|期2|核心|比终|消费|物价|环比|终值|美国|费支|预期"
-  ],
   [
    1798032657.3450391,
    "11|1月|37|38|7前|8预|CE|E物|PC|价指|值3|前值|同比|国1|指数|数同|月P|期3|比3|物价|美国|预期"
@@ -11368,21 +11364,13 @@
   [
    1798622357.3089225,
    "00|02|03|0指|11|12|1月|20|26|2月|2有|3化|50|60|6年|As|Ga|Gl|La|Ma|Pa|ag|al|an|at|ba|eA|em|en|et|ge|g表|ik|kL|lG|lo|me|na|ng|nt|ob|ri|se|ss|tM|te|tr|t首|一个|上涨|下的|业盈|个完|中反|为明|为欧|为逾|些时|交易|产和|从1|价全|企业|侈品|供支|候的|元走|克6|全年|内累|出现|创下|初可|利增|前布|前景|势中|势提|化工|十年|及明|反弹|发稿|可能|各自|后一|后欧|和奢|和汽|品板|四年|在2|地产|块表|增长|奢侈|完整|将跑|居后|工和|已从|币计|市在|布局|师P|席投|年企|年内|年初|年收|年最|年来|年表|弹逼|强及|强房|录该|截至|房地|托克|投资|指数|按各|提供|提前|撑投|支撑|收涨|收盘|数G|数上|数已|数年|整交|料将|斯托|日走|早些|时候|明年|易日|普5|景为|最后|月创|月早|有望|望连|期美|本币|来首|板块|标普|次按|欧洲|欧股|正为|汽车|洲斯|洲股|涨1|涨为|涨势|涨约|现居|现料|现的|现较|略师|的收|的涨|的跌|盈利|盘纪|示近|稿欧|第四|策略|累计|约0|纪录|续第|美元|者正|股市|股提|股表|能出|自本|至发|表现|表示|计上|计价|该指|资策|资者|赢标|走强|走高|跌势|跑赢|车股|较强|近1|近期|连续|逼近|逾十|长前|首席|首次|高截"
+  ],
+  [
+   1798629015.4981284,
+   "05|17|28|31|5颗|60|7颗|88|8日|8颗|一些|上提|与月|中一|中为|中的|为包|为月|之间|于在|于拍|互联|些卫|些将|会提|供互|供通|信委|信服|信网|像头|公司|其中|出申|务其|务新|包括|华社|卫星|发射|发的|另外|司2|司开|司拟|名为|向美|员会|器提|国太|国联|在地|在月|地月|地球|备摄|外3|天器|太空|头用|委员|射6|将环|将部|将配|建6|建名|开发|往返|技术|拍摄|拟发|拟建|括太|探索|提供|提出|搭建|摄像|摄月|新华|日向|星中|星将|星搭|星月|星舰|月球|月的|月链|服务|术公|环绕|球上|球与|球之|球表|球运|球通|用于|申请|的2|的太|的星|的月|的航|空中|空探|等往|索技|绕月|络美|络这|网服|网络|署在|美国|联网|联邦|航天|舰飞|船等|行用|表面|请拟|运行|返地|这些|通信|邦通|部署|配备|链的|链通|间的|面另|颗卫|颗将|飞船"
   ]
  ],
  "futu": [
-  "futu:1008436168",
-  "futu:1008435918",
-  "futu:1008435810",
-  "futu:1008435725",
-  "futu:1008437460",
-  "futu:1008437081",
-  "futu:1008437068",
-  "futu:1008436643",
-  "futu:1008438345",
-  "futu:1008438255",
-  "futu:1008438229",
-  "futu:1008438189",
   "futu:1008437657",
   "futu:1008437585",
   "futu:1008438849",
@@ -12170,7 +12158,19 @@
   "futu:1008578276",
   "futu:1008578208",
   "futu:1008578197",
-  "futu:1008578046"
+  "futu:1008578046",
+  "futu:1008580388",
+  "futu:1008580246",
+  "futu:1008580110",
+  "futu:1008580033",
+  "futu:1008579997",
+  "futu:1008579961",
+  "futu:1008579962",
+  "futu:1008579910",
+  "futu:1008579911",
+  "futu:1008579849",
+  "futu:1008579559",
+  "futu:1008579212"
  ],
  "news_recent": [
   [
