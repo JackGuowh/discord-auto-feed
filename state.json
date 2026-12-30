@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219271",
   "wscn:3219270",
   "wscn:3219279",
   "wscn:3219284",
@@ -1709,7 +1708,8 @@
   "wscn:3223671",
   "wscn:3223680",
   "wscn:3223678",
-  "wscn:3223677"
+  "wscn:3223677",
+  "wscn:3223682"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3648,7 +3648,7 @@
   "market_fg:2026-12-30",
   "movers_pre:2026-12-30"
  ],
- "earnings_last_check": 1798641913.368715,
+ "earnings_last_check": 1798642713.4258053,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4096,7 +4096,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798640867.7618978,
+ "gas_last_check": 1798642133.346625,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4206,7 +4206,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiZ0FVX3lxTFBNU2NRMVRCdEZkT00wNm5Gd1ZteF9ralMzNExpREtRMjZycHZPTkZ6QjhJZlB4MzgycW5ad2E3LUhzR3JUS21vN1dULXZNT2xVSmE3MHhBekh5cjdLLTVlQkJyczhaT0k",
   "gas:CBMiwAFBVV95cUxNRDVkX0hpbWRfN0VIR0JYc0VJRDdlYlQ2bEFnSTBVT1E1Y3ZqVXpCalg3bEU3REl5QjhlV3gwM0NoM2tCV0VqdW5TLTdkOG9jWmRNdHo1c1BOMXQxeHNoZnhhVG5UbjctNmhVNGFwbng3ZXhGQzVlQVRzU0otaEtEdFRSTEswQkJ0bW16NXNjV3NvZzE3T3VZdG42QXBaOGZVbVJLTVhMTFdEandrd244Z21oUGJ2TG9sQWFkM2t4eFQ",
   "gas:CBMiakFVX3lxTE5PeWV0YzBBZHZ4V2l1RWNBbHBuNXJZRTJjN09ua0c5VDdESjZNOEVVTVVSV3VZXy1WeElRNDFxdU5tTXBRUVlxWW9xUHUtQklULTdEVndLLU5HbFVzOUF2SVIyOFNpeU9Nb2c",
   "gas:CBMiswFBVV95cUxNclNKN3VWR2E2X2p4UnQ3b2FPOXh5NEZKU2dIdVFIVGJzUl9mNEQtVjlMemxSb3FkZXM1TE0yNWpWaENqSmlEdERNbXNJTXRyMU9MSU9KMVlxUENETEdaaEFIM1N6Q3pEZkRDZTNMeWZiV1o3TlNiVlF2bEhLZFE2Z3lFbWUtdTZMQWJEQXZ1N1V5MTI2Mlh5bzFicl80UjNmbjFTTElobGJZMGUySjhIUmtfaw",
@@ -5005,7 +5004,8 @@
   "gas:CBMiaEFVX3lxTE14R3JIWHhvZUhfMTcyTzQ2SktRaTc3RGJWTG5uMjBGajlHX1BDOXhWMmo1bV9zeEtHZ0ppdnp0OUh3Ylk5cE96alJYNVJYdU4wWV9xbDNBUE96Z2NMWGFjY2FKRldlaF8z",
   "gas:CBMimwJBVV95cUxPeVZYdklNbzFrcjRiSFJrdzExd0x1ZVJENlZYb0E3dXg5MGlseElobUhCdy1yVUlMRHhaUkpVV1ZQendjbWY4azJDdmZlUVBHckM3bVp1VGN4NEpXekN6UGZKSjFKMzM1N2tvNlBUV082N29DdktBUDRFZXRzSmJTZ2h2LVIweWNyUFRiZloybnEtY3g3YWxTa2dCb2xBMUhzOFBQOVdubmtjaC14ZzlhRTFqTEh2YlpqMEVaVDBQdGJ0ZU84bTduOHRTaUc1d1YzLUhHZGFBLVhsNjZDMFNtTDBLUnM3QzVLSFU1ZFMxTFByT1Fad2M1RmlnTXh1TGlFQlRGZ0lwX09rNEVscXR5OXNYcDJfSlZaeXNv",
   "gas:CBMiwwFBVV95cUxQSVV6U3lMbTVITnlJd0tqakxSM1UwWklZS0Z6MG5xdnI3RmVMTmZqWWJ2aVpUa2JUaGRLN1FOUkE3M0w5aG0yM1hXaDBrLVJZRHRjRmE5LWhnS2huNlBXX2NfNDE5MUR5UktVdURGb3pLQ1NXZWZudkp0V2dGZGtCX3ZXcHVYWnNrdUp6Ym9jS0ZBYkE5U3pJOUM5N1kxdFFjUlpnOGtuQU54VVhvNlY3REhRV09kWUJ0NHNlYjJmbG1mcFk",
-  "gas:CBMi1gFBVV95cUxNanJRQW1jcmo3SzkyRU9wSjdCUUgyZ1R5R1AyV2duYnltNVhFUWZSdFZJZUo5c3l4V05LaURpVGJzRGFwa1FnOURCNWNLMnJyN015WERibmRxbVpOSFlpQW9rUUxYSjBIa01LeElIZkJlLS1fODlwSkNPN2lUYzJwSkg1aEg5Nm83c29hT2ZTdXRZZ016ekJuTWFDT3RZaFBueXU1WnZEMXdqaDhiU0NjMklXWmFwU25STlhXSUdKME9OOU9fQ0tDSHF2VDNqeXk1WVM1Z3VR"
+  "gas:CBMi1gFBVV95cUxNanJRQW1jcmo3SzkyRU9wSjdCUUgyZ1R5R1AyV2duYnltNVhFUWZSdFZJZUo5c3l4V05LaURpVGJzRGFwa1FnOURCNWNLMnJyN015WERibmRxbVpOSFlpQW9rUUxYSjBIa01LeElIZkJlLS1fODlwSkNPN2lUYzJwSkg1aEg5Nm83c29hT2ZTdXRZZ016ekJuTWFDT3RZaFBueXU1WnZEMXdqaDhiU0NjMklXWmFwU25STlhXSUdKME9OOU9fQ0tDSHF2VDNqeXk1WVM1Z3VR",
+  "gas:CBMiuwFBVV95cUxOemF2YjdPUHRnaUwzY1cxcFV4WFI1c3FSVEl2UnRRcldXaFNIbW9Cd0FzQ0tYVzI2REF4ejNKd2hzejYxSXRnOXB4ZXJBTUZ5RkJ1a3BBd3JiWTBFTThjX0EyUmg3UDFBTEt0R2U5QzB6SW5iTVNsN1A1UmVFZnpRX0xxX3RCZ1dNdUhaVHdFZFR6QTJ4dU9aMVc3RjNCUjIzMl9ubnlJVTM2Z0o3d01Sb1Y5dmNnbmlKQjlr"
  ],
  "shows_last_day": "2026-12-30",
  "shows_init": "2026-10-22",
@@ -8173,10 +8173,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798038232.9312305,
-   "08|15|16|18|1现|51|58|5美|65|80|81|8张|8成|AN|An|NT|S盘|TU|T期|US|cA|hr|ic|nt|op|pi|ro|th|上涨|中上|为5|为首|买入|交量|交额|价并|价格|元目|入评|击查|列为|到1|动较|参考|及1|受杰|可参|响A|大请|富瑞|幅为|并列|张详|影响|情可|意风|成交|排行|最高|期权|权价|权排|权涨|权链|权页|杰富|查看|标价|标的|格波|波动|注意|涨8|涨期|涨跌|点击|现最|瑞重|申买|的影|的期|的看|盘中|目标|看A|看涨|级及|美元|考期|行期|评级|详情|请注|跌幅|较大|达到|选标|重申|量达|险点|面的|页面|额的|风险|首选|高成"
-  ],
   [
    1798038445.062761,
    "02|11|1月|20|22|2年|9月|以来|份以|创2|售速|国1|屋销|年9|度创|新屋|最慢|月份|月新|来最|美国|速度|销售"
@@ -11372,11 +11368,13 @@
   [
    1798641909.2498672,
    "39|53|56|57|6前|74|9预|I5|MI|PM|值5|前值|加哥|哥P|国芝|期5|美国|芝加|预期"
+  ],
+  [
+   1798642411.460744,
+   "28|3本|Pa|al|an|ir|la|nt|r盘|ti|价创|创历|初走|历史|史新|新高|月累|本月|涨约|涨超|现涨|盘初|累涨|约2|股价|走高|超3|高现|高股"
   ]
  ],
  "futu": [
-  "futu:1008453251",
-  "futu:1008453231",
   "futu:1008453139",
   "futu:1008453021",
   "futu:1008452995",
@@ -12174,7 +12172,9 @@
   "futu:1008598914",
   "futu:1008598907",
   "futu:1008598858",
-  "futu:1008598865"
+  "futu:1008598865",
+  "futu:1008601116",
+  "futu:1008600695"
  ],
  "news_recent": [
   [
