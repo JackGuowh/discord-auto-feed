@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219576",
-  "wscn:3219568",
   "wscn:3219653",
   "wscn:3219684",
   "wscn:3219690",
@@ -1709,7 +1707,9 @@
   "wscn:3223806",
   "wscn:3223805",
   "wscn:3223803",
-  "wscn:3223807"
+  "wscn:3223807",
+  "wscn:3223810",
+  "wscn:3223815"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3650,7 +3650,7 @@
   "market_close:2026-12-30",
   "movers_post:2026-12-30"
  ],
- "earnings_last_check": 1798669588.2192287,
+ "earnings_last_check": 1798670242.491724,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6440,7 +6440,8 @@
   "tg:disclosetv/22523",
   "tg:disclosetv/22524",
   "tg:disclosetv/22525",
-  "tg:disclosetv/22526"
+  "tg:disclosetv/22526",
+  "tg:disclosetv/22527"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45944",
@@ -7244,7 +7245,7 @@
   "tg:insiderpaper/46791",
   "tg:insiderpaper/46793"
  ],
- "opt_daily": "2026-12-29",
+ "opt_daily": "2026-12-30",
  "opt_flow_last": 1793045302.4056692,
  "opt_flow": [
   "2026-10-23:META:2026-10-26:C:647.5",
@@ -8180,14 +8181,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798063644.2046611,
-   "00|06|07|09|0股|10|12|14|1罗|20|23|2月|3日|41|4道|50|62|77|7纳|94|三1|克1|周三|尾盘|指期|斯达|日纽|普5|最终|月2|期货|标普|涨0|涨1|盘标|素2|约尾|纳斯|纽约|终涨|罗素|股指|货最|货涨|达克|道指"
-  ],
-  [
-   1798063944.1960802,
-   "06|07|08|0发|0美|12|13|18|1报|20|21|23|25|26|27|2报|2月|30|31|35|3日|42|50|55|56|58|5美|60|62|68|72|7报|83|85|8刷|8美|CE|CO|EX|E通|ME|OM|PC|W形|X铜|三1|上扬|之后|也呈|京时|低2|低至|元之|元盎|元磅|元随|全天|出W|出长|刷新|北京|反转|发布|司C|司全|后持|后走|呈现|周三|国P|天呈|尾W|尾盘|布美|幅上|形反|微幅|情北|扬至|报2|报4|报5|持续|指标|新日|日低|日纽|时微|时间|月2|期货|标时|涨0|涨1|涨涨|现出|现货|白银|盎司|盘现|磅也|约尾|纽约|续走|美元|美国|胀指|至2|至3|行情|货涨|货白|货黄|走低|走高|转行|通胀|金涨|铜期|银涨|长尾|间2|随后|高现|黄金"
-  ],
   [
    1798064004.2060442,
    "Ga|al|eg|go|le|ll|o喊|传票|克多|参议|喊话|国参|多张|张传|斯克|来了|票来|美国|议院|话马|院G|马斯"
@@ -11379,11 +11372,17 @@
   [
    1798668714.105162,
    "00|07|09|0日|0股|10|12|15|1纳|20|2月|2道|30|50|56|6罗|76|92|三1|克1|周三|尾盘|指期|斯达|日纽|普5|最终|月3|期货|标普|盘标|素2|约尾|纳斯|纽约|终跌|罗素|股指|货最|货跌|跌0|跌1|达克|道指"
+  ],
+  [
+   1798669756.767473,
+   "A近|CI|CN|IA|NN|中央|估结|发现|古巴|国C|国中|央情|局C|巴飞|情报|报局|抵达|无法|期评|机无|果发|法抵|现古|结果|美国|评估|达美|近期|飞机"
+  ],
+  [
+   1798669758.2049732,
+   "00|07|09|0中|0美|0韩|13|21|30|70|93|CP|I0|I2|MI|PI|PM|下均|业救|业综|业非|中国|为北|了解|亚日|京时|人数|以下|休市|信小|全天|关注|内请|利亚|制造|北京|历了|合P|国C|国官|国德|国法|国等|国英|国首|地休|均为|多地|大利|天澳|失业|官方|小程|市0|序搜|微信|德国|提醒|搜索|救济|数微|方制|日内|日本|时间|更多|本韩|次申|法国|注以|济人|澳大|点关|申请|程序|等多|索见|综合|美国|英国|见闻|解更|请失|请重|造业|醒日|重点|间全|闻历|非制|韩国|首次"
   ]
  ],
  "futu": [
-  "futu:1008488819",
-  "futu:1008488746",
   "futu:1008488574",
   "futu:1008488432",
   "futu:1008489961",
@@ -12181,13 +12180,11 @@
   "futu:1008620092",
   "futu:1008621063",
   "futu:1008620802",
-  "futu:1008620649"
+  "futu:1008620649",
+  "futu:1008621520",
+  "futu:1008621497"
  ],
  "news_recent": [
-  [
-   1797262094.1711001,
-   "2027 55g allowing dept general issues june license related russia sakhalin services some tied treasury until"
-  ],
   [
    1797263251.8156908,
    "agencies cyberattacks department energy exploiting flaw government hit microsoft nasa nearly other software"
@@ -15383,12 +15380,16 @@
   [
    1798668656.2228336,
    "global glorysoft million offering plans shanghai shares"
+  ],
+  [
+   1798670239.3280268,
+   "4687735 algorithms article away breakthroughs cryptographic cryptography curve elliptic follow following gov https including joint labs leading mathematical nsa organizations post press quantum rapidly release releases room statement statements transition urging usg view vulnerable www"
   ]
  ],
  "opt_daily_embed": {
   "color": 8141549,
-  "title": "📊 昨日期权情绪（12月29日收盘）",
-  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.62** → 中性\n全市场 0.85 · 指数期权 0.95\n\n**VIX 恐慌指数** 15.55（+0.8%）\n期限结构：9 天 13.08 → 30 天 15.55 → 3 个月 18.45\n正常（远期高于近期，市场平稳）",
+  "title": "📊 昨日期权情绪（12月30日收盘）",
+  "description": "**看跌/看涨比（Put/Call Ratio）**\n股票期权 **0.6** → 中性\n全市场 0.83 · 指数期权 0.94\n\n**VIX 恐慌指数** 16.82（+8.2%）\n期限结构：9 天 14.80 → 30 天 16.82 → 3 个月 19.12\n正常（远期高于近期，市场平稳）",
   "footer": {
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
