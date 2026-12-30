@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43158",
-  "truth:https://www.trumpstruth.org/statuses/43192",
   "truth:https://www.trumpstruth.org/statuses/43193",
   "truth:https://www.trumpstruth.org/statuses/43188",
   "truth:https://www.trumpstruth.org/statuses/43189",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/44123",
   "truth:https://www.trumpstruth.org/statuses/44124",
   "truth:https://www.trumpstruth.org/statuses/44125",
-  "truth:https://www.trumpstruth.org/statuses/44126"
+  "truth:https://www.trumpstruth.org/statuses/44126",
+  "truth:https://www.trumpstruth.org/statuses/44128",
+  "truth:https://www.trumpstruth.org/statuses/44127"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15891",
   "tg:WatcherGuru/15893",
   "tg:WatcherGuru/15894",
   "tg:WatcherGuru/15895",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/17000",
   "tg:WatcherGuru/17001",
   "tg:WatcherGuru/17002",
-  "tg:WatcherGuru/17003"
+  "tg:WatcherGuru/17003",
+  "tg:WatcherGuru/17004"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3650,7 +3650,7 @@
   "market_close:2026-12-30",
   "movers_post:2026-12-30"
  ],
- "earnings_last_check": 1798671101.7805433,
+ "earnings_last_check": 1798671897.7727344,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4098,7 +4098,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798670502.5555153,
+ "gas_last_check": 1798671720.1929138,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7378,10 +7378,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154295",
-  "tg:FinancialJuice/154294",
-  "tg:FinancialJuice/154293",
-  "tg:FinancialJuice/154292",
   "tg:FinancialJuice/154291",
   "tg:FinancialJuice/154290",
   "tg:FinancialJuice/154289",
@@ -8177,7 +8173,11 @@
   "tg:FinancialJuice/155103",
   "tg:FinancialJuice/155102",
   "tg:FinancialJuice/155101",
-  "tg:FinancialJuice/155104"
+  "tg:FinancialJuice/155104",
+  "tg:FinancialJuice/155108",
+  "tg:FinancialJuice/155107",
+  "tg:FinancialJuice/155106",
+  "tg:FinancialJuice/155105"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11383,11 +11383,6 @@
   ]
  ],
  "futu": [
-  "futu:1008489924",
-  "futu:1008489910",
-  "futu:1008489686",
-  "futu:1008489488",
-  "futu:1008489446",
   "futu:1008489438",
   "futu:1008489439",
   "futu:1008489427",
@@ -12182,13 +12177,14 @@
   "futu:1008621497",
   "futu:1008622281",
   "futu:1008621992",
-  "futu:1008621805"
+  "futu:1008621805",
+  "futu:1008622736",
+  "futu:1008622735",
+  "futu:1008622701",
+  "futu:1008622469",
+  "futu:1008622468"
  ],
  "news_recent": [
-  [
-   1797264069.3658252,
-   "$35 $nvda backing bln ceo closed last nvidia perplexity round substantial"
-  ],
   [
    1797264339.290983,
    "$msft 365 affecting azure confirmed door europe front impacting issue layer microsoft multiple networking routing services west"
@@ -15384,6 +15380,10 @@
   [
    1798670500.0287547,
    "bid california court denies enforcing google judge law media meta platforms ruling shows social stop tiktok youth"
+  ],
+  [
+   1798671716.6490254,
+   "accelerate companies encryption immediately nsa puts risk security upgrades urges used warns widely"
   ]
  ],
  "opt_daily_embed": {
