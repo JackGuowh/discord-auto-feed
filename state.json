@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219340",
-  "wscn:3219338",
-  "wscn:3219337",
   "wscn:3219354",
   "wscn:3219351",
   "wscn:3219350",
@@ -1709,7 +1706,10 @@
   "wscn:3223745",
   "wscn:3223749",
   "wscn:3223748",
-  "wscn:3223747"
+  "wscn:3223747",
+  "wscn:3223756",
+  "wscn:3223752",
+  "wscn:3223751"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15888",
   "tg:WatcherGuru/15889",
   "tg:WatcherGuru/15891",
   "tg:WatcherGuru/15893",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16997",
   "tg:WatcherGuru/16999",
   "tg:WatcherGuru/17000",
-  "tg:WatcherGuru/17001"
+  "tg:WatcherGuru/17001",
+  "tg:WatcherGuru/17002"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798656228.4837403,
+ "congress_last_check": 1798658076.4277668,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3648,7 +3648,7 @@
   "market_fg:2026-12-30",
   "movers_pre:2026-12-30"
  ],
- "earnings_last_check": 1798657373.3279555,
+ "earnings_last_check": 1798658196.7399147,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4096,7 +4096,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798656953.8849444,
+ "gas_last_check": 1798658217.1729145,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7373,10 +7373,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154280",
-  "tg:FinancialJuice/154279",
-  "tg:FinancialJuice/154278",
-  "tg:FinancialJuice/154277",
   "tg:FinancialJuice/154276",
   "tg:FinancialJuice/154275",
   "tg:FinancialJuice/154274",
@@ -8172,30 +8168,14 @@
   "tg:FinancialJuice/155080",
   "tg:FinancialJuice/155079",
   "tg:FinancialJuice/155078",
-  "tg:FinancialJuice/155077"
+  "tg:FinancialJuice/155077",
+  "tg:FinancialJuice/155087",
+  "tg:FinancialJuice/155086",
+  "tg:FinancialJuice/155085",
+  "tg:FinancialJuice/155084"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798053366.5243332,
-   "0个|49|50|9个|9月|AI|I投|一未|三公|业增|业获|个季|个州|中有|为有|产带|人工|从各|以来|值实|全美|公布|凸显|分析|创有|制造|加值|博汇|及全|各地|各自|周三|和国|和康|品制|唯一|四个|围扩|国5|国经|国耐|国防|在截|地根|基州|塔基|增加|增长|多凸|大至|季度|实现|局周|州中|州从|州创|州和|州是|州爱|州的|工智|布的|带来|底的|度美|康涅|录以|彭博|得的|总的|惠及|截至|扩大|投资|振最|据彭|据显|据肯|据记|提振|收益|数据|是唯|显人|显示|智能|最多|最大|最高|月底|有4|有数|有记|未实|来最|来的|析局|根据|格州|汇总|济分|济收|涅狄|爱达|狄格|现增|生产|用品|的四|的州|的提|的数|的经|的耐|益惠|示在|经济|美各|美国|耐用|肯塔|能A|自的|至4|至9|范围|荷州|获得|记录|资和|达荷|造业|长为|长的|长范|防生|高美"
-  ],
-  [
-   1798053929.9123936,
-   "1月|8日|之后|乌俄|乌克|俄停|停火|克兰|兰已|兰总|向特|基乌|将乌|已向|府提|延长|总统|提议|政府|斯基|日之|普政|月8|朗普|泽连|火延|特朗|统泽|至1|议将|连斯|长至"
-  ],
-  [
-   1798054049.9168,
-   "17|7万|Ca|Ja|Ma|Oa|Pa|ag|ak|al|an|ap|ar|dP|eC|ed|ee|em|en|er|ge|it|ke|kt|lM|me|na|nt|pi|re|rk|r表|ta|tr|t表|万亿|三年|上升|上最|下美|不下|且我|且融|业在|业已|临日|为史|为我|主义|主管|义信|产原|产负|亿美|们将|企业|企报|会主|但随|信贷|借贷|债到|债务|债表|做准|元债|入困|公司|准备|减债|到更|到期|到违|削减|剧的|力该|加剧|务到|务并|升并|压力|原因|史上|司O|司机|因就|困境|国垃|在已|在未|圾债|圾级|垃圾|境的|墙做|备橡|多的|大规|大量|将看|将面|就是|居高|已着|已至|席主|年将|并且|并重|应现|彭博|成本|我们|我认|手削|报应|持续|日益|是有|更多|最大|有大|期且|期墙|期陷|未来|本居|本持|本正|本管|机会|来三|树资|模的|橡树|正为|率的|现在|理公|略联|的上|的企|的压|的垃|的破|益加|看到|着1|着借|着手|破产|示我|示随|策略|管J|管理|约率|级企|级评|组资|续高|美元|美国|联席|至彭|融资|表但|表示|规模|认为|评级|该公|负债|贷成|贷策|资产|资成|资本|违约|重组|量债|陷入|随着|面临|高不|高企"
-  ],
-  [
-   1798054052.0094676,
-   "Ax|io|os|xi|不要|乌克|俄罗|克兰|兰A|击乌|国总|已经|总统|我已|打击|斯不|普我|朗普|求俄|特朗|经要|统特|罗斯|美国|要打|要求"
-  ],
-  [
-   1798054289.8331227,
-   "0美|12|1月|1美|24|28|29|2月|30|32|35|43|47|54|5美|65|71|77|81|86|9美|EX|I2|ME|NY|TI|WT|X1|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
-  ],
   [
    1798055840.9999871,
    "00|02|05|09|0美|10|11|12|13|14|16|1报|1豆|23|25|27|28|29|2报|2月|32|35|38|3日|3短|44|47|4美|4豆|50|53|55|5点|5美|61|6周|70|72|84|8报|90|92|BO|CB|OT|T大|T小|T玉|三1|上涨|乎全|于1|于上|亚太|京时|以来|元蒲|元附|全天|几乎|分类|加哥|北京|博谷|后持|周三|哥大|处于|大豆|天处|太早|小麦|尾盘|幅转|式耳|彭博|微幅|态亚|报1|报2|报4|报5|持稳|持续|指数|数涨|日纽|早盘|时间|暂微|月2|期货|来持|油期|涨0|涨1|涨状|涨约|涨豆|点C|物分|状态|玉米|盘以|盘彭|短暂|稳于|米期|类指|粕期|粕涨|约1|约尾|纽约|续上|美元|耳C|耳几|芝加|蒲式|谷物|豆期|豆油|豆粕|货涨|跌随|转跌|近北|间2|附近|随后|麦期"
@@ -11375,16 +11355,29 @@
   [
    1798657359.932533,
    "与会|业变|价格|会者|会议|位与|储会|几位|出近|力已|加普|压力|变得|各行|在各|已在|得更|指出|普遍|更加|期价|格压|纪要|美联|者指|联储|行业|要几|议纪|近期"
+  ],
+  [
+   1798657414.1599545,
+   "06|0年|10|1的|6个|三大|个基|会议|债收|储会|发布|后1|国三|基点|大约|大股|布后|幅美|年期|持大|指维|收益|期美|点的|率维|的跌|益率|约0|约1|纪要|维持|美债|美国|美联|联储|股指|要发|议纪|跌幅"
+  ],
+  [
+   1798657416.7099688,
+   "02|0月|10|20|26|27|6年|7年|DP|GD|P增|为1|于为|人员|会议|作人|储会|储工|准备|员的|和2|增长|备的|对2|展望|工作|年G|年和|月会|望略|测对|测高|略强|的展|的通|的预|纪要|美联|联储|胀预|要美|议准|议纪|通胀|长的|预测|高于"
+  ],
+  [
+   1798657418.2228265,
+   "04|26|35|46|52|68|6报|6美|86|下跌|不大|会议|储会|公布|动不|变动|司3|后现|大最|布后|报每|新下|最新|每盎|现货|盎司|纪要|美元|美联|联储|要公|议纪|货黄|跌0|金变|黄金"
+  ],
+  [
+   1798657474.6592586,
+   "不紧|为整|们认|件并|会议|体而|储会|员们|官员|并不|整体|条件|紧缩|纪要|美联|而言|联储|融条|要官|言金|认为|议纪|金融"
+  ],
+  [
+   1798657834.6164713,
+   "C会|FO|MC|Ni|OM|Ti|ao|ck|ic|im|ir|kT|mi|os|ra|s联|与会|中提|中获|了如|于阐|从会|会F|会从|会后|会者|会议|传声|传达|位与|何最|依据|储传|公开|关动|几位|出几|出在|到的|动态|动的|助于|及相|取政|后声|员会|在会|地传|场委|声明|声筒|好地|如何|委员|市场|并指|开市|得的|态有|指出|据中|提及|收到|政策|数据|明中|明采|最好|有助|期收|的依|的数|的认|相关|筒N|策行|纪要|美联|者讨|联储|联邦|获得|行动|要指|认识|讨论|议纪|议间|论了|识并|达委|邦公|采取|间期|阐明"
   ]
  ],
  "futu": [
-  "futu:1008481162",
-  "futu:1008481116",
-  "futu:1008481103",
-  "futu:1008481090",
-  "futu:1008480691",
-  "futu:1008480692",
-  "futu:1008480677",
   "futu:1008480667",
   "futu:1008482568",
   "futu:1008482511",
@@ -12177,29 +12170,16 @@
   "futu:1008612491",
   "futu:1008612480",
   "futu:1008612367",
-  "futu:1008612197"
+  "futu:1008612197",
+  "futu:1008612796",
+  "futu:1008612680",
+  "futu:1008612667",
+  "futu:1008612662",
+  "futu:1008612660",
+  "futu:1008612658",
+  "futu:1008612655"
  ],
  "news_recent": [
-  [
-   1797255004.0580907,
-   "accommodative also contributing fed inflation monetary musalem now policy right"
-  ],
-  [
-   1797255075.1232243,
-   "continued economy fed likely musalem scenario strong"
-  ],
-  [
-   1797255118.4667883,
-   "$macro actual boc core cpi forecast mom previous"
-  ],
-  [
-   1797255323.9014916,
-   "2026 carries coreweave cost debt financing implied lowers yield"
-  ],
-  [
-   1797255325.9675984,
-   "capitalizing closes contracted coreweave customer demand facility financing further grade investment strength"
-  ],
   [
    1797255635.8925428,
    "agencies along data department disclosure energy federal following fresh government hacks hit local microsoft nasa nearly office other patent powered reuters reviewed software state wave weakness"
@@ -15379,6 +15359,26 @@
   [
    1798657370.6390734,
    "assessed fed goal inflation minutes participants progress stalled toward"
+  ],
+  [
+   1798657421.330282,
+   "across become fed minutes noted participants pressures price recent sectors several widespread"
+  ],
+  [
+   1798657423.37099,
+   "aggregate balance but conditions demand fed financial many minutes not observed participants restraining somewhat tightened"
+  ],
+  [
+   1798657425.3854308,
+   "2026 2027 fed forecast gdp growth higher inflation little meeting october one outlook prepared staff stronger"
+  ],
+  [
+   1798657477.339523,
+   "december federalreserve files fomc fomcminutes20261209 gov https meeting minutes monetarypolicy pdf www"
+  ],
+  [
+   1798657896.4113364,
+   "all another fed hike interest likely nearly necessary officials rate say"
   ]
  ],
  "opt_daily_embed": {
