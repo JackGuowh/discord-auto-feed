@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219566",
   "wscn:3219576",
   "wscn:3219568",
   "wscn:3219653",
@@ -1709,7 +1708,8 @@
   "wscn:3223797",
   "wscn:3223806",
   "wscn:3223805",
-  "wscn:3223803"
+  "wscn:3223803",
+  "wscn:3223807"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798667190.6925304,
+ "congress_last_check": 1798669047.184053,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3650,7 +3650,7 @@
   "market_close:2026-12-30",
   "movers_post:2026-12-30"
  ],
- "earnings_last_check": 1798668719.4224887,
+ "earnings_last_check": 1798669588.2192287,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4098,7 +4098,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798668061.7236402,
+ "gas_last_check": 1798669287.3201585,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7377,9 +7377,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154299",
-  "tg:FinancialJuice/154298",
-  "tg:FinancialJuice/154297",
   "tg:FinancialJuice/154296",
   "tg:FinancialJuice/154295",
   "tg:FinancialJuice/154294",
@@ -8176,7 +8173,10 @@
   "tg:FinancialJuice/155099",
   "tg:FinancialJuice/155098",
   "tg:FinancialJuice/155097",
-  "tg:FinancialJuice/155096"
+  "tg:FinancialJuice/155096",
+  "tg:FinancialJuice/155103",
+  "tg:FinancialJuice/155102",
+  "tg:FinancialJuice/155101"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11382,9 +11382,6 @@
   ]
  ],
  "futu": [
-  "futu:1008487151",
-  "futu:1008487079",
-  "futu:1008489290",
   "futu:1008488819",
   "futu:1008488746",
   "futu:1008488574",
@@ -12181,7 +12178,10 @@
   "futu:1008617699",
   "futu:1008619670",
   "futu:1008619190",
-  "futu:1008620092"
+  "futu:1008620092",
+  "futu:1008621063",
+  "futu:1008620802",
+  "futu:1008620649"
  ],
  "news_recent": [
   [
