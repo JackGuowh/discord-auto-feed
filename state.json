@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43159",
-  "truth:https://www.trumpstruth.org/statuses/43160",
   "truth:https://www.trumpstruth.org/statuses/43161",
   "truth:https://www.trumpstruth.org/statuses/43158",
   "truth:https://www.trumpstruth.org/statuses/43192",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/44120",
   "truth:https://www.trumpstruth.org/statuses/44121",
   "truth:https://www.trumpstruth.org/statuses/44122",
-  "truth:https://www.trumpstruth.org/statuses/44123"
+  "truth:https://www.trumpstruth.org/statuses/44123",
+  "truth:https://www.trumpstruth.org/statuses/44124",
+  "truth:https://www.trumpstruth.org/statuses/44125"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219217",
   "wscn:3219216",
   "wscn:3219214",
   "wscn:3219213",
@@ -1709,7 +1708,8 @@
   "wscn:3222973",
   "wscn:3222991",
   "wscn:3222983",
-  "wscn:3222997"
+  "wscn:3222997",
+  "wscn:3223012"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798603130.6828864,
+ "congress_last_check": 1798604960.2131715,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3646,7 +3646,7 @@
   "market_close:2026-12-29",
   "movers_post:2026-12-29"
  ],
- "earnings_last_check": 1798604033.6818867,
+ "earnings_last_check": 1798605021.2090476,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4094,7 +4094,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798603831.756483,
+ "gas_last_check": 1798605041.4028618,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4204,7 +4204,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMipgFBVV95cUxNZ0VxS3p5OWhiQm1jNVgtMkNWSm85aEtGVERuUmhLaThSa29mTkRxQVBHSzA0UkEycU9XN0I1SlhKc3NiMXZzRnNhLXh5WVFhUTRvREZZVnVUV1JvbndORDdudmlBYkdDRWNTeER0TlJpZTJxYkdhQjNOMVNWWGd0ajZ4dTBUSTBFRnFVMmdneVAxbVB6Vkpwby1wbkdVZC0zM3U3djhn",
   "gas:CBMigwFBVV95cUxQeVhKWDV2aVRZTWp4SFBqRkFaekxZeWRBRFBkUzdwYVlPRS0xeElvT3VVRGVYNVVJSDN3N0VCczFJUHpzaVJRNlBhM1I5RklTaTZDRUJySFBGS0lTMmFFVDJNY1l3RWlXNXRLRGNCajhOdWlZNFJjdHlBSmpwcU9WRi1lNA",
   "gas:CBMigwFBVV95cUxPdHpKMlA0ckJRRVVHcXk5cDYyRXpaWjdRSzhvbEtOVGpxSzBTa3hKajVZRDZ2cHBjeHk5NDBPTEtfbVRwcUNaR05DUjV0c0RyMXZJeVhsVUdCY1BFdWJ4c1d5NHEwdmQ3SjRQVnI2U2M1a1FHMFlYaDNDN0d1dm5vUHhGYw",
   "gas:CBMi0gFBVV95cUxPWm9uQ0Fwa1pJRkNMM0c2VEdjVjJFQ1J1c1FZMWgybUlSSkUyNlczRGg5OWFsWU51VHdmMm8wNG9TanJ1cV9SeV8xNnZXelRIbHZPcU1CZ054Z0N0OGVPc3Z2ZElWZFlEMGVfTVRvald5UXhEeVpMNkxGbzVNQXNjaVBIZGRHbnZjRnJPSFlIazRjSHBndXY5WmNreVZJYWY5a01mQlNrSG5EVV96WWxiZnNRM1RPcVoxTjJnTnNPSjRuRUtZRnF3ZkItLWdwaVRUWXc",
@@ -5003,7 +5002,8 @@
   "gas:CBMivgFBVV95cUxOcmpXZW1qMEhMZTBfSFd0aW9JZ0U3SFR2a19NUVM5SW5CdFVUS3NrNmhQV1dFZ1llSlBzc1ZaMFBpNUlxWTVVMTZRd2Q3XzljVTJGdTF1RjdMSXJCOHhpY2N3VmdGLXJ2RXhYS1hpRUtOM295MXpRRldWaU1SdS0yQURYeGVnTVZtQmJ2X2hlV3h2M1pSLXZyUkV5X0FyQmxVVlZndzB1UGVZX1M2bzgtNTUxV3pqakl4LUdGcE9B",
   "gas:CBMi6gFBVV95cUxNMU83bEM3blNmamRTams3ek82WS11ZDJPbGRGX0lWWlhEMnlTWVg1d1dkcmQ4YzU2VzNXNjhGREQ1WU01RGIzd0o3UXpkc3dxam1CVVFXMXk2cFBzSW5PY19ESEgxX1NMMGNkNlhpcXBhNHZDS2ZFeXN1a0RMMXJ0dmE0Qk8zd1lZUmJCYVM1SldRc0lGcVF2WUdsRTViR0xEcDZfbEw4MlZaY1lfMEZvSGxHRnJ2d3ZUbk5ObEZDdjhBUzY3X25iTGNZcFNGOUluNnRUQTNQWk1MX3RFTi1TZ0NOWG1Vck1aSXc",
   "gas:CBMimAFBVV95cUxOd3VkV3ZGZ1FKTWgwT2hCN2J6UGZ5UVlRYUEwcUFWeTBUUGhlS2QzSWhXaV9ZWlMtTzFTTXFBNjdIbEdyc085YlNSTXk4UWNmS0k0VUdZTlFWOHRlWkJMbE5XQTk1emdNaGlldlJVNG9kN1FSWE1RODlxVTcySTdrTmhvWUlxaFFHNFNtUHdYLVVaWmw5TmpRNQ",
-  "gas:CBMiZkFVX3lxTFBvb1JPbHF0c3lPQVNGeUpJT292djduQUtTZWlxV1lQdFl1SWItQVRkTVpuMHVieHJKRTZlUzEzMXZjanc4TUdxTGpUb2RDbkNBY05IUzRPa2d3MTlUaHhEbVZHZkRqdw"
+  "gas:CBMiZkFVX3lxTFBvb1JPbHF0c3lPQVNGeUpJT292djduQUtTZWlxV1lQdFl1SWItQVRkTVpuMHVieHJKRTZlUzEzMXZjanc4TUdxTGpUb2RDbkNBY05IUzRPa2d3MTlUaHhEbVZHZkRqdw",
+  "gas:CBMikAFBVV95cUxQLVJ5YUNlUTNOMDctYmRtU0ctQTFYaDZCR1NnalBXRmxwZzJVNXp4aTVNNGV2NUpZaUJrOHV1ZjY4S3lrTHlCNEx1R3FYd0Y2TzZkSFQxY01zT1BaRGZMXzNneFZ0OXFiNmUwTF9yd09iZmNvSE5DNElhZTBXb0daNm5BMU5XUHh1QUMzUTBxRUs"
  ],
  "shows_last_day": "2026-12-29",
  "shows_init": "2026-10-22",
@@ -8168,10 +8168,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798016845.1534731,
-   "5年|7年|K海|SK|三星|与全|从5|体报|供应|储芯|全球|其与|力士|协议|和S|国媒|士已|头的|媒体|子和|存储|将其|巨头|已将|年延|应协|延长|技巨|报道|据韩|星电|最长|期存|期限|海力|片供|球科|电子|的最|的长|科技|至7|芯片|议的|道三|长期|长至|限从|韩国"
-  ],
   [
    1798018265.3773503,
    "02|06|10|20|27|2报|4今|67|74|7年|CE|D日|EG|EU|E通|G数|LS|Ma|PC|Pe|RU|SD|SE|Sc|Si|UR|US|XS|ab|as|bn|co|er|et|im|i表|mo|m分|nP|ni|om|on|rM|sa|ss|te|一步|下跌|临挑|为决|于预|今年|仍占|从整|他指|以及|以来|价格|优势|但从|低于|体趋|储继|储进|元E|元仍|元兑|元前|元区|元或|元短|元走|兑美|公布|关键|内下|决定|出货|分析|初欧|前景|加息|势他|势将|势的|势看|势若|区经|占据|即将|及地|及欧|反弹|受美|可能|响欧|因素|国P|地缘|场对|定2|对美|将公|将成|局势|币政|市场|布的|师S|年以|年初|张局|弱性|弹但|强美|影响|性影|息的|息预|成为|或迎|战即|报1|指出|挑战|据优|据低|据可|据显|政治|政策|数据|整体|日内|时反|显示|景面|暂时|期以|期可|期市|期走|来暂|来累|析师|格及|欧元|步加|治紧|济脆|温欧|源价|的关|的美|的预|看美|短期|示受|示欧|策能|素L|紧张|累计|约9|经济|继续|续加|缘政|美元|美国|美联|联储|胀数|能影|能源|能降|脆弱|若数|表示|计下|货币|走势|走强|趋势|跌0|跌约|迎来|进一|通胀|键因|降温|面临|预期"
@@ -11367,13 +11363,13 @@
   [
    1798602384.9799051,
    "02|20|26|28|6企|6智|82|8与|8需|92|与实|业务|业十|业用|业迈|中9|之提|也是|交付|产出|付可|代码|件产|任务|企业|位居|体直|作和|作百|作相|信息|公文|关办|写作|出率|出的|划文|前四|办公|务9|务位|务成|务榜|务的|动化|化任|十大|单数|单显|发布|发文|可流|向实|向智|向百|和定|四表|处理|大高|子发|子提|定时|实际|居前|工作|布2|度搭|开发|息查|成果|户向|户的|指向|据显|接交|提出|提速|搭子|数据|文件|文档|方案|时任|是企|显示|智能|果企|查证|格处|案策|档写|档自|档速|榜单|求中|求指|流转|率达|理方|用户|百度|的业|的文|的进|的需|的高|直接|相关|码开|示企|示信|程随|等也|策划|组织|织的|能体|能组|自动|表格|证代|读等|转的|达8|迈向|进程|速榜|速读|际工|随之|需求|频任|频需|高频"
+  ],
+  [
+   1798605018.1040072,
+   "12|29|2月|9日|两人|两国|个人|中新|中社|为应|主权|主要|之间|书记|人之|人关|人有|仍对|仍然|们关|何朝|侵害|免遭|党总|全和|关系|出无|利益|前的|务委|动党|劳动|卫朝|及两|发展|取的|变中|变报|同时|员长|和发|回应|国务|国总|国恶|国敌|国领|在回|地时|坚定|基调|多次|好感|好时|好金|如何|委员|威胁|安全|定捍|害是|对威|对特|对美|导人|就个|展利|应对|应美|强硬|当地|很好|总书|总统|恩同|恩在|恩称|恩表|恶意|意敌|感就|感据|我仍|我们|所采|报道|抱有|指出|捍卫|据朝|提及|改变|政策|敌对|敌视|新网|无论|日朝|时指|时表|时间|是朝|普个|普多|普抱|最强|月2|有好|有改|朗普|朝中|朝美|朝鲜|权安|标朝|次提|正恩|没有|然对|特朗|的个|的主|的最|益免|目前|目标|硬对|示坚|示我|社报|称仍|称金|策所|策目|系如|系很|系而|系良|统特|美两|美国|美基|而言|胁侵|良好|表示|要政|视政|言我|记国|论朝|调没|还称|道当|道还|遭美|采取|金正|长金|间1|间的|领导|鲜为|鲜主|鲜劳|鲜目"
   ]
  ],
  "futu": [
-  "futu:1008406289",
-  "futu:1008406275",
-  "futu:1008406270",
-  "futu:1008406255",
   "futu:1008406256",
   "futu:1008406247",
   "futu:1008406242",
@@ -12169,7 +12165,11 @@
   "futu:1008540914",
   "futu:1008540865",
   "futu:1008540361",
-  "futu:1008540192"
+  "futu:1008540192",
+  "futu:1008541464",
+  "futu:1008541425",
+  "futu:1008541401",
+  "futu:1008541030"
  ],
  "news_recent": [
   [
