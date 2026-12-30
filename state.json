@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219229",
-  "wscn:3219223",
   "wscn:3219221",
   "wscn:3219239",
   "wscn:3219238",
@@ -1709,7 +1707,9 @@
   "wscn:3223012",
   "wscn:3223014",
   "wscn:3223013",
-  "wscn:3223035"
+  "wscn:3223035",
+  "wscn:3223065",
+  "wscn:3223064"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3646,7 +3646,7 @@
   "market_close:2026-12-29",
   "movers_post:2026-12-29"
  ],
- "earnings_last_check": 1798610526.6420805,
+ "earnings_last_check": 1798611381.6341472,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4094,7 +4094,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798609982.6050699,
+ "gas_last_check": 1798611200.1458302,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4204,7 +4204,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiVEFVX3lxTE9rQWlQZzRZM1NzX3pXbGlqQTBQUmhVbE8zRkRyVUZ1QldCTExwYmw3blVwUmJ0S0J5WE13bHJrS1RYOWlnbHA3T3JlUllCMWowNVZzMA",
   "gas:CBMijAFBVV95cUxPbldEdUFQMUJMbGVqUGdhbi16eFliSGlHcHE1a2Ezd1o4M0dLck9JNXBKYWUzdlBQVW40dVp3ZlZubXJPNGdBWDR2endtSDJSN08yS0hydlF5WXk5MkRZZVQtZDFwcGctYkpSUkxHaTNiQmp4ODRlUGd5WW8wT1duQ2R1b3BiRHZLRFZGRQ",
   "gas:CBMi3gFBVV95cUxPejVQbDB6dVE4QmhoWnFkSC1UdDMySmFzNUg1anZwY0VXd1JDQzJjSmxnZ2ZoT1ZLejFIdXdpNk5yS3NZbEdHSjJaQkVjV0Jwcnp3SDVWRjUxYmlCWElTdEtQVFBqY1BZNXRBNTZ1WDBuQ0xocDFrUEZWdko4bDF6U012N2RCVlZZb0FXYXAyeFozZmtNQUZSYWJiSTFXTF9DVFU5SF9qS3NzaDEyLWpEU3hWSzRzSjlvSnVSbEl4VTRQRFNsV3FMZmR2Vno3UnFRNm1wbGhUUEhWdzZvblE",
   "gas:CBMi3gFBVV95cUxPelh3dVU2am11ai0wWm0zQzlBaXBxRWtoUDU0YWprMVZxb2Zkanc1VC1yenJtRUJyMFJNV2x1dWpzWElNRXkzSmVrSFhqT1NJT0cyQjQzMWZubU1jOERDU21uLXlReVRFX2hsLUQyNHVYSldvUVpEcmJDNkxIZjdQTG0xU3FZaHpXdmRHZG5mM3NFOE5OaGFxSzRZeDU2d20wbVpKUHdZaXF1TmZaeTV1M3VuaDY1cF9CQnh4dl9wT0ZBdkNDTDhzaEN4alVIckd4MVZZVEZZOEhFLVhVRWc",
@@ -5003,7 +5002,8 @@
   "gas:CBMikAFBVV95cUxQLVJ5YUNlUTNOMDctYmRtU0ctQTFYaDZCR1NnalBXRmxwZzJVNXp4aTVNNGV2NUpZaUJrOHV1ZjY4S3lrTHlCNEx1R3FYd0Y2TzZkSFQxY01zT1BaRGZMXzNneFZ0OXFiNmUwTF9yd09iZmNvSE5DNElhZTBXb0daNm5BMU5XUHh1QUMzUTBxRUs",
   "gas:CBMioAFBVV95cUxQTTYzdEZVak1UaFk0X1FtNmRDcHYtRVN4Z09qS0twUGV1X2ZKa1lrMFItQnZSN0daX0ppcFZSQjFRQ3dKYWhCSXBlOHRudHdFLVpHX3VvdDZ4S3hTTFhTeGRHWlhfZExHZjNHY1FXaHVKSWFzdjI0V3NUSVNRbi1kYzVGYnRIR3lVN1Z0UDhjQnJEN0RvMzJCUmNyUkk4MVV4",
   "gas:CBMixwFBVV95cUxNVi1lNldfZGJYWTU3MElibVBzQUVnaUxIT1I4Vm0yejVaRHBpelphNjNGTGR6TFZhLUE3UHpkNnFCUVk2Q2k3QS1BZjF5c25xcEtrZVdQRTEzZHZfTHJ5MGJQOF9CTnVOeEpja2NBWkFIbHhJcUlIQlRLMWJ0QlctS0ltUVQxS2pVNTFYR1Y3dDBXY1g0a1pMa1Jkdy1mNFc5eVhxY2VMUzJvZlg5cjVGUFFVQkZlcERDNHZfU2UwMjl4bFRhMUQ4",
-  "gas:CBMipAFBVV95cUxPNFpEeUJjU1Y1TWFRd05nbnpYRzdEOEdPVzVSQWVqdE1IVzRIT3l3dkdQQnNGZ0FXS0hQZTNyRXY1OGRIU2JwMEVkNjMwSVpMZTBIZlNYbWNuVTh6TDhjQTRXQ3lzTnVUYnVSOXJORTlwSDhJSTNxN0J6NURYVDZEeGZxbFN2LWpLdGRORERVRVFXTFRfaTZKbkxzdG1yMUoxVE5FYQ"
+  "gas:CBMipAFBVV95cUxPNFpEeUJjU1Y1TWFRd05nbnpYRzdEOEdPVzVSQWVqdE1IVzRIT3l3dkdQQnNGZ0FXS0hQZTNyRXY1OGRIU2JwMEVkNjMwSVpMZTBIZlNYbWNuVTh6TDhjQTRXQ3lzTnVUYnVSOXJORTlwSDhJSTNxN0J6NURYVDZEeGZxbFN2LWpLdGRORERVRVFXTFRfaTZKbkxzdG1yMUoxVE5FYQ",
+  "gas:CBMiqwFBVV95cUxQcWYzdktHYW1PUmU5bXowdE1MemgzajNQNUVxdGpjbWYxU2hLbHh3SkEtaTh0NGpFeHBOZTlBZ25mZUZjMWVTWGNuSDlDN2JaSUJTLXdHNXpfcTJSS3RsbjhJNWF1WFI5eENtRUFWTFZiVThsNHBqLUd5Zko5V241R3VKQW5EUlNtakYzSkY4RnpXZDZZYTJ2WW5sNm5mS1Q2SHg3NFdsWXN5MFE"
  ],
  "shows_last_day": "2026-12-29",
  "shows_init": "2026-10-22",
@@ -8168,18 +8168,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798020915.3010166,
-   "00|0亿|16|1S|25|50|6报|Sp|X提|X盘|X计|ac|ce|eX|pa|于明|产品|亿美|他产|价值|伟达|供芯|值约|元的|其他|划于|前涨|前短|升现|及其|向S|品的|已向|年采|扣S|折扣|报道|拉升|提供|明年|涨超|片及|现涨|的折|的英|盘前|短线|称英|约2|线拉|美元|美股|股盘|芯片|英伟|计划|购价|超1|达已|达美|达芯|道称|采购"
-  ],
-  [
-   1798021034.033501,
-   "17|1S|AO|CX|DA|NV|O涨|O盘|PC|SP|Sp|VD|XO|XS|ac|ce|eX|pa|伟达|前直|升现|拉升|涨1|涨近|现涨|盘前|直线|线拉|英伟|达N|近1"
-  ],
-  [
-   1798022342.9412613,
-   "14|15|3美|43|55|5美|DI|IS|N目|SN|上调|从1|价从|元上|士尼|将迪|尼D|标价|盛将|目标|美元|至1|调至|迪士|高盛"
-  ],
   [
    1798024306.0811086,
    "AI|An|CN|I智|NN|N研|c内|hr|ic|nt|op|pi|ro|th|下失|不被|体能|内部|况下|发现|在不|够在|失控|情况|据C|智能|现A|现的|的情|研究|究发|能体|能够|被发|部A"
@@ -11367,14 +11355,21 @@
   [
    1798609062.9040177,
    "03|0万|12|17|20|22|25|28|2日|2月|39|40|50|54|57|65|6在|6游|6还|74|7亿|8日|9亿|A6|Al|An|GT|Pl|St|TA|Ta|Tw|aA|ak|al|at|ay|cs|eT|ea|ic|in|io|ke|la|li|ly|na|ne|n平|on|o旗|s估|ta|ti|wo|yS|yt|万份|万接|上了|下重|两倍|主机|之夜|了圣|亿美|以巨|份创|份销|优势|估算|作日|假期|元以|元销|出2|创造|势领|卖出|台本|售榜|售额|圣诞|在P|在圣|场研|均活|垒之|堡垒|外G|夜的|大优|大概|家1|巨大|已达|市场|平台|戏G|戏累|戏销|接近|旗下|日均|日大|日活|日至|月2|期日|期期|期间|本作|机构|机游|构A|构统|概卖|榜榜|榜此|榜首|此外|活榜|活跃|游戏|玩家|登上|的两|研究|磅游|究机|算T|累计|统计|美元|至2|节主|计G|计销|诞假|诞节|该机|跃玩|跑圣|达2|达6|近堡|还登|造5|重磅|量已|销售|销量|间1|领跑|额该|额达|首在"
+  ],
+  [
+   1798610718.9108758,
+   "02|0日|0月|10|12|1万|1日|1月|20|27|2月|30|31|3M|7年|Mo|Y购|de|el|l3|lY|od|一并|一提|一步|万元|下单|中国|争取|于1|享受|优惠|值得|元1|其希|再延|减和|减最|减车|出此|出的|则是|前已|动期|动要|单指|即日|及金|取跨|受限|可享|合优|后经|含下|味着|和金|国再|国官|型并|多项|官网|定版|将尾|尾款|已推|希望|年1|年购|并延|并按|底尾|延续|延购|延长|得一|惠则|惠及|惠政|惠方|惠继|惠至|意味|拉中|拉将|拉此|指定|按活|推出|提的|提车|政策|整活|斯拉|新M|方案|日含|日推|日特|日起|早于|时尾|明年|是此|是特|更新|最早|最高|月3|月底|望通|期限|本车|权益|案最|案等|次延|次特|款立|此前|此后|此次|步延|求提|活动|漆选|版本|特惠|特斯|的尾|的是|的购|益一|益此|益等|着其|立减|等值|等多|策即|组合|经过|继续|续争|续意|续的|网更|至2|至明|融方|融权|融特|装优|装和|要求|调整|购车|起至|跨年|车优|车可|车型|车权|车漆|车需|过组|过调|进一|选装|通过|金融|长车|限时|限进|需求|项权|高1"
+  ],
+  [
+   1798610721.335892,
+   "02|0以|11|12|1月|20|22|25|2年|2月|2降|47|49|50|5年|6为|6月|76|92|9月|I商|MI|PM|一方|一步|三个|上销|下受|下滑|下降|业P|业人|业务|业对|业新|业活|业销|个月|为2|主要|也进|买力|二个|于荣|于长|人数|仍低|从1|以下|以来|价格|企业|但整|低于|低水|低点|体仍|俄罗|信心|入成|全球|公布|减少|减弱|出口|划及|创2|创6|力减|务业|务也|动指|动的|升主|升级|单连|及客|及需|受居|受技|口业|另一|响企|售下|售价|商业|善预|回升|均水|处于|大出|大另|客流|对未|少影|少降|就业|居民|布的|幅创|幅降|平均|平连|年1|年9|弱线|影响|心有|成本|所回|技术|投入|指数|据显|撑但|支撑|改善|放缓|数从|数据|数连|整体|斯1|新订|方面|明显|显放|显示|普全|最低|最大|月下|月以|月低|月减|月服|月的|有所|服务|期平|期支|未来|本通|术升|来最|来经|枯线|标普|格涨|步萎|民购|水平|求改|活动|流减|涨幅|滑及|点企|球公|的4|的信|的数|示俄|第三|第二|级计|线5|线上|经营|续处|续第|缓企|缩就|罗斯|胀明|至4|至三|荣枯|萎缩|营活|要受|计划|订单|购买|进一|连续|通胀|销售|长期|降幅|降至|降降|需求|面投|预期"
+  ],
+  [
+   1798610777.906177,
+   "0港|12|13|15|1万|22|28|2日|2月|35|38|39|48|51|5万|70|81|89|8日|95|97|A类|C披|EC|SE|万港|万股|于1|交易|仍直|以每|件显|价格|会S|元当|元此|元的|再度|减持|凤英|券交|后王|员会|团1|团A|团总|国证|在港|地时|场以|套现|委员|完成|小鹏|市场|度减|当地|总裁|成后|披露|持1|持3|持完|持有|接持|文件|日在|日美|时间|易委|显示|普通|月2|月累|有小|格减|次减|此次|每股|港元|港股|王凤|现约|的价|的文|直接|示王|类普|累计|约1|约4|美国|股3|股A|股套|股小|股市|英于|英仍|英再|裁王|计套|证券|通股|间1|集团|露的|鹏集"
   ]
  ],
  "futu": [
-  "futu:1008406627",
-  "futu:1008407192",
-  "futu:1008407178",
-  "futu:1008407087",
-  "futu:1008407050",
   "futu:1008406994",
   "futu:1008406981",
   "futu:1008406982",
@@ -12169,7 +12164,12 @@
   "futu:1008544963",
   "futu:1008547040",
   "futu:1008546241",
-  "futu:1008545782"
+  "futu:1008545782",
+  "futu:1008548013",
+  "futu:1008547244",
+  "futu:1008547233",
+  "futu:1008547198",
+  "futu:1008547153"
  ],
  "news_recent": [
   [
