@@ -3646,7 +3646,7 @@
   "market_close:2026-12-29",
   "movers_post:2026-12-29"
  ],
- "earnings_last_check": 1798630564.2573373,
+ "earnings_last_check": 1798631364.848081,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4094,7 +4094,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798629757.8193727,
+ "gas_last_check": 1798631002.8529387,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6432,7 +6432,6 @@
   "tg:disclosetv/22521"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45931",
   "tg:insiderpaper/45930",
   "tg:insiderpaper/45929",
   "tg:insiderpaper/45928",
@@ -7231,7 +7230,8 @@
   "tg:insiderpaper/46777",
   "tg:insiderpaper/46778",
   "tg:insiderpaper/46779",
-  "tg:insiderpaper/46780"
+  "tg:insiderpaper/46780",
+  "tg:insiderpaper/46781"
  ],
  "opt_daily": "2026-12-29",
  "opt_flow_last": 1793045302.4056692,
@@ -11371,13 +11371,6 @@
   ]
  ],
  "futu": [
-  "futu:1008439976",
-  "futu:1008440913",
-  "futu:1008441557",
-  "futu:1008441553",
-  "futu:1008441338",
-  "futu:1008441242",
-  "futu:1008441130",
   "futu:1008441035",
   "futu:1008441885",
   "futu:1008441875",
@@ -12170,7 +12163,14 @@
   "futu:1008582350",
   "futu:1008582351",
   "futu:1008582147",
-  "futu:1008582092"
+  "futu:1008582092",
+  "futu:1008584204",
+  "futu:1008584138",
+  "futu:1008584127",
+  "futu:1008583992",
+  "futu:1008583776",
+  "futu:1008583761",
+  "futu:1008583317"
  ],
  "news_recent": [
   [
