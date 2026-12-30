@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219192",
-  "wscn:3219205",
   "wscn:3219204",
   "wscn:3219203",
   "wscn:3219211",
@@ -1709,7 +1707,9 @@
   "wscn:3222888",
   "wscn:3222905",
   "wscn:3222911",
-  "wscn:3222951"
+  "wscn:3222951",
+  "wscn:3222961",
+  "wscn:3222956"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3646,7 +3646,7 @@
   "market_close:2026-12-29",
   "movers_post:2026-12-29"
  ],
- "earnings_last_check": 1798598393.8169253,
+ "earnings_last_check": 1798599257.188092,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4094,7 +4094,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798597674.8315017,
+ "gas_last_check": 1798598878.6485996,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7365,11 +7365,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154223",
-  "tg:FinancialJuice/154222",
-  "tg:FinancialJuice/154221",
-  "tg:FinancialJuice/154220",
-  "tg:FinancialJuice/154219",
   "tg:FinancialJuice/154218",
   "tg:FinancialJuice/154217",
   "tg:FinancialJuice/154216",
@@ -8164,18 +8159,15 @@
   "tg:FinancialJuice/155014",
   "tg:FinancialJuice/155015",
   "tg:FinancialJuice/155017",
-  "tg:FinancialJuice/155016"
+  "tg:FinancialJuice/155016",
+  "tg:FinancialJuice/155022",
+  "tg:FinancialJuice/155021",
+  "tg:FinancialJuice/155020",
+  "tg:FinancialJuice/155019",
+  "tg:FinancialJuice/155018"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798008448.2609627,
-   "00|01|0m|10|12|23|2个|2组|35|3D|5D|AI|BM|B相|Cu|DC|DL|DS|DX|EM|E并|E技|HB|IB|IO|IX|LP|L重|MI|M内|O裸|PL|PU|P上|P先|RD|Si|U的|XD|XP|be|eE|iP|mm|m的|ub|三星|上展|上形|与英|业正|两家|个H|个I|中介|互连|介层|代圆|以2|以方|企业|作希|使用|信号|先进|内存|内容|出三|划以|区域|升A|博通|叠逻|台的|号互|号密|合作|合硅|圆提|在矩|在约|在面|垂直|域内|堆叠|堆栈|大面|子博|子计|存堆|实现|家企|容纳|密度|封装|尔的|尔经|层并|层而|展开|布线|希望|平台|并未|并结|应用|度硅|开技|形成|形面|思路|成R|技术|报道|指出|提升|效率|方代|日报|星电|是在|望通|未使|术合|术平|术满|板上|板级|标是|栈2|桥片|桥的|正在|求目|济日|满足|片1|片2|片实|特尔|率报|现信|用大|用高|电子|的E|的先|的区|的硅|的设|的需|目标|直堆|相近|矩形|硅中|硅桥|种应|积的|约1|级封|纳2|线层|组垂|经济|结合|而是|英特|装P|装技|装效|裸片|计划|计思|设计|足博|路与|辑裸|过以|近首|这种|进封|连这|通3|通两|通过|逻辑|道指|重布|需求|面板|面积|首尔|高信"
-  ],
-  [
-   1798010552.4553041,
-   "一贯|上的|严正|中方|主持|也是|了严|于美|交部|人郭|仍在|他仍|会有|会的|会通|何评|例行|关于|关法|决国|决芯|出口|制相|前已|华芯|发言|口管|否决|否否|嘉昆|回应|国会|国国|国总|国输|在美|在考|场中|场也|外交|央视|对此|已经|应外|总统|持例|提问|方在|方此|昆主|昆表|明了|是一|是否|普称|有何|有关|有记|朗普|案中|案外|案请|正立|此前|此有|此郭|法案|片出|片法|片问|特朗|的央|的有|的立|的芯|相关|示关|称仍|称他|立场|管制|经阐|统特|美国|考虑|者会|者提|芯片|虑是|行记|表示|言人|记者|论对|评论|请问|贯的|输华|过的|通过|部发|部回|部对|郭嘉|问外|问美|问题|阐明|题上"
-  ],
   [
    1798010825.3077335,
    "00|07|0指|10|克1|升现|快速|拉升|指数|数期|斯达|期货|涨0|现涨|纳斯|货快|达克|速拉"
@@ -11367,19 +11359,17 @@
   [
    1798598331.2907653,
    "02|12|15|20|26|29|2月|33|35|37|53|5开|6年|7T|7调|9日|A1|Am|Ao|Ca|Ce|Co|C投|C正|De|Fo|Gl|IC|II|IT|In|Is|I启|Li|Ma|Ne|Pr|SI|Sa|Se|TA|TC|Th|UA|US|Yo|aN|ai|al|am|an|ap|at|ay|ba|cc|ce|co|ct|dC|da|do|dr|ds|du|eN|eS|ea|ed|ef|em|en|eo|er|es|et|ev|ew|fA|fC|fI|fM|fU|gP|gt|he|ic|ie|im|in|it|k为|lF|la|le|lo|lt|mT|ma|me|mi|mp|ms|nI|nS|nc|nd|ne|ng|ni|nt|oM|ob|od|of|om|on|op|or|ou|pe|pl|po|pu|rD|ra|rd|re|ri|rk|rl|ro|rp|rt|rv|sC|sI|sL|sN|sT|sU|sl|st|s美|s荷|ta|te|th|ti|to|ts|uc|un|ut|vi|wY|ym|下游|中国|为列|产品|件I|件及|会I|体器|信息|兰G|其下|决定|列名|动3|半导|及其|名被|启动|员会|和组|品和|器件|国G|国I|国国|国贸|国际|委员|定半|定对|对半|对特|导体|岛G|年1|开曼|式对|息网|投票|据中|救济|日美|易委|易救|曼群|月2|查据|查编|查调|正式|济信|游计|特定|码3|票决|算产|组件|编码|网2|美国|群岛|荷兰|被告|计算|调查|贸易|际贸"
+  ],
+  [
+   1798598594.9091427,
+   "0亿|16|60|AI|CL|In|I的|Ja|LN|N借|OR|Op|RC|Th|al|ap|at|eI|en|eo|fo|he|io|la|ma|nA|nf|n甲|on|or|o芯|pe|rm|ti|买O|于购|亿美|借款|元用|多1|据T|文O|款至|用于|甲骨|的J|美元|至多|芯片|购买|骨文"
+  ],
+  [
+   1798599193.907322,
+   "29|9日|上当|上透|不会|不是|与古|与哪|与谈|举行|也不|交不|交谈|他不|代表|以及|件外|会上|会在|会议|会透|但他|位古|佛罗|作的|内容|出的|判代|判但|判希|判时|判的|务卿|华社|卿称|卿鲁|厅会|参与|及正|及美|发布|取得|古巴|员进|哪位|国务|国国|国正|在与|在佛|在新|外交|奥2|奥说|奥还|官员|容方|州举|巴代|巴官|巴谈|巴进|市政|布会|希望|式以|当被|得成|成功|据新|提出|政厅|新华|新闻|方式|方提|日称|时鲁|是市|是谁|是那|是重|望能|条件|样运|正在|比奥|的内|的古|的外|的新|的条|的鲁|社美|称不|称美|罗里|美国|美方|而是|能取|行的|行谈|表据|表是|被问|要的|议而|说他|说这|谁也|谁在|谈判|达州|运作|还说|这不|进行|透露|那样|里达|重要|问及|闻发|露参|露古|露谈|鲁比"
   ]
  ],
  "futu": [
-  "futu:1008404240",
-  "futu:1008404158",
-  "futu:1008404159",
-  "futu:1008404132",
-  "futu:1008404097",
-  "futu:1008404018",
-  "futu:1008404013",
-  "futu:1008404000",
-  "futu:1008403993",
-  "futu:1008403988",
   "futu:1008403780",
   "futu:1008405027",
   "futu:1008404981",
@@ -12169,21 +12159,19 @@
   "futu:1008532366",
   "futu:1008530958",
   "futu:1008530882",
-  "futu:1008530868"
+  "futu:1008530868",
+  "futu:1008533152",
+  "futu:1008534423",
+  "futu:1008533996",
+  "futu:1008524169",
+  "futu:1008533750",
+  "futu:1008533460",
+  "futu:1008533327",
+  "futu:1008533116",
+  "futu:1008533069",
+  "futu:1008533010"
  ],
  "news_recent": [
-  [
-   1797225533.4478512,
-   "affected azure customers issue microsoft outage restored services some storage"
-  ],
-  [
-   1797226295.543251,
-   "ads affecting api business disruptions facebook manager meta outage page show status whatsapp"
-  ],
-  [
-   1797229995.231748,
-   "backing china chip cuts financial h3c nvidia partner purchases"
-  ],
   [
    1797230389.9892464,
    "elon musk officially singularity"
@@ -15371,6 +15359,18 @@
   [
    1798589331.174503,
    "between create discord efforts gen group hezbollah iraqi kataib meeting minister prime sec thwarted"
+  ],
+  [
+   1798598536.3116615,
+   "$16 acquisition billion borrow chip information jalapeno openai oracle"
+  ],
+  [
+   1798598538.3390377,
+   "broadcom chip comes developing information jalapeno loan openai oracle partner"
+  ],
+  [
+   1798598716.2892835,
+   "2027 batch china consumer equipment funds goods initial lists planner program project released state trade upgrade"
   ]
  ],
  "opt_daily_embed": {
