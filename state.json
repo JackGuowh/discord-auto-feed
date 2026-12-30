@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798625080.9551632,
+ "congress_last_check": 1798626881.1354983,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3646,7 +3646,7 @@
   "market_close:2026-12-29",
   "movers_post:2026-12-29"
  ],
- "earnings_last_check": 1798626627.2982233,
+ "earnings_last_check": 1798627421.1663196,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4094,7 +4094,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798626087.7828176,
+ "gas_last_check": 1798627300.7509365,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6432,7 +6432,6 @@
   "tg:disclosetv/22521"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45933",
   "tg:insiderpaper/45932",
   "tg:insiderpaper/45931",
   "tg:insiderpaper/45930",
@@ -7231,7 +7230,8 @@
   "tg:insiderpaper/46774",
   "tg:insiderpaper/46776",
   "tg:insiderpaper/46777",
-  "tg:insiderpaper/46778"
+  "tg:insiderpaper/46778",
+  "tg:insiderpaper/46779"
  ],
  "opt_daily": "2026-12-29",
  "opt_flow_last": 1793045302.4056692,
@@ -7366,12 +7366,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154238",
-  "tg:FinancialJuice/154237",
-  "tg:FinancialJuice/154236",
-  "tg:FinancialJuice/154235",
-  "tg:FinancialJuice/154234",
-  "tg:FinancialJuice/154233",
   "tg:FinancialJuice/154232",
   "tg:FinancialJuice/154231",
   "tg:FinancialJuice/154230",
@@ -8165,7 +8159,13 @@
   "tg:FinancialJuice/155045",
   "tg:FinancialJuice/155044",
   "tg:FinancialJuice/155043",
-  "tg:FinancialJuice/155042"
+  "tg:FinancialJuice/155042",
+  "tg:FinancialJuice/155052",
+  "tg:FinancialJuice/155051",
+  "tg:FinancialJuice/155050",
+  "tg:FinancialJuice/155049",
+  "tg:FinancialJuice/155048",
+  "tg:FinancialJuice/155047"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11371,15 +11371,6 @@
   ]
  ],
  "futu": [
-  "futu:1008429397",
-  "futu:1008429361",
-  "futu:1008429018",
-  "futu:1008428328",
-  "futu:1008428207",
-  "futu:1008432415",
-  "futu:1008431851",
-  "futu:1008431705",
-  "futu:1008431658",
   "futu:1008431530",
   "futu:1008430903",
   "futu:1008430371",
@@ -12170,17 +12161,18 @@
   "futu:1008575960",
   "futu:1008575868",
   "futu:1008575594",
-  "futu:1008575291"
+  "futu:1008575291",
+  "futu:1008577882",
+  "futu:1008577852",
+  "futu:1008577754",
+  "futu:1008577191",
+  "futu:1008577113",
+  "futu:1008577088",
+  "futu:1008577089",
+  "futu:1008576949",
+  "futu:1008576877"
  ],
  "news_recent": [
-  [
-   1797246643.0297108,
-   "com facebook follow hit https insiderpaper instagram meta other outages platforms read whatsapp"
-  ],
-  [
-   1797248750.3915772,
-   "chaos com flights follow https india indigo insiderpaper microsoft outage read resume sparks"
-  ],
   [
    1797249570.4451354,
    "$nvda chips deepseek flash huawei model nvidia upgrades using"
@@ -15372,6 +15364,14 @@
   [
    1798610523.8962667,
    "finland finnish gdp november rises statistics year"
+  ],
+  [
+   1798626760.4089522,
+   "average billion bonds huf hungary sells year yield"
+  ],
+  [
+   1798627002.2739878,
+   "chj cites conditions current economy industry market"
   ]
  ],
  "opt_daily_embed": {
