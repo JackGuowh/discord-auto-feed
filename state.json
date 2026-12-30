@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15876",
   "tg:WatcherGuru/15878",
   "tg:WatcherGuru/15879",
   "tg:WatcherGuru/15881",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/16991",
   "tg:WatcherGuru/16992",
   "tg:WatcherGuru/16993",
-  "tg:WatcherGuru/16994"
+  "tg:WatcherGuru/16994",
+  "tg:WatcherGuru/16995"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3646,7 +3646,7 @@
   "market_close:2026-12-29",
   "movers_post:2026-12-29"
  ],
- "earnings_last_check": 1798603371.8102107,
+ "earnings_last_check": 1798604033.6818867,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4094,7 +4094,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798602590.7804348,
+ "gas_last_check": 1798603831.756483,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4204,7 +4204,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi2gFBVV95cUxPc282QmVGOFFCdzJHZ21xTzV2b003aTVocjlYeFY0ZHdyTkNqUVl1dG14VlVtUFNUVG9KNy1xaU56Y1lEendwSEtZZE5CZW9qQVhMTDQ5aHJvX0JmWjMtU3RlSW9lRjJ6MVJFVGxfQmtrYk0zTGs5TThPWnM5SGxHMnlDWC15VlNnUlg2U2xFT3VEdkpuakNtdDRDWVJ6RG5GTUxnRFltZ1Mtek53ZzNTbXluMVFnWWhwMG44a1ZKemktRU1YRDFEOGExVlRteXZ2U2ZPREdYdEJHQQ",
   "gas:CBMipgFBVV95cUxNZ0VxS3p5OWhiQm1jNVgtMkNWSm85aEtGVERuUmhLaThSa29mTkRxQVBHSzA0UkEycU9XN0I1SlhKc3NiMXZzRnNhLXh5WVFhUTRvREZZVnVUV1JvbndORDdudmlBYkdDRWNTeER0TlJpZTJxYkdhQjNOMVNWWGd0ajZ4dTBUSTBFRnFVMmdneVAxbVB6Vkpwby1wbkdVZC0zM3U3djhn",
   "gas:CBMigwFBVV95cUxQeVhKWDV2aVRZTWp4SFBqRkFaekxZeWRBRFBkUzdwYVlPRS0xeElvT3VVRGVYNVVJSDN3N0VCczFJUHpzaVJRNlBhM1I5RklTaTZDRUJySFBGS0lTMmFFVDJNY1l3RWlXNXRLRGNCajhOdWlZNFJjdHlBSmpwcU9WRi1lNA",
   "gas:CBMigwFBVV95cUxPdHpKMlA0ckJRRVVHcXk5cDYyRXpaWjdRSzhvbEtOVGpxSzBTa3hKajVZRDZ2cHBjeHk5NDBPTEtfbVRwcUNaR05DUjV0c0RyMXZJeVhsVUdCY1BFdWJ4c1d5NHEwdmQ3SjRQVnI2U2M1a1FHMFlYaDNDN0d1dm5vUHhGYw",
@@ -5003,7 +5002,8 @@
   "gas:CBMi-wFBVV95cUxQd3FtUUxBV0VEY25vSXltejZKNllieS01cnFITlNQZHZfTkNLdERyU3BLNTlOMjdHY2RFNXpiSXo0Q255aUQ3OVp4MGtyU1ltaEFubmg4RzNIU2lfTWZRWWFtRU1MazlwWVYtSDh4TXJrNGRSNWZrRUptaUdnekNMbHdwMWNfNkRFNURQZWZ1WE5JYTJTTXUwamE1YXNFWFBRUy1Xb1ZZWXdUYzFEMkNGNktDdXRmcE44eWVLVVpDY0xRNTItcEVhSFEyREJCTVBfM2ZDcWt3Nm9CM2lSWHNhakRHR21zbG1Bc1FzX2doN1Z4RlhjbjRQY2tHbw",
   "gas:CBMivgFBVV95cUxOcmpXZW1qMEhMZTBfSFd0aW9JZ0U3SFR2a19NUVM5SW5CdFVUS3NrNmhQV1dFZ1llSlBzc1ZaMFBpNUlxWTVVMTZRd2Q3XzljVTJGdTF1RjdMSXJCOHhpY2N3VmdGLXJ2RXhYS1hpRUtOM295MXpRRldWaU1SdS0yQURYeGVnTVZtQmJ2X2hlV3h2M1pSLXZyUkV5X0FyQmxVVlZndzB1UGVZX1M2bzgtNTUxV3pqakl4LUdGcE9B",
   "gas:CBMi6gFBVV95cUxNMU83bEM3blNmamRTams3ek82WS11ZDJPbGRGX0lWWlhEMnlTWVg1d1dkcmQ4YzU2VzNXNjhGREQ1WU01RGIzd0o3UXpkc3dxam1CVVFXMXk2cFBzSW5PY19ESEgxX1NMMGNkNlhpcXBhNHZDS2ZFeXN1a0RMMXJ0dmE0Qk8zd1lZUmJCYVM1SldRc0lGcVF2WUdsRTViR0xEcDZfbEw4MlZaY1lfMEZvSGxHRnJ2d3ZUbk5ObEZDdjhBUzY3X25iTGNZcFNGOUluNnRUQTNQWk1MX3RFTi1TZ0NOWG1Vck1aSXc",
-  "gas:CBMimAFBVV95cUxOd3VkV3ZGZ1FKTWgwT2hCN2J6UGZ5UVlRYUEwcUFWeTBUUGhlS2QzSWhXaV9ZWlMtTzFTTXFBNjdIbEdyc085YlNSTXk4UWNmS0k0VUdZTlFWOHRlWkJMbE5XQTk1emdNaGlldlJVNG9kN1FSWE1RODlxVTcySTdrTmhvWUlxaFFHNFNtUHdYLVVaWmw5TmpRNQ"
+  "gas:CBMimAFBVV95cUxOd3VkV3ZGZ1FKTWgwT2hCN2J6UGZ5UVlRYUEwcUFWeTBUUGhlS2QzSWhXaV9ZWlMtTzFTTXFBNjdIbEdyc085YlNSTXk4UWNmS0k0VUdZTlFWOHRlWkJMbE5XQTk1emdNaGlldlJVNG9kN1FSWE1RODlxVTcySTdrTmhvWUlxaFFHNFNtUHdYLVVaWmw5TmpRNQ",
+  "gas:CBMiZkFVX3lxTFBvb1JPbHF0c3lPQVNGeUpJT292djduQUtTZWlxV1lQdFl1SWItQVRkTVpuMHVieHJKRTZlUzEzMXZjanc4TUdxTGpUb2RDbkNBY05IUzRPa2d3MTlUaHhEbVZHZkRqdw"
  ],
  "shows_last_day": "2026-12-29",
  "shows_init": "2026-10-22",
@@ -11370,10 +11370,6 @@
   ]
  ],
  "futu": [
-  "futu:1008405437",
-  "futu:1008405317",
-  "futu:1008405161",
-  "futu:1008406300",
   "futu:1008406289",
   "futu:1008406275",
   "futu:1008406270",
@@ -12169,13 +12165,13 @@
   "futu:1008539388",
   "futu:1008539360",
   "futu:1008539328",
-  "futu:1008538922"
+  "futu:1008538922",
+  "futu:1008540914",
+  "futu:1008540865",
+  "futu:1008540361",
+  "futu:1008540192"
  ],
  "news_recent": [
-  [
-   1797230389.9892464,
-   "elon musk officially singularity"
-  ],
   [
    1797240391.6023946,
    "azure breaking country disruptions facebook facing global including instagram microsoft minister pakistan service whatsapp"
@@ -15371,6 +15367,10 @@
   [
    1798598716.2892835,
    "2027 batch china consumer equipment funds goods initial lists planner program project released state trade upgrade"
+  ],
+  [
+   1798603489.6941693,
+   "2027 ceo control development disaster force leaders loss major microsoft pause predicts serious world"
   ]
  ],
  "opt_daily_embed": {
