@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43197",
   "truth:https://www.trumpstruth.org/statuses/43198",
   "truth:https://www.trumpstruth.org/statuses/43199",
   "truth:https://www.trumpstruth.org/statuses/43200",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44132",
   "truth:https://www.trumpstruth.org/statuses/44133",
   "truth:https://www.trumpstruth.org/statuses/44134",
-  "truth:https://www.trumpstruth.org/statuses/44135"
+  "truth:https://www.trumpstruth.org/statuses/44135",
+  "truth:https://www.trumpstruth.org/statuses/44136"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219981",
-  "wscn:3219980",
   "wscn:3219985",
   "wscn:3219984",
   "wscn:3219992",
@@ -1709,7 +1707,9 @@
   "wscn:3224522",
   "wscn:3224520",
   "wscn:3224519",
-  "wscn:3224517"
+  "wscn:3224517",
+  "wscn:3224527",
+  "wscn:3224526"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3650,9 +3650,10 @@
   "market_close:2026-12-30",
   "movers_post:2026-12-30",
   "market_fg:2026-12-31",
-  "movers_pre:2026-12-31"
+  "movers_pre:2026-12-31",
+  "market_close:2026-12-31"
  ],
- "earnings_last_check": 1798751446.0538576,
+ "earnings_last_check": 1798752243.6467433,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4100,7 +4101,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798750700.762209,
+ "gas_last_check": 1798751944.1731615,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7385,10 +7386,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154409",
-  "tg:FinancialJuice/154408",
-  "tg:FinancialJuice/154407",
-  "tg:FinancialJuice/154419",
   "tg:FinancialJuice/154418",
   "tg:FinancialJuice/154417",
   "tg:FinancialJuice/154416",
@@ -8184,26 +8181,14 @@
   "tg:FinancialJuice/155211",
   "tg:FinancialJuice/155216",
   "tg:FinancialJuice/155215",
-  "tg:FinancialJuice/155217"
+  "tg:FinancialJuice/155217",
+  "tg:FinancialJuice/155221",
+  "tg:FinancialJuice/155220",
+  "tg:FinancialJuice/155219",
+  "tg:FinancialJuice/155218"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798197011.15431,
-   "AI|AM|AO|ET|In|I助|I探|I智|ME|MZ|Me|NO|Op|O和|O本|Pl|TA|ZN|aP|at|ct|en|et|fo|in|la|ms|nA|nc|ns|or|pe|rm|sM|st|ta|tf|ti|t旗|t达|一改|下的|与M|与初|业务|两家|中挑|丰厚|主式|事宜|亚马|些时|人士|从亚|以来|任务|体接|体的|体获|作I|作事|作协|候亚|允许|入其|公司|其利|其平|准从|创公|初创|利润|制态|务根|务的|助手|助用|协议|厚的|可能|台开|司I|司均|各自|合作|向用|告业|周早|和O|品并|品目|商品|国金|在与|在合|地接|均拥|士透|够帮|始试|威胁|完成|宜这|宣布|家公|对A|布与|帮助|常任|平台|并向|广告|度首|开始|式A|录中|态度|性地|情人|成合|成购|户完|户推|手能|技术|报亚|抵制|拥有|挑选|据合|据知|据英|探性|探讨|接入|接纳|推荐|改长|旗下|日常|早些|时候|时报|智能|月一|有各|期以|本周|本月|术本|来对|根据|次允|润丰|潜在|物等|用户|的A|的商|的广|的技|的抵|目录|知情|等日|纳这|胁其|能体|能够|能威|自主|自的|英国|荐据|获准|融时|讨潜|议该|许自|试探|该智|购物|达成|还在|这两|这项|选商|逊A|逊宣|逊的|逊还|透露|金融|长期|露亚|项可|首次|马逊"
-  ],
-  [
-   1798204432.6348603,
-   "AI|Co|C端|I协|I操|PC|Us|er|e场|mp|om|pu|rU|se|te|ut|上线|业首|东P|东语|个面|主打|京东|介绍|付主|付功|付密|付款|付轻|体验|作电|保留|保障|入支|入收|功能|动输|助用|协助|即付|及风|口即|可按|台页|同时|后完|后用|向A|味着|品并|商品|在A|地据|场景|声纹|安全|完成|定商|定的|密码|展示|并进|开口|意味|成付|户可|户无|户选|手动|打开|按提|据介|控检|提示|搞定|操作|支付|收银|无需|时保|景的|权保|松搞|查后|核验|检查|款用|款的|每笔|用户|电脑|留每|的体|的确|的语|着行|码同|确认|示进|示金|端上|笔付|纹核|线语|绍京|经声|能京|能意|能落|脑C|落地|行业|行语|认权|认经|语音|资金|轻松|输入|进入|进行|选定|金安|金额|银台|障资|需手|面向|面展|音支|音确|页面|额后|风控|首个|验及|验在"
-  ],
-  [
-   1798204912.5599875,
-   "业对|业近|中国|乐加|停营|公司|加餐|动终|劳中|劳餐|协议|南市|南迈|南餐|厅暂|厅食|反映|司特|启动|品有|回应|国回|国已|国表|场的|对此|已启|市场|应河|当劳|据特|日有|映河|暂停|有消|有限|权的|根据|止河|此麦|河南|消费|特许|的程|的麦|示根|程序|终止|经营|者反|营业|营协|营权|表示|议麦|许经|费者|迈乐|近日|限公|食品|餐厅|麦当"
-  ],
-  [
-   1798205661.9593542,
-   "产少|共同|同社|少量|据日|收购|日产|日本|本共|本田|田考|社本|考虑|股份|虑收|购日|量股"
-  ],
   [
    1798206401.5518863,
    "02|20|26|6年|上合|下来|不会|不住|不来|不能|不起|与产|业协|业规|中国|为富|主创|主张|交流|产业|产供|享数|人工|人的|代化|以立|优势|会关|会通|住技|体产|作才|作的|作自|作让|供链|依赖|先尊|全可|全球|共享|关上|出口|分工|创新|制中|制固|制挡|制换|制现|制造|动技|势求|化法|半导|协作|发文|发等|口管|口限|可靠|合作|后正|和富|固定|国不|国会|国和|国国|国始|国家|坚持|垒撑|壁垒|外部|多国|大门|始终|字技|安全|定下|定坚|家共|富人|富国|对外|导体|将继|将近|尊重|工中|工智|年出|年来|并待|度依|开放|式将|式生|张维|形式|待总|律维|总统|惠面|戏芯|成为|成果|才是|技术|护全|护开|持开|持续|挡不|换不|推动|撑不|收紧|放合|效人|数字|文称|新让|日美|是正|是网|普惠|智能|更多|期领|术交|术优|术安|术成|术进|来并|来技|来持|果管|案以|正式|正途|步壁|求是|法形|法案|流与|游戏|片出|片制|片管|现代|球分|球半|生效|的大|的游|的芯|研发|称近|稳定|立法|等高|签署|管制|紧的|终主|统签|继续|续推|续收|维护|网发|网芯|署后|美国|能不|能成|能技|能研|自主|芯片|规律|让智|让更|赖全|起长|过2|近年|近日|进步|通过|造人|部限|重产|链稳|长期|门将|限制|靠普|面对|领先|高度"
@@ -11387,16 +11372,25 @@
   [
    1798751441.505538,
    "00|03|0指|11|12|14|1个|28|31|45|48|50|5信|8房|8能|业板|个板|中工|产板|信息|地产|块中|块收|块涨|块跌|工业|息技|房地|技术|技板|指数|收跌|数的|普5|术科|板块|标普|涨0|源板|的1|科技|能源|跌1"
+  ],
+  [
+   1798751583.270568,
+   "00|01|0指|18|20|50|8年|下跌|以来|四季|季度|年第|度下|度以|录得|得2|指数|数录|普5|来首|标普|次第|第四|首次"
+  ],
+  [
+   1798751703.9721692,
+   "11|17|1月|7日|三周|下自|下跌|为三|以来|创1|创下|单周|同时|周来|周线|周跌|四日|大单|幅为|底以|录同|指连|日下|日结|日连|时创|最大|最长|月1|月底|束的|来最|来首|次周|的四|纪录|纳指|线下|结束|续四|自1|跌以|跌创|跌幅|跌纪|连续|连跌|长连|首次"
+  ],
+  [
+   1798751881.9682696,
+   "03|14|35|3的|44|46|5的|64|元兑|元维|兑加|关税|加元|加征|加拿|务部|商务|国白|大汽|宣布|宫宣|宫宫|对加|将近|布商|幅报|建议|征3|报1|拿大|持将|汽车|涨幅|白宫|的关|的涨|税美|维持|美元|美国|议对|车加|近0|部长|长建"
+  ],
+  [
+   1798752301.9535663,
+   "00|02|0实|10|11|12|13|1巴|1日|1美|20|23|24|26|27|2报|2月|31|3拉|3比|3的|3表|43|4年|6年|73|一上|一年|一度|一开|一步|丁美|上涨|下哥|下拉|下跌|不确|与美|个全|临的|为特|为该|主导|主要|之下|之间|也预|了动|了投|了此|了这|二年|于上|于市|亚和|亚基|亚尔|亚比|交易|产国|亲市|今年|令其|以上|以及|以地|以来|价波|休市|伦比|使套|值铜|假期|元主|元兑|元强|元的|兑2|全年|全球|兴市|其回|具吸|准股|分涨|利交|利差|利市|利比|前的|剧了|力墨|加剧|动和|动荡|动进|势反|势政|化的|区唯|升至|历了|压了|及与|反弹|变动|变化|右翼|合股|同样|吐了|吸引|和智|和财|和货|哥伦|哥成|哥比|哥股|唯一|回吐|因市|因新|国之|国面|在2|地区|地缘|场变|场因|场墨|场对|场政|场股|埃拉|埃斯|基准|墨西|多德|多数|大幅|大的|大部|大铜|套利|官尽|定性|实现|对右|对政|对美|导下|将以|将带|将录|将推|尔多|尔经|尽管|局势|差使|巴西|币政|币料|币这|市2|市也|市场|市墨|市料|希望|带来|幅哥|幅有|幅贬|幅这|平智|年下|年以|年假|年对|年年|年度|年收|年曾|年有|广泛|府更|度上|度因|度大|度累|度跌|开放|引力|张局|弹拉|强势|强水|录得|征巴|待以|得年|得益|德拉|忧打|性相|总统|情绪|成为|打压|投资|报1|担忧|拉丁|拉埃|拉将|拉尔|拉美|指在|指本|推行|收官|收紧|收跌|放交|政府|政担|政治|政策|数货|料全|料将|斯普|新兴|新年|日随|易更|易的|普里|智利|更具|更大|更广|更迭|曾一|最大|最强|月3|有望|望上|望而|望超|期休|期待|本年|来亲|来最|样料|此前|步加|比之|比亚|比索|水平|汇市|治变|治和|治紧|泛新|波动|洲多|洲综|涨4|涨巴|涨幅|涨收|涨的|涨近|涨逾|特征|现连|现逊|球最|生产|的一|的不|的主|的利|的大|的希|的更|的期|的货|的跌|益于|相比|着美|确定|第二|策收|策的|管政|索今|索同|索成|索跌|紧为|紧张|累计|经历|统阿|绪令|续第|综合|缘政|美元|美国|美汇|美洲|翼总|者情|而升|股市|股指|至2|荡的|行亲|表现|西哥|西股|西雷|要市|计上|计将|该地|贝拉|财政|货币|贬值|资者|超过|跌0|跌1|跌2|跌幅|过1|近1|这一|这个|这得|进一|连续|迭将|逊于|逾1|部分|里埃|铜价|铜生|间更|阿贝|随着|雷亚|面临|预计"
   ]
  ],
  "futu": [
-  "futu:1008577191",
-  "futu:1008577113",
-  "futu:1008577088",
-  "futu:1008577089",
-  "futu:1008576949",
-  "futu:1008576877",
-  "futu:1008579109",
   "futu:1008579062",
   "futu:1008579026",
   "futu:1008578914",
@@ -12189,21 +12183,16 @@
   "futu:1008709352",
   "futu:1008709297",
   "futu:1008709275",
-  "futu:1008709241"
+  "futu:1008709241",
+  "futu:1008710228",
+  "futu:1008710222",
+  "futu:1008710207",
+  "futu:1008710172",
+  "futu:1008709910",
+  "futu:1008709796",
+  "futu:1008709764"
  ],
  "news_recent": [
-  [
-   1797270966.75833,
-   "$nvda altman amodei anthropic apple attend cook dario dinner elon g20 google haung invited jensen leaders major musk news not nvidia openai pichai president representatives sam set source spacex sundar tech terminal tesla tim tonight trump world"
-  ],
-  [
-   1797272017.9854553,
-   "$meta access agents allow cma meta orders rival whatsapp"
-  ],
-  [
-   1797272079.7801359,
-   "$meta agents allow assistants cma continue imposed interim measures meta operating requiring rival whatsapp"
-  ],
   [
    1797272135.0938618,
    "$meta broken cma competition investigation law meta ongoing whether"
@@ -15391,6 +15380,18 @@
   [
    1798746041.9260373,
    "$90 bbl brent crude futures settle"
+  ],
+  [
+   1798752064.9156544,
+   "appropriate canada determine house imposed increase necessary passenger products tariffs valorem vehicles white"
+  ],
+  [
+   1798752305.2258658,
+   "canada date does effective higher not specify tariffs trump"
+  ],
+  [
+   1798752363.7658937,
+   "$90 100 1999 2026 2027 500 according adding announced any applications attacks barrel benchmark benefits brent climbed closing cloud clouding collapse concerns considering continued copper crude cyberattacks date day despite disrupting down east ending fall fears federal fell figures final four fragile gain highest hikes historic however imports increased index inflation insurance interest iran jumped june last level losing lows market meanwhile metal middle month much nasdaq near oil outlook place potential raising rate refined remained reported reserve restarting rose sector session since state stocks streak surges systems tariff technology tensions times trading treasuries truce trump unemployment week wrap year yield york"
   ]
  ],
  "opt_daily_embed": {
