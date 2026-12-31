@@ -910,10 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219916",
-  "wscn:3219915",
-  "wscn:3219913",
-  "wscn:3219912",
   "wscn:3219911",
   "wscn:3219910",
   "wscn:3219919",
@@ -1709,7 +1705,11 @@
   "wscn:3224459",
   "wscn:3224457",
   "wscn:3224461",
-  "wscn:3224460"
+  "wscn:3224460",
+  "wscn:3224465",
+  "wscn:3224464",
+  "wscn:3224463",
+  "wscn:3224462"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -2514,8 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15908",
-  "tg:WatcherGuru/15909",
   "tg:WatcherGuru/15920",
   "tg:WatcherGuru/15919",
   "tg:WatcherGuru/15918",
@@ -3313,7 +3311,9 @@
   "tg:WatcherGuru/17015",
   "tg:WatcherGuru/17016",
   "tg:WatcherGuru/17017",
-  "tg:WatcherGuru/17018"
+  "tg:WatcherGuru/17018",
+  "tg:WatcherGuru/17020",
+  "tg:WatcherGuru/17019"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798735046.686591,
+ "congress_last_check": 1798736888.832295,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3652,7 +3652,7 @@
   "market_fg:2026-12-31",
   "movers_pre:2026-12-31"
  ],
- "earnings_last_check": 1798736207.4629884,
+ "earnings_last_check": 1798737070.4790885,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4100,7 +4100,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798735907.9791212,
+ "gas_last_check": 1798737131.2100337,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4214,7 +4214,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMicEFVX3lxTE9hMWw3TUViNTI1RExqN0VENmF5bGY4ZEwtcnlTX0x6UlY0dmlfRDc0NHMzeUVfTGd2RmItS3QwTWhUYnVzb3VERU9ETFhnN1dTZDZrUmQ0Y1REdUNoalA0amhPY29PN1hVRWd1WTVZNXQ",
   "gas:CBMiUkFVX3lxTE8yMnp4VzR1UU8yWUhHdDJoQzhYV2FhUFlxTVVjd0JEdzl5cnp6MGV5Nkl5X2lPVGIyZ0prV2FhVlVxdHQ3dkRjSEJHSE5jaG92VkE",
   "gas:CBMiigFBVV95cUxNdUY0aWdRNWtJQ1RPZmNiZU82OGdUbmw4NlNwMUgyQWRGVFNVUjhmS0Z0emFMYVFwdGgwMEhpVDNSYVVrRS1jdml1c0lleU5NejlzcXJwVlR5dUEyUlVmOE5jb0poZ0dwaVhDRnBsOWE3S1Z4U2hSazNYUjFyMGJzMldhei1aTXhkVHc",
   "gas:CBMiY0FVX3lxTE9qbmJucDJpYlZ3T05BNjJCenYxMnVEVzlmUEhtQ2ZuQ2k0OWNSbG9ra3E2eXZqblBnMEp3Ul9fSU1rc29reTRNQ2ppYUVhbkN4cjdMU05EeWQ4akdBOG9WT0Nkcw",
@@ -5013,7 +5012,8 @@
   "gas:CBMi6gFBVV95cUxOMmVWUUZoU1Z6Y2JpdXlhR281QWhGR3lnckx1cGwtRGVFbG1pV0c0Q0xMeVczY0dHak5PbmVPNS1vOFJmV3lseEl4QWtRbXBoYndRTzRJbGFZX0RNQ0FwMEFsaEljWlpZT2w4QjRiOGRNdGQyem1nODlJMk9xUnliQkNmRG44Y0s5V1AxYW1kaE91bFhwV3dXY0RPeEc4dmdtczNZSmtYOHVBQ0F1c0txa1FLMks0UlNfT0tvM1pqcTh0WFJwWmQxcUJuUXZSb24tZmJ4UG5Yb2EyM0RZWlJsMW1KSFVmNUNUR1E",
   "gas:CBMikAFBVV95cUxPQjlsM3VWaHJYRjRocUxIa0hzeG5nc0dCNlpuWndrSW1vNTZDUlRNN0R2T3lUc25DWE9JVzRfTTM3WVdsVl9BUzlwVUF3UnJmSmpyam5wc01HeWlsczVrMjVHNlZMazNvXzJTLUphdmRxLXk5cS1ZdUhVME9hVDh3Zk5ETXFJSEZkMU1LYmNoY18",
   "gas:CBMi2gFBVV95cUxPQWxWemh5WUk3Q3BoN05mRjNOUU93SWY3WlZxMFhXVGJ1QXhmc2hVLWJRcHJjV1lNQnFYbWhfWHVPSTdjRkpOV3JVcEhHTUFOcVVVaVNIQWFIdlJ3Z0ppSEkwdmhqckh5Szh0aGpzRlpJSXlDc3dHZ0k5WmIxNXZvbEh4NnFuMExQUDA5WnV1N0ZKbWxpSVFKMGNjVDJUM3JwalA5aXNmN1RlYThTTjdyLUZZQUV2MDRXMUhRYUQtQXQ1ellDT0pPTGNuMEZEejVjNGJXSUN3bE9FQQ",
-  "gas:CBMi0gFBVV95cUxPSXp2VVhqM2RWdmttVl9NejRMVDVydG50aWxweFNaZHZOYTZMQmNGOG5ORExRc0RQUGN4LWJ3andabGY1SVNmLTh1OTNsdnNicERibl9xM0g3c3BibGJ3cVc1UksyZHNpaURyaHVLaDRSOGRCaXVPR3luOUdMeHRiVUh2T18waXBTbTl4TnJtejRHVUdTdjctaF93S3pJMnpBd3Mwb2FwdUdrVXdibVN2T3h1amFwR0VHWHFmV1lPOWFmcnR1Y0xuZGllZzRwQjNUNXc"
+  "gas:CBMi0gFBVV95cUxPSXp2VVhqM2RWdmttVl9NejRMVDVydG50aWxweFNaZHZOYTZMQmNGOG5ORExRc0RQUGN4LWJ3andabGY1SVNmLTh1OTNsdnNicERibl9xM0g3c3BibGJ3cVc1UksyZHNpaURyaHVLaDRSOGRCaXVPR3luOUdMeHRiVUh2T18waXBTbTl4TnJtejRHVUdTdjctaF93S3pJMnpBd3Mwb2FwdUdrVXdibVN2T3h1amFwR0VHWHFmV1lPOWFmcnR1Y0xuZGllZzRwQjNUNXc",
+  "gas:CBMizwFBVV95cUxOVlhMX0l5NmxlMG5LYkNteFFRTkpMa2xvQmg0QjBxQkhEZ295MDR0MXFTLUdmVExkVzVibkloT2RLTmZQZ1BSN1Z6dDE4QXNsWXJTWDRRWWpSU0pHbGJVQTBLZnZJUjlNdEY1QzlCZm9Kem1TYUpYXy1EVVlOZ2ZmZjhHN2xKdjlwVzR1eXVTUkp0NWhCVVFPel93SFVaa1NqczdCc3NyYU0wUDF1S2FUSkkzM1lLZ1lLeHQyOHhHbkVqaE93Q3RlM1pKZkRwRUE"
  ],
  "shows_last_day": "2026-12-31",
  "shows_init": "2026-10-22",
@@ -7385,7 +7385,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154393",
   "tg:FinancialJuice/154392",
   "tg:FinancialJuice/154391",
   "tg:FinancialJuice/154390",
@@ -8184,22 +8183,11 @@
   "tg:FinancialJuice/155191",
   "tg:FinancialJuice/155193",
   "tg:FinancialJuice/155192",
-  "tg:FinancialJuice/155194"
+  "tg:FinancialJuice/155194",
+  "tg:FinancialJuice/155195"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798135290.5823686,
-   "00|01|02|04|06|07|08|09|0指|12|13|17|1纳|1股|1闪|20|21|27|28|2谷|34|3A|4京|4蔚|50|5阿|63|6标|71|72|7纳|86|95|AB|AG|AN|AO|An|BA|CX|DA|DK|DO|GL|GO|IO|JD|KO|LO|ND|NI|NT|NV|N涨|OG|ON|OO|O涨|O跻|PC|SN|SP|Sp|TO|VD|XO|XS|ac|cA|ce|eX|hr|ic|nt|op|pa|pi|ro|th|上市|东J|中国|京东|价再|伟达|值超|克中|克综|全球|公司|六大|再创|创新|初步|司英|合指|周四|四收|国金|大上|巴B|巴巴|市值|市公|指初|指数|收涨|收盘|数涨|斯达|新高|普5|来汽|标普|歌A|步收|汽车|涨0|涨1|涨2|球第|盘道|第六|纳斯|综合|美股|股价|股周|英伟|蔚来|谷歌|超越|越S|跻身|身全|车N|达N|达克|迪S|道指|里巴|金龙|闪迪|阿里|高市|龙指"
-  ],
-  [
-   1798135351.5403523,
-   "03|12|18|1日|21|22|24|27|2月|38|39|46|4日|63|74|81|8点|9报|上涨|价格|企稳|位企|动汽|博电|周四|周累|四1|回报|彭博|报2|报指|指数|数涨|日彭|日显|日高|显著|月2|本周|格回|汽车|涨0|涨1|涨2|点本|电动|累计|著上|计上|车价|高位"
-  ],
-  [
-   1798135469.227892,
-   "01|08|11|15|1万|20|21|27|3报|51|55|57|5报|5美|70|73|8万|8美|An|Sp|X收|ac|ce|c收|eX|hr|ic|nt|op|pa|pi|ro|th|万亿|亿美|值2|元S|元收|市值|报1|收涨|收盘|涨0|涨2|盘市|美元"
-  ],
   [
    1798135472.631902,
    "00|06|07|08|0指|1热|2谷|3标|50|63|6纳|71|86|An|c涨|hr|ic|nt|op|pi|ro|th|三大|上涨|今日|体收|前收|多数|大指|微软|技股|指数|指涨|提前|收涨|收盘|数上|数涨|数集|日提|普5|标普|歌微|涨0|涨A|涨超|涨道|热门|盘三|科技|纳指|美股|股今|股多|谷歌|超1|超2|软涨|道指|门科|集体"
@@ -11387,13 +11375,21 @@
   [
    1798736026.0662615,
    "16|71|AN|An|NT|O跌|TO|cA|hr|ic|nt|op|pi|ro|th|下跌|中低|低点|新下|最新|点最|盘中|至盘|跌7|跌至"
+  ],
+  [
+   1798736407.3518014,
+   "00|0指|10|15|1刷|5成|71|An|c跌|hr|ic|nt|op|pi|ro|th|一周|中最|低位|克1|分股|刷新|前跌|周盘|成分|指数|数目|斯达|新最|最低|最近|盘中|目前|纳斯|股A|超1|跌7|跌超|达克|近一"
+  ],
+  [
+   1798736528.225837,
+   "0年|15|21|25|30|5前|5周|72|7房|上周|于7|值7|利率|前值|周3|周高|国上|国房|地美|年期|房地|房贷|抵押|押贷|按揭|揭贷|期按|款利|款抵|率7|率连|续1|美国|美美|贷利|贷款|连续|高于"
+  ],
+  [
+   1798736768.9360955,
+   "1月|24|4颗|7日|9号|CX|EO|LE|O合|O将|PC|SP|Sp|XO|XS|ac|ce|eX|pa|与S|于1|亚马|作利|利用|卫星|发射|号火|合作|射2|将于|日与|月7|火箭|猎鹰|用猎|箭发|逊L|颗卫|马逊|鹰9"
   ]
  ],
  "futu": [
-  "futu:1008561532",
-  "futu:1008561127",
-  "futu:1008560969",
-  "futu:1008560930",
   "futu:1008560553",
   "futu:1008560530",
   "futu:1008560380",
@@ -12189,21 +12185,13 @@
   "futu:1008701837",
   "futu:1008701812",
   "futu:1008701603",
-  "futu:1008701575"
+  "futu:1008701575",
+  "futu:1008702317",
+  "futu:1008702221",
+  "futu:1008702186",
+  "futu:1008702007"
  ],
  "news_recent": [
-  [
-   1797266812.8153408,
-   "365 com follow https insiderpaper investigating level microsoft network news outage read"
-  ],
-  [
-   1797267157.606355,
-   "$msft across europe impacted microsoft recovery seeing services signs west"
-  ],
-  [
-   1797267687.0295684,
-   "$googl $meta agent compete gemini google launches meta openai"
-  ],
   [
    1797267734.9068096,
    "breaking china com deal follow hopes https insiderpaper news oil read refinement send trump"
@@ -15391,6 +15379,18 @@
   [
    1798730579.8144474,
    "bonds cnbc council economic ends hassett indexes national remarks"
+  ],
+  [
+   1798736468.621545,
+   "averages dec fixed freddie mac mortgage prior rate week"
+  ],
+  [
+   1798736534.3710008,
+   "$ant anthropic back cap crashes eve falling market trillion under year"
+  ],
+  [
+   1798737127.168214,
+   "$22 2026 china chinese economy expected gdp growing jinping president reach trillion"
   ]
  ],
  "opt_daily_embed": {
