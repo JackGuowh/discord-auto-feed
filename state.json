@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15901",
   "tg:WatcherGuru/15903",
   "tg:WatcherGuru/15905",
   "tg:WatcherGuru/15906",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/17009",
   "tg:WatcherGuru/17010",
   "tg:WatcherGuru/17012",
-  "tg:WatcherGuru/17013"
+  "tg:WatcherGuru/17013",
+  "tg:WatcherGuru/17015"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3650,7 +3650,7 @@
   "market_close:2026-12-30",
   "movers_post:2026-12-30"
  ],
- "earnings_last_check": 1798708131.8471167,
+ "earnings_last_check": 1798708936.544571,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4098,7 +4098,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798707531.2920797,
+ "gas_last_check": 1798708755.294183,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4209,7 +4209,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMi9wFBVV95cUxNd0tTUnZTem5BQUtNQVN2NnNYVzNsMThydUF1bTg4cVlSQ2RfWEdBYXczMk1fMHIzTUJVblhoOXpjaEo0MjZXdlVGNXVhcC1EWkdTTlR0TDFCUWdiMEpZeFpHLWtEc3RtbS1ZeGUzRzJLamYtOU1JZTR0T05KN05KY1I3X05LdWxaNHVOdktTaG53c0g5Tm81b0tKV01KR2JNY05ZMUh5SVNNbG1nMFpPQ0Myelg1WkNuUTVLVzdGWnRjbEQwWENBa3NMREFVQ29JMGNuSmNRcmRmOXNpMUVvMVgxSFhiSUlMX2lua1A2SjBmQ3JfckI0",
   "gas:CBMisAFBVV95cUxQM2hoUERObmxWblh2UGhOeDFUdEFOSnJ4WUp4Q1dHSzFkbWtuNkpmam9TemY1SldJd3hxQXp2ZkltbExPZXJ1TUIwVHd6cDlXUlR4Vzk2bThGdmNlRjZLb0FyekNhbHZpNVRMay05d0dIQm1KUjhFc1pSalRqUnZtOVZ6MDM3OGpfZDg4aGZGc3NyYkx6Y2JabWdQRTFSRm4wODBEdUhXeFB4cmcxcWhNNw",
   "gas:CBMihwFBVV95cUxOMU1BVmNQMndzZVlaS1hrZE1RT3BJbEhYbF9TSU14aEtTOXJWTVBWbUhTNE42RThhdS16RFBXdTVreWFlbTBYYjQzbGhIX08weHE0OTBKSjhvbTJwNUdOS09NNktXYzRwZjdzeHlJQUJPLXl1YW5xMFVGY0RyOXhTOTNXRFd4NTg",
   "gas:CBMiVkFVX3lxTE5YbmtSS3Y3NjNTRUI3OVZmY2hVcDlYMldIMzRocUZsRzd5RVRiOUJLOTlJMzd3NHVpNkpaYkdVLTJWQmQ5UkJpUzc0Z1FTc2wteXN5Sk1n",
@@ -5008,7 +5007,8 @@
   "gas:CBMivgFBVV95cUxQRmFHX1g4bmh2T1VReWRoS1pDS0pBZU9RRjI2b1dEU2JQQmFsUTZiTHlQeUY0MWlnNTVHMjFBcUlXVVpfRXJwMkEzRlpQcmdVSG1NemtVZXdqV2UxbjhvRktiWXRJVnpUV0VCLThHWVpaVkllbjhwS0s0YTFlSnpjQnJ4Z3J6SUc2U2xmVEs1WkU2UTVlcUhnR0U5c3hIY3BGaVJhRXdXNVhpdnFSZWhnTDRrMHUtY29zYldFNFB3",
   "gas:CBMiO0FVX3lxTE1HVEFMYWRrVVh6bHNXMHBkdXgzWTFrako1MHZKTk5ZM1hzVDgzNGxLVkVEbjFnNzNxZmdN",
   "gas:CBMi0gFBVV95cUxNLTRDWXRsZGgyaWRiY0NGd2otbzNGWGhUZ3J2VlBSWnNJRzNhbTk0WDFIOVRDSnlGWndwYmVsZFVlM0c1aWtBVDJvSzNPZmRua3NseklMMF9qaEFTSXlJb21lMi1tNlh5N3JQUGVrNUQzOEEwa2NwQjJ6NVVteXNmd09wZkMwdENoUXdwX0dhcXF4aFpURkRzanNvdWVVM3FDTFRCUVZmOEZic0x0WnBDSHZXVFREQWRBRVNsRnpmSnhRbm9FYXFUakxFclB4eDFqRHc",
-  "gas:CBMiswFBVV95cUxOMVlVTnQ3XzBNX2tKQXJZZVBhMlBjYkJsQ2dkajQ2ekdmdEVFc09JWHdFaWtqMnhDTlYzODNYaFdBUUI4anRRNnlKc0tsMnVoME5OVy15eUFhVDVGaEpnWlFWbmNOVWxmRm1HOC0yU3F6aGlsNmhCeDgtWUZIcko0VmdsWXlPYi1WLTRnUnIxb2QzVl92MXV3ZU5YRFJHQTlsQmlnQkt2OWF2MWNzVmZHLWFRVQ"
+  "gas:CBMiswFBVV95cUxOMVlVTnQ3XzBNX2tKQXJZZVBhMlBjYkJsQ2dkajQ2ekdmdEVFc09JWHdFaWtqMnhDTlYzODNYaFdBUUI4anRRNnlKc0tsMnVoME5OVy15eUFhVDVGaEpnWlFWbmNOVWxmRm1HOC0yU3F6aGlsNmhCeDgtWUZIcko0VmdsWXlPYi1WLTRnUnIxb2QzVl92MXV3ZU5YRFJHQTlsQmlnQkt2OWF2MWNzVmZHLWFRVQ",
+  "gas:CBMimwFBVV95cUxOMkdaWk9yekJ5WTMwYklMcE8ta0U3NkZmRm9ld3lnRUVzMGt1dUJ4SlYwaFNfWXB4MUtIMU1wUW5vckFaMWE1SXVSaHpmLXA3WkttRHo0T3ZweUNaOTFpSVVoNDhwQVhSM3lCODhSLVQ5ckx6M3N6NTdXcU5tOGhLV29IaFlMd1lueUZxUU1jdWo5TkNYeEVHSlg3cw"
  ],
  "shows_last_day": "2026-12-30",
  "shows_init": "2026-10-22",
@@ -11383,10 +11383,6 @@
   ]
  ],
  "futu": [
-  "futu:1008527572",
-  "futu:1008527315",
-  "futu:1008526927",
-  "futu:1008526716",
   "futu:1008526570",
   "futu:1008526417",
   "futu:1008526248",
@@ -12182,13 +12178,13 @@
   "futu:1008668729",
   "futu:1008668656",
   "futu:1008668599",
-  "futu:1008668600"
+  "futu:1008668600",
+  "futu:1008671254",
+  "futu:1008670769",
+  "futu:1008670385",
+  "futu:1008670375"
  ],
  "news_recent": [
-  [
-   1797264883.6954398,
-   "$24 $lmt agreed arabia begin bln contract jets lockheed martin purchase saudi talks worth"
-  ],
   [
    1797264977.4877045,
    "bids bills bln fed month total"
@@ -15384,6 +15380,10 @@
   [
    1798700861.0649962,
    "ban breached car china chinese economy foreign market ministry rules"
+  ],
+  [
+   1798708814.1187525,
+   "$80 fears iran may oil prices resume strikes surge"
   ]
  ],
  "opt_daily_embed": {
