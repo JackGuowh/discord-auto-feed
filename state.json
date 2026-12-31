@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219866",
   "wscn:3219865",
   "wscn:3219863",
   "wscn:3219862",
@@ -1709,7 +1708,8 @@
   "wscn:3224397",
   "wscn:3224396",
   "wscn:3224395",
-  "wscn:3223989"
+  "wscn:3223989",
+  "wscn:3224402"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3649,9 +3649,10 @@
   "movers_pre:2026-12-30",
   "market_close:2026-12-30",
   "movers_post:2026-12-30",
-  "market_fg:2026-12-31"
+  "market_fg:2026-12-31",
+  "movers_pre:2026-12-31"
  ],
- "earnings_last_check": 1798724954.1967595,
+ "earnings_last_check": 1798725761.6852064,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -5011,7 +5012,7 @@
   "gas:CBMi6gFBVV95cUxOMmVWUUZoU1Z6Y2JpdXlhR281QWhGR3lnckx1cGwtRGVFbG1pV0c0Q0xMeVczY0dHak5PbmVPNS1vOFJmV3lseEl4QWtRbXBoYndRTzRJbGFZX0RNQ0FwMEFsaEljWlpZT2w4QjRiOGRNdGQyem1nODlJMk9xUnliQkNmRG44Y0s5V1AxYW1kaE91bFhwV3dXY0RPeEc4dmdtczNZSmtYOHVBQ0F1c0txa1FLMks0UlNfT0tvM1pqcTh0WFJwWmQxcUJuUXZSb24tZmJ4UG5Yb2EyM0RZWlJsMW1KSFVmNUNUR1E",
   "gas:CBMikAFBVV95cUxPQjlsM3VWaHJYRjRocUxIa0hzeG5nc0dCNlpuWndrSW1vNTZDUlRNN0R2T3lUc25DWE9JVzRfTTM3WVdsVl9BUzlwVUF3UnJmSmpyam5wc01HeWlsczVrMjVHNlZMazNvXzJTLUphdmRxLXk5cS1ZdUhVME9hVDh3Zk5ETXFJSEZkMU1LYmNoY18"
  ],
- "shows_last_day": "2026-12-30",
+ "shows_last_day": "2026-12-31",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -5051,7 +5052,9 @@
   "NGA Glass Fabricator (GFAB) Conference 2027|180",
   "GAWDA East/Midwest Regional Meeting 2027|180",
   "LASER World of PHOTONICS 2027（国际）|180",
-  "SEMICON West 2027|90"
+  "SEMICON West 2027|90",
+  "SPIE Photonics West 2027|30",
+  "Space Tech Expo USA 2027|180"
  ],
  "shows_v2": 1,
  "reset_id": "2026-10-22-1",
@@ -7379,9 +7382,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154365",
-  "tg:FinancialJuice/154364",
-  "tg:FinancialJuice/154363",
   "tg:FinancialJuice/154362",
   "tg:FinancialJuice/154361",
   "tg:FinancialJuice/154360",
@@ -8178,18 +8178,13 @@
   "tg:FinancialJuice/155167",
   "tg:FinancialJuice/155172",
   "tg:FinancialJuice/155171",
-  "tg:FinancialJuice/155170"
+  "tg:FinancialJuice/155170",
+  "tg:FinancialJuice/155175",
+  "tg:FinancialJuice/155174",
+  "tg:FinancialJuice/155173"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798119338.873123,
-   "00|02|03|0收|0结|12|15|20|21|24|2月|30|45|4日|5结|CE|CM|E旗|IC|ME|一日|下布|下美|于次|交易|休市|位投|体而|债期|做好|具体|利股|前于|前做|前夕|前收|加拿|各位|和加|商所|国和|国意|国股|国西|圣诞|地股|夕1|外汇|多地|大利|大股|好风|属美|市一|市休|市具|市或|市提|市美|市芝|市迎|布油|德国|意大|意提|或提|所C|所I|投资|拿大|提前|收市|敬请|旗下|日0|日多|日英|易所|易提|月2|期货|束敬|束洲|束贵|来休|次日|汇期|油交|油外|法国|洲际|牙法|班牙|留意|管控|结束|美债|美国|美油|美股|者留|而言|股市|股美|节前|芝商|英国|西班|言德|诞节|请各|货交|贵金|资者|迎来|金属|际交|险管|风险"
-  ],
-  [
-   1798119578.214609,
-   "0亿|12|13|1日|1月|23|2月|3年|3日|45|50|Bi|G大|G美|KM|LN|MM|M的|NG|NV|TK|VT|Wh|e称|hi|il|it|lW|ll|te|一计|下月|为俄|买俄|买家|于下|于未|产商|亿美|从1|从明|他买|代俄|令将|价值|体报|作为|使怀|供应|供给|俄罗|值4|停止|允许|元L|元的|克N|克已|全面|公司|公布|其从|其他|内向|内宣|准备|几天|出售|划同|划在|利时|化天|华盛|原本|取代|司诺|合同|同允|同时|向欧|售4|售价|商诺|国拟|国计|国驻|在取|在未|备从|大使|大的|天内|天然|媒体|宣布|对俄|将于|将公|将原|将在|已签|布华|布这|年内|年向|年起|应的|应转|往欧|怀特|报道|拟于|效美|斯供|斯公|斯媒|斯最|斯液|新禁|方案|方面|日俄|日起|旨在|时大|时还|明年|最大|月1|月2|月生|未来|本运|来1|来几|案欧|欧洲|欧盟|止购|比利|气1|气L|气供|气生|泰克|洲出|洲的|洲销|液化|然气|特B|特将|瓦泰|生产|生效|的新|的方|的液|盛顿|盟准|着针|禁令|称作|称随|签订|给其|罗斯|美元|美国|计划|订合|许其|诺瓦|购买|起全|起将|转供|运往|还将|这一|道称|道美|针对|销售|随着|面停|面旨|顿方|驻比"
-  ],
   [
    1798119878.0521433,
    "07|10|11|16|66|6亿|76|Gl|IP|O寻|PO|Qu|al|ba|es|lo|l申|ob|st|tG|ue|亿卢|亿美|公司|务公|卢比|印度|司Q|合1|多1|寻求|工程|度I|折合|服务|比折|求融|申请|程服|美元|至多|融资|请印|资至"
@@ -11381,19 +11376,17 @@
   [
    1798724152.8748393,
    "三签|不满|业发|中国|中方|主义|主持|义措|了联|于周|于美|交部|产业|产供|京日|人士|人毛|会据|何评|例行|供链|保护|入美|全概|全法|全球|决反|决维|出这|利益|助于|化中|化国|化武|北京|博社|反对|发展|发言|合法|周三|器化|国产|国家|国市|国总|国汽|国消|场中|场外|场经|坏全|坚决|士报|外交|宁主|宁指|宁表|安全|定中|害美|家安|对外|对此|对毛|将坚|将禁|将经|展破|已于|市场|引知|强烈|当合|彭博|律泛|念将|总统|情人|护主|护自|报道|持例|指出|损害|据彭|措施|援引|政治|方对|方将|方强|方违|施损|无助|日报|普已|普签|有何|朗普|权益|案将|案禁|案该|概念|止中|正当|此强|此有|武器|毛宁|汽车|治化|法权|法案|泛化|济规|消费|满坚|烈不|特朗|球产|的利|的正|益北|益无|知情|破坏|示美|社援|禁止|种保|稳定|签署|经济|经贸|统特|维护|网汽|署了|署法|美国|美方|者会|者的|联网|背市|自身|行记|表示|规律|言人|记者|论毛|评论|该法|贸问|费者|身的|车安|车进|这种|进入|违背|道美|部发|部对|链稳|问题|题政"
+  ],
+  [
+   1798725216.835677,
+   "0日|0股|12|24|29|2月|30|34|36|37|42|44|45|48|4万|4美|53|54|6股|7万|80|85|9日|Je|Ne|ad|d于|ea|en|er|ew|fe|if|ni|nn|rN|st|te|ws|万美|为每|事务|于1|交价|交易|人詹|件显|价格|元1|元交|公司|兼政|出售|副总|务负|司2|司披|司股|司高|后纽|售2|套现|妮弗|完成|府事|弗纽|律顾|德J|德出|德直|总法|总裁|成交|成后|披露|持有|接持|政府|文件|斯特|日出|日苹|易完|易金|显示|普通|月2|月3|有苹|果公|果普|果高|格为|每股|法律|特德|现约|的文|直接|示苹|票套|管詹|约8|级副|纽斯|美元|股3|股公|股成|股票|股股|股苹|苹果|裁总|詹妮|负责|责人|通股|金额|问兼|露的|顾问|额约|高管|高级"
+  ],
+  [
+   1798725757.7635643,
+   "0点|1日|1月|7年|SU|U7|即将|定色|将开|小米|年度|度限|开售|日0|月1|汽车|点即|米S|米汽|紫1|色薰|草紫|薰衣|衣草|车小|限定"
   ]
  ],
  "futu": [
-  "futu:1008552356",
-  "futu:1008551901",
-  "futu:1008551902",
-  "futu:1008551857",
-  "futu:1008551773",
-  "futu:1008551730",
-  "futu:1008553671",
-  "futu:1008553616",
-  "futu:1008553524",
-  "futu:1008553431",
   "futu:1008553372",
   "futu:1008553281",
   "futu:1008553230",
@@ -12183,17 +12176,19 @@
   "futu:1008692073",
   "futu:1008691815",
   "futu:1008691718",
-  "futu:1008691649"
+  "futu:1008691649",
+  "futu:1008692821",
+  "futu:1008692787",
+  "futu:1008692788",
+  "futu:1008692637",
+  "futu:1008692513",
+  "futu:1008692458",
+  "futu:1008692449",
+  "futu:1008692258",
+  "futu:1008692238",
+  "futu:1008692232"
  ],
  "news_recent": [
-  [
-   1797265110.6274862,
-   "discuss g20 peace trade trump war"
-  ],
-  [
-   1797265393.4041765,
-   "g20 next session sits tariffs touts trump"
-  ],
   [
    1797265452.222209,
    "china oil refining send trump"
@@ -15385,6 +15380,14 @@
   [
    1798715401.0209315,
    "basically china cpi oil president prices remain stable"
+  ],
+  [
+   1798725651.541557,
+   "2026 bonds dec effective fed financial funds indexes juice rate"
+  ],
+  [
+   1798725653.4618976,
+   "2026 begun behind breaks coalition deploying drifting energy every financial financialjuice get headline houthis juice led market mines moment moving naval news real red saudi save sea seconds southern time yemen your"
   ]
  ],
  "opt_daily_embed": {
