@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3220008",
   "wscn:3220007",
   "wscn:3220016",
   "wscn:3220015",
@@ -1709,7 +1708,8 @@
   "wscn:3224545",
   "wscn:3224544",
   "wscn:3224549",
-  "wscn:3224548"
+  "wscn:3224548",
+  "wscn:3224550"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3654,7 +3654,7 @@
   "market_close:2026-12-31",
   "movers_post:2026-12-31"
  ],
- "earnings_last_check": 1798757910.1233113,
+ "earnings_last_check": 1798758589.2363605,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4102,7 +4102,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798756868.9447284,
+ "gas_last_check": 1798758116.0565553,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4216,7 +4216,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMilAFBVV95cUxOT3lqTERRZGJydG5hMTFlR09wMVZOeW9SQ1ZEbnFHUURQbW9obk1ETE10YU5SQXFVVS1LbFE4S3FGRTl5RGxCcVo1QUk2Zm9XNkFSS0pDN2E3TGQwdDJPWnBHdUtHdVJfWmVjcnNqelhBcEg1VllDV2xiOWhQWG9vXzdWblV4M29DWHhrTWtneDhtbks3",
   "gas:CBMipgFBVV95cUxNTlYta0czT0F5ZmFnclFqbTBXbF9JVFZnRE9PTExsZkJMeWRKU1lBSzVkak5hWExBNlR1RXUyc3hKTUlnbmpnTDZBbUxXQVpBTFVyRGFaLWtvNkVPc2laTlBRaEUzUU5uV2s4bmlYS0dZa3YzbTRFYWVwdHdKNkMtczFQUGdjNURFdENGckRSZGY0S1piODBFbmtndktEV0kwcGlLZlZR",
   "gas:CBMi7gFBVV95cUxOdkFuQm1pcWhOczhIOGduQjQ1Tk5SNjhVYU9Dcm9ET2dHN2VxVnRBYkxDSERpNmNmazZoeF83TlNrMWVXTkVVNTM1RXpDMlVlMEF6YkZnYkJUMmlZdnJMNkZuUTdnTVN4Ny03YjBEVTR1WmpLeG51OXVDYjFRX2NCakhmWGxWR2lKRFBfYjl1aDkzUGdiYy1fTXRwZjFLa0JYUHpBQnRwSUd1bjJzVUU1cGZISE0zSHYtSzJxc0pxOV9kUFdobHAzUUtmNGFfaTRXeDc5RFE4Y2RHb29WTWF5ZkprOEJNQnRIRUVJejJB",
   "gas:CBMiQkFVX3lxTFBqQWlud0tOSnhkWk4xN25Tb2t1aURfX1FFVVd2RklKaVNYNGRaVW14dTlaYzMyM1lZV2F0M1JnRnVVQQ",
@@ -5015,7 +5014,8 @@
   "gas:CBMizwFBVV95cUxOVlhMX0l5NmxlMG5LYkNteFFRTkpMa2xvQmg0QjBxQkhEZ295MDR0MXFTLUdmVExkVzVibkloT2RLTmZQZ1BSN1Z6dDE4QXNsWXJTWDRRWWpSU0pHbGJVQTBLZnZJUjlNdEY1QzlCZm9Kem1TYUpYXy1EVVlOZ2ZmZjhHN2xKdjlwVzR1eXVTUkp0NWhCVVFPel93SFVaa1NqczdCc3NyYU0wUDF1S2FUSkkzM1lLZ1lLeHQyOHhHbkVqaE93Q3RlM1pKZkRwRUE",
   "gas:CBMizAFBVV95cUxPUGVCM1NVaVdHSTVxcEdPc21FWjFQeGFhVnNvcTBES2stZ0VuRVNhcGhqcU1RT0lnek15YUd3LURwQmhXNlh1d0NSTlpTUmhYdXRYSlhOcXZlLTZjOUhZaGR3NXNGRGFyV2dRSHhqenZiQ2l5aVdHQ1RxUkVBS1N2Y05OR2tRYkZKNXVuNGtEVlNqNC1VU1VnUk9DNGZPQTM5dS1IZnVTdTNtb0s1RE9fS25Dbjl0cWVLNEw5Vk0ybHVwVXJ3YzVqOWZ6RjQ",
   "gas:CBMixwFBVV95cUxOVnYxTjM3WVNUNUl6TjhVb1VUYldyQ25uNDNXTnhycXJNRHd6U0h2aW5jLXZxeHd1bVhNTkg2ek03dWcyZUwtY1lUaWZoOE5ZUkw5SjlJTVplT0x4ZHoxWXUyV3lOVGxaY3QzVFJyenB3VnV2S3dzT0FzZUdWYU9vWTFFbml5YUJmbFA0a0FZc1UzUmVDMU1kWlJodVZDUzRRb1NXM1ZmV0s0RjlkWEk4WjlKbk1fR1NFNl82UHpQSktra0ZrN3o4",
-  "gas:CBMimwFBVV95cUxOZW9NTllKdnFSZDNxakxra0RJTzd0T2VzUnBtQ2d5Sk1Vb1d6YmxmMEtJQVJmWHVobEtHSjk4bGVRZ1QyRnpVaVB3X1dLNF9NRllnX0FpUjJUYlh2TXdXR0ZkSHdvSHhmNWoyNERMVFlWTkg3NnMySmhmOE93UXA3dnFxQUFoSXNKNGZfTFRPZmtrenR1T3lEUENNVQ"
+  "gas:CBMimwFBVV95cUxOZW9NTllKdnFSZDNxakxra0RJTzd0T2VzUnBtQ2d5Sk1Vb1d6YmxmMEtJQVJmWHVobEtHSjk4bGVRZ1QyRnpVaVB3X1dLNF9NRllnX0FpUjJUYlh2TXdXR0ZkSHdvSHhmNWoyNERMVFlWTkg3NnMySmhmOE93UXA3dnFxQUFoSXNKNGZfTFRPZmtrenR1T3lEUENNVQ",
+  "gas:CBMiY0FVX3lxTE9mMzVaRTBTcFhJM1VyeWxucV9yT2JyMGd3Y1Y4eWROWlFHV3BOck5YZDFWbVpvN1JQM2JKZHdLQmEwSG4zczJGR3F3QmJlNGc5VXF0Y2diWlhDdzVXNFJOV0dzRQ"
  ],
  "shows_last_day": "2026-12-31",
  "shows_init": "2026-10-22",
@@ -7387,10 +7387,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154423",
-  "tg:FinancialJuice/154425",
-  "tg:FinancialJuice/154424",
-  "tg:FinancialJuice/154426",
   "tg:FinancialJuice/154430",
   "tg:FinancialJuice/154429",
   "tg:FinancialJuice/154428",
@@ -8186,14 +8182,14 @@
   "tg:FinancialJuice/155228",
   "tg:FinancialJuice/155227",
   "tg:FinancialJuice/155226",
-  "tg:FinancialJuice/155229"
+  "tg:FinancialJuice/155229",
+  "tg:FinancialJuice/155233",
+  "tg:FinancialJuice/155232",
+  "tg:FinancialJuice/155231",
+  "tg:FinancialJuice/155230"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798227363.3332574,
-   "一处|主党|了位|于科|伊拉|位于|克真|党旅|军基|击了|周四|四袭|基地|处美|威特|拉克|旅该|特的|的一|真主|科威|组织|织周|美军|袭击|该组"
-  ],
   [
    1798230884.9661386,
    "00|0万|0天|0训|13|16|20|22|2万|2模|30|36|4量|6万|6为|AI|B3|BF|Ba|CX|Ep|F1|FP|GB|GP|IB|I研|I训|Li|MA|NV|O创|P4|PC|PU|SP|Sp|To|U之|VF|VL|XO|XS|ac|as|ce|ch|e2|eX|en|hA|in|ke|k和|nE|nk|oc|ok|pa|po|se|一步|万亿|万块|上调|不稳|中星|为微|为最|为此|主要|之间|了计|于A|人马|亿T|亿参|仅需|仍以|仍是|仍有|他指|以B|以太|优化|伟达|传输|估算|低计|信优|信效|倍马|值并|充足|克此|克随|公司|其中|决连|出目|创始|利用|前表|前计|前训|包开|化N|化技|卫星|即可|参数|及大|可利|司仅|后进|员估|和以|和数|团队|块英|型的|型训|处理|大规|天即|太网|始人|定和|宽及|对充|将卫|层有|带宽|并优|并指|应用|度未|开销|微软|成为|技术|指出|据包|据量|接不|支撑|故障|效率|效解|数倍|数据|数模|斯克|时间|星网|星链|是主|最低|有效|有望|望进|未来|术并|术应|术支|来采|模型|模训|模集|次大|此前|此次|步上|步缩|源相|率仍|率网|理仍|瓶颈|用2|用N|用于|的故|的数|的通|的重|目前|相对|短训|研究|示公|稳定|究员|算值|算精|算该|算资|算量|精度|约1|约为|练3|练仍|练数|练时|练的|练网|练计|络层|络带|络通|缩短|网传|网络|群的|英伟|表示|要技|要瓶|规模|解决|计算|训练|该训|调了|资源|足G|软M|输效|达G|进一|连接|通信|采用|重要|量估|量化|量约|链团|销问|问题|间他|间的|队将|随后|障处|集群|需2|颈其|题成|马斯"
@@ -11389,12 +11385,13 @@
   [
    1798757667.4556088,
    "00|01|02|06|07|08|0指|10|11|13|16|17|18|1加|1耐|1财|20|23|24|25|26|29|2R|2表|32|33|34|35|37|38|42|43|46|47|49|4S|4第|4美|4跌|50|52|54|55|58|59|5惠|61|64|69|6年|6派|71|74|75|76|7O|7迈|80|81|82|85|8A|8表|8西|92|95|98|9希|9波|9甲|AM|Ad|Bl|Co|D涨|E涨|Fo|HP|In|MD|Ok|PE|Re|Ro|Sa|al|as|a戴|ba|be|bi|ce|dd|di|do|d跌|ed|es|et|e跌|fo|ho|in|it|kt|le|lo|m能|nb|ne|nh|nt|ob|od|oi|om|oo|or|rc|rt|se|sf|ta|ti|tu|t美|t跌|ui|一太|上涨|下跌|与H|中莫|交易|光科|克跌|八A|分股|券商|前奈|前网|加密|商R|国雅|士顿|太阳|奈飞|威尔|学跌|宝跌|密货|少涨|尔科|币交|希捷|幅靠|年标|德纳|惠与|成分|戴尔|所C|所有|技B|技涨|技闪|拓网|指数|据涨|捷I|捷科|数据|数的|文跌|易所|普5|有成|标普|波士|派拓|涨1|涨7|涨8|源至|现第|现靠|甲骨|的所|科学|科技|第一|第八|累计|红券|纳累|络F|网红|网络|美光|美国|耐克|股中|能源|能跌|至少|莫德|表现|西部|计上|计下|财捷|货币|跌3|跌4|跌5|跌幅|迈威|迪至|部数|闪迪|阳能|雅宝|靠前|顿科|飞累|骨文"
+  ],
+  [
+   1798758286.6957502,
+   "不犹|业卡|些关|产业|全没|关税|加拿|北美|卡尼|取适|在认|地采|大总|大正|完全|审查|害北|将损|将毫|尼关|尼加|尼将|当行|总理|拿大|损害|措施|施完|有道|查这|正在|毫不|汽车|没有|犹豫|理关|理卡|真审|税卡|税将|税措|美汽|行动|认真|豫地|车产|这些|适当|道理|采取"
   ]
  ],
  "futu": [
-  "futu:1008581473",
-  "futu:1008581467",
-  "futu:1008581440",
   "futu:1008581354",
   "futu:1008581282",
   "futu:1008582806",
@@ -12191,17 +12188,12 @@
   "futu:1008712894",
   "futu:1008712638",
   "futu:1008713067",
-  "futu:1008712936"
+  "futu:1008712936",
+  "futu:1008713428",
+  "futu:1008713367",
+  "futu:1008713362"
  ],
  "news_recent": [
-  [
-   1797273893.6854534,
-   "bloomberg enters housing market recession"
-  ],
-  [
-   1797274764.5105722,
-   "cooperation releases sanctions statement treasury"
-  ],
   [
    1797275061.9510796,
    "$aapl altman apple burnham cook met openai sam tim"
@@ -15393,6 +15385,14 @@
   [
    1798755828.5634167,
    "agreement auditors engage external house labs safety semafor under white"
+  ],
+  [
+   1798758110.300573,
+   "breach canada carney commitments completely measures mexico pact tariff under unjustified"
+  ],
+  [
+   1798758113.2074575,
+   "act businesses canada canadian carney closely examining imposed protect tariffs workers"
   ]
  ],
  "opt_daily_embed": {
