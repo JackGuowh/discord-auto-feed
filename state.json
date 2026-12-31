@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798744188.6210854,
+ "congress_last_check": 1798746045.3079522,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3652,7 +3652,7 @@
   "market_fg:2026-12-31",
   "movers_pre:2026-12-31"
  ],
- "earnings_last_check": 1798745850.1766968,
+ "earnings_last_check": 1798746762.033289,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7385,8 +7385,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154394",
-  "tg:FinancialJuice/154406",
   "tg:FinancialJuice/154405",
   "tg:FinancialJuice/154404",
   "tg:FinancialJuice/154403",
@@ -8184,7 +8182,9 @@
   "tg:FinancialJuice/155205",
   "tg:FinancialJuice/155204",
   "tg:FinancialJuice/155203",
-  "tg:FinancialJuice/155202"
+  "tg:FinancialJuice/155202",
+  "tg:FinancialJuice/155210",
+  "tg:FinancialJuice/155209"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11390,9 +11390,6 @@
   ]
  ],
  "futu": [
-  "futu:1008570358",
-  "futu:1008570088",
-  "futu:1008569783",
   "futu:1008569545",
   "futu:1008569406",
   "futu:1008569352",
@@ -12189,13 +12186,12 @@
   "futu:1008706580",
   "futu:1008706518",
   "futu:1008706515",
-  "futu:1008706477"
+  "futu:1008706477",
+  "futu:1008706883",
+  "futu:1008706877",
+  "futu:1008706694"
  ],
  "news_recent": [
-  [
-   1797270610.8941765,
-   "across but covered expects fitch growth hikes home limited markets next offer price ratings relief remain slower subdued year"
-  ],
   [
    1797270966.75833,
    "$nvda altman amodei anthropic apple attend cook dario dinner elon g20 google haung invited jensen leaders major musk news not nvidia openai pichai president representatives sam set source spacex sundar tech terminal tesla tim tonight trump world"
@@ -15391,6 +15387,10 @@
   [
    1798745846.4082868,
    "2021 2026 crude futures rise since"
+  ],
+  [
+   1798746041.9260373,
+   "$90 bbl brent crude futures settle"
   ]
  ],
  "opt_daily_embed": {
