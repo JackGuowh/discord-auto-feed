@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43188",
   "truth:https://www.trumpstruth.org/statuses/43189",
   "truth:https://www.trumpstruth.org/statuses/43190",
   "truth:https://www.trumpstruth.org/statuses/43191",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44126",
   "truth:https://www.trumpstruth.org/statuses/44128",
   "truth:https://www.trumpstruth.org/statuses/44127",
-  "truth:https://www.trumpstruth.org/statuses/44129"
+  "truth:https://www.trumpstruth.org/statuses/44129",
+  "truth:https://www.trumpstruth.org/statuses/44131"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219865",
   "wscn:3219863",
   "wscn:3219862",
   "wscn:3219861",
@@ -1709,7 +1708,8 @@
   "wscn:3224396",
   "wscn:3224395",
   "wscn:3223989",
-  "wscn:3224402"
+  "wscn:3224402",
+  "wscn:3224406"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798724093.8885252,
+ "congress_last_check": 1798725904.2046402,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3652,7 +3652,7 @@
   "market_fg:2026-12-31",
   "movers_pre:2026-12-31"
  ],
- "earnings_last_check": 1798725761.6852064,
+ "earnings_last_check": 1798726563.5227833,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4100,7 +4100,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798724776.333255,
+ "gas_last_check": 1798726022.707134,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6448,7 +6448,6 @@
   "tg:disclosetv/22527"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45954",
   "tg:insiderpaper/45953",
   "tg:insiderpaper/45952",
   "tg:insiderpaper/45951",
@@ -7247,7 +7246,8 @@
   "tg:insiderpaper/46798",
   "tg:insiderpaper/46799",
   "tg:insiderpaper/46800",
-  "tg:insiderpaper/46801"
+  "tg:insiderpaper/46801",
+  "tg:insiderpaper/46802"
  ],
  "opt_daily": "2026-12-30",
  "opt_flow_last": 1793045302.4056692,
@@ -8185,10 +8185,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798119878.0521433,
-   "07|10|11|16|66|6亿|76|Gl|IP|O寻|PO|Qu|al|ba|es|lo|l申|ob|st|tG|ue|亿卢|亿美|公司|务公|卢比|印度|司Q|合1|多1|寻求|工程|度I|折合|服务|比折|求融|申请|程服|美元|至多|融资|请印|资至"
-  ],
   [
    1798119961.0626,
    "00|0亿|36|40|45|50|65|一座|一笔|三美|亚利|亿美|亿至|他获|价值|值3|元当|元的|克萨|再建|划在|利桑|厂同|厂投|台积|同时|周三|国总|在亚|在得|地得|地时|将落|州再|州建|工厂|座价|座工|建一|建设|当地|得克|得州|总统|悉还|或达|投资|斯州|时他|时间|普台|普称|有一|朗普|桑那|模4|正在|片工|特朗|电正|电计|的芯|的项|目将|积电|称台|笔规|统特|美元|美国|至4|芯片|获悉|萨斯|落地|规模|计划|设一|资额|达4|还有|那州|间周|项目|额或"
@@ -11384,11 +11380,13 @@
   [
    1798725757.7635643,
    "0点|1日|1月|7年|SU|U7|即将|定色|将开|小米|年度|度限|开售|日0|月1|汽车|点即|米S|米汽|紫1|色薰|草紫|薰衣|衣草|车小|限定"
+  ],
+  [
+   1798726139.240326,
+   "0之|0日|12|14|1上|20|21|2月|30|41|42|4之|FR|OF|R报|SO|一天|上个|个交|之前|交易|保隔|储数|利率|前一|国纽|基金|夜融|天报|报4|担保|据上|据美|效的|数据|日1|日担|日有|易日|月3|有效|率S|率报|的联|约联|纽约|美国|联储|联邦|融资|资利|邦基|金利|隔夜"
   ]
  ],
  "futu": [
-  "futu:1008553372",
-  "futu:1008553281",
   "futu:1008553230",
   "futu:1008552520",
   "futu:1008555260",
@@ -12186,7 +12184,9 @@
   "futu:1008692449",
   "futu:1008692258",
   "futu:1008692238",
-  "futu:1008692232"
+  "futu:1008692232",
+  "futu:1008693047",
+  "futu:1008692926"
  ],
  "news_recent": [
   [
