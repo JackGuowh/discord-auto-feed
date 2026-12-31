@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15899",
   "tg:WatcherGuru/15900",
   "tg:WatcherGuru/15901",
   "tg:WatcherGuru/15903",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/17006",
   "tg:WatcherGuru/17007",
   "tg:WatcherGuru/17009",
-  "tg:WatcherGuru/17010"
+  "tg:WatcherGuru/17010",
+  "tg:WatcherGuru/17012"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3650,7 +3650,7 @@
   "market_close:2026-12-30",
   "movers_post:2026-12-30"
  ],
- "earnings_last_check": 1798687286.5303075,
+ "earnings_last_check": 1798688084.2417583,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4098,7 +4098,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798686531.0110312,
+ "gas_last_check": 1798687783.3633635,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11383,11 +11383,6 @@
   ]
  ],
  "futu": [
-  "futu:1008501094",
-  "futu:1008501060",
-  "futu:1008501020",
-  "futu:1008501699",
-  "futu:1008501688",
   "futu:1008502454",
   "futu:1008502165",
   "futu:1008501850",
@@ -12182,7 +12177,12 @@
   "futu:1008639421",
   "futu:1008641455",
   "futu:1008640971",
-  "futu:1008640396"
+  "futu:1008640396",
+  "futu:1008642068",
+  "futu:1008642022",
+  "futu:1008641826",
+  "futu:1008641544",
+  "futu:1008641494"
  ],
  "news_recent": [
   [
