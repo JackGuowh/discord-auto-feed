@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219832",
   "wscn:3219831",
   "wscn:3219830",
   "wscn:3219829",
@@ -1709,7 +1708,8 @@
   "wscn:3223923",
   "wscn:3223926",
   "wscn:3223955",
-  "wscn:3223956"
+  "wscn:3223956",
+  "wscn:3223977"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3650,7 +3650,7 @@
   "market_close:2026-12-30",
   "movers_post:2026-12-30"
  ],
- "earnings_last_check": 1798700184.155887,
+ "earnings_last_check": 1798700864.1838195,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7378,24 +7378,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154333",
-  "tg:FinancialJuice/154332",
-  "tg:FinancialJuice/154331",
-  "tg:FinancialJuice/154330",
-  "tg:FinancialJuice/154343",
-  "tg:FinancialJuice/154342",
-  "tg:FinancialJuice/154341",
-  "tg:FinancialJuice/154340",
-  "tg:FinancialJuice/154339",
-  "tg:FinancialJuice/154338",
-  "tg:FinancialJuice/154358",
-  "tg:FinancialJuice/154357",
-  "tg:FinancialJuice/154356",
-  "tg:FinancialJuice/154355",
-  "tg:FinancialJuice/154354",
-  "tg:FinancialJuice/154353",
-  "tg:FinancialJuice/154352",
-  "tg:FinancialJuice/154351",
   "tg:FinancialJuice/154350",
   "tg:FinancialJuice/154349",
   "tg:FinancialJuice/154348",
@@ -8177,14 +8159,28 @@
   "tg:FinancialJuice/155136",
   "tg:FinancialJuice/155138",
   "tg:FinancialJuice/155137",
-  "tg:FinancialJuice/155139"
+  "tg:FinancialJuice/155139",
+  "tg:FinancialJuice/155157",
+  "tg:FinancialJuice/155156",
+  "tg:FinancialJuice/155155",
+  "tg:FinancialJuice/155154",
+  "tg:FinancialJuice/155153",
+  "tg:FinancialJuice/155152",
+  "tg:FinancialJuice/155151",
+  "tg:FinancialJuice/155150",
+  "tg:FinancialJuice/155149",
+  "tg:FinancialJuice/155148",
+  "tg:FinancialJuice/155147",
+  "tg:FinancialJuice/155146",
+  "tg:FinancialJuice/155145",
+  "tg:FinancialJuice/155144",
+  "tg:FinancialJuice/155143",
+  "tg:FinancialJuice/155142",
+  "tg:FinancialJuice/155141",
+  "tg:FinancialJuice/155140"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798108877.0953,
-   "中国|准在|助驾|台湾|国台|在中|展智|开展|报道|拉获|据报|斯拉|智能|测试|湾开|特斯|系统|统道|能辅|获准|路测|辅助|道特|道路|驶系|驾驶"
-  ],
   [
    1798110299.620108,
    "AO|ET|ME|Me|O智|Pl|TA|aP|at|et|fo|la|ms|or|rm|sM|ta|tf|下令|令暂|停M|兰法|兰的|在荷|智能|暂停|法院|的销|眼镜|能眼|荷兰|销售|镜在|院下"
@@ -11380,22 +11376,13 @@
   [
    1798699016.371212,
    "FN|IF|N受|Sa|ap|el|hn|lo|ne|o通|ph|一在|上中|与常|且唯|个且|中国|中度|中重|乐在|乐英|于在|于治|人患|伏乐|伏利|体的|体阳|准该|利尤|利康|动性|单抗|受体|合适|名S|名阿|向型|品与|品名|品监|唯一|商品|国国|国家|国消|国获|在中|在常|型干|基础|家药|尤单|局批|已获|常规|干扰|度的|度系|度至|康中|康莎|性的|性红|性自|息近|患者|成人|扰素|批准|批用|批的|抗体|抗已|抗是|据阿|文商|斑狼|斯利|日莎|是首|治疗|活动|消息|狼疮|理局|用于|用名|疗中|疗基|疗联|疮成|疮据|的单|的活|的系|的靶|监督|督管|础上|管理|系统|素I|红斑|统性|者阿|联合|自身|至重|英文|药品|莎伏|获中|获批|规治|该药|身抗|近日|适用|通用|重度|阳性|阿伏|阿斯|靶向|首个"
+  ],
+  [
+   1798700617.8386004,
+   "0年|10|13|51|6个|上行|个基|债收|国1|国债|基点|年期|收益|期国|点至|率上|益率|美国|至5|行6"
   ]
  ],
  "futu": [
-  "futu:1008512554",
-  "futu:1008512144",
-  "futu:1008512084",
-  "futu:1008511898",
-  "futu:1008511899",
-  "futu:1008511775",
-  "futu:1008511747",
-  "futu:1008513079",
-  "futu:1008513035",
-  "futu:1008513028",
-  "futu:1008512987",
-  "futu:1008513646",
-  "futu:1008513595",
   "futu:1008513502",
   "futu:1008513152",
   "futu:1008514003",
@@ -12182,13 +12169,22 @@
   "futu:1008652231",
   "futu:1008653553",
   "futu:1008653038",
-  "futu:1008652939"
+  "futu:1008652939",
+  "futu:1008654734",
+  "futu:1008654702",
+  "futu:1008654619",
+  "futu:1008654572",
+  "futu:1008654526",
+  "futu:1008654435",
+  "futu:1008654397",
+  "futu:1008654388",
+  "futu:1008654365",
+  "futu:1008654353",
+  "futu:1008654354",
+  "futu:1008654144",
+  "futu:1008653798"
  ],
  "news_recent": [
-  [
-   1797264706.1266973,
-   "$750 $800 $ma mastercard price raises target ubs"
-  ],
   [
    1797264883.6954398,
    "$24 $lmt agreed arabia begin bln contract jets lockheed martin purchase saudi talks worth"
@@ -15384,6 +15380,10 @@
   [
    1798689888.813042,
    "$spcx build civilization elon moon musk spacex"
+  ],
+  [
+   1798700861.0649962,
+   "ban breached car china chinese economy foreign market ministry rules"
   ]
  ],
  "opt_daily_embed": {
