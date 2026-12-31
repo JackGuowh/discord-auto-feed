@@ -3650,7 +3650,7 @@
   "market_close:2026-12-30",
   "movers_post:2026-12-30"
  ],
- "earnings_last_check": 1798680049.238145,
+ "earnings_last_check": 1798680857.3571854,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4098,7 +4098,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798679123.505014,
+ "gas_last_check": 1798680374.1237803,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7378,11 +7378,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154309",
-  "tg:FinancialJuice/154329",
-  "tg:FinancialJuice/154328",
-  "tg:FinancialJuice/154327",
-  "tg:FinancialJuice/154326",
   "tg:FinancialJuice/154325",
   "tg:FinancialJuice/154324",
   "tg:FinancialJuice/154323",
@@ -8177,7 +8172,12 @@
   "tg:FinancialJuice/155111",
   "tg:FinancialJuice/155112",
   "tg:FinancialJuice/155113",
-  "tg:FinancialJuice/155114"
+  "tg:FinancialJuice/155114",
+  "tg:FinancialJuice/155119",
+  "tg:FinancialJuice/155118",
+  "tg:FinancialJuice/155117",
+  "tg:FinancialJuice/155116",
+  "tg:FinancialJuice/155115"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11383,21 +11383,6 @@
   ]
  ],
  "futu": [
-  "futu:1008494415",
-  "futu:1008494403",
-  "futu:1008495904",
-  "futu:1008495900",
-  "futu:1008495863",
-  "futu:1008495341",
-  "futu:1008496614",
-  "futu:1008496584",
-  "futu:1008496491",
-  "futu:1008496030",
-  "futu:1008497681",
-  "futu:1008497151",
-  "futu:1008497038",
-  "futu:1008498359",
-  "futu:1008498336",
   "futu:1008498321",
   "futu:1008498312",
   "futu:1008498310",
@@ -12182,7 +12167,22 @@
   "futu:1008629529",
   "futu:1008629515",
   "futu:1008629517",
-  "futu:1008629066"
+  "futu:1008629066",
+  "futu:1008630103",
+  "futu:1008630093",
+  "futu:1008630066",
+  "futu:1008630050",
+  "futu:1008630038",
+  "futu:1008629988",
+  "futu:1008629852",
+  "futu:1008629734",
+  "futu:1008629727",
+  "futu:1008629724",
+  "futu:1008629725",
+  "futu:1008629665",
+  "futu:1008629599",
+  "futu:1008629561",
+  "futu:1008629558"
  ],
  "news_recent": [
   [
