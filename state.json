@@ -86,8 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43191",
-  "truth:https://www.trumpstruth.org/statuses/43196",
   "truth:https://www.trumpstruth.org/statuses/43197",
   "truth:https://www.trumpstruth.org/statuses/43198",
   "truth:https://www.trumpstruth.org/statuses/43199",
@@ -885,7 +883,9 @@
   "truth:https://www.trumpstruth.org/statuses/44129",
   "truth:https://www.trumpstruth.org/statuses/44131",
   "truth:https://www.trumpstruth.org/statuses/44132",
-  "truth:https://www.trumpstruth.org/statuses/44133"
+  "truth:https://www.trumpstruth.org/statuses/44133",
+  "truth:https://www.trumpstruth.org/statuses/44134",
+  "truth:https://www.trumpstruth.org/statuses/44135"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3219960",
-  "wscn:3219958",
-  "wscn:3219967",
   "wscn:3219964",
   "wscn:3219963",
   "wscn:3219969",
@@ -1709,7 +1706,10 @@
   "wscn:3224497",
   "wscn:3224496",
   "wscn:3224502",
-  "wscn:3224501"
+  "wscn:3224501",
+  "wscn:3224505",
+  "wscn:3224504",
+  "wscn:3224503"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3652,7 +3652,7 @@
   "market_fg:2026-12-31",
   "movers_pre:2026-12-31"
  ],
- "earnings_last_check": 1798745106.2376757,
+ "earnings_last_check": 1798745850.1766968,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4100,7 +4100,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798744566.4176161,
+ "gas_last_check": 1798745786.704459,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -7385,13 +7385,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154401",
-  "tg:FinancialJuice/154400",
-  "tg:FinancialJuice/154399",
-  "tg:FinancialJuice/154398",
-  "tg:FinancialJuice/154397",
-  "tg:FinancialJuice/154396",
-  "tg:FinancialJuice/154395",
   "tg:FinancialJuice/154394",
   "tg:FinancialJuice/154406",
   "tg:FinancialJuice/154405",
@@ -8184,22 +8177,17 @@
   "tg:FinancialJuice/155199",
   "tg:FinancialJuice/155198",
   "tg:FinancialJuice/155200",
-  "tg:FinancialJuice/155201"
+  "tg:FinancialJuice/155201",
+  "tg:FinancialJuice/155208",
+  "tg:FinancialJuice/155207",
+  "tg:FinancialJuice/155206",
+  "tg:FinancialJuice/155205",
+  "tg:FinancialJuice/155204",
+  "tg:FinancialJuice/155203",
+  "tg:FinancialJuice/155202"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798151054.9863775,
-   "一段|一直|下来|不能|东西|么他|什么|他们|们不|们将|们沟|任何|会发|何具|具有|击性|务卿|卿鲁|及古|发生|古巴|和他|国务|国总|在和|声称|奥一|将看|巴问|性的|总统|我们|拥有|接下|攻击|时间|普谈|有任|有攻|朗普|来一|段时|比奥|沟通|特朗|生什|的东|直在|看接|看看|称国|统特|美国|能拥|谈及|通我|问题|间会|题声|鲁比"
-  ],
-  [
-   1798151115.8226092,
-   "不了|不守|了多|伊朗|国总|在不|多久|如果|存在|它存|守规|总统|普如|朗不|朗普|果伊|特朗|矩它|统特|美国|规矩"
-  ],
-  [
-   1798151435.9454255,
-   "07|09|0中|0日|11|12|1月|1至|2月|30|73|93|CP|I全|PI|上工|下均|业企|业利|业率|东京|中国|为北|了解|京C|京时|以上|以下|企业|休市|信小|全天|关注|内请|利润|加拿|北京|印度|历了|周日|国1|国加|国印|国美|国英|地休|均为|多地|大巴|天韩|失业|小程|工业|巴西|市周|序搜|度德|微信|德国|才求|拿大|提醒|搜索|日0|日内|日本|时间|更多|月东|月失|月规|本1|模以|比1|求才|求职|注以|润微|点关|率求|程序|等多|索见|美国|职比|至1|英国|西等|见闻|规模|解更|请重|醒日|重点|间0|闻历|韩国"
-  ],
   [
    1798151555.887445,
    "于我|但部|决于|出口|分细|制法|取决|口管|国总|将签|总统|普将|朗普|案但|法案|特朗|签署|管制|细节|统特|署出|美国|节取|部分"
@@ -11387,14 +11375,21 @@
   [
    1798744805.0754905,
    "1日|31|一艘|东发|两艘|中一|事件|些时|以东|以北|以西|件当|伊斯|伊朗|候四|兰革|其中|兹海|军表|则在|北发|卫队|发生|另一|另外|命卫|四艘|四起|在盖|在霍|地时|外两|天早|央视|奈姆|姆岛|尔木|岛以|峡以|峡附|并起|当地|当天|斯兰|日晚|早些|时候|时间|晚伊|朗伊|朗称|木兹|油轮|海军|海峡|火另|火央|炸事|炸其|炸另|炸并|爆炸|生四|生爆|盖奈|示当|称霍|艘则|艘在|艘油|表示|西发|起油|起火|轮在|轮爆|近发|间3|队海|附近|霍尔|革命"
+  ],
+  [
+   1798745482.5901835,
+   "08|0美|12|1月|24|26|28|2月|31|49|68|6美|7美|80|86|87|89|90|96|99|EX|I2|ME|NY|TI|WT|X1|X2|YM|万英|仑N|位N|元加|元桶|元百|加仑|单位|原油|取暖|天然|报2|报3|报8|收报|暖油|月原|月取|月天|月汽|期货|桶N|气期|汽油|油期|热单|然气|百万|美元|英热|货收"
+  ],
+  [
+   1798745782.6185427,
+   "BC|C新|NB|为目|人机|他已|他的|以他|以色|列情|取以|古巴|可能|听取|园为|国总|对N|已听|巴无|庄园|总统|情报|报情|报显|报简|新闻|无人|显示|普对|朗普|机可|海湖|湖庄|特朗|的海|目标|示他|示古|简报|统特|美国|能以|色列|表示|闻表"
+  ],
+  [
+   1798745842.8174589,
+   "02|1创|1年|20|21|26|31|6年|CE|E棉|IC|上涨|以来|佳年|创2|年上|年以|年度|度表|最佳|期货|来最|棉花|涨超|花期|表现|货2|超过|过3"
   ]
  ],
  "futu": [
-  "futu:1008568357",
-  "futu:1008568069",
-  "futu:1008567904",
-  "futu:1008567861",
-  "futu:1008567834",
   "futu:1008570358",
   "futu:1008570088",
   "futu:1008569783",
@@ -12189,29 +12184,14 @@
   "futu:1008706289",
   "futu:1008706203",
   "futu:1008706102",
-  "futu:1008706079"
+  "futu:1008706079",
+  "futu:1008706628",
+  "futu:1008706580",
+  "futu:1008706518",
+  "futu:1008706515",
+  "futu:1008706477"
  ],
  "news_recent": [
-  [
-   1797269985.9548798,
-   "$aapl $tsla altman cook dinner fox g20 guest list musk tim"
-  ],
-  [
-   1797270102.6983712,
-   "$googl also amodei dinner fox g20 google guest list pichai"
-  ],
-  [
-   1797270166.8278284,
-   "$nvda dinner fox g20 guest huang jensen list not nvidia reps"
-  ],
-  [
-   1797270402.7215426,
-   "$aapl $googl $msft $tmus apple asks ballroom blumenthal comcast companies donations dozen exchange favorable google house including letters made microsoft mobile senator they treatment trump two white"
-  ],
-  [
-   1797270462.3663743,
-   "dampen fitch global high housing markets mortgage rates ratings"
-  ],
   [
    1797270610.8941765,
    "across but covered expects fitch growth hikes home limited markets next offer price ratings relief remain slower subdued year"
@@ -15391,6 +15371,26 @@
   [
    1798739942.983584,
    "$tsla gen humanoid officially optimus powered robot tesla unveils"
+  ],
+  [
+   1798745544.2649684,
+   "$80 barrel crude futures nymex settle wti"
+  ],
+  [
+   1798745546.793998,
+   "1286 diesel futures gallon jan nymex settle"
+  ],
+  [
+   1798745548.998223,
+   "6890 feb futures gas mmbtu nat nymex settle"
+  ],
+  [
+   1798745666.170454,
+   "2023 2026 around fall futures gas natural since worst year"
+  ],
+  [
+   1798745846.4082868,
+   "2021 2026 crude futures rise since"
   ]
  ],
  "opt_daily_embed": {
