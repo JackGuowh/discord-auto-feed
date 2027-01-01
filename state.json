@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43199",
   "truth:https://www.trumpstruth.org/statuses/43200",
   "truth:https://www.trumpstruth.org/statuses/43201",
   "truth:https://www.trumpstruth.org/statuses/43195",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44134",
   "truth:https://www.trumpstruth.org/statuses/44135",
   "truth:https://www.trumpstruth.org/statuses/44136",
-  "truth:https://www.trumpstruth.org/statuses/44137"
+  "truth:https://www.trumpstruth.org/statuses/44137",
+  "truth:https://www.trumpstruth.org/statuses/44138"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3220023",
   "wscn:3220020",
   "wscn:3220018",
   "wscn:3220027",
@@ -1709,7 +1708,8 @@
   "wscn:3224571",
   "wscn:3224569",
   "wscn:3224575",
-  "wscn:3224572"
+  "wscn:3224572",
+  "wscn:3224578"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3654,7 +3654,7 @@
   "market_close:2026-12-31",
   "movers_post:2026-12-31"
  ],
- "earnings_last_check": 1798770752.6229253,
+ "earnings_last_check": 1798771555.8094661,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7391,10 +7391,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154453",
-  "tg:FinancialJuice/154452",
-  "tg:FinancialJuice/154451",
-  "tg:FinancialJuice/154450",
   "tg:FinancialJuice/154449",
   "tg:FinancialJuice/154448",
   "tg:FinancialJuice/154447",
@@ -8190,22 +8186,14 @@
   "tg:FinancialJuice/155250",
   "tg:FinancialJuice/155249",
   "tg:FinancialJuice/155248",
-  "tg:FinancialJuice/155254"
+  "tg:FinancialJuice/155254",
+  "tg:FinancialJuice/155258",
+  "tg:FinancialJuice/155257",
+  "tg:FinancialJuice/155256",
+  "tg:FinancialJuice/155255"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798285137.0306656,
-   "38|8年|Ax|Ta|al|ar|co|ic|io|la|os|o翻|ri|xi|下终|主党|人T|位被|克萨|党人|党在|参议|国得|在该|州参|州长|席位|年的|得克|拿下|斯州|民主|白A|的空|空白|终结|结民|美国|翻转|萨斯|被民|议院|该州|转拿|达3|长达|院席"
-  ],
-  [
-   1798286052.5708623,
-   "0米|18|25|3天|50|8时|Ba|Ja|Za|ai|al|an|b其|di|id|i旗|ka|lJ|lZ|nk|no|ou|ub|下的|下知|与大|业工|主旅|之后|也无|事所|于事|于扎|从当|企业|伊拉|伊迪|作的|使馆|保持|储户|克真|其所|内取|内彻|再后|出各|南方|取出|各自|名企|后再|后悔|员工|周边|国大|在3|在扎|地时|大使|天内|少2|居民|属于|工作|工必|巴格|底离|当地|彻底|必须|悔也|户必|所有|扎伊|拉克|持至|方银|旅称|旗下|无济|时起|时间|最迟|有储|有在|期之|格达|民必|济于|的南|的员|的资|的距|真主|知名|离职|离隶|称巴|米的|美国|自的|至少|行B|资金|起与|距离|边居|达美|迟在|迪a|迪旗|逾期|金逾|银行|间1|隶属|须从|须在|须最|馆保|馆周"
-  ],
-  [
-   1798286734.0919144,
-   "下令|令在|伊拉|保措|克内|全境|全部|内政|国家|在巴|境部|安保|安全|家通|巴格|并收|报道|拉克|据国|措施|收紧|政部|格达|社报|紧安|署安|讯社|达全|通讯|道伊|部署|部长|部队|长下|队并"
-  ],
   [
    1798287794.2167776,
    "不容|任何|企图|伊拉|何企|克内|全稳|内政|国家|图破|坏安|威或|安全|定国|家权|容忍|忍任|或法|拉克|政部|权威|治的|法治|的行|破坏|稳定|绝不|行为|部绝"
@@ -11393,16 +11381,21 @@
   [
    1798770008.2034483,
    "02|12|1日|20|26|2月|31|6年|且可|使馆|依然|全形|全提|公共|公民|共场|再次|减少|势依|化建|发布|发生|变化|古巴|古美|可能|国公|国驻|在公|在古|地时|场所|境当|复杂|大使|央视|安全|少在|尽量|巴使|巴大|巴央|巴安|巴的|布安|年1|并考|建议|开古|当地|形势|所露|提醒|新闻|日美|时间|月3|杂且|次建|民尽|民考|然复|生变|的美|离境|离开|称古|美国|美驻|考虑|能迅|虑离|视新|议在|迅速|速发|醒称|量减|间2|露面|面并|馆再|馆发|驻古"
+  ],
+  [
+   1798770953.106044,
+   "An|Pa|Ra|ah|at|c工|hr|hu|ic|il|lP|l我|nt|op|pi|ro|th|ti|ul|一套|一整|一领|不大|不必|与所|主管|于如|些原|些数|人员|以及|们将|们正|们落|们需|任何|会逐|但会|何在|何审|何收|作关|作的|供大|供应|做法|免再|入避|全面|公布|关于|关系|再出|出现|则供|则可|删除|加在|原则|及如|发布|可能|合作|同时|向用|员配|和基|哪些|商的|善我|围不|在全|在审|在用|在这|域的|基础|增加|大但|大家|套关|如何|完善|实这|审查|家监|将公|将发|将向|将增|展工|工作|工程|布一|布任|并删|并将|应商|开展|必要|我们|户透|户隐|所有|投入|据以|据同|据我|据收|收集|数据|整类|方面|施投|时我|时范|明我|明说|有不|有供|果我|查与|查结|查自|正在|步完|步时|法并|现这|用户|的人|的原|的合|的数|监督|督我|础设|私方|程主|管R|类问|系并|结果|置和|能起|自身|范围|落实|要哪|要的|设施|说明|起步|身的|这一|这些|透明|逐步|避免|配置|问题|除所|隐私|集做|集这|需要|面审|面开|领域"
+  ],
+  [
+   1798770955.5973895,
+   "AN|An|NT|O公|TO|cA|hr|ic|nt|op|pi|ro|th|任何|何问|作关|供应|全面|公司|公布|关系|前正|发现|司目|合作|后对|商合|在发|在对|外公|审查|对外|对所|将在|并将|应商|所有|有供|查并|正在|现任|目前|系进|行全|进行|问题|面审|题后"
+  ],
+  [
+   1798771014.0616264,
+   "AN|An|NT|O公|TO|cA|hr|ic|nt|op|pi|ro|th|一套|保护|公司|公布|准则|则明|原则|司在|司将|在用|套原|将公|布一|户隐|护方|方面|明确|用户|的运|确公|私保|营准|运营|隐私|面的"
   ]
  ],
  "futu": [
-  "futu:1008589652",
-  "futu:1008589589",
-  "futu:1008591476",
-  "futu:1008591367",
-  "futu:1008590971",
-  "futu:1008590947",
-  "futu:1008590904",
   "futu:1008592798",
   "futu:1008592465",
   "futu:1008592334",
@@ -12195,25 +12188,16 @@
   "futu:1008718592",
   "futu:1008718421",
   "futu:1008718874",
-  "futu:1008718799"
+  "futu:1008718799",
+  "futu:1008719333",
+  "futu:1008719138",
+  "futu:1008719115",
+  "futu:1008719113",
+  "futu:1008719085",
+  "futu:1008719081",
+  "futu:1008719071"
  ],
  "news_recent": [
-  [
-   1797275891.1679385,
-   "aaa affirms canada credit ratings"
-  ],
-  [
-   1797275951.8338184,
-   "believe canada creditworthiness face geopolitical remain risk strong trade uncertainties"
-  ],
-  [
-   1797276086.1094592,
-   "agreed agreement bilateral friday g20 local media mexico president sheinbaum signed summit trade"
-  ],
-  [
-   1797276334.2013361,
-   "cftc derivatives discuss markets meet moving tokenization tomorrow trading"
-  ],
   [
    1797276693.7271018,
    "$77 barrel cents crude futures jan nymex settle wti"
@@ -15397,6 +15381,22 @@
   [
    1798767784.6842334,
    "eve lago mar musk now party rubio together trump walk year"
+  ],
+  [
+   1798770958.5804932,
+   "all anthropic company disclose findings patil relationships reviewing vendor"
+  ],
+  [
+   1798771017.1488998,
+   "anthropic approach company guidelines patil privacy release user"
+  ],
+  [
+   1798771075.0441346,
+   "anthropic auditing collection data eliminating information methods own patil unnecessary"
+  ],
+  [
+   1798771077.1827042,
+   "anthropic area boosting hiring infrastructure investments patil"
   ]
  ],
  "opt_daily_embed": {
