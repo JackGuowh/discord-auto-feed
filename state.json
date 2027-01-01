@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798766305.497505,
+ "congress_last_check": 1798768145.8520849,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3654,7 +3654,7 @@
   "market_close:2026-12-31",
   "movers_post:2026-12-31"
  ],
- "earnings_last_check": 1798767526.2443416,
+ "earnings_last_check": 1798768391.7237973,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4102,7 +4102,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798766726.158209,
+ "gas_last_check": 1798767966.0775957,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6451,7 +6451,9 @@
   "tg:disclosetv/22525",
   "tg:disclosetv/22526",
   "tg:disclosetv/22527",
-  "tg:disclosetv/22528"
+  "tg:disclosetv/22528",
+  "tg:disclosetv/22530",
+  "tg:disclosetv/22529"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45949",
@@ -11393,8 +11395,6 @@
   ]
  ],
  "futu": [
-  "futu:1008586711",
-  "futu:1008586061",
   "futu:1008588079",
   "futu:1008587789",
   "futu:1008587609",
@@ -12192,13 +12192,11 @@
   "futu:1008717100",
   "futu:1008717055",
   "futu:1008717050",
-  "futu:1008717525"
+  "futu:1008717525",
+  "futu:1008717781",
+  "futu:1008717776"
  ],
  "news_recent": [
-  [
-   1797275061.9510796,
-   "$aapl altman apple burnham cook met openai sam tim"
-  ],
   [
    1797275891.1679385,
    "aaa affirms canada credit ratings"
@@ -15394,6 +15392,10 @@
   [
    1798758113.2074575,
    "act businesses canada canadian carney closely examining imposed protect tariffs workers"
+  ],
+  [
+   1798767784.6842334,
+   "eve lago mar musk now party rubio together trump walk year"
   ]
  ],
  "opt_daily_embed": {
