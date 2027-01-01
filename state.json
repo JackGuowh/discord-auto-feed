@@ -3654,7 +3654,7 @@
   "market_close:2026-12-31",
   "movers_post:2026-12-31"
  ],
- "earnings_last_check": 1798794060.6491256,
+ "earnings_last_check": 1798794859.5428257,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -7391,7 +7391,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154447",
   "tg:FinancialJuice/154446",
   "tg:FinancialJuice/154445",
   "tg:FinancialJuice/154458",
@@ -8190,7 +8189,8 @@
   "tg:FinancialJuice/155256",
   "tg:FinancialJuice/155255",
   "tg:FinancialJuice/155259",
-  "tg:FinancialJuice/155260"
+  "tg:FinancialJuice/155260",
+  "tg:FinancialJuice/155261"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11396,14 +11396,6 @@
   ]
  ],
  "futu": [
-  "futu:1008603998",
-  "futu:1008604018",
-  "futu:1008603812",
-  "futu:1008603771",
-  "futu:1008603670",
-  "futu:1008603624",
-  "futu:1008603622",
-  "futu:1008603628",
   "futu:1008603627",
   "futu:1008603635",
   "futu:1008603633",
@@ -12195,13 +12187,17 @@
   "futu:1008726352",
   "futu:1008726324",
   "futu:1008726322",
-  "futu:1008726233"
+  "futu:1008726233",
+  "futu:1008726559",
+  "futu:1008726558",
+  "futu:1008726539",
+  "futu:1008726536",
+  "futu:1008726514",
+  "futu:1008726487",
+  "futu:1008726429",
+  "futu:1008726419"
  ],
  "news_recent": [
-  [
-   1797276695.8211854,
-   "3373 futures gallon gasoline jan nymex settle"
-  ],
   [
    1797276751.268349,
    "9390 futures gas jan mmbtu nat nymex settle"
@@ -15397,6 +15393,10 @@
   [
    1798774215.3850968,
    "$ant all anthropic audit collection data expose invasive issues launches multiple one practices privacy researchers user week"
+  ],
+  [
+   1798794797.7862716,
+   "bureau cpi december pakistan rises statistics"
   ]
  ],
  "opt_daily_embed": {
