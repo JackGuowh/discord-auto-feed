@@ -3654,7 +3654,7 @@
   "market_close:2026-12-31",
   "movers_post:2026-12-31"
  ],
- "earnings_last_check": 1798799677.8373096,
+ "earnings_last_check": 1798800477.386404,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4102,7 +4102,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798798813.539572,
+ "gas_last_check": 1798800058.5611157,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6457,7 +6457,6 @@
   "tg:disclosetv/22531"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45946",
   "tg:insiderpaper/45979",
   "tg:insiderpaper/45978",
   "tg:insiderpaper/45977",
@@ -7256,7 +7255,8 @@
   "tg:insiderpaper/46806",
   "tg:insiderpaper/46807",
   "tg:insiderpaper/46808",
-  "tg:insiderpaper/46809"
+  "tg:insiderpaper/46809",
+  "tg:insiderpaper/46810"
  ],
  "opt_daily": "2026-12-31",
  "opt_flow_last": 1793045302.4056692,
@@ -7391,10 +7391,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154459",
-  "tg:FinancialJuice/154461",
-  "tg:FinancialJuice/154460",
-  "tg:FinancialJuice/154467",
   "tg:FinancialJuice/154466",
   "tg:FinancialJuice/154465",
   "tg:FinancialJuice/154464",
@@ -8190,7 +8186,11 @@
   "tg:FinancialJuice/155263",
   "tg:FinancialJuice/155262",
   "tg:FinancialJuice/155265",
-  "tg:FinancialJuice/155264"
+  "tg:FinancialJuice/155264",
+  "tg:FinancialJuice/155269",
+  "tg:FinancialJuice/155268",
+  "tg:FinancialJuice/155267",
+  "tg:FinancialJuice/155266"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11396,10 +11396,6 @@
   ]
  ],
  "futu": [
-  "futu:1008607445",
-  "futu:1008607223",
-  "futu:1008607192",
-  "futu:1008607954",
   "futu:1008607899",
   "futu:1008607884",
   "futu:1008607715",
@@ -12195,7 +12191,11 @@
   "futu:1008727734",
   "futu:1008727680",
   "futu:1008727642",
-  "futu:1008727641"
+  "futu:1008727641",
+  "futu:1008728102",
+  "futu:1008728089",
+  "futu:1008728087",
+  "futu:1008728085"
  ],
  "news_recent": [
   [
