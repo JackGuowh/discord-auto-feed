@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15918",
   "tg:WatcherGuru/15916",
   "tg:WatcherGuru/15914",
   "tg:WatcherGuru/15912",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/17020",
   "tg:WatcherGuru/17019",
   "tg:WatcherGuru/17024",
-  "tg:WatcherGuru/17022"
+  "tg:WatcherGuru/17022",
+  "tg:WatcherGuru/17025"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3654,7 +3654,7 @@
   "market_close:2026-12-31",
   "movers_post:2026-12-31"
  ],
- "earnings_last_check": 1798773953.1928918,
+ "earnings_last_check": 1798774833.39913,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4102,7 +4102,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798772915.9794838,
+ "gas_last_check": 1798774154.2189858,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -12199,10 +12199,6 @@
  ],
  "news_recent": [
   [
-   1797276693.7271018,
-   "$77 barrel cents crude futures jan nymex settle wti"
-  ],
-  [
    1797276695.8211854,
    "3373 futures gallon gasoline jan nymex settle"
   ],
@@ -15397,6 +15393,10 @@
   [
    1798771077.1827042,
    "anthropic area boosting hiring infrastructure investments patil"
+  ],
+  [
+   1798774215.3850968,
+   "$ant all anthropic audit collection data expose invasive issues launches multiple one practices privacy researchers user week"
   ]
  ],
  "opt_daily_embed": {
