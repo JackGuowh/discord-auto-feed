@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43200",
   "truth:https://www.trumpstruth.org/statuses/43201",
   "truth:https://www.trumpstruth.org/statuses/43195",
   "truth:https://www.trumpstruth.org/statuses/43194",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44135",
   "truth:https://www.trumpstruth.org/statuses/44136",
   "truth:https://www.trumpstruth.org/statuses/44137",
-  "truth:https://www.trumpstruth.org/statuses/44138"
+  "truth:https://www.trumpstruth.org/statuses/44138",
+  "truth:https://www.trumpstruth.org/statuses/44139"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3220035",
   "wscn:3220034",
   "wscn:3220033",
   "wscn:3220003",
@@ -1709,7 +1708,8 @@
   "wscn:3224608",
   "wscn:3224625",
   "wscn:3224639",
-  "wscn:3224642"
+  "wscn:3224642",
+  "wscn:3224649"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798812094.880885,
+ "congress_last_check": 1798813936.5898585,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3656,7 +3656,7 @@
   "market_fg:2027-01-01",
   "movers_pre:2027-01-01"
  ],
- "earnings_last_check": 1798813255.9337728,
+ "earnings_last_check": 1798814056.274549,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4104,7 +4104,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798812393.9192376,
+ "gas_last_check": 1798813639.0767462,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -8197,10 +8197,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1798330260.2327645,
-   "4E|8层|BM|E芯|HB|HY|KH|K海|M4|O已|SK|YO|一代|主动|产新|代8|以主|力士|动应|变化|士S|始量|客户|对客|层H|已开|应对|开始|户需|新一|求的|海力|片以|的变|芯片|量产|需求"
-  ],
-  [
    1798331715.8570838,
    "12|27|2G|2月|32|4E|7日|8层|AI|AM|BH|BM|DR|E开|E的|E该|E随|GB|Gb|HB|I基|I的|K海|M4|M产|M容|M裸|RA|SK|bD|一代|一需|下一|为8|了公|产1|产S|产品|产的|代超|体现|八颗|公司|力士|动量|化的|发并|变化|叠3|叠H|叠八|叠层|司对|向8|向A|启动|和堆|品H|品为|品垂|垂直|基础|堆叠|士完|士宣|士表|完成|客户|宣布|容量|对H|对这|层堆|层数|已启|已完|布已|并启|并已|应对|开发|性能|成H|成面|户对|数的|施演|日S|月2|极应|次量|正转|此次|求变|求正|海力|演进|片体|现了|的下|的产|的开|的积|的需|直堆|着A|础设|示此|积极|能D|表示|裸片|设施|该产|超高|转向|这一|进客|量产|量和|随着|需求|面向|颗3|高性"
   ],
@@ -11395,13 +11391,13 @@
   [
    1798810546.211645,
    "CN|NN|N的|Tr|X上|ee|en|e在|ne|re|上发|上所|发文|古巴|在X|在古|巴问|所有|文特|普称|有选|朗普|特朗|的T|称在|选项|都在|问题|项都|题上"
+  ],
+  [
+   1798813394.050526,
+   "02|0个|12|1日|20|26|2月|31|40|45|5个|5天|6年|8日|一名|一直|下线|业救|个因|个州|个由|为期|为网|于下|亚州|令美|以来|会保|但受|俄明|保障|停发|先前|入为|入紧|全美|兰州|关命|关网|击后|击目|击而|击都|前已|功但|华尔|发放|受此|吉尼|名联|后州|员的|命令|响多|因网|国华|国弗|国近|在马|堪萨|处于|多个|天的|失业|官员|宣布|密苏|尔街|尼亚|尽管|州先|州堪|州密|州已|州怀|州政|州的|州相|州陆|已暂|已有|布相|布进|年1|并非|府2|府运|引一|弗吉|影响|怀俄|态的|态这|急状|成为|成功|报援|报道|援引|攻击|放失|政府|救济|斯州|日以|日宣|日报|明州|是美|暂停|月3|月8|有马|期4|期第|来一|标尽|次攻|此影|每次|法报|济系|济金|状态|由州|的失|的州|的社|的紧|的说|目标|直处|相关|社会|站自|站遭|第5|管并|系统|紧急|线状|络攻|统成|统相|续颁|网站|网络|美国|美近|而宣|联邦|自2|苏里|营的|萨斯|街日|说法|运营|近4|近期|这是|进入|遇网|道全|遭遇|邦官|都成|里兰|里州|金在|陆续|障系|非每|颁布|马里"
   ]
  ],
  "futu": [
-  "futu:1008611700",
-  "futu:1008611662",
-  "futu:1008612649",
-  "futu:1008612644",
   "futu:1008612645",
   "futu:1008612646",
   "futu:1008612637",
@@ -12197,7 +12193,11 @@
   "futu:1008730482",
   "futu:1008730469",
   "futu:1008730687",
-  "futu:1008730670"
+  "futu:1008730670",
+  "futu:1008730801",
+  "futu:1008730799",
+  "futu:1008730797",
+  "futu:1008730760"
  ],
  "news_recent": [
   [
