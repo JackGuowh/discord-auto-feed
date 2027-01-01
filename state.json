@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15914",
   "tg:WatcherGuru/15912",
   "tg:WatcherGuru/15911",
   "tg:WatcherGuru/15921",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/17024",
   "tg:WatcherGuru/17022",
   "tg:WatcherGuru/17025",
-  "tg:WatcherGuru/17026"
+  "tg:WatcherGuru/17026",
+  "tg:WatcherGuru/17027"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3654,9 +3654,10 @@
   "market_close:2026-12-31",
   "movers_post:2026-12-31",
   "market_fg:2027-01-01",
-  "movers_pre:2027-01-01"
+  "movers_pre:2027-01-01",
+  "market_close:2027-01-01"
  ],
- "earnings_last_check": 1798838172.655487,
+ "earnings_last_check": 1798838855.0994878,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4104,7 +4105,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798837066.0655332,
+ "gas_last_check": 1798838315.203233,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4218,7 +4219,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMioAFBVV95cUxOM1FtdzNROWVnWWhsblRhMzZEWlo5OFpDZzJVVUVwSWR6NFc1MU8yVFJ1QVRBY1p4c3MyMUd2UnpUTVpqYXlJcTdJVFZGT3JLbUJFd2tWREpvU0FVelI5VWJxVy04akJBdWVHNXUySXF1NTFUazNiZmU5QzhBNnJFd240dGxhQUl5bG9iTlp2UUVIUlNZdHNvNVFiTE82OTM1",
   "gas:CBMiqAFBVV95cUxNbENNZkt0YzhKa2RUdDNCOHZCRVpLbkIwT2pkcUtaYmlSVE5JYm9BSi1Wb1QxVTRzZWxSNGVpWms3UnhBS2hzeEQteDJRUkpkaXkzRVc5OGZndVh0ZURnSWZFX3ltZ0NfT1dWR05MSnFYdEhRRlMxN1JaM0hqaG1jWnp5ZWdPc3l2dUExRVRFWGdsdDhVZFBrSkthNWVDZUpTMFdkUDRGUks",
   "gas:CBMipwFBVV95cUxOMjZjenZ1bzFfbHZHRzFvMTdjU2xNSVhvaHhnVzlSRXBiZUpoWXZmYVk4bHNrN2ZqemMxSWtDQkhFc3h5QXg2QnoxaTB3YXhLWHJ2alJxTXRCTFkwWGNqalg0VnR4WmFfNGhXdXEtNjhUOW50ZXBCdXM5SWpySTZIY3NfMHNoMW9hM0VOek84U1I1RDBTSHRsWE1paEdBOW1lREQ4R3N0MA",
   "gas:CBMiTkFVX3lxTFB3VjktaW12VW13Q3hxeVdDVHJrSUJPSzFnb2VhTDltc3ZBckFmd0VJQm1pT1lsT05UUVVuSmxpS3lCMDBLeFRUWHdaYzlwUQ",
@@ -5017,7 +5017,8 @@
   "gas:CBMimAFBVV95cUxOa2ZZWlVENHpRdl9XRzQzVGVVekxDQ2prMXcyYlNPZi1EN2RDOERUcU5hTGVxRGJDdEF0d1ppNVlKTDRWSFRWVHNQU0JHLTR0aXo0ek5ZVVdqbzM0N3ZYX2psWVNoN3NpQjZwcnpFZTV0Yi1VSjhISGFpV3hOYTlYM3JQSWhVWjBOakxselRDb2dlVzd4WE94UA",
   "gas:CBMihgJBVV95cUxQMDB6bGtWbUdTWWVTUDFqeUhEOEU3WVg5aUZDM2xiZlNCWE95amhxV055RjVxUFJMS2hhS1RSSENaUUw3Y2N3S25XUDFMUzRSdkFDa0RCUTlGUHRfblJnZktSdmoyZzhJNGpfa0VyeHRlVWp6a1hZQkZnUkxJb1lWbVZmT3FvUmRjQ1NLU2JSS0MybVN0ZGZGbmVZTUU2RmMweWc1Q1ZHelFHYnNvb0lLdnl6Rml5bk45amtYelduZWhWcE16OV9hb1FvNGpad0VzVXNhWjQ1NThjQ2JqTWR4RFJJZnZXRUt6bVFCUGVjSHhCcTdOcEl5cHRFZFlKQ0RzX0tWTjdn",
   "gas:CBMidkFVX3lxTE1mUFVqX3ZRVnQ4QWFHajJVZVlZYzJ1OXBwSTVlTENTbHJmU2sxNE5JMHg5WGc3XzVyb3kxWW5iX1JZRzNhNWZlcmZ3akgweWlueDZaZXhLekRPcTR0cklkWEFibkstVy03eHF1SkE3N0R6OTE5NEE",
-  "gas:CBMikgFBVV95cUxPWDVWM1RFSHhudEZJTUpPZnhoU0JWZE01MEVPRjE5LTdad283eDIyaEZveGlydHRNV2h4djZ6VlJnM3hMb3VyTHhUR3hjUV9FTUYxMHF6a0g3Qkl5RERfVTBwUFd5T3dpWXlJNW1jTTV2aTBLa2lCUGpCU2ZUNk5qb3hUZktiNGFaTGN3Rm4wZ3RNQQ"
+  "gas:CBMikgFBVV95cUxPWDVWM1RFSHhudEZJTUpPZnhoU0JWZE01MEVPRjE5LTdad283eDIyaEZveGlydHRNV2h4djZ6VlJnM3hMb3VyTHhUR3hjUV9FTUYxMHF6a0g3Qkl5RERfVTBwUFd5T3dpWXlJNW1jTTV2aTBLa2lCUGpCU2ZUNk5qb3hUZktiNGFaTGN3Rm4wZ3RNQQ",
+  "gas:CBMicEFVX3lxTE9vLVh5RnFmRFptUWhpN19EMWtsVERIbURmQnNrSjBSMHdZaVZidHYtYU1CZlFiTmJuOWx1RjY0SFQtbWVZeXFhbl94ZTJ3Ump6eW1pRE5jTkNTYUNrWUlMRkQteFFUYUt4aHVaQ1VXRl8"
  ],
  "shows_last_day": "2027-01-01",
  "shows_init": "2026-10-22",
@@ -11398,7 +11399,6 @@
   ]
  ],
  "futu": [
-  "futu:1008616703",
   "futu:1008616557",
   "futu:1008616393",
   "futu:1008617030",
@@ -12197,7 +12197,8 @@
   "futu:1008732959",
   "futu:1008733003",
   "futu:1008732994",
-  "futu:1008732977"
+  "futu:1008732977",
+  "futu:1008733266"
  ],
  "news_recent": [
   [
