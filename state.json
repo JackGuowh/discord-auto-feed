@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798810247.515565,
+ "congress_last_check": 1798812094.880885,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3653,9 +3653,10 @@
   "movers_pre:2026-12-31",
   "market_close:2026-12-31",
   "movers_post:2026-12-31",
-  "market_fg:2027-01-01"
+  "market_fg:2027-01-01",
+  "movers_pre:2027-01-01"
  ],
- "earnings_last_check": 1798811528.5658512,
+ "earnings_last_check": 1798812336.1419978,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4103,7 +4104,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798811168.3287559,
+ "gas_last_check": 1798812393.9192376,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4217,7 +4218,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiwwFBVV95cUxPQXVwUUY3OTlXNG9hMFFYZzhGYjJxYXRIaGpoUXFPanU5aHpodlgwaloxRklIQlVpM2ZiWHdZQ2VvYkItWS14WjVZaDhvLXRQamowREZqellUNXBkZXkzNl9PUTBFcWFieF9md0oxY3Y0RWlqVlg2cFpVb1VOeVRCVDRQcHJKZG9la25hM3Q1T0xPclZ4c1dMQkN2SV9acTZaODdBdmlHc0hON1Q0U1Q0emhuN3VpVXFRajBKV1pRaXh6YkU",
   "gas:CBMivgFBVV95cUxOd1VDQW5Uclh0MEREQlE3M0FXVEZzd0hSYW5nbUg0MHdfX29EdFpxeWNZZkgwSHBvV1NYNzkzRjFGX0ctbFpwaXhMNm9qaWU5bnlhNTNQRzE1ZEczS3RCMmZ5MjBWNVBLTDBJS0IxWUhWY05XLXY2eGpiRU5Mc3FHTmw3ejZ0bkR6cXdsWUliN2tJR0lzbjF4TFBFMG1uVmRrR2hEdTF3Q09rMm9RZHUtX0d5LTAtdjBKdmNRWkRn",
   "gas:CBMilAFBVV95cUxObVhsUVJkclE4RkQza0M2X2M0UUx2S2JBN3hIQUVBQXd1ZEwwVEpWcEo2bUppOXRCOFpJWVF3bG5MbHUwT2EzSXNVNGg2ckNlVXl0dU9yTFljeFBwOUd4RXktaUdDZ2NrYWZOanI0ZTkzOFhRLVNtY3NucDZNTlp5UGRYR2FRb04yQVJTemZrZldMdEps",
   "gas:CBMioAFBVV95cUxOM1FtdzNROWVnWWhsblRhMzZEWlo5OFpDZzJVVUVwSWR6NFc1MU8yVFJ1QVRBY1p4c3MyMUd2UnpUTVpqYXlJcTdJVFZGT3JLbUJFd2tWREpvU0FVelI5VWJxVy04akJBdWVHNXUySXF1NTFUazNiZmU5QzhBNnJFd240dGxhQUl5bG9iTlp2UUVIUlNZdHNvNVFiTE82OTM1",
@@ -5016,9 +5016,10 @@
   "gas:CBMiiwFBVV95cUxQZDJnTmhLNmg0bTVNOVNBYk82MlI5RmFURXlZaWlrY2VrMnZqd1JsZXN2QVNKdHZhRHNSRXJOX0VTVU1GNkhoaWtiSk8ycEpBUGpkVzgweGczWHNJTENFeVVrbXhyZHJ5MEdxbkgybVNoMXZmRERZd0FZcjF1RjVPdC1ON0poZ21vSWsw",
   "gas:CBMiZEFVX3lxTE9tVXN3ZnE3LVR4TzVBcVI3RHVVVmtXaGRDdFZOR1gxbkc1bHhjQUtpUDdhUE9IUTVOcmw0MmhPZUpQc0RyUk5saEpzbHo4a0ZzTmFycUFKZDhlV29qNi1vR2dPaWs",
   "gas:CBMilgFBVV95cUxPZnh6Wmc5aVFmOHh3VTZVbXRsd0ZIZmttSUN1NWpZNXpLd3RHQnNKQzVtd1hzVi04cGJiYlFmRTZBMnY3ZEI4OFJoYWNWUC1Gcnl4eUVPeXJrVnlyT1JUX3BXWTRrSlBUN0RkNVZsMmFLM3RDVDJ2TjVWcnJaU1VKTVlJR2Y0YThZaEUxcjZyWGNqaHIwaHc",
-  "gas:CBMimAFBVV95cUxOa2ZZWlVENHpRdl9XRzQzVGVVekxDQ2prMXcyYlNPZi1EN2RDOERUcU5hTGVxRGJDdEF0d1ppNVlKTDRWSFRWVHNQU0JHLTR0aXo0ek5ZVVdqbzM0N3ZYX2psWVNoN3NpQjZwcnpFZTV0Yi1VSjhISGFpV3hOYTlYM3JQSWhVWjBOakxselRDb2dlVzd4WE94UA"
+  "gas:CBMimAFBVV95cUxOa2ZZWlVENHpRdl9XRzQzVGVVekxDQ2prMXcyYlNPZi1EN2RDOERUcU5hTGVxRGJDdEF0d1ppNVlKTDRWSFRWVHNQU0JHLTR0aXo0ek5ZVVdqbzM0N3ZYX2psWVNoN3NpQjZwcnpFZTV0Yi1VSjhISGFpV3hOYTlYM3JQSWhVWjBOakxselRDb2dlVzd4WE94UA",
+  "gas:CBMihgJBVV95cUxQMDB6bGtWbUdTWWVTUDFqeUhEOEU3WVg5aUZDM2xiZlNCWE95amhxV055RjVxUFJMS2hhS1RSSENaUUw3Y2N3S25XUDFMUzRSdkFDa0RCUTlGUHRfblJnZktSdmoyZzhJNGpfa0VyeHRlVWp6a1hZQkZnUkxJb1lWbVZmT3FvUmRjQ1NLU2JSS0MybVN0ZGZGbmVZTUU2RmMweWc1Q1ZHelFHYnNvb0lLdnl6Rml5bk45amtYelduZWhWcE16OV9hb1FvNGpad0VzVXNhWjQ1NThjQ2JqTWR4RFJJZnZXRUt6bVFCUGVjSHhCcTdOcEl5cHRFZFlKQ0RzX0tWTjdn"
  ],
- "shows_last_day": "2026-12-31",
+ "shows_last_day": "2027-01-01",
  "shows_init": "2026-10-22",
  "shows_sent": [
   "GAWDA Southeast Regional Meeting 2027|180",
@@ -7392,8 +7393,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154472",
-  "tg:FinancialJuice/154471",
   "tg:FinancialJuice/154470",
   "tg:FinancialJuice/154469",
   "tg:FinancialJuice/154468",
@@ -8191,7 +8190,9 @@
   "tg:FinancialJuice/155271",
   "tg:FinancialJuice/155272",
   "tg:FinancialJuice/155273",
-  "tg:FinancialJuice/155274"
+  "tg:FinancialJuice/155274",
+  "tg:FinancialJuice/155276",
+  "tg:FinancialJuice/155275"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11397,10 +11398,6 @@
   ]
  ],
  "futu": [
-  "futu:1008611628",
-  "futu:1008611414",
-  "futu:1008611321",
-  "futu:1008611314",
   "futu:1008612092",
   "futu:1008612086",
   "futu:1008611700",
@@ -12196,13 +12193,13 @@
   "futu:1008730283",
   "futu:1008730267",
   "futu:1008730268",
-  "futu:1008730351"
+  "futu:1008730351",
+  "futu:1008730615",
+  "futu:1008730616",
+  "futu:1008730482",
+  "futu:1008730469"
  ],
  "news_recent": [
-  [
-   1797277149.872456,
-   "$nvda attend but ceo g20 house huang invited nvidia punchbowl white won"
-  ],
   [
    1797277628.6664827,
    "$84 bbl brent cents crude futures settle"
@@ -15398,6 +15395,10 @@
   [
    1798805290.9021876,
    "auto canadian com follow https insiderpaper parts read rise tariffs vehicles"
+  ],
+  [
+   1798812333.367096,
+   "240 billion bills india jan rbi rupees sell treasury"
   ]
  ],
  "opt_daily_embed": {
