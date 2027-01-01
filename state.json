@@ -86,7 +86,6 @@
   "rss:https://www.ftchinese.com/story/001111070"
  ],
  "truth": [
-  "truth:https://www.trumpstruth.org/statuses/43198",
   "truth:https://www.trumpstruth.org/statuses/43199",
   "truth:https://www.trumpstruth.org/statuses/43200",
   "truth:https://www.trumpstruth.org/statuses/43201",
@@ -885,7 +884,8 @@
   "truth:https://www.trumpstruth.org/statuses/44133",
   "truth:https://www.trumpstruth.org/statuses/44134",
   "truth:https://www.trumpstruth.org/statuses/44135",
-  "truth:https://www.trumpstruth.org/statuses/44136"
+  "truth:https://www.trumpstruth.org/statuses/44136",
+  "truth:https://www.trumpstruth.org/statuses/44137"
  ],
  "whitehouse": [
   "wh:https://www.whitehouse.gov/?p=53144",
@@ -3654,7 +3654,7 @@
   "market_close:2026-12-31",
   "movers_post:2026-12-31"
  ],
- "earnings_last_check": 1798761053.823374,
+ "earnings_last_check": 1798761917.708408,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4102,7 +4102,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798760574.0428464,
+ "gas_last_check": 1798761797.3125973,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6453,7 +6453,6 @@
   "tg:disclosetv/22527"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45950",
   "tg:insiderpaper/45949",
   "tg:insiderpaper/45948",
   "tg:insiderpaper/45947",
@@ -7252,7 +7251,8 @@
   "tg:insiderpaper/46802",
   "tg:insiderpaper/46803",
   "tg:insiderpaper/46804",
-  "tg:insiderpaper/46805"
+  "tg:insiderpaper/46805",
+  "tg:insiderpaper/46806"
  ],
  "opt_daily": "2026-12-31",
  "opt_flow_last": 1793045302.4056692,
@@ -7387,9 +7387,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154430",
-  "tg:FinancialJuice/154429",
-  "tg:FinancialJuice/154428",
   "tg:FinancialJuice/154427",
   "tg:FinancialJuice/154431",
   "tg:FinancialJuice/154438",
@@ -8186,7 +8183,10 @@
   "tg:FinancialJuice/155233",
   "tg:FinancialJuice/155232",
   "tg:FinancialJuice/155231",
-  "tg:FinancialJuice/155230"
+  "tg:FinancialJuice/155230",
+  "tg:FinancialJuice/155236",
+  "tg:FinancialJuice/155235",
+  "tg:FinancialJuice/155234"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11392,13 +11392,6 @@
   ]
  ],
  "futu": [
-  "futu:1008582092",
-  "futu:1008584204",
-  "futu:1008584138",
-  "futu:1008584127",
-  "futu:1008583992",
-  "futu:1008583776",
-  "futu:1008583761",
   "futu:1008583317",
   "futu:1008585887",
   "futu:1008585881",
@@ -12191,7 +12184,14 @@
   "futu:1008714348",
   "futu:1008714313",
   "futu:1008714278",
-  "futu:1008714261"
+  "futu:1008714261",
+  "futu:1008714760",
+  "futu:1008714599",
+  "futu:1008714598",
+  "futu:1008714597",
+  "futu:1008714586",
+  "futu:1008714556",
+  "futu:1008714532"
  ],
  "news_recent": [
   [
