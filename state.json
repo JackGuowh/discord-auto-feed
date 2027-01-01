@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798804751.779331,
+ "congress_last_check": 1798806595.5196466,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3654,7 +3654,7 @@
   "market_close:2026-12-31",
   "movers_post:2026-12-31"
  ],
- "earnings_last_check": 1798806096.7377656,
+ "earnings_last_check": 1798806717.4578233,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4102,7 +4102,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798804991.795393,
+ "gas_last_check": 1798806235.8076248,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -11396,10 +11396,6 @@
   ]
  ],
  "futu": [
-  "futu:1008608638",
-  "futu:1008609289",
-  "futu:1008609266",
-  "futu:1008609833",
   "futu:1008609822",
   "futu:1008609816",
   "futu:1008609817",
@@ -12195,7 +12191,11 @@
   "futu:1008729252",
   "futu:1008729474",
   "futu:1008729457",
-  "futu:1008729396"
+  "futu:1008729396",
+  "futu:1008729705",
+  "futu:1008729701",
+  "futu:1008729606",
+  "futu:1008729587"
  ],
  "news_recent": [
   [
@@ -15407,5 +15407,5 @@
    "text": "数据：Cboe / Yahoo Finance · 股票期权看跌/看涨比 > 0.8 偏恐慌，< 0.5 偏贪婪（仅供参考）"
   }
  },
- "opt_daily_posted": "2026-12-31"
+ "opt_daily_posted": "2027-01-01"
 }
