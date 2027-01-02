@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3221953",
-  "wscn:3221952",
   "wscn:3221951",
   "wscn:3221950",
   "wscn:3221949",
@@ -1709,7 +1707,9 @@
   "wscn:3224943",
   "wscn:3224942",
   "wscn:3224941",
-  "wscn:3224940"
+  "wscn:3224940",
+  "wscn:3224949",
+  "wscn:3224948"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798892971.5750322,
+ "congress_last_check": 1798894810.6051004,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3658,7 +3658,7 @@
   "market_close:2027-01-01",
   "movers_post:2027-01-01"
  ],
- "earnings_last_check": 1798894131.4758987,
+ "earnings_last_check": 1798895049.1586063,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4106,7 +4106,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798893833.3367114,
+ "gas_last_check": 1798895049.4658444,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4220,7 +4220,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiswFBVV95cUxOWkl0YUhsLU5ONHVhUm1qVU5UeWQ1dTBoUVp5N0ZLazN6Vi1MNHpnUWNrdTZxdHdVWnh3ekJMc0hnWmQ5RmV2ck9PRll4bG4xczhLYnU5bFhFMlR1dlh0eGhuaGhta1dLd180TTdyZTJpZHU3M3ZTeXg1NFFLMjNtazdWUVU4UXprbmJtYklnSldhTnVDamxfWHNSazhyZzNGMUl2eGx3cS1ZVjNWSm9DSmg1SQ",
   "gas:CBMiswFBVV95cUxPUEh0OGJDaHFrNVlSQ0QzLVVxUW9HWXJlMFhmUU9WSEptRXNpVWx3Q1FRZG1ianNVWURrUzhRUENVUnFWNUNZR0hYVWtuMGp0aWJBRTIyNFcyUmtZX2RXb1dITXllRkFOVGNCTk9yNlNkX2dialhnRUlQb3RBTlVtVGRyeXhuTXdTX05uOFhVbnVyY09lSFk1RVdWZnBfcEd5S1VpazNuQ0ZEQ2VGNjJIeUN5MA",
   "gas:CBMivwFBVV95cUxOSWhXTTc4WENnNDZYNVdLTmxHNGxGNDdBaVVmaURkQ0RTYm1CU0stblVXUHpoSndpQ1hkX2pXSzFXRnMxNVZfeEtPaFctZS1xSWFZclJ1WEhYWFBwYWZKdndjVWdncGNndHBaX1JaMVRNVDZ3cmxkbU9QY1I1NW5rVUl1VTNoYlg5VEF0ME93X19rMVpKRF9oT0M1dURUdjRObVh5ajhmZDRDYk9KZVI3UllKRllvckJJOU90cjVIRQ",
   "gas:CBMiuwFBVV95cUxOMXhFTEQ4enBEZnRqQlB0OFlZX25JS0ljWS13V1RnU1dHTjQ0aTdvOW56TW12UTlyU1R2U2JMeDJsVFZDRmFqelh4OG5sOXFMMVFzQ1pkajBraWlLY2MzSldaOGQ1MHhiQ05ZN3dXdlZtUlpKOURlQjZkYzlCblotMXRBang2eGRtcG1pY2N3MVRvVDRFNHpYbDZQLWNjNDFWMTRMSGVQTGZHUlpuMDNWRUJabUpSLW9aX18w",
@@ -5019,7 +5018,8 @@
   "gas:CBMirwFBVV95cUxQTU5DTVJzb25SRngyWW40dFpTeTM4VmxDcmZiNWdlcmVYZmpCX1JEeXlxYXdNT0JBV3B2MElTb0lGdGt1Z1lQR2xNd0cxbFN0cGJIRkVwREw5dUx1RVl4SUFqWWx2clNCck1YNFdnT2FTbC1nMWRKUF9uSHk0V1JxRXl6NWxoVkNETVo2MmhHVVRDTzdMNjhKSlFUdXBJbC1SYXdIXy13ZmhkMTd0U2M0",
   "gas:CBMipAFBVV95cUxQdlRfbFFLV3dVczdNbXQybzdBNlpZSkJ6N1REZTBaT0RUSFRROTZ4QWE5aFhmX2J0c2tOM2RRMDhOLU5ha0dPMHEtMjdQX2ZnUkZzMDBRNGc2NUNnakZYTGhtbW5Ec19tWXNFT3M2WEwydG56RTFSZU5NR1B6N0NBcTRnX182WVZrVDBBOUNDRDhOeFRMYnA0YnpmTUdVcFYxNVdPNw",
   "gas:CBMiqAFBVV95cUxPV1ZSZkdRX0dTbzJFUkM1VjFSMktSU0FMMWRQQUJOMGQwcGZGaHpFQ2theTVfTThhdHV2bEQ5RDFCdDRtaUUteHBtcnpvNjJkRHhWN1ZJa3JfTkp2TzNfRXVxY1Rzd19UUEdhM01aazljUDBXUW1GWVEwaUxROFFkTzh2anRodDN5U1JaaElHVXBfc2U1ZkEycXBhVnBZcU5wdkJvb2pWNjk",
-  "gas:CBMiS0FVX3lxTE5iREpNUDN0cWl4OUk2RWJuZHU1OUp5RVlQcXhjdmVISUtlb3NwZldETExEZnc5cHJJUm9BOGpxNmFHNjZvckFhVFdJZw"
+  "gas:CBMiS0FVX3lxTE5iREpNUDN0cWl4OUk2RWJuZHU1OUp5RVlQcXhjdmVISUtlb3NwZldETExEZnc5cHJJUm9BOGpxNmFHNjZvckFhVFdJZw",
+  "gas:CBMioAFBVV95cUxQckFJdzUtaXRaSEQ2WENqWncwQ0xUUU44WEZtUS14VEQxejFzN2lBbWlWMUZZcG9qdWl5dURVVGhiSTZBb3B0dHFETXgtWC1fVjZXWWc2M0hIQklreXgzYnhMTjNQUlJuX21rOUFmM0JURU5FUFVSWERkcm1NOVlkdUM1NVJXMVJuM3NEYm9fTk9ITGN2RzEzdlVHR1pDeEpt"
  ],
  "shows_last_day": "2027-01-01",
  "shows_init": "2026-10-22",
@@ -8223,18 +8223,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1798518019.2640698,
-   "02|12|1日|1月|20|22|24|27|28|29|2日|2月|2至|4班|7年|8日|9日|9时|上午|乘客|于2|估安|停往|停所|停期|全是|全运|全部|公司|关空|关限|况评|减少|出行|分航|制延|制影|制预|前发|前每|午9|发布|取消|受相|古巴|可能|司2|司宣|司强|司此|司表|同时|告将|员工|和员|响据|响该|国联|国航|地时|域的|域重|域限|复航|天运|央视|如果|安全|客出|客和|宣布|密往|对古|对旅|将于|将对|将尽|将根|少航|尽可|局届|局此|届时|工的|已全|巴的|巴空|巴航|布暂|布航|年1|并考|延长|开放|强调|当地|影响|往返|性并|恢复|悉美|情况|成的|所有|据古|据悉|放的|整对|整部|新开|旅客|日上|日公|日当|日往|日恢|日美|时将|时美|时解|时间|是首|暂停|月1|月2|有往|期限|果美|根据|此前|每天|消央|班受|班已|班暂|班的|班至|班调|班迈|班运|理局|的可|的安|的影|的情|的航|的飞|相关|示如|示将|空公|空域|空暂|空管|空通|管理|约2|线公|美国|考虑|联邦|能减|能性|至2|至当|航班|航空|营的|营约|营美|虑同|虑调|行路|行造|行限|表示|要考|解除|计将|评估|该公|调乘|调整|路线|迈阿|运营|返古|通告|造成|邦航|部分|部取|重新|长至|间1|阿密|限制|限至|除相|预计|飞行|首要"
-  ],
-  [
-   1798518259.1738539,
-   "28|2至|6小|72|8日|96|一旦|不得|不自|与美|业航|两国|之两|于古|于待|于没|交人|交加|交官|人员|他们|令即|们可|们撤|任务|但由|使馆|克斯|关闭|军已|军或|军方|出来|击后|到指|前没|力量|加之|务新|动用|助美|华社|协助|即可|古巴|可执|可能|名官|后宣|员报|员撤|员消|员的|命状|哈瓦|商业|国外|国大|国断|国福|国袭|国间|在古|在哈|在被|境但|处于|外交|大使|官可|官员|宣布|小时|己把|已处|巴在|巴的|巴美|布与|并离|府或|引美|引这|待命|得不|态一|息报|我们|或动|或协|执行|把他|报道|指令|接到|援引|撤出|撤离|政府|断交|斯新|新华|新闻|方力|日援|旦接|时关|有7|有商|本国|来美|没有|消息|状态|班我|班美|瓦那|用军|由于|的本|的美|的话|目前|福克|离任|离古|离在|离境|称美|称鉴|美军|美国|美外|美官|美政|能不|能有|自己|至9|航班|行撤|被美|袭击|话称|这名|道2|道援|道称|那的|量撤|鉴于|闭在|间目|闻频|频道|馆并"
-  ],
-  [
-   1798518697.5767674,
-   "00|0座|0月|0美|10|20|22|A房|CS|FA|FH|HF|PC|S2|SP|下均|为北|了解|京时|人相|以下|价指|信小|关注|关物|内请|出口|分腿|制2|务部|北京|历了|口管|商务|器人|国1|均为|城市|大城|定商|实施|对部|小程|市房|序搜|座大|式机|待定|微信|房价|指数|提醒|搜索|数S|数微|施出|日内|时间|更多|月F|机器|注以|点关|物项|相关|程序|管制|索见|美国|腿式|见闻|解更|请重|部分|部对|醒日|重点|间待|间时|闻历|项实"
-  ],
-  [
    1798518757.5606563,
    "28|8日|上任|不会|不制|世界|主席|也不|也没|亚斯|从未|他国|任何|众游|会对|何其|何国|全构|其他|其国|内尔|划古|划过|制造|加民|华社|卡内|去从|参加|古国|古巴|哈瓦|器也|国声|国家|国或|在首|声称|威胁|安全|家主|家安|家构|家的|对任|对其|对美|将来|尔2|属捏|巴国|巴对|巴既|巴没|席古|席迪|性武|成威|或世|或任|捏造|攻性|攻美|攻计|斯卡|新华|既不|日在|时表|有进|有针|未将|来也|构成|武器|民众|没有|法纯|游行|瓦那|界上|的计|的说|的进|示美|称古|纯属|美国|胁新|胁的|行时|表示|计划|说法|过去|进攻|迪亚|造古|造进|那参|都哈|针对|首都"
   ],
@@ -11421,19 +11409,21 @@
   [
    1798893891.5162623,
    "1月|2日|一油|一艘|上贸|不明|两枚|中这|事件|事打|人民|以色|件新|伊朗|例商|公室|军事|击中|击后|列2|办公|动军|动办|华社|发动|发射|发布|后该|和以|商船|国和|国海|在阿|天在|室2|对伊|射物|布通|当天|打击|报的|报说|新华|日发|日对|日电|时被|明发|易行|是美|曼湾|月2|朗发|机构|构通|枚不|民财|油轮|海上|湾航|湾遇|物击|电英|的首|美国|航行|船遇|艘油|色列|英国|行动|行时|被两|袭事|袭人|讯1|该机|说一|财讯|贸易|轮在|轮当|这是|通报|遇袭|阿曼|首例"
+  ],
+  [
+   1798894386.6347518,
+   "伊朗|兹周|周边|坦兹|增加|射水|平未|朗称|未增|水平|称纳|纳坦|辐射|边辐"
+  ],
+  [
+   1798894567.3876066,
+   "02|20|25|5年|6月|Pi|ax|ck|e设|ic|ka|xe|三个|不过|个核|乎尚|些袭|以来|以袭|伊斯|伊朗|似乎|值得|全部|兹福|击似|击已|划不|到打|前还|华尔|及2|及镐|和伊|国曾|坦兹|多和|宣称|少目|尔多|尔街|尚未|山P|已彻|已波|年6|底摧|当时|彻底|得注|意的|打击|报记|据华|据表|摧毁|斯法|施纳|施至|施遭|日报|时美|明确|明该|昨晚|是自|晚以|曾宣|曾遭|月曾|有明|朗的|未波|来美|核计|核设|毁伊|没有|法罕|波及|注意|的全|的是|的核|目前|确证|福尔|称这|纳坦|罕当|美以|美国|者值|自昨|至少|街日|表明|袭击|袭的|计划|记者|设施|证据|该设|过袭|还没|这些|遭到|遭袭|部三|镐山"
+  ],
+  [
+   1798894746.5938516,
+   "与伊|业边|交界|伊拉|伊朗|克交|切商|口岸|商业|境口|姆切|尔通|岸遭|拉克|拉姆|据伊|朗与|朗迈|沙拉|界的|的沙|社伊|讯社|赫尔|边境|迈赫|通讯|遭袭"
   ]
  ],
  "futu": [
-  "futu:1008718368",
-  "futu:1008718119",
-  "futu:1008718109",
-  "futu:1008718110",
-  "futu:1008718097",
-  "futu:1008718085",
-  "futu:1008718058",
-  "futu:1008718057",
-  "futu:1008718665",
-  "futu:1008718661",
   "futu:1008718641",
   "futu:1008718638",
   "futu:1008718611",
@@ -12223,7 +12213,17 @@
   "futu:1008738527",
   "futu:1008738503",
   "futu:1008738495",
-  "futu:1008738489"
+  "futu:1008738489",
+  "futu:1008738594",
+  "futu:1008738593",
+  "futu:1008738589",
+  "futu:1008738584",
+  "futu:1008738566",
+  "futu:1008738560",
+  "futu:1008738561",
+  "futu:1008738552",
+  "futu:1008738551",
+  "futu:1008738549"
  ],
  "news_recent": [
   [
