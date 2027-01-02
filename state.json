@@ -910,7 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3221371",
   "wscn:3221394",
   "wscn:3221407",
   "wscn:3221484",
@@ -1709,7 +1708,8 @@
   "wscn:3224869",
   "wscn:3224878",
   "wscn:3224880",
-  "wscn:3224879"
+  "wscn:3224879",
+  "wscn:3224881"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3658,7 +3658,7 @@
   "market_close:2027-01-01",
   "movers_post:2027-01-01"
  ],
- "earnings_last_check": 1798884573.8499148,
+ "earnings_last_check": 1798885441.0422504,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4106,7 +4106,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798883973.3684125,
+ "gas_last_check": 1798885201.5108988,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4220,7 +4220,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMizAFBVV95cUxQWGNJODl5WjczVmVUQmJfMmk0YXQ5aklFanZkZDQwemV2V1N2Yy1Ja0VUR0NxOF9JMjItSHlFN3luT1o0UVBGZjFMVjVVbkVLWUNiVGU3UmUtdm9fMnYzQlZndnpGUHBpQ0tZWmMyRGh1eVE3SzRvOWJVTktQdXlmcFdaUlM5elZfVk05OHdVVk9aT3BET0Z1VkJaOGVEeExJZVZ2UXZIOG5hWGg2SXFEbDQ1LWdTR3BGWlRidVE3R1l3OS02WGV6T0gwUjTSAdIBQVVfeXFMTWFaTFdhNHg1dXN4WHR0X2ZCSnVSUFR1dlU5SVdlcGJvS1BiQ043NnhpcWZCaXJvNmE2NldsRnJ6SUVzdm5kRWlieTR4Z1N1MTNIcTRFY0JUSG1KM01LNDRUWnRiTHhtLTdDSm5BRGhxTnh2djBvQlJqTExfR3Z4azFsVVFLTE9QQlZ3bXlaS2ZWbnNWX2RMeGFLSW16VzUtUXpSSnd3cTVIYkpNRkU4bDhRTkgxX0hqMGd2OERlZWZuaHJFbzZPWWhKaHB3ZnFGZmtR",
   "gas:CBMibEFVX3lxTFBMVFloQzhmWER3ZngwSnJxSThkckQzc1FoM2pPUmZBTm1HbkxsWUJFcmFSUVVObkdhbnM0WGRhTXZfb21DRVZXWlFOMjFObG00ekN4ZUVnM3owUWxlancyTVpjOUNGZkpnYjhnNw",
   "gas:CBMiswFBVV95cUxOWkl0YUhsLU5ONHVhUm1qVU5UeWQ1dTBoUVp5N0ZLazN6Vi1MNHpnUWNrdTZxdHdVWnh3ekJMc0hnWmQ5RmV2ck9PRll4bG4xczhLYnU5bFhFMlR1dlh0eGhuaGhta1dLd180TTdyZTJpZHU3M3ZTeXg1NFFLMjNtazdWUVU4UXprbmJtYklnSldhTnVDamxfWHNSazhyZzNGMUl2eGx3cS1ZVjNWSm9DSmg1SQ",
   "gas:CBMiswFBVV95cUxPUEh0OGJDaHFrNVlSQ0QzLVVxUW9HWXJlMFhmUU9WSEptRXNpVWx3Q1FRZG1ianNVWURrUzhRUENVUnFWNUNZR0hYVWtuMGp0aWJBRTIyNFcyUmtZX2RXb1dITXllRkFOVGNCTk9yNlNkX2dialhnRUlQb3RBTlVtVGRyeXhuTXdTX05uOFhVbnVyY09lSFk1RVdWZnBfcEd5S1VpazNuQ0ZEQ2VGNjJIeUN5MA",
@@ -5019,7 +5018,8 @@
   "gas:CBMiWEFVX3lxTE5yTnYwbDZPUGVhVnpTcThIamg4eVdRUTJlQkpuYk5iTWNxTy1XOFhScVpGbVZLd281RlotRU92QzRBMHhTaGNTaDRRVTFDaFlQSzhRS0p2ZXU",
   "gas:CBMiY0FVX3lxTE9vUmtrWVZ3VWJBVXlLU0E0MHJlZ2dMY3p2OUJ4XzFDYjJPV3o5UHVieG9Ha0Jkc0ZNR3ZvVmNIemg2QnBiNWtFZjZ6TmFraEZiWDdsLW0wS0pLNzQ2QWlTWFBzVQ",
   "gas:CBMirwFBVV95cUxQTU5DTVJzb25SRngyWW40dFpTeTM4VmxDcmZiNWdlcmVYZmpCX1JEeXlxYXdNT0JBV3B2MElTb0lGdGt1Z1lQR2xNd0cxbFN0cGJIRkVwREw5dUx1RVl4SUFqWWx2clNCck1YNFdnT2FTbC1nMWRKUF9uSHk0V1JxRXl6NWxoVkNETVo2MmhHVVRDTzdMNjhKSlFUdXBJbC1SYXdIXy13ZmhkMTd0U2M0",
-  "gas:CBMipAFBVV95cUxQdlRfbFFLV3dVczdNbXQybzdBNlpZSkJ6N1REZTBaT0RUSFRROTZ4QWE5aFhmX2J0c2tOM2RRMDhOLU5ha0dPMHEtMjdQX2ZnUkZzMDBRNGc2NUNnakZYTGhtbW5Ec19tWXNFT3M2WEwydG56RTFSZU5NR1B6N0NBcTRnX182WVZrVDBBOUNDRDhOeFRMYnA0YnpmTUdVcFYxNVdPNw"
+  "gas:CBMipAFBVV95cUxQdlRfbFFLV3dVczdNbXQybzdBNlpZSkJ6N1REZTBaT0RUSFRROTZ4QWE5aFhmX2J0c2tOM2RRMDhOLU5ha0dPMHEtMjdQX2ZnUkZzMDBRNGc2NUNnakZYTGhtbW5Ec19tWXNFT3M2WEwydG56RTFSZU5NR1B6N0NBcTRnX182WVZrVDBBOUNDRDhOeFRMYnA0YnpmTUdVcFYxNVdPNw",
+  "gas:CBMiqAFBVV95cUxPV1ZSZkdRX0dTbzJFUkM1VjFSMktSU0FMMWRQQUJOMGQwcGZGaHpFQ2theTVfTThhdHV2bEQ5RDFCdDRtaUUteHBtcnpvNjJkRHhWN1ZJa3JfTkp2TzNfRXVxY1Rzd19UUEdhM01aazljUDBXUW1GWVEwaUxROFFkTzh2anRodDN5U1JaaElHVXBfc2U1ZkEycXBhVnBZcU5wdkJvb2pWNjk"
  ],
  "shows_last_day": "2027-01-01",
  "shows_init": "2026-10-22",
@@ -6483,7 +6483,6 @@
   "tg:disclosetv/22553"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45964",
   "tg:insiderpaper/45963",
   "tg:insiderpaper/45962",
   "tg:insiderpaper/45961",
@@ -7282,7 +7281,8 @@
   "tg:insiderpaper/46822",
   "tg:insiderpaper/46823",
   "tg:insiderpaper/46824",
-  "tg:insiderpaper/46825"
+  "tg:insiderpaper/46825",
+  "tg:insiderpaper/46826"
  ],
  "opt_daily": "2027-01-01",
  "opt_flow_last": 1793045302.4056692,
@@ -8220,10 +8220,6 @@
  ],
  "shows_v4": 1,
  "news_recent_zh": [
-  [
-   1798491654.9675014,
-   "03|04|06|1E|1京|25|2K|2美|32|38|3百|3阿|45|4热|5比|6日|6蔚|8百|B跌|CQ|EB|ET|F中|KW|QQ|Q初|TF|WE|东涨|中C|中国|中概|亚迪|京东|体涨|光半|克金|初步|半导|团网|国指|国涨|多多|多跌|导体|小米|小鹏|少跌|巴巴|巴腾|度理|想联|想至|拼多|指数|收跌|数初|斯达|日月|易拼|月光|来小|概股|步收|比亚|涨0|涨1|热门|理想|百度|百胜|米跌|约6|纳斯|网易|美团|联想|股里|胜中|腾讯|至少|蔚来|讯跌|超1|超2|跌0|跌2|跌3|跌4|跌约|跌超|达克|迪跌|里小|里巴|金龙|门中|阿里|鹏初|龙中"
-  ],
   [
    1798491676.2931476,
    "00|01|03|0指|11|13|16|18|1标|23|27|38|3S|3英|50|6纳|77|7哔|8A|8美|8阿|AB|AN|AO|AR|An|BA|BI|DA|HY|IL|IO|KH|K海|LI|NT|NV|N跌|O微|O涨|O跌|RO|SA|SK|TO|US|VD|YO|cA|hr|ic|nt|op|pi|ro|th|一收|中国|伟达|克中|公司|初步|力士|司U|周一|哔哩|哩B|哩哔|国稀|国金|土公|士S|巴B|巴巴|微涨|指初|指数|指跌|收盘|收跌|数收|数跌|斯达|普5|标普|步收|海力|涨纳|涨超|盘道|稀土|纳指|纳斯|美国|美股|股周|英伟|超1|超2|跌0|跌1|跌2|跌8|跌超|达N|达克|道指|里巴|金龙|阿里|龙指"
@@ -11419,13 +11415,13 @@
   [
    1798884451.6054008,
    "3日|一系|不构|两院|中说|中越|为这|主党|主席|事中|事打|人3|人吉|从而|他在|以色|任主|任众|任何|伊朗|众议|众院|会两|会主|会众|会候|但我|但美|何能|使自|供正|候任|党人|再动|再度|再次|军事|出任|出前|击美|列一|列对|列所|到任|前后|动大|动提|动武|华社|发出|发动|吉姆|后出|后矛|员会|和以|国会|国再|国和|国国|国并|国特|在声|在民|在眉|在这|场战|声明|多次|够表|大规|姆斯|姆海|委员|威胁|对伊|对美|将使|将在|席他|席民|席质|并不|府罗|度动|当理|总统|情报|成迫|我还|战事|所谓|打击|报委|据新|掌控|控国|提供|政府|斯将|斯表|新华|新掌|日重|明中|明伊|普多|普政|有见|朗再|朗对|朗普|朗构|构成|模军|次发|次行|正当|武将|武理|民主|没有|海姆|深海|特朗|理由|由但|由的|由针|疑对|的威|的言|的证|盾的|眉睫|睫的|矛盾|示伊|系列|统特|罗列|美众|美国|而为|胁从|胁美|能够|自身|色列|行动|表明|表示|见到|规模|言论|议院|论但|证据|说总|谓动|质疑|越深|越陷|身在|还没|这场|这次|迫在|重新|针对|院后|院情|陷越"
+  ],
+  [
+   1798885078.2084873,
+   "2型|2日|三阶|为的|了美|人机|人的|什2|付出|代价|代已|价新|价都|任何|伊朗|会使|何对|使其|侵略|其付|其发|军队|军驻|出动|出敌|出无|击了|击美|利用|力向|力并|加意|动无|动的|动第|势力|区各|华社|及爱|发动|发布|受的|受能|各国|向该|和沙|和非|国强|国者|在其|地伊|地区|地和|地时|地的|坚基|型自|基地|声明|夫坚|威特|季基|对伊|将超|尔季|已经|布声|并会|式无|强加|当地|志的|意志|承受|拉什|敌人|新华|无人|无法|日发|时代|时间|明称|明行|朗军|朗的|机袭|杀式|权势|束任|段利|沙特|法承|法行|海尔|爱国|特和|特基|特海|特阿|用阿|略和|的代|的侵|的承|的时|的雷|的黎|示霸|科威|称在|空系|第三|系统|经结|结束|统伊|统及|美军|者防|能力|自杀|行为|行动|表示|袭击|该地|超出|达系|都将|里夫|间2|队出|队当|队表|防空|阶段|阿拉|阿里|雷达|霸权|非法|驻科|黎明"
   ]
  ],
  "futu": [
-  "futu:1008707525",
-  "futu:1008707506",
-  "futu:1008707505",
-  "futu:1008707491",
   "futu:1008707469",
   "futu:1008707423",
   "futu:1008707350",
@@ -12221,7 +12217,11 @@
   "futu:1008737579",
   "futu:1008737560",
   "futu:1008737547",
-  "futu:1008737543"
+  "futu:1008737543",
+  "futu:1008737691",
+  "futu:1008737685",
+  "futu:1008737682",
+  "futu:1008737624"
  ],
  "news_recent": [
   [
