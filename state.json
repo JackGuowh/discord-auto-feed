@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15941",
   "tg:WatcherGuru/15940",
   "tg:WatcherGuru/15936",
   "tg:WatcherGuru/15934",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/17033",
   "tg:WatcherGuru/17034",
   "tg:WatcherGuru/17035",
-  "tg:WatcherGuru/17037"
+  "tg:WatcherGuru/17037",
+  "tg:WatcherGuru/17038"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3658,7 +3658,7 @@
   "market_close:2027-01-01",
   "movers_post:2027-01-01"
  ],
- "earnings_last_check": 1798906300.9508646,
+ "earnings_last_check": 1798906984.3785655,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -6505,7 +6505,6 @@
   "tg:disclosetv/22574"
  ],
  "tg:insiderpaper": [
-  "tg:insiderpaper/45992",
   "tg:insiderpaper/45991",
   "tg:insiderpaper/45990",
   "tg:insiderpaper/45989",
@@ -7304,7 +7303,8 @@
   "tg:insiderpaper/46834",
   "tg:insiderpaper/46836",
   "tg:insiderpaper/46835",
-  "tg:insiderpaper/46837"
+  "tg:insiderpaper/46837",
+  "tg:insiderpaper/46838"
  ],
  "opt_daily": "2027-01-01",
  "opt_flow_last": 1793045302.4056692,
@@ -7439,10 +7439,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154530",
-  "tg:FinancialJuice/154529",
-  "tg:FinancialJuice/154536",
-  "tg:FinancialJuice/154535",
   "tg:FinancialJuice/154534",
   "tg:FinancialJuice/154533",
   "tg:FinancialJuice/154556",
@@ -8238,7 +8234,11 @@
   "tg:FinancialJuice/155327",
   "tg:FinancialJuice/155331",
   "tg:FinancialJuice/155330",
-  "tg:FinancialJuice/155329"
+  "tg:FinancialJuice/155329",
+  "tg:FinancialJuice/155335",
+  "tg:FinancialJuice/155334",
+  "tg:FinancialJuice/155333",
+  "tg:FinancialJuice/155332"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11444,16 +11444,6 @@
   ]
  ],
  "futu": [
-  "futu:1008732561",
-  "futu:1008732554",
-  "futu:1008732586",
-  "futu:1008732577",
-  "futu:1008732611",
-  "futu:1008732609",
-  "futu:1008732634",
-  "futu:1008732612",
-  "futu:1008732674",
-  "futu:1008732704",
   "futu:1008732698",
   "futu:1008732809",
   "futu:1008732766",
@@ -12243,7 +12233,17 @@
   "futu:1008739830",
   "futu:1008739808",
   "futu:1008739804",
-  "futu:1008739795"
+  "futu:1008739795",
+  "futu:1008739883",
+  "futu:1008739882",
+  "futu:1008739881",
+  "futu:1008739880",
+  "futu:1008739877",
+  "futu:1008739875",
+  "futu:1008739861",
+  "futu:1008739853",
+  "futu:1008739848",
+  "futu:1008739846"
  ],
  "news_recent": [
   [
