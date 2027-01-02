@@ -2514,7 +2514,6 @@
   "tg:WalterBloomberg/38877"
  ],
  "tg:WatcherGuru": [
-  "tg:WatcherGuru/15943",
   "tg:WatcherGuru/15941",
   "tg:WatcherGuru/15940",
   "tg:WatcherGuru/15936",
@@ -3313,7 +3312,8 @@
   "tg:WatcherGuru/17032",
   "tg:WatcherGuru/17033",
   "tg:WatcherGuru/17034",
-  "tg:WatcherGuru/17035"
+  "tg:WatcherGuru/17035",
+  "tg:WatcherGuru/17037"
  ],
  "tg:QuiverQuant": [
   "tg:Quiverquant/309",
@@ -3658,7 +3658,7 @@
   "market_close:2027-01-01",
   "movers_post:2027-01-01"
  ],
- "earnings_last_check": 1798902350.4392571,
+ "earnings_last_check": 1798902972.1140206,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4106,7 +4106,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798901184.5277455,
+ "gas_last_check": 1798902432.6535118,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -6496,7 +6496,10 @@
   "tg:disclosetv/22568",
   "tg:disclosetv/22567",
   "tg:disclosetv/22566",
-  "tg:disclosetv/22565"
+  "tg:disclosetv/22565",
+  "tg:disclosetv/22571",
+  "tg:disclosetv/22570",
+  "tg:disclosetv/22569"
  ],
  "tg:insiderpaper": [
   "tg:insiderpaper/45995",
@@ -7433,14 +7436,6 @@
  "opt_weekly": "2026-12-28",
  "opt_em": {},
  "tg:financialjuice": [
-  "tg:FinancialJuice/154502",
-  "tg:FinancialJuice/154501",
-  "tg:FinancialJuice/154500",
-  "tg:FinancialJuice/154515",
-  "tg:FinancialJuice/154514",
-  "tg:FinancialJuice/154513",
-  "tg:FinancialJuice/154519",
-  "tg:FinancialJuice/154518",
   "tg:FinancialJuice/154517",
   "tg:FinancialJuice/154516",
   "tg:FinancialJuice/154520",
@@ -8232,7 +8227,15 @@
   "tg:FinancialJuice/155313",
   "tg:FinancialJuice/155312",
   "tg:FinancialJuice/155311",
-  "tg:FinancialJuice/155310"
+  "tg:FinancialJuice/155310",
+  "tg:FinancialJuice/155324",
+  "tg:FinancialJuice/155323",
+  "tg:FinancialJuice/155322",
+  "tg:FinancialJuice/155321",
+  "tg:FinancialJuice/155320",
+  "tg:FinancialJuice/155319",
+  "tg:FinancialJuice/155318",
+  "tg:FinancialJuice/155317"
  ],
  "shows_v4": 1,
  "news_recent_zh": [
@@ -11438,32 +11441,6 @@
   ]
  ],
  "futu": [
-  "futu:1008729474",
-  "futu:1008729457",
-  "futu:1008729396",
-  "futu:1008729705",
-  "futu:1008729701",
-  "futu:1008729606",
-  "futu:1008729587",
-  "futu:1008729775",
-  "futu:1008729773",
-  "futu:1008729716",
-  "futu:1008729938",
-  "futu:1008729874",
-  "futu:1008729848",
-  "futu:1008730067",
-  "futu:1008730057",
-  "futu:1008729984",
-  "futu:1008729963",
-  "futu:1008729955",
-  "futu:1008730171",
-  "futu:1008730099",
-  "futu:1008730097",
-  "futu:1008730292",
-  "futu:1008730283",
-  "futu:1008730267",
-  "futu:1008730268",
-  "futu:1008730351",
   "futu:1008730615",
   "futu:1008730616",
   "futu:1008730482",
@@ -12237,17 +12214,35 @@
   "futu:1008739352",
   "futu:1008739341",
   "futu:1008739323",
-  "futu:1008739322"
+  "futu:1008739322",
+  "futu:1008739496",
+  "futu:1008739493",
+  "futu:1008739482",
+  "futu:1008739481",
+  "futu:1008739480",
+  "futu:1008739478",
+  "futu:1008739476",
+  "futu:1008739470",
+  "futu:1008739467",
+  "futu:1008739468",
+  "futu:1008739466",
+  "futu:1008739465",
+  "futu:1008739464",
+  "futu:1008739462",
+  "futu:1008739457",
+  "futu:1008739453",
+  "futu:1008739443",
+  "futu:1008739440",
+  "futu:1008739438",
+  "futu:1008739434",
+  "futu:1008739433",
+  "futu:1008739426",
+  "futu:1008739422",
+  "futu:1008739423",
+  "futu:1008739421",
+  "futu:1008739420"
  ],
  "news_recent": [
-  [
-   1797281412.5754943,
-   "$nvda blanche commerce issue keep nvidia probing working"
-  ],
-  [
-   1797281466.9480987,
-   "both china chip issue lots people sale sides trump"
-  ],
   [
    1797281529.1079206,
    "$macro 100 1365 1467 252 500 684 dow imbalance mag mln moc nasdaq"
@@ -15439,6 +15434,14 @@
   [
    1798900507.331996,
    "economic iran last long sanctions time trump"
+  ],
+  [
+   1798902550.5010827,
+   "biological chemical cripple defeat degrade economic hegseth iran irgc israeli machine military now nuclear objectives programs secretary war weapons"
+  ],
+  [
+   1798903030.6414847,
+   "anything donald economy ever greatest history like nobody president seen trump"
   ]
  ],
  "opt_daily_embed": {
