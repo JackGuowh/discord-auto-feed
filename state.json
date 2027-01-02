@@ -910,9 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3220689",
-  "wscn:3220705",
-  "wscn:3220704",
   "wscn:3220747",
   "wscn:3220773",
   "wscn:3220878",
@@ -1709,7 +1706,10 @@
   "wscn:3224792",
   "wscn:3224791",
   "wscn:3224790",
-  "wscn:3224789"
+  "wscn:3224789",
+  "wscn:3224795",
+  "wscn:3224794",
+  "wscn:3224793"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798859856.245351,
+ "congress_last_check": 1798861693.2989922,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3658,7 +3658,7 @@
   "market_close:2027-01-01",
   "movers_post:2027-01-01"
  ],
- "earnings_last_check": 1798861257.9241648,
+ "earnings_last_check": 1798862115.2258651,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4106,7 +4106,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798860514.360361,
+ "gas_last_check": 1798861754.7699795,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4220,7 +4220,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMipwFBVV95cUxOMjZjenZ1bzFfbHZHRzFvMTdjU2xNSVhvaHhnVzlSRXBiZUpoWXZmYVk4bHNrN2ZqemMxSWtDQkhFc3h5QXg2QnoxaTB3YXhLWHJ2alJxTXRCTFkwWGNqalg0VnR4WmFfNGhXdXEtNjhUOW50ZXBCdXM5SWpySTZIY3NfMHNoMW9hM0VOek84U1I1RDBTSHRsWE1paEdBOW1lREQ4R3N0MA",
   "gas:CBMiTkFVX3lxTFB3VjktaW12VW13Q3hxeVdDVHJrSUJPSzFnb2VhTDltc3ZBckFmd0VJQm1pT1lsT05UUVVuSmxpS3lCMDBLeFRUWHdaYzlwUQ",
   "gas:CBMiVEFVX3lxTFBsZE8tY3ZVVUc5bnZBUHNEX1BRbHpsNmNaYkdoTHBVM25reEFBaEhEVFEwcWVSdkQ3Z2ZYVmNSSkNqd3ZHT0lYSzNFOHVTMFlZVUFwNg",
   "gas:CBMizAFBVV95cUxQWGNJODl5WjczVmVUQmJfMmk0YXQ5aklFanZkZDQwemV2V1N2Yy1Ja0VUR0NxOF9JMjItSHlFN3luT1o0UVBGZjFMVjVVbkVLWUNiVGU3UmUtdm9fMnYzQlZndnpGUHBpQ0tZWmMyRGh1eVE3SzRvOWJVTktQdXlmcFdaUlM5elZfVk05OHdVVk9aT3BET0Z1VkJaOGVEeExJZVZ2UXZIOG5hWGg2SXFEbDQ1LWdTR3BGWlRidVE3R1l3OS02WGV6T0gwUjTSAdIBQVVfeXFMTWFaTFdhNHg1dXN4WHR0X2ZCSnVSUFR1dlU5SVdlcGJvS1BiQ043NnhpcWZCaXJvNmE2NldsRnJ6SUVzdm5kRWlieTR4Z1N1MTNIcTRFY0JUSG1KM01LNDRUWnRiTHhtLTdDSm5BRGhxTnh2djBvQlJqTExfR3Z4azFsVVFLTE9QQlZ3bXlaS2ZWbnNWX2RMeGFLSW16VzUtUXpSSnd3cTVIYkpNRkU4bDhRTkgxX0hqMGd2OERlZWZuaHJFbzZPWWhKaHB3ZnFGZmtR",
@@ -5019,7 +5018,8 @@
   "gas:CBMidkFVX3lxTE1mUFVqX3ZRVnQ4QWFHajJVZVlZYzJ1OXBwSTVlTENTbHJmU2sxNE5JMHg5WGc3XzVyb3kxWW5iX1JZRzNhNWZlcmZ3akgweWlueDZaZXhLekRPcTR0cklkWEFibkstVy03eHF1SkE3N0R6OTE5NEE",
   "gas:CBMikgFBVV95cUxPWDVWM1RFSHhudEZJTUpPZnhoU0JWZE01MEVPRjE5LTdad283eDIyaEZveGlydHRNV2h4djZ6VlJnM3hMb3VyTHhUR3hjUV9FTUYxMHF6a0g3Qkl5RERfVTBwUFd5T3dpWXlJNW1jTTV2aTBLa2lCUGpCU2ZUNk5qb3hUZktiNGFaTGN3Rm4wZ3RNQQ",
   "gas:CBMicEFVX3lxTE9vLVh5RnFmRFptUWhpN19EMWtsVERIbURmQnNrSjBSMHdZaVZidHYtYU1CZlFiTmJuOWx1RjY0SFQtbWVZeXFhbl94ZTJ3Ump6eW1pRE5jTkNTYUNrWUlMRkQteFFUYUt4aHVaQ1VXRl8",
-  "gas:CBMiWEFVX3lxTE5yTnYwbDZPUGVhVnpTcThIamg4eVdRUTJlQkpuYk5iTWNxTy1XOFhScVpGbVZLd281RlotRU92QzRBMHhTaGNTaDRRVTFDaFlQSzhRS0p2ZXU"
+  "gas:CBMiWEFVX3lxTE5yTnYwbDZPUGVhVnpTcThIamg4eVdRUTJlQkpuYk5iTWNxTy1XOFhScVpGbVZLd281RlotRU92QzRBMHhTaGNTaDRRVTFDaFlQSzhRS0p2ZXU",
+  "gas:CBMiY0FVX3lxTE9vUmtrWVZ3VWJBVXlLU0E0MHJlZ2dMY3p2OUJ4XzFDYjJPV3o5UHVieG9Ha0Jkc0ZNR3ZvVmNIemg2QnBiNWtFZjZ6TmFraEZiWDdsLW0wS0pLNzQ2QWlTWFBzVQ"
  ],
  "shows_last_day": "2027-01-01",
  "shows_init": "2026-10-22",
@@ -8219,18 +8219,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1798472305.0973074,
-   "一阶|们还|但这|势我|及古|古巴|国总|在开|始但|局势|巴局|并非|开始|总统|我们|普谈|有结|朗普|束第|段现|没有|特朗|现在|第一|终点|结束|统特|美国|谈及|还没|这并|阶段|非终"
-  ],
-  [
-   1798472365.0249906,
-   "1月|28|3日|8日|一场|不应|且代|东的|中东|中公|为美|主党|争他|争而|事冒|事打|于明|交平|他称|代价|价高|众出|众议|会出|会或|体行|党领|公布|关证|具体|具有|再发|冒险|军事|出示|击具|击古|前在|力并|动一|动方|动阻|发动|发文|取行|古巴|台发|向国|哈基|国不|国众|国会|国民|在中|在社|在该|场战|基姆|央视|姆杰|对古|将于|将采|巴军|巴相|布具|帖中|平台|年1|并将|应再|应结|府未|弗里|当性|性的|成为|或美|战争|打击|据将|据杰|政府|文称|斯2|斯未|斯表|方案|日在|日成|昂的|明对|明年|普政|月3|有正|有能|朗普|未向|未在|束目|杰弗|案央|止这|正当|民主|民众|特朗|的众|的军|的战|的证|目前|相关|示打|示美|示证|社交|种鲁|称众|称特|结束|美众|美国|而应|能力|莽且|行动|表示|袖哈|袖特|议长|议院|证据|证明|该帖|这种|采取|里斯|长的|阻止|院有|院民|院议|险杰|领袖|高昂|鲁莽"
-  ],
-  [
-   1798472366.4433625,
-   "不受|争并|伊朗|受欢|国总|并不|总统|我猜|战争|普我|朗战|朗普|欢迎|特朗|猜伊|统特|美国"
-  ],
-  [
    1798472511.4761822,
    "0位|0名|10|4位|9名|一份|一批|上胜|上述|且原|业银|东大|东的|中4|中作|中的|为可|为更|为这|乏足|了担|争夺|事会|人名|人是|人评|他股|以充|价为|任但|任监|份即|会候|会对|会成|会提|会认|会邀|估的|但德|位独|位监|作出|信贷|信银|候选|充分|其中|其他|其现|其监|准备|出上|出其|函中|分考|则上|利益|利银|制权|单可|即将|历漫|原则|召开|可能|可靠|合信|名单|名将|名方|名现|名的|后正|否足|员中|员德|员表|商业|国商|国银|在一|在经|备接|够的|大会|大利|夺后|妨碍|存疑|害治|家德|家意|对其|对联|对裕|将召|将损|将这|并妨|并据|开的|德国|忧德|忧称|性并|性德|意大|成员|批监|担忧|指出|损害|换1|据此|接管|控制|提名|新一|新监|方案|是否|是在|更换|有成|权争|案表|正准|此提|治理|漫长|独立|现任|现有|理连|疑德|的1|的9|的利|的控|的新|的独|的联|的股|益存|监事|碍治|示其|示担|称该|立候|立性|管这|经历|续性|缺乏|考虑|联合|股东|胜任|能缺|虑其|行为|行在|行对|行将|行并|行提|行新|行是|行表|行还|表示|表达|裕信|认为|评价|评估|该候|请函|贷银|足以|足够|达了|还指|这家|连续|述评|选人|邀请|银行|长的|靠且"
   ],
@@ -11417,15 +11405,21 @@
   [
    1798861433.4775143,
    "1月|2日|不会|事行|事袭|交部|以军|以发|任何|伊朗|会取|会得|何成|做好|充分|全力|全美|军事|准备|凌晨|击伊|分准|力捍|力量|动不|动的|卫国|卫自|发动|取得|国家|国的|地时|备应|外交|外长|天凌|好充|安全|家安|对美|将全|已做|应对|当地|当天|得任|得逞|息伊|成果|拉格|捍卫|据伊|方面|日消|时间|晨表|月2|朗外|朗将|朗方|朗武|格齐|武装|消息|的军|示伊|称将|美以|美国|自身|行动|表示|袭击|装力|身安|逞据|部长|量已|长称|长阿|间1|阿拉|面当|齐当"
+  ],
+  [
+   1798861510.9252272,
+   "2日|东多|中东|了位|于科|伊斯|伊朗|伯卡|位于|兰革|军基|击中|击了|华社|卡塔|卫队|发表|命卫|和阿|国美|地伊|地新|基地|塔尔|声明|多国|威特|尔和|打击|拉伯|斯兰|新华|日发|明称|朗伊|朗打|朗称|沙特|特沙|特阿|的美|科威|称伊|称打|美军|联酋|表声|酋的|队2|阿拉|阿联|革命"
+  ],
+  [
+   1798861811.308634,
+   "2日|一副|事对|他生|伊朗|众日|供应|保障|做好|充分|其他|内维|准备|减少|分准|副总|及其|发表|可能|品供|品及|国家|在较|地时|基本|声明|备当|备能|够在|夫发|好充|好较|家正|对民|少战|尽可|已做|常生|常运|应尽|府已|当地|影响|必需|总统|战事|持国|政府|日伊|日常|时间|明称|朗政|朗第|本物|正常|民众|活必|活的|物资|生活|的准|的影|称伊|第一|统政|统阿|维持|能减|能够|药品|表声|资药|转保|转的|较长|运转|长时|间2|间内|间维|阿雷|障基|雷夫|需品"
+  ],
+  [
+   1798861990.975918,
+   "1月|2日|CC|CT|TV|V国|不在|不确|与摩|中以|中将|了导|于伊|人民|今天|以煽|以色|任应|伊朗|众今|众摩|众立|作出|充满|公共|公司|公开|共广|关责|决定|凌晨|出了|列公|列情|前充|前局|动伊|动性|势归|勤局|即与|反伊|发布|口吻|司报|吁伊|吻宣|呼吁|和特|咎于|国际|在声|在当|在普|声明|声称|天1|定性|定相|宣称|导致|将当|局势|局摩|局面|属于|布声|广播|应由|府声|建立|开呼|开策|归咎|当前|德公|德发|德在|德建|性口|性的|情报|承担|报和|报机|报道|担而|据以|摩萨|播公|政府|政权|日凌|时期|时讯|明中|明公|是伊|晨据|普通|月2|朗人|朗政|朗民|期未|未来|机构|权作|权承|来属|构煽|民C|民众|满不|煽动|特勤|由伊|的决|的时|目前|相关|确定|称在|称是|立即|立联|策反|系以|而不|联系|致目|色列|萨德|责任|通伊|道以|际时|面的"
   ]
  ],
  "futu": [
-  "futu:1008668599",
-  "futu:1008668600",
-  "futu:1008671254",
-  "futu:1008670769",
-  "futu:1008670385",
-  "futu:1008670375",
   "futu:1008672665",
   "futu:1008672648",
   "futu:1008672467",
@@ -12219,7 +12213,13 @@
   "futu:1008735214",
   "futu:1008735210",
   "futu:1008735206",
-  "futu:1008735199"
+  "futu:1008735199",
+  "futu:1008735313",
+  "futu:1008735312",
+  "futu:1008735305",
+  "futu:1008735290",
+  "futu:1008735283",
+  "futu:1008735275"
  ],
  "news_recent": [
   [
