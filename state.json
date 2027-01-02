@@ -910,11 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3221574",
-  "wscn:3221636",
-  "wscn:3221663",
-  "wscn:3221678",
-  "wscn:3221673",
   "wscn:3221794",
   "wscn:3221812",
   "wscn:3221838",
@@ -1709,7 +1704,12 @@
   "wscn:3224889",
   "wscn:3224888",
   "wscn:3224887",
-  "wscn:3224892"
+  "wscn:3224892",
+  "wscn:3224897",
+  "wscn:3224896",
+  "wscn:3224895",
+  "wscn:3224894",
+  "wscn:3224893"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3489,7 +3489,7 @@
   "uw:trump-habba-50-million-doj-contract-unacceptable-reuters",
   "uw:97-percent-homeowners-below-market-mortgage-rate-economist"
  ],
- "congress_last_check": 1798887429.8198233,
+ "congress_last_check": 1798889272.1122267,
  "scheduler": [
   "movers_pre:2026-10-22",
   "market_fg:2026-10-22",
@@ -3658,7 +3658,7 @@
   "market_close:2027-01-01",
   "movers_post:2027-01-01"
  ],
- "earnings_last_check": 1798888712.3232942,
+ "earnings_last_check": 1798889508.9035466,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4106,7 +4106,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798887671.385238,
+ "gas_last_check": 1798888910.6303327,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4220,7 +4220,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMibEFVX3lxTFBMVFloQzhmWER3ZngwSnJxSThkckQzc1FoM2pPUmZBTm1HbkxsWUJFcmFSUVVObkdhbnM0WGRhTXZfb21DRVZXWlFOMjFObG00ekN4ZUVnM3owUWxlancyTVpjOUNGZkpnYjhnNw",
   "gas:CBMiswFBVV95cUxOWkl0YUhsLU5ONHVhUm1qVU5UeWQ1dTBoUVp5N0ZLazN6Vi1MNHpnUWNrdTZxdHdVWnh3ekJMc0hnWmQ5RmV2ck9PRll4bG4xczhLYnU5bFhFMlR1dlh0eGhuaGhta1dLd180TTdyZTJpZHU3M3ZTeXg1NFFLMjNtazdWUVU4UXprbmJtYklnSldhTnVDamxfWHNSazhyZzNGMUl2eGx3cS1ZVjNWSm9DSmg1SQ",
   "gas:CBMiswFBVV95cUxPUEh0OGJDaHFrNVlSQ0QzLVVxUW9HWXJlMFhmUU9WSEptRXNpVWx3Q1FRZG1ianNVWURrUzhRUENVUnFWNUNZR0hYVWtuMGp0aWJBRTIyNFcyUmtZX2RXb1dITXllRkFOVGNCTk9yNlNkX2dialhnRUlQb3RBTlVtVGRyeXhuTXdTX05uOFhVbnVyY09lSFk1RVdWZnBfcEd5S1VpazNuQ0ZEQ2VGNjJIeUN5MA",
   "gas:CBMivwFBVV95cUxOSWhXTTc4WENnNDZYNVdLTmxHNGxGNDdBaVVmaURkQ0RTYm1CU0stblVXUHpoSndpQ1hkX2pXSzFXRnMxNVZfeEtPaFctZS1xSWFZclJ1WEhYWFBwYWZKdndjVWdncGNndHBaX1JaMVRNVDZ3cmxkbU9QY1I1NW5rVUl1VTNoYlg5VEF0ME93X19rMVpKRF9oT0M1dURUdjRObVh5ajhmZDRDYk9KZVI3UllKRllvckJJOU90cjVIRQ",
@@ -5019,7 +5018,8 @@
   "gas:CBMiY0FVX3lxTE9vUmtrWVZ3VWJBVXlLU0E0MHJlZ2dMY3p2OUJ4XzFDYjJPV3o5UHVieG9Ha0Jkc0ZNR3ZvVmNIemg2QnBiNWtFZjZ6TmFraEZiWDdsLW0wS0pLNzQ2QWlTWFBzVQ",
   "gas:CBMirwFBVV95cUxQTU5DTVJzb25SRngyWW40dFpTeTM4VmxDcmZiNWdlcmVYZmpCX1JEeXlxYXdNT0JBV3B2MElTb0lGdGt1Z1lQR2xNd0cxbFN0cGJIRkVwREw5dUx1RVl4SUFqWWx2clNCck1YNFdnT2FTbC1nMWRKUF9uSHk0V1JxRXl6NWxoVkNETVo2MmhHVVRDTzdMNjhKSlFUdXBJbC1SYXdIXy13ZmhkMTd0U2M0",
   "gas:CBMipAFBVV95cUxQdlRfbFFLV3dVczdNbXQybzdBNlpZSkJ6N1REZTBaT0RUSFRROTZ4QWE5aFhmX2J0c2tOM2RRMDhOLU5ha0dPMHEtMjdQX2ZnUkZzMDBRNGc2NUNnakZYTGhtbW5Ec19tWXNFT3M2WEwydG56RTFSZU5NR1B6N0NBcTRnX182WVZrVDBBOUNDRDhOeFRMYnA0YnpmTUdVcFYxNVdPNw",
-  "gas:CBMiqAFBVV95cUxPV1ZSZkdRX0dTbzJFUkM1VjFSMktSU0FMMWRQQUJOMGQwcGZGaHpFQ2theTVfTThhdHV2bEQ5RDFCdDRtaUUteHBtcnpvNjJkRHhWN1ZJa3JfTkp2TzNfRXVxY1Rzd19UUEdhM01aazljUDBXUW1GWVEwaUxROFFkTzh2anRodDN5U1JaaElHVXBfc2U1ZkEycXBhVnBZcU5wdkJvb2pWNjk"
+  "gas:CBMiqAFBVV95cUxPV1ZSZkdRX0dTbzJFUkM1VjFSMktSU0FMMWRQQUJOMGQwcGZGaHpFQ2theTVfTThhdHV2bEQ5RDFCdDRtaUUteHBtcnpvNjJkRHhWN1ZJa3JfTkp2TzNfRXVxY1Rzd19UUEdhM01aazljUDBXUW1GWVEwaUxROFFkTzh2anRodDN5U1JaaElHVXBfc2U1ZkEycXBhVnBZcU5wdkJvb2pWNjk",
+  "gas:CBMiS0FVX3lxTE5iREpNUDN0cWl4OUk2RWJuZHU1OUp5RVlQcXhjdmVISUtlb3NwZldETExEZnc5cHJJUm9BOGpxNmFHNjZvckFhVFdJZw"
  ],
  "shows_last_day": "2027-01-01",
  "shows_init": "2026-10-22",
@@ -8223,26 +8223,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1798492595.0493064,
-   "一步|为针|交给|产的|人机|会国|会应|供资|党参|共和|关古|划立|动提|动袭|卡西|即发|参议|发动|古巴|可靠|员卡|和党|国会|国共|对古|巴无|巴的|巴计|应提|应禁|据应|据表|提交|提供|无人|明古|有关|有可|机生|止为|步行|没有|生产|的证|的进|禁止|立即|给国|美国|行动|表明|袭击|西迪|计划|议员|证据|资金|进一|迪有|金没|针对|靠证"
-  ],
-  [
-   1798492895.148334,
-   "12|29|2月|9日|CC|CT|TV|V国|上午|中俄|中国|于当|京时|今天|今晚|会将|会应|会议|俄罗|俄要|动武|北京|午北|古巴|召开|合国|和俄|国和|国安|国对|国际|地时|天1|安理|对古|将于|将召|巴动|应中|开紧|当地|急会|斯的|日上|时讯|时间|晚召|月2|武问|求将|求联|理会|的要|紧急|罗斯|美国|联合|要求|讨论|议应|议讨|论美|问题|间今|际时|题C"
-  ],
-  [
-   1798493452.4879782,
-   "00|01|03|04|0跌|11|16|18|1A|1纳|1美|38|44|4S|50|6成|81|84|8标|An|Sp|X跌|ac|ce|c跌|eX|hr|ic|nt|op|pa|pi|ro|th|个股|中英|交额|伟达|光科|前个|居前|成交|技跌|指收|指跌|收跌|普5|标普|涨0|科技|纳指|美光|股中|英伟|跌0|跌1|达涨|道指|额居"
-  ],
-  [
-   1798494256.5896935,
-   "一事|为此|主席|事向|人失|人满|他官|令人|以及|任参|会主|作的|克沃|全令|全无|其他|况通|出实|击古|击行|务卿|动给|即将|卿的|卿鲁|参议|及国|及特|受采|古巴|向议|员会|员所|员昨|员沃|员马|和防|国务|国参|国袭|在接|场通|塞思|失望|奥以|奥和|委员|完全|官员|实质|对美|将接|巴一|巴简|席的|府其|思都|情况|情报|意即|所作|打击|报委|报完|报时|接任|接受|政府|无法|时称|时表|昨晚|晚针|普政|有为|朗普|望美|格塞|次打|此次|比奥|沃纳|没有|法令|满意|特朗|理由|的古|的情|的沃|示这|称鲁|简报|纳国|纳在|纳谈|给出|美国|行动|表示|袭击|议员|议院|访时|谈及|质理|赫格|这场|通报|都没|采访|针对|长赫|防长|院情|马克|鲁比"
-  ],
-  [
-   1798494616.6569092,
-   "12|22|2日|2月|33|3万|93|CE|EO|O黄|万股|为礼|仁勋|他和|伟达|作为|勋在|和自|在1|基金|妻子|子的|将9|己妻|日将|月2|物赠|的基|礼物|票作|给他|股票|股股|自己|英伟|赠送|达C|送给|金会|黄仁"
-  ],
-  [
    1798494677.1193566,
    "00|0股|12|22|2日|2月|30|33|93|AO|CE|DA|EO|NV|OC|O黄|VD|下的|与妻|了英|于1|仁勋|会捐|伟达|其与|勋于|名下|向其|基金|妻子|子名|捐赠|日向|月2|的基|股票|股股|英伟|赠了|达9|达N|金会|黄仁"
   ],
@@ -11421,18 +11401,29 @@
   [
    1798888230.3802383,
    "2日|伊朗|兹再|再次|击央|到袭|地时|坦兹|央视|当地|息称|新闻|方面|日消|时间|朗方|次遭|消息|称纳|纳坦|袭伊|袭击|视新|遭到|遭袭|间2|面当|面消"
+  ],
+  [
+   1798888906.7735567,
+   "1月|2日|严峻|中国|事司|事打|事直|于当|亡等|交部|伊朗|伤亡|使馆|全地|全形|全防|公民|军事|况请|击鉴|前严|前往|加强|势外|勿前|区如|协助|发情|受军|受困|司提|和协|困遭|国公|在当|地中|地区|地时|外交|如遇|安全|寻求|导和|尽快|峻安|巴斯|强自|当前|当地|形势|往伊|快转|总领|息当|情况|或驻|打击|指导|据领|提醒|斯总|日伊|时间|暂勿|月2|朗使|朗在|朗据|朗遭|民加|民暂|求指|消息|直通|移至|突发|等突|系驻|联系|自身|至安|范尽|袭伤|请联|身安|车消|转移|通车|遇受|遭受|遭袭|部领|醒中|鉴于|间1|防范|阿巴|领事|领馆|馆寻|馆或|驻伊|驻阿"
+  ],
+  [
+   1798889087.4430647,
+   "0人|12|20|28|2日|8人|一系|事件|亡1|人受|人死|令办|以来|件已|伊拉|伤伊|伤央|克全|克多|克武|全国|公室|凌晨|击事|列袭|办公|发生|发表|受伤|司令|国多|地发|地遭|声明|多地|天凌|央视|室2|已造|当天|总司|成2|拉克|新闻|日发|明说|晨以|来伊|武装|死亡|生一|系列|致2|表声|袭击|袭致|装部|视新|说当|造成|遭袭|部队|队总"
+  ],
+  [
+   1798889266.7042873,
+   "2日|从伊|伊斯|伊朗|击伊|到袭|升高|华社|原子|发现|国际|地时|场外|外辐|子能|射水|平升|当地|悉伊|斯法|新华|方面|施当|施遭|日早|日说|早晨|时间|晨遭|有发|朗伊|朗方|机构|构2|构伊|核设|水平|没有|法罕|现场|称没|罕核|能机|获悉|袭击|袭国|设施|说从|辐射|遭到|遭袭|间2|际原|面称|面获|高新"
+  ],
+  [
+   1798889268.1375415,
+   "0无|1月|2日|45|50|一座|一架|丹的|人机|以方|以色|伊斯|伊朗|兰革|再击|再次|击央|击落|列赫|到袭|卫队|厂遭|口城|命卫|坦省|城市|墨斯|外伊|天再|央视|尔墨|巴丹|市阿|座炼|当天|息伊|息称|据伊|斯4|斯兰|斯坦|新闻|方无|方面|无人|日消|月2|朗伊|朗方|朗胡|机据|机此|架以|次击|此外|油厂|消息|港口|炼油|的一|省港|称再|胡齐|色列|落一|袭击|视新|赫尔|遭到|队当|阿巴|面1|面消|革命|齐斯"
+  ],
+  [
+   1798889327.6354713,
+   "2日|产损|人员|人机|伤新|使馆|内政|击多|击造|华社|卡塔|受伤|员受|哈消|国驻|塔尔|多哈|大使|失未|尔内|尔大|息卡|成人|成财|损失|政部|新华|无人|日说|未造|机袭|消息|美国|袭击|说美|财产|造成|遭无|部2|馆遭|驻卡"
   ]
  ],
  "futu": [
-  "futu:1008709910",
-  "futu:1008709796",
-  "futu:1008709764",
-  "futu:1008710655",
-  "futu:1008710597",
-  "futu:1008710292",
-  "futu:1008711175",
-  "futu:1008711161",
-  "futu:1008711140",
   "futu:1008711132",
   "futu:1008711131",
   "futu:1008711105",
@@ -12223,7 +12214,16 @@
   "futu:1008737988",
   "futu:1008737972",
   "futu:1008737949",
-  "futu:1008737941"
+  "futu:1008737941",
+  "futu:1008738123",
+  "futu:1008738117",
+  "futu:1008738111",
+  "futu:1008738096",
+  "futu:1008738094",
+  "futu:1008738090",
+  "futu:1008738089",
+  "futu:1008738052",
+  "futu:1008738050"
  ],
  "news_recent": [
   [
