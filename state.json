@@ -910,8 +910,6 @@
   "wh:https://www.whitehouse.gov/?p=52736"
  ],
  "wscn:us-stock-channel": [
-  "wscn:3221161",
-  "wscn:3221212",
   "wscn:3221213",
   "wscn:3221236",
   "wscn:3221241",
@@ -1709,7 +1707,9 @@
   "wscn:3224834",
   "wscn:3224838",
   "wscn:3224837",
-  "wscn:3224836"
+  "wscn:3224836",
+  "wscn:3224840",
+  "wscn:3224839"
  ],
  "tg:WalterBloomberg": [
   "tg:WalterBloomberg/37644",
@@ -3658,7 +3658,7 @@
   "market_close:2027-01-01",
   "movers_post:2027-01-01"
  ],
- "earnings_last_check": 1798873330.8801048,
+ "earnings_last_check": 1798874191.9463603,
  "earnings_posted": [
   "er:2026-10-21:TSLA",
   "er:2026-10-21:META",
@@ -4106,7 +4106,7 @@
   "er:2026-12-23:GSHD",
   "er:2026-12-29:AVXL"
  ],
- "gas_last_check": 1798872850.996208,
+ "gas_last_check": 1798874070.8748984,
  "gas:GAWDA Media": [
   "gas:https://gawdamedia.com/?p=25066",
   "gas:https://gawdamedia.com/?p=25063",
@@ -4220,7 +4220,6 @@
   "gas:https://www.cganet.com/g20-priorities-underscore-the-critical-role-of-the-compressed-gas-industry/"
  ],
  "gas:Google 新闻": [
-  "gas:CBMiTkFVX3lxTFB3VjktaW12VW13Q3hxeVdDVHJrSUJPSzFnb2VhTDltc3ZBckFmd0VJQm1pT1lsT05UUVVuSmxpS3lCMDBLeFRUWHdaYzlwUQ",
   "gas:CBMiVEFVX3lxTFBsZE8tY3ZVVUc5bnZBUHNEX1BRbHpsNmNaYkdoTHBVM25reEFBaEhEVFEwcWVSdkQ3Z2ZYVmNSSkNqd3ZHT0lYSzNFOHVTMFlZVUFwNg",
   "gas:CBMizAFBVV95cUxQWGNJODl5WjczVmVUQmJfMmk0YXQ5aklFanZkZDQwemV2V1N2Yy1Ja0VUR0NxOF9JMjItSHlFN3luT1o0UVBGZjFMVjVVbkVLWUNiVGU3UmUtdm9fMnYzQlZndnpGUHBpQ0tZWmMyRGh1eVE3SzRvOWJVTktQdXlmcFdaUlM5elZfVk05OHdVVk9aT3BET0Z1VkJaOGVEeExJZVZ2UXZIOG5hWGg2SXFEbDQ1LWdTR3BGWlRidVE3R1l3OS02WGV6T0gwUjTSAdIBQVVfeXFMTWFaTFdhNHg1dXN4WHR0X2ZCSnVSUFR1dlU5SVdlcGJvS1BiQ043NnhpcWZCaXJvNmE2NldsRnJ6SUVzdm5kRWlieTR4Z1N1MTNIcTRFY0JUSG1KM01LNDRUWnRiTHhtLTdDSm5BRGhxTnh2djBvQlJqTExfR3Z4azFsVVFLTE9QQlZ3bXlaS2ZWbnNWX2RMeGFLSW16VzUtUXpSSnd3cTVIYkpNRkU4bDhRTkgxX0hqMGd2OERlZWZuaHJFbzZPWWhKaHB3ZnFGZmtR",
   "gas:CBMibEFVX3lxTFBMVFloQzhmWER3ZngwSnJxSThkckQzc1FoM2pPUmZBTm1HbkxsWUJFcmFSUVVObkdhbnM0WGRhTXZfb21DRVZXWlFOMjFObG00ekN4ZUVnM3owUWxlancyTVpjOUNGZkpnYjhnNw",
@@ -5019,7 +5018,8 @@
   "gas:CBMikgFBVV95cUxPWDVWM1RFSHhudEZJTUpPZnhoU0JWZE01MEVPRjE5LTdad283eDIyaEZveGlydHRNV2h4djZ6VlJnM3hMb3VyTHhUR3hjUV9FTUYxMHF6a0g3Qkl5RERfVTBwUFd5T3dpWXlJNW1jTTV2aTBLa2lCUGpCU2ZUNk5qb3hUZktiNGFaTGN3Rm4wZ3RNQQ",
   "gas:CBMicEFVX3lxTE9vLVh5RnFmRFptUWhpN19EMWtsVERIbURmQnNrSjBSMHdZaVZidHYtYU1CZlFiTmJuOWx1RjY0SFQtbWVZeXFhbl94ZTJ3Ump6eW1pRE5jTkNTYUNrWUlMRkQteFFUYUt4aHVaQ1VXRl8",
   "gas:CBMiWEFVX3lxTE5yTnYwbDZPUGVhVnpTcThIamg4eVdRUTJlQkpuYk5iTWNxTy1XOFhScVpGbVZLd281RlotRU92QzRBMHhTaGNTaDRRVTFDaFlQSzhRS0p2ZXU",
-  "gas:CBMiY0FVX3lxTE9vUmtrWVZ3VWJBVXlLU0E0MHJlZ2dMY3p2OUJ4XzFDYjJPV3o5UHVieG9Ha0Jkc0ZNR3ZvVmNIemg2QnBiNWtFZjZ6TmFraEZiWDdsLW0wS0pLNzQ2QWlTWFBzVQ"
+  "gas:CBMiY0FVX3lxTE9vUmtrWVZ3VWJBVXlLU0E0MHJlZ2dMY3p2OUJ4XzFDYjJPV3o5UHVieG9Ha0Jkc0ZNR3ZvVmNIemg2QnBiNWtFZjZ6TmFraEZiWDdsLW0wS0pLNzQ2QWlTWFBzVQ",
+  "gas:CBMirwFBVV95cUxQTU5DTVJzb25SRngyWW40dFpTeTM4VmxDcmZiNWdlcmVYZmpCX1JEeXlxYXdNT0JBV3B2MElTb0lGdGt1Z1lQR2xNd0cxbFN0cGJIRkVwREw5dUx1RVl4SUFqWWx2clNCck1YNFdnT2FTbC1nMWRKUF9uSHk0V1JxRXl6NWxoVkNETVo2MmhHVVRDTzdMNjhKSlFUdXBJbC1SYXdIXy13ZmhkMTd0U2M0"
  ],
  "shows_last_day": "2027-01-01",
  "shows_init": "2026-10-22",
@@ -8221,18 +8221,6 @@
  "shows_v4": 1,
  "news_recent_zh": [
   [
-   1798483517.040131,
-   "Lu|Ma|Va|aV|ag|al|az|eL|ga|in|lo|ne|or|uz|za|zi|东洽|京东|入股|售商|商M|巴西|洽谈|股巴|西零|谈入|零售"
-  ],
-  [
-   1798483577.7116199,
-   "12|28|2月|8日|上发|不会|不放|主席|主权|事袭|亚斯|交媒|他国|他强|任何|会攻|会放|但绝|体上|何其|使自|其他|内尔|军事|击他|击强|击美|利央|动卑|卑鄙|卡内|卫权|卫的|发动|发布|古巴|国家|国或|国政|在社|央视|媒体|家主|家但|尔谴|巴国|巴总|巴永|布的|席谴|席迪|府发|府在|弃自|弃行|强调|总统|息古|或任|据古|攻击|放弃|政府|斯卡|日根|月2|权1|权利|权权|根据|永远|消息|的主|的军|的消|社交|绝不|统府|美军|美国|自卫|行使|袭击|调古|调绝|谴责|责美|远不|迪亚|鄙的"
-  ],
-  [
-   1798483637.4178872,
-   "DO|JD|Lu|Ma|O洽|ag|az|eL|ga|in|iz|ne|ui|za|zi|东J|京东|体京|入股|台M|商平|大电|媒体|巴西|平台|据巴|最大|洽谈|电商|股巴|西媒|西最|谈入"
-  ],
-  [
    1798483720.6790717,
    "00|0亿|10|亿美|元纽|全球|向盖|善机|少1|慈善|捐赠|时报|机构|构捐|球慈|盖茨|约时|纽约|美元|至少|茨全|茨向|赠至"
   ],
@@ -11419,20 +11407,21 @@
   [
    1798873028.8223379,
    "2日|严重|个小|中大|了严|了敌|予沉|人地|人机|人给|伊斯|伊朗|兰革|内敌|军2|军用|军通|几个|击了|击在|击性|创声|动中|动对|华社|卫队|去几|发表|受重|合行|向敌|命卫|和军|和无|和舰|在过|在这|地面|坏新|声明|备和|大量|头攻|对敌|导弹|射向|小时|弹和|弹射|性无|成了|打击|攻击|敌人|敌方|斯兰|新华|方舰|方设|施装|无人|日发|时内|时里|明说|朗伊|朗说|机射|机联|标和|次行|沉重|海军|用码|目标|码头|破坏|给予|联合|舰船|舰艇|船伊|船造|船遭|艇对|行动|表声|装备|设施|说在|说打|说过|过去|过导|这次|通过|造成|遭受|里革|重创|重打|重破|量导|队海|面目|革命"
+  ],
+  [
+   1798873528.6164541,
+   "1月|2日|一切|上央|与团|之上|之际|了沉|争付|于其|交媒|他一|付出|代价|以保|价在|众利|众和|体发|保护|保持|免卷|免国|入地|入战|全萨|其他|冲突|冷静|出了|切考|利益|前因|势升|区冲|区局|升级|卷入|及民|发文|吁黎|各方|呼吁|和维|因被|团结|国家|在地|在社|地区|央视|姆1|姆表|媒体|嫩总|嫩此|安全|家卷|家及|家安|将国|局势|巴嫩|应将|性与|总理|战争|护国|护民|拉姆|持冷|持理|文呼|新闻|方保|方应|日在|月2|此前|民众|沉重|理呼|理性|理萨|益置|示黎|社交|突以|突黎|级之|结避|维护|置于|考量|萨拉|表示|被迫|视新|迫卷|避免|重代|量之|际黎|静避|黎各|黎巴"
+  ],
+  [
+   1798873888.5470996,
+   "24|4小|伊拉|克民|克领|关闭|宣布|对所|小时|局宣|布伊|所有|拉克|有航|民航|班关|空对|航局|航班|闭2|领空"
+  ],
+  [
+   1798873890.9447,
+   "CN|NN|N报|一份|一架|不清|与伊|与安|专业|业团|业飞|中表|之际|争期|事打|些飞|人员|人在|从以|从机|以往|以色|份声|伊朗|便有|全部|全面|公司|六在|内报|军事|军方|几分|出商|出境|击之|击从|分钟|列与|列军|列发|列对|列本|列机|列的|列都|前尚|前身|前通|势升|包括|升级|协调|及外|发射|发言|古里|司的|向以|员转|周六|和以|商业|团队|国及|国和|国航|在一|在与|在以|在美|地以|地时|场管|场起|境以|境内|声明|处以|复军|外国|多轮|安全|安机|对伊|导弹|射多|将以|将本|尚不|局势|局发|已向|张局|当地|往战|恢复|或以|战争|打击|报称|报道|括目|指出|据C|撤离|方此|时以|时间|明中|曾将|有一|有飞|朗已|朗恢|朗紧|期间|本古|本国|机场|机每|机的|机组|机被|机队|架从|楚这|正在|此前|每隔|清楚|理局|的地|的机|的目|目击|目前|目的|示专|离境|称伊|移出|空公|空机|管理|紧张|级时|组人|美国|航空|色列|表示|被目|言人|调将|起飞|身处|转移|轮导|这些|通报|道当|道指|部门|都曾|里安|钟便|门全|间周|间或|队包|队撤|队正|际有|隔几|面协|飞在|飞机|飞目"
   ]
  ],
  "futu": [
-  "futu:1008692232",
-  "futu:1008693047",
-  "futu:1008692926",
-  "futu:1008694271",
-  "futu:1008694078",
-  "futu:1008694011",
-  "futu:1008693988",
-  "futu:1008693987",
-  "futu:1008693984",
-  "futu:1008693970",
-  "futu:1008695000",
   "futu:1008694679",
   "futu:1008694347",
   "futu:1008694340",
@@ -12221,7 +12210,18 @@
   "futu:1008736408",
   "futu:1008736405",
   "futu:1008736396",
-  "futu:1008736387"
+  "futu:1008736387",
+  "futu:1008736570",
+  "futu:1008736567",
+  "futu:1008736553",
+  "futu:1008736552",
+  "futu:1008736531",
+  "futu:1008736527",
+  "futu:1008736526",
+  "futu:1008736524",
+  "futu:1008736492",
+  "futu:1008736480",
+  "futu:1008736458"
  ],
  "news_recent": [
   [
